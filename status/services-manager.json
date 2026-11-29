@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-11-29T16:32:07.909Z",
-  "changedAt": "2026-11-29T16:32:07.909Z",
-  "rev": 9425,
-  "sig": "b3a9d5eb54b8c2516668d9550286a8e97aee608d79a9ce939544e3dd926cd406",
+  "at": "2026-11-29T16:33:07.904Z",
+  "changedAt": "2026-11-29T16:33:07.904Z",
+  "rev": 9426,
+  "sig": "99d31ceb5d83a65365341f0e6c9cd73d10aaa3db5b28357f900b6da97d1872fb",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1795969919009,
+      "at": 1795969979017,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,6 +37,76 @@
         "created": ""
       },
       "proxies": [
+        {
+          "name": "paperclip",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "wallos",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "adguard-home",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "pocketbase",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "anything-llm",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "app-updater",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "atvloadly",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "portaladmin",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "gym-guru",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "joolztv",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "webcheck",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "diner-bell",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "home-assistant",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "listify",
+          "status": "Running",
+          "paused": false
+        },
         {
           "name": "open-webui",
           "status": "Running",
@@ -116,76 +186,6 @@
           "name": "joolzapp",
           "status": "Running",
           "paused": false
-        },
-        {
-          "name": "paperclip",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "wallos",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "adguard-home",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "pocketbase",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "anything-llm",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "app-updater",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "atvloadly",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "portaladmin",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "gym-guru",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "joolztv",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "webcheck",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "diner-bell",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "home-assistant",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "listify",
-          "status": "Running",
-          "paused": false
         }
       ],
       "wanted": [],
@@ -200,7 +200,7 @@
     },
     "summary": {
       "containers": 34,
-      "running": 32,
+      "running": 33,
       "problems": []
     },
     "services": [
@@ -473,8 +473,8 @@
         "kind": "umbrel",
         "id": "joolay-joolztv",
         "name": "JoolzTV",
-        "state": "updating",
-        "busy": true,
+        "state": "ready",
+        "busy": false,
         "on": true,
         "autoStart": true,
         "policy": "on-failure",
@@ -482,20 +482,20 @@
         "protected": false,
         "containers": [
           {
-            "id": "f44f3f3d247a",
+            "id": "e92d34d92dc4",
             "name": "joolay-joolztv_server_1",
             "image": "tsaridas/stremio-docker:latest",
             "state": "running",
-            "status": "Up 5 hours",
+            "status": "Up 16 seconds",
             "policy": "on-failure",
             "self": false
           },
           {
-            "id": "e1831a193b4a",
+            "id": "3ae89f98e8d2",
             "name": "joolay-joolztv_web_1",
-            "image": "ghcr.io/joolay/joolztv:1.18.6",
-            "state": "exited",
-            "status": "Exited (0) 1 second ago",
+            "image": "ghcr.io/joolay/joolztv:1.18.7",
+            "state": "running",
+            "status": "Up 17 seconds",
             "policy": "on-failure",
             "self": false
           }
@@ -1008,32 +1008,32 @@
     ],
     "containers": [
       {
-        "id": "f44f3f3d247a",
+        "id": "e92d34d92dc4",
         "name": "joolay-joolztv_server_1",
         "image": "tsaridas/stremio-docker:latest",
         "state": "running",
-        "status": "Up 5 hours",
+        "status": "Up 16 seconds",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
         "oomKilled": false,
-        "startedAt": "2026-11-29T11:22:38.304706634Z",
+        "startedAt": "2026-11-29T16:32:50.977338271Z",
         "finishedAt": "0001-01-01T00:00:00Z",
         "error": "",
         "problem": false
       },
       {
-        "id": "e1831a193b4a",
+        "id": "3ae89f98e8d2",
         "name": "joolay-joolztv_web_1",
-        "image": "ghcr.io/joolay/joolztv:1.18.6",
-        "state": "exited",
-        "status": "Exited (0) 1 second ago",
+        "image": "ghcr.io/joolay/joolztv:1.18.7",
+        "state": "running",
+        "status": "Up 17 seconds",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
         "oomKilled": false,
-        "startedAt": "2026-11-29T11:22:37.651711302Z",
-        "finishedAt": "2026-11-29T16:32:06.179828464Z",
+        "startedAt": "2026-11-29T16:32:50.433455058Z",
+        "finishedAt": "0001-01-01T00:00:00Z",
         "error": "",
         "problem": false
       },
