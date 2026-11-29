@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-11-29T20:02:37.543Z",
-  "changedAt": "2026-11-29T20:02:37.543Z",
-  "rev": 9628,
-  "sig": "52a23d5239175dcca3f3b0e59b8ae32a0c903a6200524c12354adf44c8123340",
+  "at": "2026-11-29T20:03:16.388Z",
+  "changedAt": "2026-11-29T20:03:16.388Z",
+  "rev": 9629,
+  "sig": "8b227fd01a9d805f5caafad07e7bc6da377f86eddf721e962a3cf0e992b4a03d",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1795982557418,
+      "at": 1795982591225,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,6 +37,41 @@
         "created": ""
       },
       "proxies": [
+        {
+          "name": "pocketbase",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "joolzapp",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "jolly-grocer",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "project-tracker",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "tv-remote",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "gatekeeper",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "home-assistant",
+          "status": "Running",
+          "paused": false
+        },
         {
           "name": "app-updater",
           "status": "Running",
@@ -161,46 +196,11 @@
           "name": "kiosk-manager",
           "status": "Running",
           "paused": false
-        },
-        {
-          "name": "pocketbase",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "joolzapp",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "jolly-grocer",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "project-tracker",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "tv-remote",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "gatekeeper",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "home-assistant",
-          "status": "Running",
-          "paused": false
         }
       ],
       "wanted": [],
       "update": {
-        "checkedAt": 1795979327506,
+        "checkedAt": 1795982587534,
         "latestImage": "33631a10f74b",
         "latestVersion": "2.3.4",
         "available": false,
@@ -209,7 +209,7 @@
       }
     },
     "summary": {
-      "containers": 36,
+      "containers": 35,
       "running": 35,
       "problems": []
     },
@@ -492,11 +492,11 @@
         "protected": false,
         "containers": [
           {
-            "id": "c30ffe26b23f",
+            "id": "c652c53bbf98",
             "name": "joolay-portal_web_1",
-            "image": "ghcr.io/joolay/portal-admin:0.43.8",
+            "image": "ghcr.io/joolay/portal-admin:0.43.9",
             "state": "running",
-            "status": "Up 15 minutes (healthy)",
+            "status": "Up 25 seconds (health: starting)",
             "policy": "on-failure",
             "self": false
           }
@@ -544,7 +544,7 @@
             "name": "joolay-joolztv_server_1",
             "image": "tsaridas/stremio-docker:latest",
             "state": "running",
-            "status": "Up 3 hours",
+            "status": "Up 4 hours",
             "policy": "on-failure",
             "self": false
           },
@@ -553,7 +553,7 @@
             "name": "joolay-joolztv_web_1",
             "image": "ghcr.io/joolay/joolztv:1.18.7",
             "state": "running",
-            "status": "Up 3 hours",
+            "status": "Up 4 hours",
             "policy": "on-failure",
             "self": false
           }
@@ -789,11 +789,11 @@
         "protected": false,
         "containers": [
           {
-            "id": "cf1cc0d15be5",
+            "id": "c65716bd054d",
             "name": "joolay-portal-admin_web_1",
-            "image": "ghcr.io/joolay/portal-admin:0.43.8",
+            "image": "ghcr.io/joolay/portal-admin:0.43.9",
             "state": "running",
-            "status": "Up 15 minutes (healthy)",
+            "status": "Up 25 seconds (health: starting)",
             "policy": "on-failure",
             "self": false
           }
@@ -837,11 +837,11 @@
         "protected": true,
         "containers": [
           {
-            "id": "aa9a6cdd4f4c",
+            "id": "362cdc4783df",
             "name": "joolay-services-manager_web_1",
-            "image": "ghcr.io/joolay/services-manager:1.4.2",
+            "image": "ghcr.io/joolay/services-manager:1.4.3",
             "state": "running",
-            "status": "Up 54 minutes (healthy)",
+            "status": "Up 20 seconds (health: starting)",
             "policy": "on-failure",
             "self": true
           }
@@ -992,30 +992,6 @@
         ]
       },
       {
-        "key": "docker:app-proxy",
-        "kind": "docker",
-        "id": "app-proxy",
-        "name": "app-proxy",
-        "state": "stopped",
-        "busy": false,
-        "on": false,
-        "autoStart": null,
-        "policy": "unless-stopped",
-        "pinned": null,
-        "protected": false,
-        "containers": [
-          {
-            "id": "48722d3d569d",
-            "name": "app-proxy",
-            "image": "caddy:2",
-            "state": "exited",
-            "status": "Exited (0) 2 weeks ago",
-            "policy": "unless-stopped",
-            "self": false
-          }
-        ]
-      },
-      {
         "key": "docker:tsdproxy",
         "kind": "docker",
         "id": "tsdproxy",
@@ -1033,7 +1009,7 @@
             "name": "tsdproxy-tsdproxy-1",
             "image": "almeidapaulopt/tsdproxy:2",
             "state": "running",
-            "status": "Up 20 minutes (healthy)",
+            "status": "Up 21 minutes (healthy)",
             "policy": "unless-stopped",
             "self": false
           }
@@ -1066,33 +1042,49 @@
     ],
     "containers": [
       {
-        "id": "cf1cc0d15be5",
-        "name": "joolay-portal-admin_web_1",
-        "image": "ghcr.io/joolay/portal-admin:0.43.8",
+        "id": "362cdc4783df",
+        "name": "joolay-services-manager_web_1",
+        "image": "ghcr.io/joolay/services-manager:1.4.3",
         "state": "running",
-        "status": "Up 15 minutes (healthy)",
+        "status": "Up 20 seconds (health: starting)",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
         "oomKilled": false,
-        "health": "healthy",
-        "startedAt": "2026-11-29T19:47:32.481313611Z",
+        "health": "starting",
+        "startedAt": "2026-11-29T20:02:55.858201641Z",
         "finishedAt": "0001-01-01T00:00:00Z",
         "error": "",
         "problem": false
       },
       {
-        "id": "c30ffe26b23f",
+        "id": "c652c53bbf98",
         "name": "joolay-portal_web_1",
-        "image": "ghcr.io/joolay/portal-admin:0.43.8",
+        "image": "ghcr.io/joolay/portal-admin:0.43.9",
         "state": "running",
-        "status": "Up 15 minutes (healthy)",
+        "status": "Up 25 seconds (health: starting)",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
         "oomKilled": false,
-        "health": "healthy",
-        "startedAt": "2026-11-29T19:47:17.927460524Z",
+        "health": "starting",
+        "startedAt": "2026-11-29T20:02:51.123679701Z",
+        "finishedAt": "0001-01-01T00:00:00Z",
+        "error": "",
+        "problem": false
+      },
+      {
+        "id": "c65716bd054d",
+        "name": "joolay-portal-admin_web_1",
+        "image": "ghcr.io/joolay/portal-admin:0.43.9",
+        "state": "running",
+        "status": "Up 25 seconds (health: starting)",
+        "restartPolicy": "on-failure",
+        "restarts": 0,
+        "exitCode": 0,
+        "oomKilled": false,
+        "health": "starting",
+        "startedAt": "2026-11-29T20:02:51.075545156Z",
         "finishedAt": "0001-01-01T00:00:00Z",
         "error": "",
         "problem": false
@@ -1130,27 +1122,11 @@
         "problem": false
       },
       {
-        "id": "aa9a6cdd4f4c",
-        "name": "joolay-services-manager_web_1",
-        "image": "ghcr.io/joolay/services-manager:1.4.2",
-        "state": "running",
-        "status": "Up 54 minutes (healthy)",
-        "restartPolicy": "on-failure",
-        "restarts": 0,
-        "exitCode": 0,
-        "oomKilled": false,
-        "health": "healthy",
-        "startedAt": "2026-11-29T19:08:36.788250767Z",
-        "finishedAt": "0001-01-01T00:00:00Z",
-        "error": "",
-        "problem": false
-      },
-      {
         "id": "e92d34d92dc4",
         "name": "joolay-joolztv_server_1",
         "image": "tsaridas/stremio-docker:latest",
         "state": "running",
-        "status": "Up 3 hours",
+        "status": "Up 4 hours",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
@@ -1165,7 +1141,7 @@
         "name": "joolay-joolztv_web_1",
         "image": "ghcr.io/joolay/joolztv:1.18.7",
         "state": "running",
-        "status": "Up 3 hours",
+        "status": "Up 4 hours",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
@@ -1518,7 +1494,7 @@
         "name": "tsdproxy-tsdproxy-1",
         "image": "almeidapaulopt/tsdproxy:2",
         "state": "running",
-        "status": "Up 20 minutes (healthy)",
+        "status": "Up 21 minutes (healthy)",
         "restartPolicy": "unless-stopped",
         "restarts": 0,
         "exitCode": 0,
@@ -1572,21 +1548,6 @@
         "oomKilled": false,
         "startedAt": "2026-11-18T05:55:40.442161806Z",
         "finishedAt": "2026-11-18T05:55:12.690466532Z",
-        "error": "",
-        "problem": false
-      },
-      {
-        "id": "48722d3d569d",
-        "name": "app-proxy",
-        "image": "caddy:2",
-        "state": "exited",
-        "status": "Exited (0) 2 weeks ago",
-        "restartPolicy": "unless-stopped",
-        "restarts": 0,
-        "exitCode": 0,
-        "oomKilled": false,
-        "startedAt": "2026-11-07T21:40:55.90279181Z",
-        "finishedAt": "2026-11-09T18:55:53.13122644Z",
         "error": "",
         "problem": false
       },
