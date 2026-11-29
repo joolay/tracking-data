@@ -1,9 +1,9 @@
 {
   "app": "routing-reporter",
-  "at": "2026-11-29T19:32:35.593Z",
-  "changedAt": "2026-11-29T19:32:35.593Z",
-  "rev": 9160,
-  "sig": "ce2d6e330576b06e974edf4b66f54c04eb650f316436fd3353415d7a569067ac",
+  "at": "2026-11-29T19:33:35.594Z",
+  "changedAt": "2026-11-29T19:33:35.594Z",
+  "rev": 9161,
+  "sig": "1f58885450c1ae7eaa66746ae42cc07e6d87df8ba65b3cd23bd99f7500732d48",
   "seenClaude": 0,
   "data": {
     "tsdproxy": {
@@ -17,58 +17,6 @@
       "pausedByPortMaster": [],
       "writeError": "",
       "proxies": [
-        {
-          "name": "wallos",
-          "status": "Running"
-        },
-        {
-          "name": "adguard-home",
-          "status": "Running"
-        },
-        {
-          "name": "pocketbase",
-          "status": "Running"
-        },
-        {
-          "name": "anything-llm",
-          "status": "Running"
-        },
-        {
-          "name": "app-updater",
-          "status": "Running"
-        },
-        {
-          "name": "atvloadly",
-          "status": "Running"
-        },
-        {
-          "name": "portaladmin",
-          "status": "Running"
-        },
-        {
-          "name": "gym-guru",
-          "status": "Running"
-        },
-        {
-          "name": "joolztv",
-          "status": "Running"
-        },
-        {
-          "name": "webcheck",
-          "status": "Running"
-        },
-        {
-          "name": "diner-bell",
-          "status": "Running"
-        },
-        {
-          "name": "home-assistant",
-          "status": "Running"
-        },
-        {
-          "name": "listify",
-          "status": "Running"
-        },
         {
           "name": "open-webui",
           "status": "Running"
@@ -136,6 +84,58 @@
         {
           "name": "paperclip",
           "status": "Running"
+        },
+        {
+          "name": "wallos",
+          "status": "Running"
+        },
+        {
+          "name": "adguard-home",
+          "status": "Running"
+        },
+        {
+          "name": "pocketbase",
+          "status": "Running"
+        },
+        {
+          "name": "anything-llm",
+          "status": "Running"
+        },
+        {
+          "name": "app-updater",
+          "status": "Running"
+        },
+        {
+          "name": "atvloadly",
+          "status": "Running"
+        },
+        {
+          "name": "portaladmin",
+          "status": "Running"
+        },
+        {
+          "name": "gym-guru",
+          "status": "Running"
+        },
+        {
+          "name": "joolztv",
+          "status": "Running"
+        },
+        {
+          "name": "webcheck",
+          "status": "Running"
+        },
+        {
+          "name": "diner-bell",
+          "status": "Running"
+        },
+        {
+          "name": "home-assistant",
+          "status": "Running"
+        },
+        {
+          "name": "listify",
+          "status": "Running"
         }
       ]
     },
@@ -157,9 +157,7 @@
       ],
       "lastError": "",
       "note": "",
-      "fixed": [
-        "Dropped the name openclaw: OpenClaw now has its own name (openclaw)."
-      ]
+      "fixed": []
     },
     "intervalMin": 5,
     "config": {
@@ -170,7 +168,22 @@
     },
     "reportedToPortalAdmin": true,
     "reportError": "",
-    "routesDown": [],
+    "routesDown": [
+      {
+        "app": "joolay-jab-admin",
+        "route": "name",
+        "url": "https://jab-admin.macaw-chroma.ts.net/",
+        "error": "name not found (DNS)",
+        "since": 1795980794015
+      },
+      {
+        "app": "openclaw",
+        "route": "name",
+        "url": "https://openclaw.macaw-chroma.ts.net/",
+        "error": "timed out",
+        "since": 1795980804608
+      }
+    ],
     "portConflicts": [],
     "portClashes": [],
     "officialPorts": {
@@ -408,28 +421,28 @@
         "app": "joolay-jab",
         "name": "JoolzApp Biz",
         "kind": "app",
-        "state": "checking"
+        "state": "up"
       },
       {
         "port": 3928,
         "app": "joolay-jab",
         "name": "JoolzApp Biz",
         "kind": "published",
-        "state": "checking"
+        "state": "up"
       },
       {
         "port": 3929,
         "app": "joolay-jab-admin",
         "name": "JAB Admin",
         "kind": "app",
-        "state": "checking"
+        "state": "down"
       },
       {
         "port": 3930,
         "app": "joolay-jab-admin",
         "name": "JAB Admin",
         "kind": "published",
-        "state": "checking"
+        "state": "down"
       },
       {
         "port": 5400,
@@ -506,7 +519,7 @@
         "app": "openclaw",
         "name": "OpenClaw",
         "kind": "app",
-        "state": "up"
+        "state": "down"
       }
     ],
     "apps": [
@@ -992,11 +1005,11 @@
           {
             "key": "name",
             "url": "https://jab.macaw-chroma.ts.net/",
-            "state": "checking",
+            "state": "up",
             "ignored": false,
-            "status": 0,
-            "error": "name not found (DNS)",
-            "since": 1795980483360
+            "status": 200,
+            "error": "",
+            "since": 1795980794971
           }
         ]
       },
@@ -1042,11 +1055,11 @@
           {
             "key": "name",
             "url": "https://jab-admin.macaw-chroma.ts.net/",
-            "state": "checking",
+            "state": "down",
             "ignored": false,
             "status": 0,
             "error": "name not found (DNS)",
-            "since": 1795980483463
+            "since": 1795980794015
           }
         ]
       },
@@ -1251,7 +1264,7 @@
       {
         "id": "joolay-portal",
         "name": "JoolzApp Dashboard",
-        "version": "0.43.6",
+        "version": "0.43.7",
         "joolzapp": true,
         "portal": "auto",
         "port": 3885,
@@ -1301,7 +1314,7 @@
       {
         "id": "joolay-portal-admin",
         "name": "Portal Admin",
-        "version": "0.43.6",
+        "version": "0.43.7",
         "joolzapp": true,
         "portal": "auto",
         "port": 3890,
@@ -1781,11 +1794,11 @@
           {
             "key": "name",
             "url": "https://openclaw.macaw-chroma.ts.net/",
-            "state": "up",
+            "state": "down",
             "ignored": false,
             "status": 0,
             "error": "timed out",
-            "since": 1795751516809
+            "since": 1795980804608
           }
         ]
       },
