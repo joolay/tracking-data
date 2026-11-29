@@ -1,9 +1,9 @@
 {
   "app": "app-updater",
-  "at": "2026-11-29T10:15:34.895Z",
-  "changedAt": "2026-11-29T10:15:34.895Z",
-  "rev": 8684,
-  "sig": "caa7724bc14b01065230460506c3ee7a2a2b6e19677323a313ced029fe86ea95",
+  "at": "2026-11-29T10:16:34.896Z",
+  "changedAt": "2026-11-29T10:16:34.896Z",
+  "rev": 8685,
+  "sig": "25e38a6aa4bedc650bb85fe86ce04d4a948d03146c5dd6a929b69c4734fe1eeb",
   "seenClaude": 0,
   "data": {
     "version": "1.10.1",
@@ -680,23 +680,31 @@
         }
       ],
       "error": null,
-      "at": 1795947331340
+      "at": 1795947393274
     },
     "check": {
-      "at": 1795947331532,
+      "at": 1795947393397,
       "error": null,
       "registryProc": "appStore.registry",
       "registryCount": 409
     },
     "repo": {
-      "at": 1795947214020,
+      "at": 1795947335503,
       "error": null,
-      "pending": []
+      "pending": [
+        {
+          "id": "joolay-joolztv",
+          "name": "JoolzTV",
+          "repo": "1.18.4",
+          "umbrel": "1.18.3",
+          "kind": "update"
+        }
+      ]
     },
     "tsdproxy": {
       "status": {
         "v": 1,
-        "at": 1795947327002,
+        "at": 1795947387007,
         "settings": {
           "autoUpdate": true,
           "time": "03:30"
@@ -720,6 +728,21 @@
           "created": ""
         },
         "proxies": [
+          {
+            "name": "jolly-grocer",
+            "status": "Running",
+            "paused": false
+          },
+          {
+            "name": "services-manager",
+            "status": "Running",
+            "paused": false
+          },
+          {
+            "name": "project-tracker",
+            "status": "Running",
+            "paused": false
+          },
           {
             "name": "tv-remote",
             "status": "Running",
@@ -854,21 +877,6 @@
             "name": "kokoro",
             "status": "Running",
             "paused": false
-          },
-          {
-            "name": "jolly-grocer",
-            "status": "Running",
-            "paused": false
-          },
-          {
-            "name": "services-manager",
-            "status": "Running",
-            "paused": false
-          },
-          {
-            "name": "project-tracker",
-            "status": "Running",
-            "paused": false
           }
         ],
         "wanted": [],
@@ -888,6 +896,12 @@
       }
     },
     "log": [
+      {
+        "t": 1795947335503,
+        "level": "warn",
+        "appId": "joolay-joolztv",
+        "message": "New version on the repo, umbrelOS has not seen it yet: JoolzTV 1.18.4 (umbrelOS lists 1.18.3)"
+      },
       {
         "t": 1795945392590,
         "level": "info",
@@ -1238,12 +1252,6 @@
       },
       {
         "t": 1795680129720,
-        "level": "warn",
-        "appId": null,
-        "message": "Status feed: fetch failed"
-      },
-      {
-        "t": 1795680009722,
         "level": "warn",
         "appId": null,
         "message": "Status feed: fetch failed"
