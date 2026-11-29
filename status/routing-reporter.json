@@ -1,9 +1,9 @@
 {
   "app": "routing-reporter",
-  "at": "2026-11-29T01:05:35.298Z",
-  "changedAt": "2026-11-29T01:05:35.298Z",
-  "rev": 8146,
-  "sig": "feae38c186db29b30c0efc74ab71d748d57fd2be8b5a15b7d5c51513df4eed0b",
+  "at": "2026-11-29T01:06:35.285Z",
+  "changedAt": "2026-11-29T01:06:35.285Z",
+  "rev": 8147,
+  "sig": "629b95e6715d9890facb49865ce5e6f680b54581d946d588b3db84e39ac68b4f",
   "seenClaude": 0,
   "data": {
     "tsdproxy": {
@@ -17,6 +17,10 @@
       "pausedByPortMaster": [],
       "writeError": "",
       "proxies": [
+        {
+          "name": "open-webui",
+          "status": "Running"
+        },
         {
           "name": "kokoro",
           "status": "Running"
@@ -132,10 +136,6 @@
         {
           "name": "listify",
           "status": "Running"
-        },
-        {
-          "name": "open-webui",
-          "status": "Running"
         }
       ]
     },
@@ -157,7 +157,36 @@
     },
     "reportedToPortalAdmin": true,
     "reportError": "",
-    "routesDown": [],
+    "routesDown": [
+      {
+        "app": "ollama",
+        "route": "lan",
+        "url": "http://host.docker.internal:11434/",
+        "error": "connection refused (nothing listening)",
+        "since": 1795914373369
+      },
+      {
+        "app": "ollama",
+        "route": "local",
+        "url": "http://umbrel.local:11434/",
+        "error": "connection refused (nothing listening)",
+        "since": 1795914373383
+      },
+      {
+        "app": "ollama",
+        "route": "tailscale",
+        "url": "http://100.118.10.62:11434/",
+        "error": "connection refused (nothing listening)",
+        "since": 1795914373371
+      },
+      {
+        "app": "ollama",
+        "route": "name",
+        "url": "https://ollama.macaw-chroma.ts.net/",
+        "error": "the app behind it is not answering (502)",
+        "since": 1795914373597
+      }
+    ],
     "portConflicts": [],
     "portClashes": [],
     "officialPorts": {
@@ -458,7 +487,7 @@
         "app": "ollama",
         "name": "Ollama",
         "kind": "app",
-        "state": "up"
+        "state": "down"
       },
       {
         "port": 18789,
@@ -1517,38 +1546,38 @@
           {
             "key": "lan",
             "url": "http://host.docker.internal:11434/",
-            "state": "up",
+            "state": "down",
             "ignored": false,
             "status": 0,
             "error": "connection refused (nothing listening)",
-            "since": 1795711338321
+            "since": 1795914373369
           },
           {
             "key": "local",
             "url": "http://umbrel.local:11434/",
-            "state": "up",
+            "state": "down",
             "ignored": false,
             "status": 0,
             "error": "connection refused (nothing listening)",
-            "since": 1795711338329
+            "since": 1795914373383
           },
           {
             "key": "tailscale",
             "url": "http://100.118.10.62:11434/",
-            "state": "up",
+            "state": "down",
             "ignored": false,
             "status": 0,
             "error": "connection refused (nothing listening)",
-            "since": 1795711338333
+            "since": 1795914373371
           },
           {
             "key": "name",
             "url": "https://ollama.macaw-chroma.ts.net/",
-            "state": "up",
+            "state": "down",
             "ignored": false,
             "status": 502,
             "error": "the app behind it is not answering (502)",
-            "since": 1795711338553
+            "since": 1795914373597
           }
         ]
       },
