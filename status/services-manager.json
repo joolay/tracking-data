@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-11-29T16:33:07.904Z",
-  "changedAt": "2026-11-29T16:33:07.904Z",
-  "rev": 9426,
-  "sig": "99d31ceb5d83a65365341f0e6c9cd73d10aaa3db5b28357f900b6da97d1872fb",
+  "at": "2026-11-29T16:34:07.930Z",
+  "changedAt": "2026-11-29T16:34:07.930Z",
+  "rev": 9427,
+  "sig": "0a619eb08c2582a02116c60f3f98d58022fe378fb1e24fa35f5db0eac1568fcf",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1795969979017,
+      "at": 1795970039025,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,6 +37,11 @@
         "created": ""
       },
       "proxies": [
+        {
+          "name": "joolzapp",
+          "status": "Running",
+          "paused": false
+        },
         {
           "name": "paperclip",
           "status": "Running",
@@ -179,11 +184,6 @@
         },
         {
           "name": "ollama",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "joolzapp",
           "status": "Running",
           "paused": false
         }
@@ -486,7 +486,7 @@
             "name": "joolay-joolztv_server_1",
             "image": "tsaridas/stremio-docker:latest",
             "state": "running",
-            "status": "Up 16 seconds",
+            "status": "Up About a minute",
             "policy": "on-failure",
             "self": false
           },
@@ -495,7 +495,7 @@
             "name": "joolay-joolztv_web_1",
             "image": "ghcr.io/joolay/joolztv:1.18.7",
             "state": "running",
-            "status": "Up 17 seconds",
+            "status": "Up About a minute",
             "policy": "on-failure",
             "self": false
           }
@@ -1012,7 +1012,7 @@
         "name": "joolay-joolztv_server_1",
         "image": "tsaridas/stremio-docker:latest",
         "state": "running",
-        "status": "Up 16 seconds",
+        "status": "Up About a minute",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
@@ -1027,7 +1027,7 @@
         "name": "joolay-joolztv_web_1",
         "image": "ghcr.io/joolay/joolztv:1.18.7",
         "state": "running",
-        "status": "Up 17 seconds",
+        "status": "Up About a minute",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
