@@ -1,9 +1,9 @@
 {
   "app": "routing-reporter",
-  "at": "2026-11-29T19:27:35.588Z",
-  "changedAt": "2026-11-29T19:27:35.588Z",
-  "rev": 9156,
-  "sig": "f43dc028684623fbd8c64363da697e002719e4b1029b4fd78ef693d5acb30aba",
+  "at": "2026-11-29T19:28:35.590Z",
+  "changedAt": "2026-11-29T19:28:35.590Z",
+  "rev": 9157,
+  "sig": "33d2c24f3f00abf1af0a63c13f68255e2ee14fb392d712c8b4358e1faa28babb",
   "seenClaude": 0,
   "data": {
     "tsdproxy": {
@@ -17,34 +17,6 @@
       "pausedByPortMaster": [],
       "writeError": "",
       "proxies": [
-        {
-          "name": "portaladmin",
-          "status": "Running"
-        },
-        {
-          "name": "gym-guru",
-          "status": "Running"
-        },
-        {
-          "name": "joolztv",
-          "status": "Running"
-        },
-        {
-          "name": "webcheck",
-          "status": "Running"
-        },
-        {
-          "name": "diner-bell",
-          "status": "Running"
-        },
-        {
-          "name": "home-assistant",
-          "status": "Running"
-        },
-        {
-          "name": "listify",
-          "status": "Running"
-        },
         {
           "name": "open-webui",
           "status": "Running"
@@ -70,11 +42,11 @@
           "status": "Running"
         },
         {
-          "name": "cctv",
+          "name": "jab",
           "status": "Running"
         },
         {
-          "name": "openclaw",
+          "name": "cctv",
           "status": "Running"
         },
         {
@@ -136,17 +108,58 @@
         {
           "name": "atvloadly",
           "status": "Running"
+        },
+        {
+          "name": "portaladmin",
+          "status": "Running"
+        },
+        {
+          "name": "gym-guru",
+          "status": "Running"
+        },
+        {
+          "name": "joolztv",
+          "status": "Running"
+        },
+        {
+          "name": "webcheck",
+          "status": "Running"
+        },
+        {
+          "name": "diner-bell",
+          "status": "Running"
+        },
+        {
+          "name": "home-assistant",
+          "status": "Running"
+        },
+        {
+          "name": "listify",
+          "status": "Running"
         }
       ]
     },
     "names": {
       "auto": true,
-      "keptByPortMaster": 30,
+      "keptByPortMaster": 31,
       "withoutName": 0,
-      "problems": [],
+      "problems": [
+        {
+          "app": "joolay-jab-admin",
+          "name": "jab-admin",
+          "state": "unregistered"
+        },
+        {
+          "app": "openclaw",
+          "name": "openclaw",
+          "state": "unregistered"
+        }
+      ],
       "lastError": "",
       "note": "",
-      "fixed": []
+      "fixed": [
+        "Dropped the name openclaw: OpenClaw now has its own name (openclaw)."
+      ]
     },
     "intervalMin": 5,
     "config": {
@@ -389,6 +402,34 @@
         "name": "Gym Guru",
         "kind": "published",
         "state": "up"
+      },
+      {
+        "port": 3927,
+        "app": "joolay-jab",
+        "name": "JoolzApp Biz",
+        "kind": "app",
+        "state": "checking"
+      },
+      {
+        "port": 3928,
+        "app": "joolay-jab",
+        "name": "JoolzApp Biz",
+        "kind": "published",
+        "state": "checking"
+      },
+      {
+        "port": 3929,
+        "app": "joolay-jab-admin",
+        "name": "JAB Admin",
+        "kind": "app",
+        "state": "checking"
+      },
+      {
+        "port": 3930,
+        "app": "joolay-jab-admin",
+        "name": "JAB Admin",
+        "kind": "published",
+        "state": "checking"
       },
       {
         "port": 5400,
@@ -906,6 +947,106 @@
             "status": 200,
             "error": "",
             "since": 1795878159510
+          }
+        ]
+      },
+      {
+        "id": "joolay-jab",
+        "name": "JoolzApp Biz",
+        "version": "1.1.0",
+        "joolzapp": true,
+        "portal": "locked",
+        "port": 3927,
+        "hostPorts": [
+          3928
+        ],
+        "published": "tailnet",
+        "routes": [
+          {
+            "key": "lan",
+            "url": "http://host.docker.internal:3927/",
+            "state": "up",
+            "ignored": false,
+            "status": 200,
+            "error": "",
+            "since": 1795980479380
+          },
+          {
+            "key": "local",
+            "url": "http://umbrel.local:3927/",
+            "state": "up",
+            "ignored": false,
+            "status": 200,
+            "error": "",
+            "since": 1795980479388
+          },
+          {
+            "key": "tailscale",
+            "url": "http://100.118.10.62:3927/",
+            "state": "up",
+            "ignored": false,
+            "status": 200,
+            "error": "",
+            "since": 1795980479373
+          },
+          {
+            "key": "name",
+            "url": "https://jab.macaw-chroma.ts.net/",
+            "state": "checking",
+            "ignored": false,
+            "status": 0,
+            "error": "name not found (DNS)",
+            "since": 1795980483360
+          }
+        ]
+      },
+      {
+        "id": "joolay-jab-admin",
+        "name": "JAB Admin",
+        "version": "1.1.0",
+        "joolzapp": true,
+        "portal": "locked",
+        "port": 3929,
+        "hostPorts": [
+          3930
+        ],
+        "published": "tailnet",
+        "routes": [
+          {
+            "key": "lan",
+            "url": "http://host.docker.internal:3929/",
+            "state": "up",
+            "ignored": false,
+            "status": 302,
+            "error": "",
+            "since": 1795980479377
+          },
+          {
+            "key": "local",
+            "url": "http://umbrel.local:3929/",
+            "state": "up",
+            "ignored": false,
+            "status": 302,
+            "error": "",
+            "since": 1795980479387
+          },
+          {
+            "key": "tailscale",
+            "url": "http://100.118.10.62:3929/",
+            "state": "up",
+            "ignored": false,
+            "status": 302,
+            "error": "",
+            "since": 1795980479385
+          },
+          {
+            "key": "name",
+            "url": "https://jab-admin.macaw-chroma.ts.net/",
+            "state": "checking",
+            "ignored": false,
+            "status": 0,
+            "error": "name not found (DNS)",
+            "since": 1795980483463
           }
         ]
       },
@@ -1642,8 +1783,8 @@
             "url": "https://openclaw.macaw-chroma.ts.net/",
             "state": "up",
             "ignored": false,
-            "status": 302,
-            "error": "",
+            "status": 0,
+            "error": "timed out",
             "since": 1795751516809
           }
         ]
