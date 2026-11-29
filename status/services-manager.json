@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-11-29T10:16:06.902Z",
-  "changedAt": "2026-11-29T10:16:06.902Z",
-  "rev": 9061,
-  "sig": "e398d75a56bd36edc25d923eb8e8919ae342244bdb016e0ef6f694b2c103143b",
+  "at": "2026-11-29T10:17:06.861Z",
+  "changedAt": "2026-11-29T10:17:06.861Z",
+  "rev": 9062,
+  "sig": "331c395fbeefc7fcd27bb0c6176cf7cb0ebeff4bc0043d5e046acce0275552e2",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1795947357008,
+      "at": 1795947417009,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,6 +37,31 @@
         "created": ""
       },
       "proxies": [
+        {
+          "name": "kiosk-manager",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "shutterworth",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "gatekeeper",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "port-master",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "yuvomi",
+          "status": "Running",
+          "paused": false
+        },
         {
           "name": "tailscale",
           "status": "Running",
@@ -161,31 +186,6 @@
           "name": "openclaw",
           "status": "Running",
           "paused": false
-        },
-        {
-          "name": "kiosk-manager",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "shutterworth",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "gatekeeper",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "port-master",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "yuvomi",
-          "status": "Running",
-          "paused": false
         }
       ],
       "wanted": [],
@@ -200,7 +200,7 @@
     },
     "summary": {
       "containers": 34,
-      "running": 33,
+      "running": 32,
       "problems": []
     },
     "services": [
@@ -473,8 +473,8 @@
         "kind": "umbrel",
         "id": "joolay-joolztv",
         "name": "JoolzTV",
-        "state": "ready",
-        "busy": false,
+        "state": "updating",
+        "busy": true,
         "on": true,
         "autoStart": true,
         "policy": "on-failure",
@@ -486,7 +486,7 @@
             "name": "joolay-joolztv_server_1",
             "image": "tsaridas/stremio-docker:latest",
             "state": "running",
-            "status": "Up 32 minutes",
+            "status": "Up 33 minutes",
             "policy": "on-failure",
             "self": false
           },
@@ -494,8 +494,8 @@
             "id": "ed89b4a8e020",
             "name": "joolay-joolztv_web_1",
             "image": "ghcr.io/joolay/joolztv:1.18.3",
-            "state": "running",
-            "status": "Up 32 minutes",
+            "state": "exited",
+            "status": "Exited (0) 3 seconds ago",
             "policy": "on-failure",
             "self": false
           }
@@ -1012,7 +1012,7 @@
         "name": "joolay-joolztv_server_1",
         "image": "tsaridas/stremio-docker:latest",
         "state": "running",
-        "status": "Up 32 minutes",
+        "status": "Up 33 minutes",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
@@ -1026,14 +1026,14 @@
         "id": "ed89b4a8e020",
         "name": "joolay-joolztv_web_1",
         "image": "ghcr.io/joolay/joolztv:1.18.3",
-        "state": "running",
-        "status": "Up 32 minutes",
+        "state": "exited",
+        "status": "Exited (0) 3 seconds ago",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
         "oomKilled": false,
         "startedAt": "2026-11-29T09:43:08.380040169Z",
-        "finishedAt": "0001-01-01T00:00:00Z",
+        "finishedAt": "2026-11-29T10:17:03.245900778Z",
         "error": "",
         "problem": false
       },
