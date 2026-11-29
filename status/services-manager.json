@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-11-29T20:03:56.330Z",
-  "changedAt": "2026-11-29T20:03:56.330Z",
-  "rev": 9630,
-  "sig": "677aed2dc2db36695bb92029b372f0bc5fa79b0a424b987ad89a5b6b728bb648",
+  "at": "2026-11-29T20:04:56.317Z",
+  "changedAt": "2026-11-29T20:04:56.317Z",
+  "rev": 9631,
+  "sig": "27edf01a56d3c470cbd49feed4cf61a3cf27d18bb947bca1d51d82e9facaac2d",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1795982636229,
+      "at": 1795982696238,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -32,28 +32,23 @@
         "image": "almeidapaulopt/tsdproxy:2",
         "imageId": "33631a10f74b",
         "running": true,
-        "startedAt": "2026-11-29T19:42:04.646064004Z",
+        "startedAt": "2026-11-29T20:04:08.652935234Z",
         "version": "",
         "created": ""
       },
       "proxies": [
         {
-          "name": "cctv",
+          "name": "app-updater",
           "status": "Running",
           "paused": false
         },
         {
-          "name": "listify",
+          "name": "paperclip",
           "status": "Running",
           "paused": false
         },
         {
-          "name": "tailscale",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "atvloadly",
+          "name": "tv-remote",
           "status": "Running",
           "paused": false
         },
@@ -63,22 +58,12 @@
           "paused": false
         },
         {
-          "name": "ollama",
+          "name": "gym-guru",
           "status": "Running",
           "paused": false
         },
         {
-          "name": "open-webui",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "openclaw",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "yuvomi",
+          "name": "jolly-grocer",
           "status": "Running",
           "paused": false
         },
@@ -88,37 +73,17 @@
           "paused": false
         },
         {
-          "name": "gym-guru",
+          "name": "home-assistant",
           "status": "Running",
           "paused": false
         },
         {
-          "name": "jab-admin",
+          "name": "gatekeeper",
           "status": "Running",
           "paused": false
         },
         {
-          "name": "adguard-home",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "joolztv",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "portaladmin",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "webcheck",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "kokoro",
+          "name": "kiosk-manager",
           "status": "Running",
           "paused": false
         },
@@ -133,22 +98,32 @@
           "paused": false
         },
         {
-          "name": "kiosk-manager",
+          "name": "adguard-home",
           "status": "Running",
           "paused": false
         },
         {
-          "name": "pocketbase",
+          "name": "tailscale",
           "status": "Running",
           "paused": false
         },
         {
-          "name": "joolzapp",
+          "name": "kokoro",
           "status": "Running",
           "paused": false
         },
         {
-          "name": "jolly-grocer",
+          "name": "portaladmin",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "ollama",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "joolztv",
           "status": "Running",
           "paused": false
         },
@@ -158,22 +133,32 @@
           "paused": false
         },
         {
-          "name": "tv-remote",
+          "name": "listify",
           "status": "Running",
           "paused": false
         },
         {
-          "name": "gatekeeper",
+          "name": "webcheck",
           "status": "Running",
           "paused": false
         },
         {
-          "name": "home-assistant",
+          "name": "jab-admin",
           "status": "Running",
           "paused": false
         },
         {
-          "name": "app-updater",
+          "name": "pocketbase",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "atvloadly",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "yuvomi",
           "status": "Running",
           "paused": false
         },
@@ -183,12 +168,27 @@
           "paused": false
         },
         {
-          "name": "paperclip",
+          "name": "shutterworth",
           "status": "Running",
           "paused": false
         },
         {
-          "name": "shutterworth",
+          "name": "joolzapp",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "cctv",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "openclaw",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "open-webui",
           "status": "Running",
           "paused": false
         },
@@ -424,7 +424,7 @@
             "name": "joolay-jab-admin_web_1",
             "image": "ghcr.io/joolay/jab:1.1.0",
             "state": "running",
-            "status": "Up 39 minutes (healthy)",
+            "status": "Up 40 minutes (healthy)",
             "policy": "on-failure",
             "self": false
           }
@@ -472,7 +472,7 @@
             "name": "joolay-jab_web_1",
             "image": "ghcr.io/joolay/jab:1.1.0",
             "state": "running",
-            "status": "Up 39 minutes (healthy)",
+            "status": "Up 40 minutes (healthy)",
             "policy": "on-failure",
             "self": false
           }
@@ -496,7 +496,7 @@
             "name": "joolay-portal_web_1",
             "image": "ghcr.io/joolay/portal-admin:0.43.9",
             "state": "running",
-            "status": "Up About a minute (healthy)",
+            "status": "Up 2 minutes (healthy)",
             "policy": "on-failure",
             "self": false
           }
@@ -697,7 +697,7 @@
             "name": "openclaw_gateway_1",
             "image": "ghcr.io/getumbrel/openclaw-umbrel:2026.11.10@sha256:[hidden]",
             "state": "running",
-            "status": "Up 39 minutes",
+            "status": "Up 40 minutes",
             "policy": "on-failure",
             "self": false
           }
@@ -793,7 +793,7 @@
             "name": "joolay-portal-admin_web_1",
             "image": "ghcr.io/joolay/portal-admin:0.43.9",
             "state": "running",
-            "status": "Up About a minute (healthy)",
+            "status": "Up 2 minutes (healthy)",
             "policy": "on-failure",
             "self": false
           }
@@ -841,7 +841,7 @@
             "name": "joolay-services-manager_web_1",
             "image": "ghcr.io/joolay/services-manager:1.4.3",
             "state": "running",
-            "status": "Up About a minute (healthy)",
+            "status": "Up 2 minutes (healthy)",
             "policy": "on-failure",
             "self": true
           }
@@ -1009,7 +1009,7 @@
             "name": "tsdproxy-tsdproxy-1",
             "image": "almeidapaulopt/tsdproxy:2",
             "state": "running",
-            "status": "Up 21 minutes (healthy)",
+            "status": "Up 47 seconds (health: starting)",
             "policy": "unless-stopped",
             "self": false
           }
@@ -1046,7 +1046,7 @@
         "name": "joolay-services-manager_web_1",
         "image": "ghcr.io/joolay/services-manager:1.4.3",
         "state": "running",
-        "status": "Up About a minute (healthy)",
+        "status": "Up 2 minutes (healthy)",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
@@ -1062,7 +1062,7 @@
         "name": "joolay-portal_web_1",
         "image": "ghcr.io/joolay/portal-admin:0.43.9",
         "state": "running",
-        "status": "Up About a minute (healthy)",
+        "status": "Up 2 minutes (healthy)",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
@@ -1078,7 +1078,7 @@
         "name": "joolay-portal-admin_web_1",
         "image": "ghcr.io/joolay/portal-admin:0.43.9",
         "state": "running",
-        "status": "Up About a minute (healthy)",
+        "status": "Up 2 minutes (healthy)",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
@@ -1094,7 +1094,7 @@
         "name": "joolay-jab-admin_web_1",
         "image": "ghcr.io/joolay/jab:1.1.0",
         "state": "running",
-        "status": "Up 39 minutes (healthy)",
+        "status": "Up 40 minutes (healthy)",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
@@ -1110,7 +1110,7 @@
         "name": "joolay-jab_web_1",
         "image": "ghcr.io/joolay/jab:1.1.0",
         "state": "running",
-        "status": "Up 39 minutes (healthy)",
+        "status": "Up 40 minutes (healthy)",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
@@ -1186,7 +1186,7 @@
         "name": "openclaw_gateway_1",
         "image": "ghcr.io/getumbrel/openclaw-umbrel:2026.11.10@sha256:[hidden]",
         "state": "running",
-        "status": "Up 39 minutes",
+        "status": "Up 40 minutes",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
@@ -1494,14 +1494,14 @@
         "name": "tsdproxy-tsdproxy-1",
         "image": "almeidapaulopt/tsdproxy:2",
         "state": "running",
-        "status": "Up 21 minutes (healthy)",
+        "status": "Up 47 seconds (health: starting)",
         "restartPolicy": "unless-stopped",
         "restarts": 0,
         "exitCode": 0,
         "oomKilled": false,
-        "health": "healthy",
-        "startedAt": "2026-11-29T19:42:04.646064004Z",
-        "finishedAt": "2026-11-29T19:42:04.087976515Z",
+        "health": "starting",
+        "startedAt": "2026-11-29T20:04:08.652935234Z",
+        "finishedAt": "2026-11-29T20:04:07.436832892Z",
         "error": "",
         "problem": false
       },
