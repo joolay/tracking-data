@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-11-29T10:51:07.013Z",
-  "changedAt": "2026-11-29T10:51:07.013Z",
-  "rev": 9096,
-  "sig": "78ef05c76c03c9d2ea878161427863112721f6b3541a18b0a213145ca2501ce2",
+  "at": "2026-11-29T10:52:07.028Z",
+  "changedAt": "2026-11-29T10:52:07.028Z",
+  "rev": 9097,
+  "sig": "e70d98eed4f406a74802dc2765d0b61caeb99fe71f622249472c44acbb4aa3c7",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1795949457165,
+      "at": 1795949517173,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,61 +37,6 @@
         "created": ""
       },
       "proxies": [
-        {
-          "name": "cctv",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "openclaw",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "kiosk-manager",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "shutterworth",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "gatekeeper",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "port-master",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "yuvomi",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "tailscale",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "ollama",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "joolzapp",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "paperclip",
-          "status": "Running",
-          "paused": false
-        },
         {
           "name": "wallos",
           "status": "Running",
@@ -186,6 +131,61 @@
           "name": "tv-remote",
           "status": "Running",
           "paused": false
+        },
+        {
+          "name": "cctv",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "openclaw",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "kiosk-manager",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "shutterworth",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "gatekeeper",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "port-master",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "yuvomi",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "tailscale",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "ollama",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "joolzapp",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "paperclip",
+          "status": "Running",
+          "paused": false
         }
       ],
       "wanted": [],
@@ -199,8 +199,8 @@
       }
     },
     "summary": {
-      "containers": 34,
-      "running": 33,
+      "containers": 32,
+      "running": 31,
       "problems": []
     },
     "services": [
@@ -473,33 +473,14 @@
         "kind": "umbrel",
         "id": "joolay-joolztv",
         "name": "JoolzTV",
-        "state": "ready",
-        "busy": false,
+        "state": "updating",
+        "busy": true,
         "on": true,
         "autoStart": true,
-        "policy": "on-failure",
+        "policy": null,
         "pinned": null,
         "protected": false,
-        "containers": [
-          {
-            "id": "f1a68d8fbe0b",
-            "name": "joolay-joolztv_web_1",
-            "image": "ghcr.io/joolay/joolztv:1.18.4",
-            "state": "running",
-            "status": "Up 33 minutes",
-            "policy": "on-failure",
-            "self": false
-          },
-          {
-            "id": "121534a27efd",
-            "name": "joolay-joolztv_server_1",
-            "image": "tsaridas/stremio-docker:latest",
-            "state": "running",
-            "status": "Up 33 minutes",
-            "policy": "on-failure",
-            "self": false
-          }
-        ]
+        "containers": []
       },
       {
         "key": "umbrel:joolay-kiosk-manager",
@@ -1007,36 +988,6 @@
       }
     ],
     "containers": [
-      {
-        "id": "f1a68d8fbe0b",
-        "name": "joolay-joolztv_web_1",
-        "image": "ghcr.io/joolay/joolztv:1.18.4",
-        "state": "running",
-        "status": "Up 33 minutes",
-        "restartPolicy": "on-failure",
-        "restarts": 0,
-        "exitCode": 0,
-        "oomKilled": false,
-        "startedAt": "2026-11-29T10:17:33.340175153Z",
-        "finishedAt": "0001-01-01T00:00:00Z",
-        "error": "",
-        "problem": false
-      },
-      {
-        "id": "121534a27efd",
-        "name": "joolay-joolztv_server_1",
-        "image": "tsaridas/stremio-docker:latest",
-        "state": "running",
-        "status": "Up 33 minutes",
-        "restartPolicy": "on-failure",
-        "restarts": 0,
-        "exitCode": 0,
-        "oomKilled": false,
-        "startedAt": "2026-11-29T10:17:34.350250278Z",
-        "finishedAt": "0001-01-01T00:00:00Z",
-        "error": "",
-        "problem": false
-      },
       {
         "id": "c88cd1d754ef",
         "name": "joolay-jolly-grocer_web_1",
