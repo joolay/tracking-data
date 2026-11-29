@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-11-29T16:31:07.911Z",
-  "changedAt": "2026-11-29T16:31:07.911Z",
-  "rev": 9424,
-  "sig": "f926256ec87d85ac892077ff6144868a0ac7423061cd1798b4453e7a442cf088",
+  "at": "2026-11-29T16:32:07.909Z",
+  "changedAt": "2026-11-29T16:32:07.909Z",
+  "rev": 9425,
+  "sig": "b3a9d5eb54b8c2516668d9550286a8e97aee608d79a9ce939544e3dd926cd406",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1795969859005,
+      "at": 1795969919009,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,11 +37,6 @@
         "created": ""
       },
       "proxies": [
-        {
-          "name": "listify",
-          "status": "Running",
-          "paused": false
-        },
         {
           "name": "open-webui",
           "status": "Running",
@@ -186,6 +181,11 @@
           "name": "home-assistant",
           "status": "Running",
           "paused": false
+        },
+        {
+          "name": "listify",
+          "status": "Running",
+          "paused": false
         }
       ],
       "wanted": [],
@@ -200,7 +200,7 @@
     },
     "summary": {
       "containers": 34,
-      "running": 33,
+      "running": 32,
       "problems": []
     },
     "services": [
@@ -473,8 +473,8 @@
         "kind": "umbrel",
         "id": "joolay-joolztv",
         "name": "JoolzTV",
-        "state": "ready",
-        "busy": false,
+        "state": "updating",
+        "busy": true,
         "on": true,
         "autoStart": true,
         "policy": "on-failure",
@@ -494,8 +494,8 @@
             "id": "e1831a193b4a",
             "name": "joolay-joolztv_web_1",
             "image": "ghcr.io/joolay/joolztv:1.18.6",
-            "state": "running",
-            "status": "Up 5 hours",
+            "state": "exited",
+            "status": "Exited (0) 1 second ago",
             "policy": "on-failure",
             "self": false
           }
@@ -1026,14 +1026,14 @@
         "id": "e1831a193b4a",
         "name": "joolay-joolztv_web_1",
         "image": "ghcr.io/joolay/joolztv:1.18.6",
-        "state": "running",
-        "status": "Up 5 hours",
+        "state": "exited",
+        "status": "Exited (0) 1 second ago",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
         "oomKilled": false,
         "startedAt": "2026-11-29T11:22:37.651711302Z",
-        "finishedAt": "0001-01-01T00:00:00Z",
+        "finishedAt": "2026-11-29T16:32:06.179828464Z",
         "error": "",
         "problem": false
       },
