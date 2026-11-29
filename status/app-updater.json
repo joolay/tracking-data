@@ -1,9 +1,9 @@
 {
   "app": "app-updater",
-  "at": "2026-11-29T19:47:19.283Z",
-  "changedAt": "2026-11-29T19:47:19.283Z",
-  "rev": 9221,
-  "sig": "4fabe2df65f6949d54fffe385ceecdac9acc3cc2f72d10e1672353983e9ecd71",
+  "at": "2026-11-29T19:47:39.886Z",
+  "changedAt": "2026-11-29T19:47:39.886Z",
+  "rev": 9222,
+  "sig": "cce7e9edfa877a76d2c0ec2b15e281ec69df59df5d9aba124b58dc255217c96e",
   "seenClaude": 0,
   "data": {
     "version": "1.10.1",
@@ -51,30 +51,6 @@
       "retryAt": null
     },
     "apps": [
-      {
-        "id": "joolay-portal-admin",
-        "name": "Portal Admin",
-        "version": "0.43.7",
-        "latest": "0.43.8",
-        "update": true,
-        "state": "ready",
-        "store": {
-          "id": "joolzapp",
-          "name": "JoolzApp",
-          "raw": "joolay"
-        },
-        "mode": "immediate",
-        "hidden": false,
-        "busy": false,
-        "detectedAt": 1795981630878,
-        "result": {
-          "ok": true,
-          "at": 1795980776396,
-          "from": "0.43.6",
-          "to": "0.43.7"
-        },
-        "waiting": false
-      },
       {
         "id": "adguard-home",
         "name": "AdGuard Home",
@@ -281,7 +257,7 @@
         },
         "mode": "immediate",
         "hidden": false,
-        "busy": true,
+        "busy": false,
         "detectedAt": null,
         "result": {
           "ok": true,
@@ -506,6 +482,30 @@
           "at": 1795679233012,
           "from": "1.10.2",
           "to": "1.10.3"
+        },
+        "waiting": false
+      },
+      {
+        "id": "joolay-portal-admin",
+        "name": "Portal Admin",
+        "version": "0.43.8",
+        "latest": "0.43.8",
+        "update": false,
+        "state": "ready",
+        "store": {
+          "id": "joolzapp",
+          "name": "JoolzApp",
+          "raw": "joolay"
+        },
+        "mode": "immediate",
+        "hidden": false,
+        "busy": false,
+        "detectedAt": null,
+        "result": {
+          "ok": true,
+          "at": 1795981653636,
+          "from": "0.43.7",
+          "to": "0.43.8"
         },
         "waiting": false
       },
@@ -735,10 +735,10 @@
         }
       ],
       "error": null,
-      "at": 1795981570020
+      "at": 1795981654468
     },
     "check": {
-      "at": 1795981639271,
+      "at": 1795981654631,
       "error": null,
       "registryProc": "appStore.registry",
       "registryCount": 408
@@ -751,7 +751,7 @@
     "tsdproxy": {
       "status": {
         "v": 1,
-        "at": 1795981627357,
+        "at": 1795981657362,
         "settings": {
           "autoUpdate": true,
           "time": "03:30"
@@ -775,6 +775,11 @@
           "created": ""
         },
         "proxies": [
+          {
+            "name": "app-updater",
+            "status": "Running",
+            "paused": false
+          },
           {
             "name": "wallos",
             "status": "Running",
@@ -929,11 +934,6 @@
             "name": "home-assistant",
             "status": "Running",
             "paused": false
-          },
-          {
-            "name": "app-updater",
-            "status": "Running",
-            "paused": false
           }
         ],
         "wanted": [],
@@ -953,6 +953,24 @@
       }
     },
     "log": [
+      {
+        "t": 1795981653636,
+        "level": "ok",
+        "appId": "joolay-portal-admin",
+        "message": "Portal Admin updated to 0.43.8 (state: ready)"
+      },
+      {
+        "t": 1795981641453,
+        "level": "info",
+        "appId": null,
+        "message": "Status feed sent after updating JoolzApp Dashboard (2 s)"
+      },
+      {
+        "t": 1795981639273,
+        "level": "info",
+        "appId": "joolay-portal-admin",
+        "message": "Updating Portal Admin (detected, updating straight away)…"
+      },
       {
         "t": 1795981639065,
         "level": "ok",
@@ -1294,24 +1312,6 @@
         "level": "ok",
         "appId": "joolay-jolly-grocer",
         "message": "Jolly Grocer updated to 1.6.0 (state: ready)"
-      },
-      {
-        "t": 1795940247057,
-        "level": "info",
-        "appId": "joolay-jolly-grocer",
-        "message": "Updating Jolly Grocer (detected, updating straight away)…"
-      },
-      {
-        "t": 1795940247056,
-        "level": "info",
-        "appId": "joolay-jolly-grocer",
-        "message": "Update available: Jolly Grocer 1.5.0 → 1.6.0"
-      },
-      {
-        "t": 1795914889332,
-        "level": "info",
-        "appId": null,
-        "message": "Status feed sent after updating Ollama (0 s)"
       }
     ],
     "diagnose": [
