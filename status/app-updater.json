@@ -1,9 +1,9 @@
 {
   "app": "app-updater",
-  "at": "2026-11-29T16:31:38.751Z",
-  "changedAt": "2026-11-29T16:31:38.751Z",
-  "rev": 9039,
-  "sig": "1aad49465e5646845674de4574ef3aac929d174b02e3f118e0b8b020f431bb5f",
+  "at": "2026-11-29T16:32:38.760Z",
+  "changedAt": "2026-11-29T16:32:38.760Z",
+  "rev": 9040,
+  "sig": "ea807b8aae2355e10e561cfbe3f024ad487ef3177ed4376f4cf966f6e8afc17c",
   "seenClaude": 0,
   "data": {
     "version": "1.10.1",
@@ -51,6 +51,30 @@
       "retryAt": null
     },
     "apps": [
+      {
+        "id": "joolay-joolztv",
+        "name": "JoolzTV",
+        "version": "1.18.6",
+        "latest": "1.18.7",
+        "update": true,
+        "state": "ready",
+        "store": {
+          "id": "joolzapp",
+          "name": "JoolzApp",
+          "raw": "joolay"
+        },
+        "mode": "immediate",
+        "hidden": false,
+        "busy": true,
+        "detectedAt": 1795969925574,
+        "result": {
+          "ok": true,
+          "at": 1795951360414,
+          "from": "1.18.5",
+          "to": "1.18.6"
+        },
+        "waiting": false
+      },
       {
         "id": "adguard-home",
         "name": "AdGuard Home",
@@ -246,30 +270,6 @@
         "busy": false,
         "detectedAt": null,
         "result": null,
-        "waiting": false
-      },
-      {
-        "id": "joolay-joolztv",
-        "name": "JoolzTV",
-        "version": "1.18.6",
-        "latest": "1.18.6",
-        "update": false,
-        "state": "ready",
-        "store": {
-          "id": "joolzapp",
-          "name": "JoolzApp",
-          "raw": "joolay"
-        },
-        "mode": "immediate",
-        "hidden": false,
-        "busy": false,
-        "detectedAt": null,
-        "result": {
-          "ok": true,
-          "at": 1795951360414,
-          "from": "1.18.5",
-          "to": "1.18.6"
-        },
         "waiting": false
       },
       {
@@ -683,20 +683,20 @@
       "at": 1795969864296
     },
     "check": {
-      "at": 1795969864422,
+      "at": 1795969925576,
       "error": null,
       "registryProc": "appStore.registry",
       "registryCount": 409
     },
     "repo": {
-      "at": 1795969804001,
+      "at": 1795969925574,
       "error": null,
       "pending": []
     },
     "tsdproxy": {
       "status": {
         "v": 1,
-        "at": 1795969889007,
+        "at": 1795969949012,
         "settings": {
           "autoUpdate": true,
           "time": "03:30"
@@ -720,11 +720,6 @@
           "created": ""
         },
         "proxies": [
-          {
-            "name": "tailscale",
-            "status": "Running",
-            "paused": false
-          },
           {
             "name": "ollama",
             "status": "Running",
@@ -869,6 +864,11 @@
             "name": "yuvomi",
             "status": "Running",
             "paused": false
+          },
+          {
+            "name": "tailscale",
+            "status": "Running",
+            "paused": false
           }
         ],
         "wanted": [],
@@ -888,6 +888,18 @@
       }
     },
     "log": [
+      {
+        "t": 1795969925577,
+        "level": "info",
+        "appId": "joolay-joolztv",
+        "message": "Updating JoolzTV (detected, updating straight away)…"
+      },
+      {
+        "t": 1795969925575,
+        "level": "info",
+        "appId": "joolay-joolztv",
+        "message": "Update available: JoolzTV 1.18.6 → 1.18.7"
+      },
       {
         "t": 1795951360620,
         "level": "info",
@@ -1235,18 +1247,6 @@
         "level": "warn",
         "appId": null,
         "message": "Status feed: fetch failed"
-      },
-      {
-        "t": 1795681341024,
-        "level": "ok",
-        "appId": "joolay-portal-admin",
-        "message": "Portal Admin updated to 0.43.4 (state: ready)"
-      },
-      {
-        "t": 1795681330490,
-        "level": "info",
-        "appId": null,
-        "message": "Status feed sent after updating JoolzApp Dashboard (3 s)"
       }
     ],
     "diagnose": [
