@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-11-29T19:23:37.326Z",
-  "changedAt": "2026-11-29T19:23:37.326Z",
-  "rev": 9589,
-  "sig": "c434b05b1c73ea273a789ffc73d43bd50485be716ea6a8fb083bd0add1178fef",
+  "at": "2026-11-29T19:24:37.341Z",
+  "changedAt": "2026-11-29T19:24:37.341Z",
+  "rev": 9590,
+  "sig": "bbc50027f4f3780a593cb907645f988df4de7bceade3d8dd44e296cfb6ad559e",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1795980217251,
+      "at": 1795980277253,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -199,8 +199,8 @@
       }
     },
     "summary": {
-      "containers": 34,
-      "running": 33,
+      "containers": 36,
+      "running": 35,
       "problems": []
     },
     "services": [
@@ -397,6 +397,30 @@
         ]
       },
       {
+        "key": "umbrel:joolay-jab-admin",
+        "kind": "umbrel",
+        "id": "joolay-jab-admin",
+        "name": "JAB Admin",
+        "state": "ready",
+        "busy": false,
+        "on": true,
+        "autoStart": true,
+        "policy": "on-failure",
+        "pinned": null,
+        "protected": false,
+        "containers": [
+          {
+            "id": "c38dddc5f743",
+            "name": "joolay-jab-admin_web_1",
+            "image": "ghcr.io/joolay/jab:1.1.0",
+            "state": "running",
+            "status": "Up 20 seconds (health: starting)",
+            "policy": "on-failure",
+            "self": false
+          }
+        ]
+      },
+      {
         "key": "umbrel:joolay-jolly-grocer",
         "kind": "umbrel",
         "id": "joolay-jolly-grocer",
@@ -421,6 +445,30 @@
         ]
       },
       {
+        "key": "umbrel:joolay-jab",
+        "kind": "umbrel",
+        "id": "joolay-jab",
+        "name": "JoolzApp Biz",
+        "state": "ready",
+        "busy": false,
+        "on": true,
+        "autoStart": true,
+        "policy": "on-failure",
+        "pinned": null,
+        "protected": false,
+        "containers": [
+          {
+            "id": "c12b1ba17f31",
+            "name": "joolay-jab_web_1",
+            "image": "ghcr.io/joolay/jab:1.1.0",
+            "state": "running",
+            "status": "Up 20 seconds (health: starting)",
+            "policy": "on-failure",
+            "self": false
+          }
+        ]
+      },
+      {
         "key": "umbrel:joolay-portal",
         "kind": "umbrel",
         "id": "joolay-portal",
@@ -438,7 +486,7 @@
             "name": "joolay-portal_web_1",
             "image": "ghcr.io/joolay/portal-admin:0.43.6",
             "state": "running",
-            "status": "Up 15 minutes (healthy)",
+            "status": "Up 16 minutes (healthy)",
             "policy": "on-failure",
             "self": false
           }
@@ -639,7 +687,7 @@
             "name": "openclaw_gateway_1",
             "image": "ghcr.io/getumbrel/openclaw-umbrel:2026.11.10@sha256:[hidden]",
             "state": "running",
-            "status": "Up 2 days",
+            "status": "Up 14 seconds",
             "policy": "on-failure",
             "self": false
           }
@@ -735,7 +783,7 @@
             "name": "joolay-portal-admin_web_1",
             "image": "ghcr.io/joolay/portal-admin:0.43.6",
             "state": "running",
-            "status": "Up 15 minutes (healthy)",
+            "status": "Up 16 minutes (healthy)",
             "policy": "on-failure",
             "self": false
           }
@@ -783,7 +831,7 @@
             "name": "joolay-services-manager_web_1",
             "image": "ghcr.io/joolay/services-manager:1.4.2",
             "state": "running",
-            "status": "Up 15 minutes (healthy)",
+            "status": "Up 16 minutes (healthy)",
             "policy": "on-failure",
             "self": true
           }
@@ -1008,11 +1056,43 @@
     ],
     "containers": [
       {
+        "id": "c38dddc5f743",
+        "name": "joolay-jab-admin_web_1",
+        "image": "ghcr.io/joolay/jab:1.1.0",
+        "state": "running",
+        "status": "Up 20 seconds (health: starting)",
+        "restartPolicy": "on-failure",
+        "restarts": 0,
+        "exitCode": 0,
+        "oomKilled": false,
+        "health": "starting",
+        "startedAt": "2026-11-29T19:24:16.863081495Z",
+        "finishedAt": "0001-01-01T00:00:00Z",
+        "error": "",
+        "problem": false
+      },
+      {
+        "id": "c12b1ba17f31",
+        "name": "joolay-jab_web_1",
+        "image": "ghcr.io/joolay/jab:1.1.0",
+        "state": "running",
+        "status": "Up 20 seconds (health: starting)",
+        "restartPolicy": "on-failure",
+        "restarts": 0,
+        "exitCode": 0,
+        "oomKilled": false,
+        "health": "starting",
+        "startedAt": "2026-11-29T19:24:16.816540024Z",
+        "finishedAt": "0001-01-01T00:00:00Z",
+        "error": "",
+        "problem": false
+      },
+      {
         "id": "aa9a6cdd4f4c",
         "name": "joolay-services-manager_web_1",
         "image": "ghcr.io/joolay/services-manager:1.4.2",
         "state": "running",
-        "status": "Up 15 minutes (healthy)",
+        "status": "Up 16 minutes (healthy)",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
@@ -1028,7 +1108,7 @@
         "name": "joolay-portal-admin_web_1",
         "image": "ghcr.io/joolay/portal-admin:0.43.6",
         "state": "running",
-        "status": "Up 15 minutes (healthy)",
+        "status": "Up 16 minutes (healthy)",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
@@ -1044,7 +1124,7 @@
         "name": "joolay-portal_web_1",
         "image": "ghcr.io/joolay/portal-admin:0.43.6",
         "state": "running",
-        "status": "Up 15 minutes (healthy)",
+        "status": "Up 16 minutes (healthy)",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
@@ -1120,13 +1200,13 @@
         "name": "openclaw_gateway_1",
         "image": "ghcr.io/getumbrel/openclaw-umbrel:2026.11.10@sha256:[hidden]",
         "state": "running",
-        "status": "Up 2 days",
+        "status": "Up 14 seconds",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
         "oomKilled": false,
-        "startedAt": "2026-11-27T03:46:44.070669265Z",
-        "finishedAt": "0001-01-01T00:00:00Z",
+        "startedAt": "2026-11-29T19:24:23.097855908Z",
+        "finishedAt": "2026-11-29T19:24:22.601208182Z",
         "error": "",
         "problem": false
       },
