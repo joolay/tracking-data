@@ -1,9 +1,9 @@
 {
   "app": "app-updater",
-  "at": "2026-11-29T19:32:39.758Z",
-  "changedAt": "2026-11-29T19:32:39.758Z",
-  "rev": 9206,
-  "sig": "0ed2fdcae8c9f43df7a0e6b4bb97ba3f0fc188c719b9afc8716104af3abcfda1",
+  "at": "2026-11-29T19:32:40.830Z",
+  "changedAt": "2026-11-29T19:32:40.830Z",
+  "rev": 9207,
+  "sig": "339e81b464cf73e3e77cbb38ac6bb71fc80c1b098d04168e838e2ddb6938a7ec",
   "seenClaude": 0,
   "data": {
     "version": "1.10.1",
@@ -51,30 +51,6 @@
       "retryAt": null
     },
     "apps": [
-      {
-        "id": "joolay-portal",
-        "name": "JoolzApp Dashboard",
-        "version": "0.43.6",
-        "latest": "0.43.7",
-        "update": true,
-        "state": "ready",
-        "store": {
-          "id": "joolzapp",
-          "name": "JoolzApp",
-          "raw": "joolay"
-        },
-        "mode": "immediate",
-        "hidden": false,
-        "busy": true,
-        "detectedAt": 1795980751843,
-        "result": {
-          "ok": true,
-          "at": 1795979277257,
-          "from": "0.43.5",
-          "to": "0.43.6"
-        },
-        "waiting": false
-      },
       {
         "id": "joolay-portal-admin",
         "name": "Portal Admin",
@@ -289,6 +265,30 @@
         "busy": false,
         "detectedAt": null,
         "result": null,
+        "waiting": false
+      },
+      {
+        "id": "joolay-portal",
+        "name": "JoolzApp Dashboard",
+        "version": "0.43.7",
+        "latest": "0.43.7",
+        "update": false,
+        "state": "ready",
+        "store": {
+          "id": "joolzapp",
+          "name": "JoolzApp",
+          "raw": "joolay"
+        },
+        "mode": "immediate",
+        "hidden": false,
+        "busy": true,
+        "detectedAt": null,
+        "result": {
+          "ok": true,
+          "at": 1795980760559,
+          "from": "0.43.6",
+          "to": "0.43.7"
+        },
         "waiting": false
       },
       {
@@ -738,7 +738,7 @@
       "at": 1795980690870
     },
     "check": {
-      "at": 1795980751844,
+      "at": 1795980760823,
       "error": null,
       "registryProc": "appStore.registry",
       "registryCount": 408
@@ -943,6 +943,12 @@
       }
     },
     "log": [
+      {
+        "t": 1795980760559,
+        "level": "ok",
+        "appId": "joolay-portal",
+        "message": "JoolzApp Dashboard updated to 0.43.7 (state: ready)"
+      },
       {
         "t": 1795980751844,
         "level": "info",
@@ -1296,12 +1302,6 @@
         "level": "ok",
         "appId": "joolay-openclaw",
         "message": "OpenClaw updated to 2026.1110.1 (state: ready)"
-      },
-      {
-        "t": 1795750320048,
-        "level": "info",
-        "appId": "joolay-openclaw",
-        "message": "Updating OpenClaw (detected, updating straight away)…"
       }
     ],
     "diagnose": [
