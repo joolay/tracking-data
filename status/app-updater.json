@@ -1,9 +1,9 @@
 {
   "app": "app-updater",
-  "at": "2026-11-29T19:08:32.507Z",
-  "changedAt": "2026-11-29T19:08:32.507Z",
-  "rev": 9183,
-  "sig": "5b08c758151e4a9630736d82c00134ffad8637fa6fbf609510928bba317229a7",
+  "at": "2026-11-29T19:09:13.162Z",
+  "changedAt": "2026-11-29T19:09:13.162Z",
+  "rev": 9184,
+  "sig": "00bb82e845e81e769448b90885edb1d19e273cfab37cdf38eee7a2ccc1f174f1",
   "seenClaude": 0,
   "data": {
     "version": "1.10.1",
@@ -51,25 +51,6 @@
       "retryAt": null
     },
     "apps": [
-      {
-        "id": "joolay-services-manager",
-        "name": "Services Manager",
-        "version": "1.4.1",
-        "latest": "1.4.2",
-        "update": true,
-        "state": "ready",
-        "store": {
-          "id": "joolzapp",
-          "name": "JoolzApp",
-          "raw": "joolay"
-        },
-        "mode": "immediate",
-        "hidden": false,
-        "busy": true,
-        "detectedAt": 1795979268213,
-        "result": null,
-        "waiting": false
-      },
       {
         "id": "adguard-home",
         "name": "AdGuard Home",
@@ -510,6 +491,30 @@
         "waiting": false
       },
       {
+        "id": "joolay-services-manager",
+        "name": "Services Manager",
+        "version": "1.4.2",
+        "latest": "1.4.2",
+        "update": false,
+        "state": "ready",
+        "store": {
+          "id": "joolzapp",
+          "name": "JoolzApp",
+          "raw": "joolay"
+        },
+        "mode": "immediate",
+        "hidden": false,
+        "busy": false,
+        "detectedAt": null,
+        "result": {
+          "ok": true,
+          "at": 1795979317927,
+          "from": "1.4.1",
+          "to": "1.4.2"
+        },
+        "waiting": false
+      },
+      {
         "id": "joolay-shutterworth",
         "name": "ShutterWorth",
         "version": "1.9.0",
@@ -680,23 +685,23 @@
         }
       ],
       "error": null,
-      "at": 1795979207749
+      "at": 1795979349875
     },
     "check": {
-      "at": 1795979291592,
+      "at": 1795979349996,
       "error": null,
       "registryProc": "appStore.registry",
       "registryCount": 408
     },
     "repo": {
-      "at": 1795979207743,
+      "at": 1795979334595,
       "error": null,
       "pending": []
     },
     "tsdproxy": {
       "status": {
         "v": 1,
-        "at": 1795979310209,
+        "at": 1795979347176,
         "settings": {
           "autoUpdate": true,
           "time": "03:30"
@@ -720,81 +725,6 @@
           "created": ""
         },
         "proxies": [
-          {
-            "name": "app-updater",
-            "status": "Running",
-            "paused": false
-          },
-          {
-            "name": "atvloadly",
-            "status": "Running",
-            "paused": false
-          },
-          {
-            "name": "portaladmin",
-            "status": "Running",
-            "paused": false
-          },
-          {
-            "name": "gym-guru",
-            "status": "Running",
-            "paused": false
-          },
-          {
-            "name": "joolztv",
-            "status": "Running",
-            "paused": false
-          },
-          {
-            "name": "webcheck",
-            "status": "Running",
-            "paused": false
-          },
-          {
-            "name": "diner-bell",
-            "status": "Running",
-            "paused": false
-          },
-          {
-            "name": "home-assistant",
-            "status": "Running",
-            "paused": false
-          },
-          {
-            "name": "listify",
-            "status": "Running",
-            "paused": false
-          },
-          {
-            "name": "open-webui",
-            "status": "Running",
-            "paused": false
-          },
-          {
-            "name": "kokoro",
-            "status": "Running",
-            "paused": false
-          },
-          {
-            "name": "jolly-grocer",
-            "status": "Running",
-            "paused": false
-          },
-          {
-            "name": "services-manager",
-            "status": "Running",
-            "paused": false
-          },
-          {
-            "name": "project-tracker",
-            "status": "Running",
-            "paused": false
-          },
-          {
-            "name": "tv-remote",
-            "status": "Running",
-            "paused": false
-          },
           {
             "name": "cctv",
             "status": "Running",
@@ -869,11 +799,86 @@
             "name": "anything-llm",
             "status": "Running",
             "paused": false
+          },
+          {
+            "name": "app-updater",
+            "status": "Running",
+            "paused": false
+          },
+          {
+            "name": "atvloadly",
+            "status": "Running",
+            "paused": false
+          },
+          {
+            "name": "portaladmin",
+            "status": "Running",
+            "paused": false
+          },
+          {
+            "name": "gym-guru",
+            "status": "Running",
+            "paused": false
+          },
+          {
+            "name": "joolztv",
+            "status": "Running",
+            "paused": false
+          },
+          {
+            "name": "webcheck",
+            "status": "Running",
+            "paused": false
+          },
+          {
+            "name": "diner-bell",
+            "status": "Running",
+            "paused": false
+          },
+          {
+            "name": "home-assistant",
+            "status": "Running",
+            "paused": false
+          },
+          {
+            "name": "listify",
+            "status": "Running",
+            "paused": false
+          },
+          {
+            "name": "open-webui",
+            "status": "Running",
+            "paused": false
+          },
+          {
+            "name": "kokoro",
+            "status": "Running",
+            "paused": false
+          },
+          {
+            "name": "jolly-grocer",
+            "status": "Running",
+            "paused": false
+          },
+          {
+            "name": "services-manager",
+            "status": "Running",
+            "paused": false
+          },
+          {
+            "name": "project-tracker",
+            "status": "Running",
+            "paused": false
+          },
+          {
+            "name": "tv-remote",
+            "status": "Running",
+            "paused": false
           }
         ],
         "wanted": [],
         "update": {
-          "checkedAt": 1795945784107,
+          "checkedAt": 1795979327506,
           "latestImage": "33631a10f74b",
           "latestVersion": "2.3.4",
           "available": false,
@@ -888,6 +893,18 @@
       }
     },
     "log": [
+      {
+        "t": 1795979318158,
+        "level": "info",
+        "appId": null,
+        "message": "Status feed sent after updating Services Manager (0 s)"
+      },
+      {
+        "t": 1795979317927,
+        "level": "ok",
+        "appId": "joolay-services-manager",
+        "message": "Services Manager updated to 1.4.2 (state: ready)"
+      },
       {
         "t": 1795979291592,
         "level": "info",
@@ -1235,18 +1252,6 @@
         "level": "info",
         "appId": "joolay-gatekeeper",
         "message": "Installed joolay-gatekeeper"
-      },
-      {
-        "t": 1795721262867,
-        "level": "ok",
-        "appId": "joolay-portal-admin",
-        "message": "Portal Admin updated to 0.43.5 (state: ready)"
-      },
-      {
-        "t": 1795721249066,
-        "level": "info",
-        "appId": null,
-        "message": "Status feed sent after updating JoolzApp Dashboard (0 s)"
       }
     ],
     "diagnose": [
