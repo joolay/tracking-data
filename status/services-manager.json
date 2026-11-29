@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-11-29T09:42:06.785Z",
-  "changedAt": "2026-11-29T09:42:06.785Z",
-  "rev": 9027,
-  "sig": "c0b662a26e645d86d787fb8c22bc1565e1e72c1dbb8b64fb4c9a273c6c4272d0",
+  "at": "2026-11-29T09:43:06.837Z",
+  "changedAt": "2026-11-29T09:43:06.837Z",
+  "rev": 9028,
+  "sig": "5880879ac81ddfdc968c3d47f5f1dd57f080b5e9634958f2d28a12f534ff516b",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1795945316913,
+      "at": 1795945376914,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,81 +37,6 @@
         "created": ""
       },
       "proxies": [
-        {
-          "name": "kokoro",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "jolly-grocer",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "services-manager",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "project-tracker",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "tv-remote",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "cctv",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "openclaw",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "kiosk-manager",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "shutterworth",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "gatekeeper",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "port-master",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "yuvomi",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "tailscale",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "ollama",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "joolzapp",
-          "status": "Running",
-          "paused": false
-        },
         {
           "name": "paperclip",
           "status": "Running",
@@ -186,6 +111,81 @@
           "name": "open-webui",
           "status": "Running",
           "paused": false
+        },
+        {
+          "name": "kokoro",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "jolly-grocer",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "services-manager",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "project-tracker",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "tv-remote",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "cctv",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "openclaw",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "kiosk-manager",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "shutterworth",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "gatekeeper",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "port-master",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "yuvomi",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "tailscale",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "ollama",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "joolzapp",
+          "status": "Running",
+          "paused": false
         }
       ],
       "wanted": [],
@@ -199,8 +199,8 @@
       }
     },
     "summary": {
-      "containers": 34,
-      "running": 33,
+      "containers": 32,
+      "running": 31,
       "problems": []
     },
     "services": [
@@ -473,33 +473,14 @@
         "kind": "umbrel",
         "id": "joolay-joolztv",
         "name": "JoolzTV",
-        "state": "ready",
-        "busy": false,
+        "state": "updating",
+        "busy": true,
         "on": true,
         "autoStart": true,
-        "policy": "on-failure",
+        "policy": null,
         "pinned": null,
         "protected": false,
-        "containers": [
-          {
-            "id": "e05fe164cbff",
-            "name": "joolay-joolztv_web_1",
-            "image": "ghcr.io/joolay/joolztv:1.18.2",
-            "state": "running",
-            "status": "Up 3 days",
-            "policy": "on-failure",
-            "self": false
-          },
-          {
-            "id": "98e4080cce3e",
-            "name": "joolay-joolztv_server_1",
-            "image": "tsaridas/stremio-docker:latest",
-            "state": "running",
-            "status": "Up 3 days",
-            "policy": "on-failure",
-            "self": false
-          }
-        ]
+        "containers": []
       },
       {
         "key": "umbrel:joolay-kiosk-manager",
@@ -1298,36 +1279,6 @@
         "exitCode": 0,
         "oomKilled": false,
         "startedAt": "2026-11-25T21:43:30.465822978Z",
-        "finishedAt": "0001-01-01T00:00:00Z",
-        "error": "",
-        "problem": false
-      },
-      {
-        "id": "e05fe164cbff",
-        "name": "joolay-joolztv_web_1",
-        "image": "ghcr.io/joolay/joolztv:1.18.2",
-        "state": "running",
-        "status": "Up 3 days",
-        "restartPolicy": "on-failure",
-        "restarts": 0,
-        "exitCode": 0,
-        "oomKilled": false,
-        "startedAt": "2026-11-25T19:11:07.35338615Z",
-        "finishedAt": "0001-01-01T00:00:00Z",
-        "error": "",
-        "problem": false
-      },
-      {
-        "id": "98e4080cce3e",
-        "name": "joolay-joolztv_server_1",
-        "image": "tsaridas/stremio-docker:latest",
-        "state": "running",
-        "status": "Up 3 days",
-        "restartPolicy": "on-failure",
-        "restarts": 0,
-        "exitCode": 0,
-        "oomKilled": false,
-        "startedAt": "2026-11-25T19:11:06.879336358Z",
         "finishedAt": "0001-01-01T00:00:00Z",
         "error": "",
         "problem": false
