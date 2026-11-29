@@ -1,9 +1,9 @@
 {
   "app": "app-updater",
-  "at": "2026-11-29T10:51:35.629Z",
-  "changedAt": "2026-11-29T10:51:35.629Z",
-  "rev": 8716,
-  "sig": "588bf27f816f8088e739fcbcec09e44d9611771242852777919a655617e45152",
+  "at": "2026-11-29T10:52:34.500Z",
+  "changedAt": "2026-11-29T10:52:34.500Z",
+  "rev": 8717,
+  "sig": "1a3f1e6f9e5ae092102e388188a2bed098761874cdf5e7e49f59208efbbc7f9d",
   "seenClaude": 0,
   "data": {
     "version": "1.10.1",
@@ -27,7 +27,7 @@
       "groupOpen": {
         "other": true,
         "umbrel": false,
-        "joolzapp": true
+        "joolzapp": false
       },
       "ticker": {
         "enabled": false,
@@ -251,8 +251,8 @@
       {
         "id": "joolay-joolztv",
         "name": "JoolzTV",
-        "version": "1.18.4",
-        "latest": "1.18.4",
+        "version": "1.18.5",
+        "latest": "1.18.5",
         "update": false,
         "state": "ready",
         "store": {
@@ -262,13 +262,13 @@
         },
         "mode": "immediate",
         "hidden": false,
-        "busy": false,
+        "busy": true,
         "detectedAt": null,
         "result": {
           "ok": true,
-          "at": 1795945389855,
-          "from": "1.18.2",
-          "to": "1.18.3"
+          "at": 1795949553492,
+          "from": "1.18.4",
+          "to": "1.18.5"
         },
         "waiting": false
       },
@@ -683,20 +683,20 @@
       "at": 1795949458721
     },
     "check": {
-      "at": 1795949458949,
+      "at": 1795949554495,
       "error": null,
       "registryProc": "appStore.registry",
       "registryCount": 409
     },
     "repo": {
-      "at": 1795949398405,
+      "at": 1795949554495,
       "error": null,
       "pending": []
     },
     "tsdproxy": {
       "status": {
         "v": 1,
-        "at": 1795949487166,
+        "at": 1795949547174,
         "settings": {
           "autoUpdate": true,
           "time": "03:30"
@@ -720,6 +720,21 @@
           "created": ""
         },
         "proxies": [
+          {
+            "name": "adguard-home",
+            "status": "Running",
+            "paused": false
+          },
+          {
+            "name": "pocketbase",
+            "status": "Running",
+            "paused": false
+          },
+          {
+            "name": "anything-llm",
+            "status": "Running",
+            "paused": false
+          },
           {
             "name": "app-updater",
             "status": "Running",
@@ -854,21 +869,6 @@
             "name": "wallos",
             "status": "Running",
             "paused": false
-          },
-          {
-            "name": "adguard-home",
-            "status": "Running",
-            "paused": false
-          },
-          {
-            "name": "pocketbase",
-            "status": "Running",
-            "paused": false
-          },
-          {
-            "name": "anything-llm",
-            "status": "Running",
-            "paused": false
           }
         ],
         "wanted": [],
@@ -888,6 +888,24 @@
       }
     },
     "log": [
+      {
+        "t": 1795949553492,
+        "level": "ok",
+        "appId": "joolay-joolztv",
+        "message": "JoolzTV updated to 1.18.5 (state: ready)"
+      },
+      {
+        "t": 1795949513660,
+        "level": "info",
+        "appId": "joolay-joolztv",
+        "message": "Updating JoolzTV (detected, updating straight away)…"
+      },
+      {
+        "t": 1795949513472,
+        "level": "info",
+        "appId": "joolay-joolztv",
+        "message": "Update available: JoolzTV 1.18.4 → 1.18.5"
+      },
       {
         "t": 1795947456783,
         "level": "ok",
@@ -1229,24 +1247,6 @@
         "level": "info",
         "appId": "joolay-gym-guru",
         "message": "Installed joolay-gym-guru"
-      },
-      {
-        "t": 1795680949209,
-        "level": "info",
-        "appId": "joolay-gym-guru",
-        "message": "Install started for joolay-gym-guru"
-      },
-      {
-        "t": 1795680936915,
-        "level": "info",
-        "appId": "joolay-gatekeeper",
-        "message": "Installed joolay-gatekeeper"
-      },
-      {
-        "t": 1795680669884,
-        "level": "warn",
-        "appId": null,
-        "message": "Status feed: fetch failed"
       }
     ],
     "diagnose": [
