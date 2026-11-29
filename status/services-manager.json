@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-11-29T19:07:08.326Z",
-  "changedAt": "2026-11-29T19:07:08.326Z",
-  "rev": 9573,
-  "sig": "23961daabfe5554b29c3b79e4c2af9ed91bb320775539ed3e6fb0162ec191f17",
+  "at": "2026-11-29T19:08:57.318Z",
+  "changedAt": "2026-11-29T19:08:57.318Z",
+  "rev": 9574,
+  "sig": "3bae3e3545dcc442bbed3bd3c9f213a11df7db1dfea9032e8f3404758e92f32d",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1795979220202,
+      "at": 1795979332175,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,6 +37,21 @@
         "created": ""
       },
       "proxies": [
+        {
+          "name": "cctv",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "openclaw",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "kiosk-manager",
+          "status": "Running",
+          "paused": false
+        },
         {
           "name": "shutterworth",
           "status": "Running",
@@ -171,26 +186,11 @@
           "name": "tv-remote",
           "status": "Running",
           "paused": false
-        },
-        {
-          "name": "cctv",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "openclaw",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "kiosk-manager",
-          "status": "Running",
-          "paused": false
         }
       ],
       "wanted": [],
       "update": {
-        "checkedAt": 1795945784107,
+        "checkedAt": 1795979327506,
         "latestImage": "33631a10f74b",
         "latestVersion": "2.3.4",
         "available": false,
@@ -434,11 +434,11 @@
         "protected": false,
         "containers": [
           {
-            "id": "e8fe0e5f7653",
+            "id": "ecdb9ac56b71",
             "name": "joolay-portal_web_1",
-            "image": "ghcr.io/joolay/portal-admin:0.43.5",
+            "image": "ghcr.io/joolay/portal-admin:0.43.6",
             "state": "running",
-            "status": "Up 3 days (healthy)",
+            "status": "Up About a minute (healthy)",
             "policy": "on-failure",
             "self": false
           }
@@ -731,11 +731,11 @@
         "protected": false,
         "containers": [
           {
-            "id": "50231c8f8421",
+            "id": "d3f87410a36d",
             "name": "joolay-portal-admin_web_1",
-            "image": "ghcr.io/joolay/portal-admin:0.43.5",
+            "image": "ghcr.io/joolay/portal-admin:0.43.6",
             "state": "running",
-            "status": "Up 3 days (healthy)",
+            "status": "Up 46 seconds (healthy)",
             "policy": "on-failure",
             "self": false
           }
@@ -779,11 +779,11 @@
         "protected": true,
         "containers": [
           {
-            "id": "3120a44bcd41",
+            "id": "aa9a6cdd4f4c",
             "name": "joolay-services-manager_web_1",
-            "image": "ghcr.io/joolay/services-manager:1.4.1",
+            "image": "ghcr.io/joolay/services-manager:1.4.2",
             "state": "running",
-            "status": "Up 3 days (healthy)",
+            "status": "Up 20 seconds (health: starting)",
             "policy": "on-failure",
             "self": true
           }
@@ -1008,6 +1008,54 @@
     ],
     "containers": [
       {
+        "id": "aa9a6cdd4f4c",
+        "name": "joolay-services-manager_web_1",
+        "image": "ghcr.io/joolay/services-manager:1.4.2",
+        "state": "running",
+        "status": "Up 20 seconds (health: starting)",
+        "restartPolicy": "on-failure",
+        "restarts": 0,
+        "exitCode": 0,
+        "oomKilled": false,
+        "health": "starting",
+        "startedAt": "2026-11-29T19:08:36.788250767Z",
+        "finishedAt": "0001-01-01T00:00:00Z",
+        "error": "",
+        "problem": false
+      },
+      {
+        "id": "d3f87410a36d",
+        "name": "joolay-portal-admin_web_1",
+        "image": "ghcr.io/joolay/portal-admin:0.43.6",
+        "state": "running",
+        "status": "Up 47 seconds (healthy)",
+        "restartPolicy": "on-failure",
+        "restarts": 0,
+        "exitCode": 0,
+        "oomKilled": false,
+        "health": "healthy",
+        "startedAt": "2026-11-29T19:08:10.250028126Z",
+        "finishedAt": "0001-01-01T00:00:00Z",
+        "error": "",
+        "problem": false
+      },
+      {
+        "id": "ecdb9ac56b71",
+        "name": "joolay-portal_web_1",
+        "image": "ghcr.io/joolay/portal-admin:0.43.6",
+        "state": "running",
+        "status": "Up About a minute (healthy)",
+        "restartPolicy": "on-failure",
+        "restarts": 0,
+        "exitCode": 0,
+        "oomKilled": false,
+        "health": "healthy",
+        "startedAt": "2026-11-29T19:07:56.160331368Z",
+        "finishedAt": "0001-01-01T00:00:00Z",
+        "error": "",
+        "problem": false
+      },
+      {
         "id": "e92d34d92dc4",
         "name": "joolay-joolztv_server_1",
         "image": "tsaridas/stremio-docker:latest",
@@ -1109,38 +1157,6 @@
         "exitCode": 0,
         "oomKilled": false,
         "startedAt": "2026-11-27T01:08:16.059450235Z",
-        "finishedAt": "0001-01-01T00:00:00Z",
-        "error": "",
-        "problem": false
-      },
-      {
-        "id": "50231c8f8421",
-        "name": "joolay-portal-admin_web_1",
-        "image": "ghcr.io/joolay/portal-admin:0.43.5",
-        "state": "running",
-        "status": "Up 3 days (healthy)",
-        "restartPolicy": "on-failure",
-        "restarts": 0,
-        "exitCode": 0,
-        "oomKilled": false,
-        "health": "healthy",
-        "startedAt": "2026-11-26T19:27:41.030708864Z",
-        "finishedAt": "0001-01-01T00:00:00Z",
-        "error": "",
-        "problem": false
-      },
-      {
-        "id": "e8fe0e5f7653",
-        "name": "joolay-portal_web_1",
-        "image": "ghcr.io/joolay/portal-admin:0.43.5",
-        "state": "running",
-        "status": "Up 3 days (healthy)",
-        "restartPolicy": "on-failure",
-        "restarts": 0,
-        "exitCode": 0,
-        "oomKilled": false,
-        "health": "healthy",
-        "startedAt": "2026-11-26T19:27:27.759375894Z",
         "finishedAt": "0001-01-01T00:00:00Z",
         "error": "",
         "problem": false
@@ -1251,22 +1267,6 @@
         "exitCode": 0,
         "oomKilled": false,
         "startedAt": "2026-11-25T21:49:11.063819605Z",
-        "finishedAt": "0001-01-01T00:00:00Z",
-        "error": "",
-        "problem": false
-      },
-      {
-        "id": "3120a44bcd41",
-        "name": "joolay-services-manager_web_1",
-        "image": "ghcr.io/joolay/services-manager:1.4.1",
-        "state": "running",
-        "status": "Up 3 days (healthy)",
-        "restartPolicy": "on-failure",
-        "restarts": 0,
-        "exitCode": 0,
-        "oomKilled": false,
-        "health": "healthy",
-        "startedAt": "2026-11-25T21:48:55.876727211Z",
         "finishedAt": "0001-01-01T00:00:00Z",
         "error": "",
         "problem": false
