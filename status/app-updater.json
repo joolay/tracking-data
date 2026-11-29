@@ -1,9 +1,9 @@
 {
   "app": "app-updater",
-  "at": "2026-11-29T23:26:41.609Z",
-  "changedAt": "2026-11-29T23:26:41.609Z",
-  "rev": 9432,
-  "sig": "e720aa24689f07f2709a2183c52b926b1b11ac3ce448cc13635c80b4913b6e64",
+  "at": "2026-11-29T23:27:41.612Z",
+  "changedAt": "2026-11-29T23:27:41.612Z",
+  "rev": 9433,
+  "sig": "cf919e1466a03df2ff3042bca2409ebcb2ca51359b87b4e643745099a93d8d0b",
   "seenClaude": 0,
   "data": {
     "version": "1.10.1",
@@ -51,6 +51,24 @@
       "retryAt": null
     },
     "apps": [
+      {
+        "id": "wallos",
+        "name": "Wallos",
+        "version": "5.11.3",
+        "latest": "5.13.0",
+        "update": true,
+        "state": "ready",
+        "store": {
+          "id": "umbrel",
+          "name": "Umbrel"
+        },
+        "mode": "nightly",
+        "hidden": false,
+        "busy": false,
+        "detectedAt": 1795994823401,
+        "result": null,
+        "waiting": true
+      },
       {
         "id": "adguard-home",
         "name": "AdGuard Home",
@@ -608,24 +626,6 @@
         "waiting": false
       },
       {
-        "id": "wallos",
-        "name": "Wallos",
-        "version": "5.11.3",
-        "latest": "5.11.3",
-        "update": false,
-        "state": "ready",
-        "store": {
-          "id": "umbrel",
-          "name": "Umbrel"
-        },
-        "mode": "nightly",
-        "hidden": false,
-        "busy": false,
-        "detectedAt": null,
-        "result": null,
-        "waiting": false
-      },
-      {
         "id": "webcheck",
         "name": "WebCheck",
         "version": "2.4.0",
@@ -734,10 +734,10 @@
         }
       ],
       "error": null,
-      "at": 1795994763102
+      "at": 1795994854001
     },
     "check": {
-      "at": 1795994763242,
+      "at": 1795994854171,
       "error": null,
       "registryProc": "appStore.registry",
       "registryCount": 408
@@ -750,7 +750,7 @@
     "tsdproxy": {
       "status": {
         "v": 1,
-        "at": 1795994787211,
+        "at": 1795994847215,
         "settings": {
           "autoUpdate": true,
           "time": "03:30"
@@ -774,6 +774,61 @@
           "created": ""
         },
         "proxies": [
+          {
+            "name": "jab",
+            "status": "Running",
+            "paused": false
+          },
+          {
+            "name": "services-manager",
+            "status": "Running",
+            "paused": false
+          },
+          {
+            "name": "adguard-home",
+            "status": "Running",
+            "paused": false
+          },
+          {
+            "name": "tailscale",
+            "status": "Running",
+            "paused": false
+          },
+          {
+            "name": "kokoro",
+            "status": "Running",
+            "paused": false
+          },
+          {
+            "name": "portaladmin",
+            "status": "Running",
+            "paused": false
+          },
+          {
+            "name": "ollama",
+            "status": "Running",
+            "paused": false
+          },
+          {
+            "name": "joolztv",
+            "status": "Running",
+            "paused": false
+          },
+          {
+            "name": "project-tracker",
+            "status": "Running",
+            "paused": false
+          },
+          {
+            "name": "listify",
+            "status": "Running",
+            "paused": false
+          },
+          {
+            "name": "webcheck",
+            "status": "Running",
+            "paused": false
+          },
           {
             "name": "jab-admin",
             "status": "Running",
@@ -878,61 +933,6 @@
             "name": "kiosk-manager",
             "status": "Running",
             "paused": false
-          },
-          {
-            "name": "jab",
-            "status": "Running",
-            "paused": false
-          },
-          {
-            "name": "services-manager",
-            "status": "Running",
-            "paused": false
-          },
-          {
-            "name": "adguard-home",
-            "status": "Running",
-            "paused": false
-          },
-          {
-            "name": "tailscale",
-            "status": "Running",
-            "paused": false
-          },
-          {
-            "name": "kokoro",
-            "status": "Running",
-            "paused": false
-          },
-          {
-            "name": "portaladmin",
-            "status": "Running",
-            "paused": false
-          },
-          {
-            "name": "ollama",
-            "status": "Running",
-            "paused": false
-          },
-          {
-            "name": "joolztv",
-            "status": "Running",
-            "paused": false
-          },
-          {
-            "name": "project-tracker",
-            "status": "Running",
-            "paused": false
-          },
-          {
-            "name": "listify",
-            "status": "Running",
-            "paused": false
-          },
-          {
-            "name": "webcheck",
-            "status": "Running",
-            "paused": false
           }
         ],
         "wanted": [],
@@ -952,6 +952,12 @@
       }
     },
     "log": [
+      {
+        "t": 1795994823401,
+        "level": "info",
+        "appId": "wallos",
+        "message": "Update available: Wallos 5.11.3 → 5.13.0"
+      },
       {
         "t": 1795982567894,
         "level": "error",
@@ -1305,12 +1311,6 @@
         "level": "ok",
         "appId": "joolay-joolztv",
         "message": "JoolzTV updated to 1.18.5 (state: ready)"
-      },
-      {
-        "t": 1795949513660,
-        "level": "info",
-        "appId": "joolay-joolztv",
-        "message": "Updating JoolzTV (detected, updating straight away)…"
       }
     ],
     "diagnose": [
