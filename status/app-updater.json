@@ -1,9 +1,9 @@
 {
   "app": "app-updater",
-  "at": "2026-11-29T09:42:34.802Z",
-  "changedAt": "2026-11-29T09:42:34.802Z",
-  "rev": 8652,
-  "sig": "c227eb05062d93a4196b607e169be2463fc579e8bf3754d7c146f38103c40750",
+  "at": "2026-11-29T09:43:10.092Z",
+  "changedAt": "2026-11-29T09:43:10.092Z",
+  "rev": 8653,
+  "sig": "da3fa4b4c71e678f10c50b7f445cac58c8b09f30b728b94516d00e59f42dfd36",
   "seenClaude": 0,
   "data": {
     "version": "1.10.1",
@@ -251,19 +251,25 @@
       {
         "id": "joolay-joolztv",
         "name": "JoolzTV",
-        "version": "1.18.2",
-        "latest": null,
+        "version": "1.18.3",
+        "latest": "1.18.3",
         "update": false,
         "state": "ready",
         "store": {
           "id": "joolzapp",
-          "name": "JoolzApp"
+          "name": "JoolzApp",
+          "raw": "joolay"
         },
         "mode": "immediate",
         "hidden": false,
-        "busy": false,
+        "busy": true,
         "detectedAt": null,
-        "result": null,
+        "result": {
+          "ok": true,
+          "at": 1795945389855,
+          "from": "1.18.2",
+          "to": "1.18.3"
+        },
         "waiting": false
       },
       {
@@ -677,28 +683,20 @@
       "at": 1795945295007
     },
     "check": {
-      "at": 1795945295309,
+      "at": 1795945390087,
       "error": null,
       "registryProc": "appStore.registry",
-      "registryCount": 408
+      "registryCount": 409
     },
     "repo": {
-      "at": 1795945234605,
+      "at": 1795945355947,
       "error": null,
-      "pending": [
-        {
-          "id": "joolay-joolztv",
-          "name": "JoolzTV",
-          "repo": "1.18.3",
-          "umbrel": null,
-          "kind": "new"
-        }
-      ]
+      "pending": []
     },
     "tsdproxy": {
       "status": {
         "v": 1,
-        "at": 1795945346914,
+        "at": 1795945376914,
         "settings": {
           "autoUpdate": true,
           "time": "03:30"
@@ -722,66 +720,6 @@
           "created": ""
         },
         "proxies": [
-          {
-            "name": "project-tracker",
-            "status": "Running",
-            "paused": false
-          },
-          {
-            "name": "tv-remote",
-            "status": "Running",
-            "paused": false
-          },
-          {
-            "name": "cctv",
-            "status": "Running",
-            "paused": false
-          },
-          {
-            "name": "openclaw",
-            "status": "Running",
-            "paused": false
-          },
-          {
-            "name": "kiosk-manager",
-            "status": "Running",
-            "paused": false
-          },
-          {
-            "name": "shutterworth",
-            "status": "Running",
-            "paused": false
-          },
-          {
-            "name": "gatekeeper",
-            "status": "Running",
-            "paused": false
-          },
-          {
-            "name": "port-master",
-            "status": "Running",
-            "paused": false
-          },
-          {
-            "name": "yuvomi",
-            "status": "Running",
-            "paused": false
-          },
-          {
-            "name": "tailscale",
-            "status": "Running",
-            "paused": false
-          },
-          {
-            "name": "ollama",
-            "status": "Running",
-            "paused": false
-          },
-          {
-            "name": "joolzapp",
-            "status": "Running",
-            "paused": false
-          },
           {
             "name": "paperclip",
             "status": "Running",
@@ -871,6 +809,66 @@
             "name": "services-manager",
             "status": "Running",
             "paused": false
+          },
+          {
+            "name": "project-tracker",
+            "status": "Running",
+            "paused": false
+          },
+          {
+            "name": "tv-remote",
+            "status": "Running",
+            "paused": false
+          },
+          {
+            "name": "cctv",
+            "status": "Running",
+            "paused": false
+          },
+          {
+            "name": "openclaw",
+            "status": "Running",
+            "paused": false
+          },
+          {
+            "name": "kiosk-manager",
+            "status": "Running",
+            "paused": false
+          },
+          {
+            "name": "shutterworth",
+            "status": "Running",
+            "paused": false
+          },
+          {
+            "name": "gatekeeper",
+            "status": "Running",
+            "paused": false
+          },
+          {
+            "name": "port-master",
+            "status": "Running",
+            "paused": false
+          },
+          {
+            "name": "yuvomi",
+            "status": "Running",
+            "paused": false
+          },
+          {
+            "name": "tailscale",
+            "status": "Running",
+            "paused": false
+          },
+          {
+            "name": "ollama",
+            "status": "Running",
+            "paused": false
+          },
+          {
+            "name": "joolzapp",
+            "status": "Running",
+            "paused": false
           }
         ],
         "wanted": [],
@@ -890,6 +888,30 @@
       }
     },
     "log": [
+      {
+        "t": 1795945389855,
+        "level": "ok",
+        "appId": "joolay-joolztv",
+        "message": "JoolzTV updated to 1.18.3 (state: ready)"
+      },
+      {
+        "t": 1795945355950,
+        "level": "info",
+        "appId": "joolay-joolztv",
+        "message": "Updating JoolzTV (detected, updating straight away)…"
+      },
+      {
+        "t": 1795945355949,
+        "level": "info",
+        "appId": "joolay-joolztv",
+        "message": "Update available: JoolzTV 1.18.2 → 1.18.3"
+      },
+      {
+        "t": 1795945355947,
+        "level": "ok",
+        "appId": "joolay-joolztv",
+        "message": "umbrelOS now sees JoolzTV 1.18.3"
+      },
       {
         "t": 1795940320665,
         "level": "info",
@@ -1225,30 +1247,6 @@
         "level": "warn",
         "appId": null,
         "message": "Status feed: fetch failed"
-      },
-      {
-        "t": 1795679233229,
-        "level": "info",
-        "appId": null,
-        "message": "Status feed sent after updating Port Master (0 s)"
-      },
-      {
-        "t": 1795679233012,
-        "level": "ok",
-        "appId": "joolay-routing-reporter",
-        "message": "Port Master updated to 1.10.3 (state: ready)"
-      },
-      {
-        "t": 1795679215373,
-        "level": "info",
-        "appId": "joolay-routing-reporter",
-        "message": "Updating Port Master (detected, updating straight away)…"
-      },
-      {
-        "t": 1795679215371,
-        "level": "info",
-        "appId": "joolay-routing-reporter",
-        "message": "Update available: Port Master 1.10.2 → 1.10.3"
       }
     ],
     "diagnose": [
