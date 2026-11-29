@@ -1,9 +1,9 @@
 {
   "app": "app-updater",
-  "at": "2026-11-29T08:18:34.529Z",
-  "changedAt": "2026-11-29T08:18:34.529Z",
-  "rev": 8569,
-  "sig": "08f96728c7e88deefed8fbf5e73705a80c678d7f4fcb5d97975084072f7b652d",
+  "at": "2026-11-29T08:18:36.041Z",
+  "changedAt": "2026-11-29T08:18:36.041Z",
+  "rev": 8570,
+  "sig": "9299319cb85469bd057d765a473728eab1cf669fd3b30427e347696e2d3e01f7",
   "seenClaude": 0,
   "data": {
     "version": "1.10.1",
@@ -51,25 +51,6 @@
       "retryAt": null
     },
     "apps": [
-      {
-        "id": "joolay-jolly-grocer",
-        "name": "Jolly Grocer",
-        "version": "1.5.0",
-        "latest": "1.6.0",
-        "update": true,
-        "state": "ready",
-        "store": {
-          "id": "joolzapp",
-          "name": "JoolzApp",
-          "raw": "joolay"
-        },
-        "mode": "immediate",
-        "hidden": false,
-        "busy": true,
-        "detectedAt": 1795940247056,
-        "result": null,
-        "waiting": false
-      },
       {
         "id": "adguard-home",
         "name": "AdGuard Home",
@@ -198,6 +179,30 @@
         "busy": false,
         "detectedAt": null,
         "result": null,
+        "waiting": false
+      },
+      {
+        "id": "joolay-jolly-grocer",
+        "name": "Jolly Grocer",
+        "version": "1.6.0",
+        "latest": "1.6.0",
+        "update": false,
+        "state": "ready",
+        "store": {
+          "id": "joolzapp",
+          "name": "JoolzApp",
+          "raw": "joolay"
+        },
+        "mode": "immediate",
+        "hidden": false,
+        "busy": true,
+        "detectedAt": null,
+        "result": {
+          "ok": true,
+          "at": 1795940315426,
+          "from": "1.5.0",
+          "to": "1.6.0"
+        },
         "waiting": false
       },
       {
@@ -672,7 +677,7 @@
       "at": 1795940186232
     },
     "check": {
-      "at": 1795940247057,
+      "at": 1795940315687,
       "error": null,
       "registryProc": "appStore.registry",
       "registryCount": 408
@@ -885,6 +890,12 @@
       }
     },
     "log": [
+      {
+        "t": 1795940315426,
+        "level": "ok",
+        "appId": "joolay-jolly-grocer",
+        "message": "Jolly Grocer updated to 1.6.0 (state: ready)"
+      },
       {
         "t": 1795940247057,
         "level": "info",
@@ -1238,12 +1249,6 @@
         "level": "ok",
         "appId": "joolay-portal-admin",
         "message": "Portal Admin updated to 0.43.3 (state: ready)"
-      },
-      {
-        "t": 1795678954175,
-        "level": "info",
-        "appId": null,
-        "message": "Status feed sent after updating JoolzApp Dashboard (0 s)"
       }
     ],
     "diagnose": [
