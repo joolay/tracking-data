@@ -1,9 +1,9 @@
 {
   "app": "app-updater",
-  "at": "2026-11-29T19:31:39.752Z",
-  "changedAt": "2026-11-29T19:31:39.752Z",
-  "rev": 9205,
-  "sig": "6ad52f84da2a8d4d19943503e58b5d2b70e489abdec7d36f64e781129e09b6e6",
+  "at": "2026-11-29T19:32:39.758Z",
+  "changedAt": "2026-11-29T19:32:39.758Z",
+  "rev": 9206,
+  "sig": "0ed2fdcae8c9f43df7a0e6b4bb97ba3f0fc188c719b9afc8716104af3abcfda1",
   "seenClaude": 0,
   "data": {
     "version": "1.10.1",
@@ -51,6 +51,54 @@
       "retryAt": null
     },
     "apps": [
+      {
+        "id": "joolay-portal",
+        "name": "JoolzApp Dashboard",
+        "version": "0.43.6",
+        "latest": "0.43.7",
+        "update": true,
+        "state": "ready",
+        "store": {
+          "id": "joolzapp",
+          "name": "JoolzApp",
+          "raw": "joolay"
+        },
+        "mode": "immediate",
+        "hidden": false,
+        "busy": true,
+        "detectedAt": 1795980751843,
+        "result": {
+          "ok": true,
+          "at": 1795979277257,
+          "from": "0.43.5",
+          "to": "0.43.6"
+        },
+        "waiting": false
+      },
+      {
+        "id": "joolay-portal-admin",
+        "name": "Portal Admin",
+        "version": "0.43.6",
+        "latest": "0.43.7",
+        "update": true,
+        "state": "ready",
+        "store": {
+          "id": "joolzapp",
+          "name": "JoolzApp",
+          "raw": "joolay"
+        },
+        "mode": "immediate",
+        "hidden": false,
+        "busy": false,
+        "detectedAt": 1795980751844,
+        "result": {
+          "ok": true,
+          "at": 1795979291365,
+          "from": "0.43.5",
+          "to": "0.43.6"
+        },
+        "waiting": false
+      },
       {
         "id": "adguard-home",
         "name": "AdGuard Home",
@@ -241,30 +289,6 @@
         "busy": false,
         "detectedAt": null,
         "result": null,
-        "waiting": false
-      },
-      {
-        "id": "joolay-portal",
-        "name": "JoolzApp Dashboard",
-        "version": "0.43.6",
-        "latest": "0.43.6",
-        "update": false,
-        "state": "ready",
-        "store": {
-          "id": "joolzapp",
-          "name": "JoolzApp",
-          "raw": "joolay"
-        },
-        "mode": "immediate",
-        "hidden": false,
-        "busy": false,
-        "detectedAt": null,
-        "result": {
-          "ok": true,
-          "at": 1795979277257,
-          "from": "0.43.5",
-          "to": "0.43.6"
-        },
         "waiting": false
       },
       {
@@ -482,30 +506,6 @@
           "at": 1795679233012,
           "from": "1.10.2",
           "to": "1.10.3"
-        },
-        "waiting": false
-      },
-      {
-        "id": "joolay-portal-admin",
-        "name": "Portal Admin",
-        "version": "0.43.6",
-        "latest": "0.43.6",
-        "update": false,
-        "state": "ready",
-        "store": {
-          "id": "joolzapp",
-          "name": "JoolzApp",
-          "raw": "joolay"
-        },
-        "mode": "immediate",
-        "hidden": false,
-        "busy": false,
-        "detectedAt": null,
-        "result": {
-          "ok": true,
-          "at": 1795979291365,
-          "from": "0.43.5",
-          "to": "0.43.6"
         },
         "waiting": false
       },
@@ -738,20 +738,20 @@
       "at": 1795980690870
     },
     "check": {
-      "at": 1795980691079,
+      "at": 1795980751844,
       "error": null,
       "registryProc": "appStore.registry",
       "registryCount": 408
     },
     "repo": {
-      "at": 1795980630488,
+      "at": 1795980751843,
       "error": null,
       "pending": []
     },
     "tsdproxy": {
       "status": {
         "v": 1,
-        "at": 1795980697293,
+        "at": 1795980757302,
         "settings": {
           "autoUpdate": true,
           "time": "03:30"
@@ -775,6 +775,41 @@
           "created": ""
         },
         "proxies": [
+          {
+            "name": "cctv",
+            "status": "Running",
+            "paused": false
+          },
+          {
+            "name": "kiosk-manager",
+            "status": "Running",
+            "paused": false
+          },
+          {
+            "name": "shutterworth",
+            "status": "Running",
+            "paused": false
+          },
+          {
+            "name": "gatekeeper",
+            "status": "Running",
+            "paused": false
+          },
+          {
+            "name": "port-master",
+            "status": "Running",
+            "paused": false
+          },
+          {
+            "name": "yuvomi",
+            "status": "Running",
+            "paused": false
+          },
+          {
+            "name": "tailscale",
+            "status": "Running",
+            "paused": false
+          },
           {
             "name": "ollama",
             "status": "Running",
@@ -889,41 +924,6 @@
             "name": "jab",
             "status": "Running",
             "paused": false
-          },
-          {
-            "name": "cctv",
-            "status": "Running",
-            "paused": false
-          },
-          {
-            "name": "kiosk-manager",
-            "status": "Running",
-            "paused": false
-          },
-          {
-            "name": "shutterworth",
-            "status": "Running",
-            "paused": false
-          },
-          {
-            "name": "gatekeeper",
-            "status": "Running",
-            "paused": false
-          },
-          {
-            "name": "port-master",
-            "status": "Running",
-            "paused": false
-          },
-          {
-            "name": "yuvomi",
-            "status": "Running",
-            "paused": false
-          },
-          {
-            "name": "tailscale",
-            "status": "Running",
-            "paused": false
           }
         ],
         "wanted": [],
@@ -943,6 +943,24 @@
       }
     },
     "log": [
+      {
+        "t": 1795980751844,
+        "level": "info",
+        "appId": "joolay-portal",
+        "message": "Updating JoolzApp Dashboard (detected, updating straight away)…"
+      },
+      {
+        "t": 1795980751844,
+        "level": "info",
+        "appId": "joolay-portal-admin",
+        "message": "Update available: Portal Admin 0.43.6 → 0.43.7"
+      },
+      {
+        "t": 1795980751843,
+        "level": "info",
+        "appId": "joolay-portal",
+        "message": "Update available: JoolzApp Dashboard 0.43.6 → 0.43.7"
+      },
       {
         "t": 1795980262758,
         "level": "info",
@@ -1284,24 +1302,6 @@
         "level": "info",
         "appId": "joolay-openclaw",
         "message": "Updating OpenClaw (detected, updating straight away)…"
-      },
-      {
-        "t": 1795750320047,
-        "level": "info",
-        "appId": "joolay-openclaw",
-        "message": "Update available: OpenClaw 2026.11.10 → 2026.1110.1"
-      },
-      {
-        "t": 1795741697547,
-        "level": "info",
-        "appId": null,
-        "message": "Status feed sent after updating Yuvomi (0 s)"
-      },
-      {
-        "t": 1795741697326,
-        "level": "ok",
-        "appId": "yuvomi",
-        "message": "Yuvomi updated to 2.96.0 (state: ready)"
       }
     ],
     "diagnose": [
