@@ -1,9 +1,9 @@
 {
   "app": "app-updater",
-  "at": "2026-11-29T19:42:39.852Z",
-  "changedAt": "2026-11-29T19:42:39.852Z",
-  "rev": 9216,
-  "sig": "de2b414ae292e0ff0aa36b3520343bf1ec377bead0e20c4b9c12f64238e460ff",
+  "at": "2026-11-29T19:43:39.858Z",
+  "changedAt": "2026-11-29T19:43:39.858Z",
+  "rev": 9217,
+  "sig": "4673367f22eb7b6dbd20c4b87a9c538964f39a9ac06d5eae8bc645697e74d97f",
   "seenClaude": 0,
   "data": {
     "version": "1.10.1",
@@ -735,23 +735,38 @@
         }
       ],
       "error": null,
-      "at": 1795981327425
+      "at": 1795981388514
     },
     "check": {
-      "at": 1795981327570,
+      "at": 1795981388649,
       "error": null,
       "registryProc": "appStore.registry",
       "registryCount": 408
     },
     "repo": {
-      "at": 1795981267052,
+      "at": 1795981388504,
       "error": null,
-      "pending": []
+      "pending": [
+        {
+          "id": "joolay-portal",
+          "name": "JoolzApp Dashboard",
+          "repo": "0.43.8",
+          "umbrel": "0.43.7",
+          "kind": "update"
+        },
+        {
+          "id": "joolay-portal-admin",
+          "name": "Portal Admin",
+          "repo": "0.43.8",
+          "umbrel": "0.43.7",
+          "kind": "update"
+        }
+      ]
     },
     "tsdproxy": {
       "status": {
         "v": 1,
-        "at": 1795981357342,
+        "at": 1795981417346,
         "settings": {
           "autoUpdate": true,
           "time": "03:30"
@@ -775,6 +790,36 @@
           "created": ""
         },
         "proxies": [
+          {
+            "name": "jolly-grocer",
+            "status": "Running",
+            "paused": false
+          },
+          {
+            "name": "project-tracker",
+            "status": "Running",
+            "paused": false
+          },
+          {
+            "name": "tv-remote",
+            "status": "Running",
+            "paused": false
+          },
+          {
+            "name": "gatekeeper",
+            "status": "Running",
+            "paused": false
+          },
+          {
+            "name": "home-assistant",
+            "status": "Running",
+            "paused": false
+          },
+          {
+            "name": "app-updater",
+            "status": "Running",
+            "paused": false
+          },
           {
             "name": "wallos",
             "status": "Running",
@@ -904,36 +949,6 @@
             "name": "joolzapp",
             "status": "Running",
             "paused": false
-          },
-          {
-            "name": "jolly-grocer",
-            "status": "Running",
-            "paused": false
-          },
-          {
-            "name": "project-tracker",
-            "status": "Running",
-            "paused": false
-          },
-          {
-            "name": "tv-remote",
-            "status": "Running",
-            "paused": false
-          },
-          {
-            "name": "gatekeeper",
-            "status": "Running",
-            "paused": false
-          },
-          {
-            "name": "home-assistant",
-            "status": "Running",
-            "paused": false
-          },
-          {
-            "name": "app-updater",
-            "status": "Running",
-            "paused": false
           }
         ],
         "wanted": [],
@@ -953,6 +968,18 @@
       }
     },
     "log": [
+      {
+        "t": 1795981388505,
+        "level": "warn",
+        "appId": "joolay-portal-admin",
+        "message": "New version on the repo, umbrelOS has not seen it yet: Portal Admin 0.43.8 (umbrelOS lists 0.43.7)"
+      },
+      {
+        "t": 1795981388504,
+        "level": "warn",
+        "appId": "joolay-portal",
+        "message": "New version on the repo, umbrelOS has not seen it yet: JoolzApp Dashboard 0.43.8 (umbrelOS lists 0.43.7)"
+      },
       {
         "t": 1795980776396,
         "level": "ok",
@@ -1300,18 +1327,6 @@
         "level": "ok",
         "appId": "joolay-jab-admin",
         "message": "umbrelOS now sees JAB Admin 1.1.0"
-      },
-      {
-        "t": 1795845891039,
-        "level": "warn",
-        "appId": "joolay-jab",
-        "message": "New app on the repo, umbrelOS has not seen it yet: JoolzApp Biz 1.1.0"
-      },
-      {
-        "t": 1795845891037,
-        "level": "warn",
-        "appId": "joolay-jab-admin",
-        "message": "New app on the repo, umbrelOS has not seen it yet: JAB Admin 1.1.0"
       }
     ],
     "diagnose": [
