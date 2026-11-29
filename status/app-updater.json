@@ -1,9 +1,9 @@
 {
   "app": "app-updater",
-  "at": "2026-11-29T20:01:40.098Z",
-  "changedAt": "2026-11-29T20:01:40.098Z",
-  "rev": 9236,
-  "sig": "277b93fa4f0f6eeb95c5944c0a01ddb37afcacf2d2a66b40e223943b78e72b93",
+  "at": "2026-11-29T20:03:40.117Z",
+  "changedAt": "2026-11-29T20:03:40.117Z",
+  "rev": 9237,
+  "sig": "2d94d09cd09d2b790f92aa2dc2b769559873bd0113ebd7277568e446957c6877",
   "seenClaude": 0,
   "data": {
     "version": "1.10.1",
@@ -246,8 +246,8 @@
       {
         "id": "joolay-portal",
         "name": "JoolzApp Dashboard",
-        "version": "0.43.8",
-        "latest": "0.43.8",
+        "version": "0.43.9",
+        "latest": "0.43.9",
         "update": false,
         "state": "ready",
         "store": {
@@ -488,8 +488,8 @@
       {
         "id": "joolay-portal-admin",
         "name": "Portal Admin",
-        "version": "0.43.8",
-        "latest": "0.43.8",
+        "version": "0.43.9",
+        "latest": "0.43.9",
         "update": false,
         "state": "ready",
         "store": {
@@ -531,8 +531,8 @@
       {
         "id": "joolay-services-manager",
         "name": "Services Manager",
-        "version": "1.4.2",
-        "latest": "1.4.2",
+        "version": "1.4.3",
+        "latest": "1.4.3",
         "update": false,
         "state": "ready",
         "store": {
@@ -545,10 +545,9 @@
         "busy": false,
         "detectedAt": null,
         "result": {
-          "ok": true,
-          "at": 1795979317927,
-          "from": "1.4.1",
-          "to": "1.4.2"
+          "ok": false,
+          "at": 1795982567894,
+          "error": "[apps-settings-blocked] Cannot change settings for app 'joolay-services-manager' while it is updating"
         },
         "waiting": false
       },
@@ -735,23 +734,23 @@
         }
       ],
       "error": null,
-      "at": 1795982445472
+      "at": 1795982614546
     },
     "check": {
-      "at": 1795982445711,
+      "at": 1795982614882,
       "error": null,
       "registryProc": "appStore.registry",
       "registryCount": 408
     },
     "repo": {
-      "at": 1795982385167,
+      "at": 1795982506640,
       "error": null,
       "pending": []
     },
     "tsdproxy": {
       "status": {
         "v": 1,
-        "at": 1795982497415,
+        "at": 1795982606225,
         "settings": {
           "autoUpdate": true,
           "time": "03:30"
@@ -775,26 +774,6 @@
           "created": ""
         },
         "proxies": [
-          {
-            "name": "kiosk-manager",
-            "status": "Running",
-            "paused": false
-          },
-          {
-            "name": "pocketbase",
-            "status": "Running",
-            "paused": false
-          },
-          {
-            "name": "joolzapp",
-            "status": "Running",
-            "paused": false
-          },
-          {
-            "name": "jolly-grocer",
-            "status": "Running",
-            "paused": false
-          },
           {
             "name": "project-tracker",
             "status": "Running",
@@ -934,11 +913,31 @@
             "name": "services-manager",
             "status": "Running",
             "paused": false
+          },
+          {
+            "name": "kiosk-manager",
+            "status": "Running",
+            "paused": false
+          },
+          {
+            "name": "pocketbase",
+            "status": "Running",
+            "paused": false
+          },
+          {
+            "name": "joolzapp",
+            "status": "Running",
+            "paused": false
+          },
+          {
+            "name": "jolly-grocer",
+            "status": "Running",
+            "paused": false
           }
         ],
         "wanted": [],
         "update": {
-          "checkedAt": 1795979327506,
+          "checkedAt": 1795982587534,
           "latestImage": "33631a10f74b",
           "latestVersion": "2.3.4",
           "available": false,
@@ -953,6 +952,66 @@
       }
     },
     "log": [
+      {
+        "t": 1795982567894,
+        "level": "error",
+        "appId": "joolay-services-manager",
+        "message": "Services Manager update failed: [apps-settings-blocked] Cannot change settings for app 'joolay-services-manager' while it is updating"
+      },
+      {
+        "t": 1795982567395,
+        "level": "info",
+        "appId": "joolay-services-manager",
+        "message": "Updating Services Manager (detected, updating straight away)…"
+      },
+      {
+        "t": 1795982567394,
+        "level": "info",
+        "appId": "joolay-services-manager",
+        "message": "Update available: Services Manager 1.4.2 → 1.4.3"
+      },
+      {
+        "t": 1795982567394,
+        "level": "ok",
+        "appId": "joolay-services-manager",
+        "message": "umbrelOS now sees Services Manager 1.4.3"
+      },
+      {
+        "t": 1795982567393,
+        "level": "ok",
+        "appId": "joolay-portal-admin",
+        "message": "umbrelOS now sees Portal Admin 0.43.9"
+      },
+      {
+        "t": 1795982567392,
+        "level": "ok",
+        "appId": "joolay-portal",
+        "message": "umbrelOS now sees JoolzApp Dashboard 0.43.9"
+      },
+      {
+        "t": 1795982560113,
+        "level": "warn",
+        "appId": null,
+        "message": "Status feed: fetch failed"
+      },
+      {
+        "t": 1795982506641,
+        "level": "warn",
+        "appId": "joolay-services-manager",
+        "message": "New version on the repo, umbrelOS has not seen it yet: Services Manager 1.4.3 (umbrelOS lists 1.4.2)"
+      },
+      {
+        "t": 1795982506641,
+        "level": "warn",
+        "appId": "joolay-portal-admin",
+        "message": "New version on the repo, umbrelOS has not seen it yet: Portal Admin 0.43.9 (umbrelOS lists 0.43.8)"
+      },
+      {
+        "t": 1795982506640,
+        "level": "warn",
+        "appId": "joolay-portal",
+        "message": "New version on the repo, umbrelOS has not seen it yet: JoolzApp Dashboard 0.43.9 (umbrelOS lists 0.43.8)"
+      },
       {
         "t": 1795981653636,
         "level": "ok",
@@ -1252,66 +1311,6 @@
         "level": "info",
         "appId": "joolay-joolztv",
         "message": "Updating JoolzTV (detected, updating straight away)…"
-      },
-      {
-        "t": 1795949513472,
-        "level": "info",
-        "appId": "joolay-joolztv",
-        "message": "Update available: JoolzTV 1.18.4 → 1.18.5"
-      },
-      {
-        "t": 1795947456783,
-        "level": "ok",
-        "appId": "joolay-joolztv",
-        "message": "umbrelOS now sees JoolzTV 1.18.4"
-      },
-      {
-        "t": 1795947335503,
-        "level": "warn",
-        "appId": "joolay-joolztv",
-        "message": "New version on the repo, umbrelOS has not seen it yet: JoolzTV 1.18.4 (umbrelOS lists 1.18.3)"
-      },
-      {
-        "t": 1795945392590,
-        "level": "info",
-        "appId": null,
-        "message": "Status feed sent after updating JoolzTV (3 s)"
-      },
-      {
-        "t": 1795945389855,
-        "level": "ok",
-        "appId": "joolay-joolztv",
-        "message": "JoolzTV updated to 1.18.3 (state: ready)"
-      },
-      {
-        "t": 1795945355950,
-        "level": "info",
-        "appId": "joolay-joolztv",
-        "message": "Updating JoolzTV (detected, updating straight away)…"
-      },
-      {
-        "t": 1795945355949,
-        "level": "info",
-        "appId": "joolay-joolztv",
-        "message": "Update available: JoolzTV 1.18.2 → 1.18.3"
-      },
-      {
-        "t": 1795945355947,
-        "level": "ok",
-        "appId": "joolay-joolztv",
-        "message": "umbrelOS now sees JoolzTV 1.18.3"
-      },
-      {
-        "t": 1795940320665,
-        "level": "info",
-        "appId": null,
-        "message": "Status feed sent after updating Jolly Grocer (5 s)"
-      },
-      {
-        "t": 1795940315426,
-        "level": "ok",
-        "appId": "joolay-jolly-grocer",
-        "message": "Jolly Grocer updated to 1.6.0 (state: ready)"
       }
     ],
     "diagnose": [
