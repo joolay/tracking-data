@@ -1,9 +1,9 @@
 {
   "app": "app-updater",
-  "at": "2026-11-30T14:28:48.349Z",
-  "changedAt": "2026-11-30T14:28:48.349Z",
-  "rev": 10270,
-  "sig": "244dd00f7c6158a0c5b6f4593c05f9e51c983d547eff9641daf0a2fae833c335",
+  "at": "2026-11-30T14:29:48.349Z",
+  "changedAt": "2026-11-30T14:29:48.349Z",
+  "rev": 10271,
+  "sig": "337cbcf022aec3fb29cff8faa17aaafcbec37ccc031d19d5c1d4e02f531e08d1",
   "seenClaude": 0,
   "data": {
     "version": "1.10.1",
@@ -763,23 +763,31 @@
         }
       ],
       "error": null,
-      "at": 1796048895720
+      "at": 1796048956991
     },
     "check": {
-      "at": 1796048895907,
+      "at": 1796048957155,
       "error": null,
       "registryProc": "appStore.registry",
       "registryCount": 412
     },
     "repo": {
-      "at": 1796048835388,
+      "at": 1796048956980,
       "error": null,
-      "pending": []
+      "pending": [
+        {
+          "id": "joolay-bds-database",
+          "name": "BDS Database",
+          "repo": "0.3.0",
+          "umbrel": "0.2.0",
+          "kind": "update"
+        }
+      ]
     },
     "tsdproxy": {
       "status": {
         "v": 1,
-        "at": 1796048927959,
+        "at": 1796048987967,
         "settings": {
           "autoUpdate": true,
           "time": "03:30"
@@ -803,46 +811,6 @@
           "created": ""
         },
         "proxies": [
-          {
-            "name": "ollama",
-            "status": "Running",
-            "paused": false
-          },
-          {
-            "name": "joolztv",
-            "status": "Running",
-            "paused": false
-          },
-          {
-            "name": "project-tracker",
-            "status": "Running",
-            "paused": false
-          },
-          {
-            "name": "listify",
-            "status": "Running",
-            "paused": false
-          },
-          {
-            "name": "webcheck",
-            "status": "Running",
-            "paused": false
-          },
-          {
-            "name": "jab-admin",
-            "status": "Running",
-            "paused": false
-          },
-          {
-            "name": "pocketbase",
-            "status": "Running",
-            "paused": false
-          },
-          {
-            "name": "atvloadly",
-            "status": "Running",
-            "paused": false
-          },
           {
             "name": "yuvomi",
             "status": "Running",
@@ -967,6 +935,46 @@
             "name": "portaladmin",
             "status": "Running",
             "paused": false
+          },
+          {
+            "name": "ollama",
+            "status": "Running",
+            "paused": false
+          },
+          {
+            "name": "joolztv",
+            "status": "Running",
+            "paused": false
+          },
+          {
+            "name": "project-tracker",
+            "status": "Running",
+            "paused": false
+          },
+          {
+            "name": "listify",
+            "status": "Running",
+            "paused": false
+          },
+          {
+            "name": "webcheck",
+            "status": "Running",
+            "paused": false
+          },
+          {
+            "name": "jab-admin",
+            "status": "Running",
+            "paused": false
+          },
+          {
+            "name": "pocketbase",
+            "status": "Running",
+            "paused": false
+          },
+          {
+            "name": "atvloadly",
+            "status": "Running",
+            "paused": false
           }
         ],
         "wanted": [],
@@ -986,6 +994,12 @@
       }
     },
     "log": [
+      {
+        "t": 1796048956980,
+        "level": "warn",
+        "appId": "joolay-bds-database",
+        "message": "New version on the repo, umbrelOS has not seen it yet: BDS Database 0.3.0 (umbrelOS lists 0.2.0)"
+      },
       {
         "t": 1796048275768,
         "level": "info",
@@ -1339,12 +1353,6 @@
         "level": "info",
         "appId": "joolay-portal-admin",
         "message": "Update available: Portal Admin 0.43.5 → 0.43.6"
-      },
-      {
-        "t": 1795979268212,
-        "level": "info",
-        "appId": "joolay-portal",
-        "message": "Update available: JoolzApp Dashboard 0.43.5 → 0.43.6"
       }
     ],
     "diagnose": [
