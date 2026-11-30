@@ -1,9 +1,9 @@
 {
   "app": "app-updater",
-  "at": "2026-11-30T14:31:48.368Z",
-  "changedAt": "2026-11-30T14:31:48.368Z",
-  "rev": 10273,
-  "sig": "e0057793502d40c80cdc88f50f86b138afa05876074ef5c43d841d2c763cdd7a",
+  "at": "2026-11-30T14:32:37.791Z",
+  "changedAt": "2026-11-30T14:32:37.791Z",
+  "rev": 10274,
+  "sig": "25a9ee10ade51a58a30a31cb756110a475eb334d5449c1218a957ff30f528d44",
   "seenClaude": 0,
   "data": {
     "version": "1.10.1",
@@ -109,8 +109,8 @@
       {
         "id": "joolay-bds-database",
         "name": "BDS Database",
-        "version": "0.2.0",
-        "latest": "0.2.0",
+        "version": "0.3.0",
+        "latest": "0.3.0",
         "update": false,
         "state": "ready",
         "store": {
@@ -120,13 +120,13 @@
         },
         "mode": "immediate",
         "hidden": false,
-        "busy": false,
+        "busy": true,
         "detectedAt": null,
         "result": {
           "ok": true,
-          "at": 1796048275518,
-          "from": "0.1.0",
-          "to": "0.2.0"
+          "at": 1796049157085,
+          "from": "0.2.0",
+          "to": "0.3.0"
         },
         "waiting": false
       },
@@ -766,7 +766,7 @@
       "at": 1796049078527
     },
     "check": {
-      "at": 1796049078698,
+      "at": 1796049157786,
       "error": null,
       "registryProc": "appStore.registry",
       "registryCount": 412
@@ -774,20 +774,12 @@
     "repo": {
       "at": 1796049078505,
       "error": null,
-      "pending": [
-        {
-          "id": "joolay-bds-database",
-          "name": "BDS Database",
-          "repo": "0.3.0",
-          "umbrel": "0.2.0",
-          "kind": "update"
-        }
-      ]
+      "pending": []
     },
     "tsdproxy": {
       "status": {
         "v": 1,
-        "at": 1796049107976,
+        "at": 1796049152981,
         "settings": {
           "autoUpdate": true,
           "time": "03:30"
@@ -811,6 +803,61 @@
           "created": ""
         },
         "proxies": [
+          {
+            "name": "app-updater",
+            "status": "Running",
+            "paused": false
+          },
+          {
+            "name": "bds-database",
+            "status": "Running",
+            "paused": false
+          },
+          {
+            "name": "paperclip",
+            "status": "Running",
+            "paused": false
+          },
+          {
+            "name": "tv-remote",
+            "status": "Running",
+            "paused": false
+          },
+          {
+            "name": "diner-bell",
+            "status": "Running",
+            "paused": false
+          },
+          {
+            "name": "gym-guru",
+            "status": "Running",
+            "paused": false
+          },
+          {
+            "name": "jolly-grocer",
+            "status": "Running",
+            "paused": false
+          },
+          {
+            "name": "anything-llm",
+            "status": "Running",
+            "paused": false
+          },
+          {
+            "name": "home-assistant",
+            "status": "Running",
+            "paused": false
+          },
+          {
+            "name": "gatekeeper",
+            "status": "Running",
+            "paused": false
+          },
+          {
+            "name": "kiosk-manager",
+            "status": "Running",
+            "paused": false
+          },
           {
             "name": "jab",
             "status": "Running",
@@ -920,61 +967,6 @@
             "name": "port-master",
             "status": "Running",
             "paused": false
-          },
-          {
-            "name": "app-updater",
-            "status": "Running",
-            "paused": false
-          },
-          {
-            "name": "bds-database",
-            "status": "Running",
-            "paused": false
-          },
-          {
-            "name": "paperclip",
-            "status": "Running",
-            "paused": false
-          },
-          {
-            "name": "tv-remote",
-            "status": "Running",
-            "paused": false
-          },
-          {
-            "name": "diner-bell",
-            "status": "Running",
-            "paused": false
-          },
-          {
-            "name": "gym-guru",
-            "status": "Running",
-            "paused": false
-          },
-          {
-            "name": "jolly-grocer",
-            "status": "Running",
-            "paused": false
-          },
-          {
-            "name": "anything-llm",
-            "status": "Running",
-            "paused": false
-          },
-          {
-            "name": "home-assistant",
-            "status": "Running",
-            "paused": false
-          },
-          {
-            "name": "gatekeeper",
-            "status": "Running",
-            "paused": false
-          },
-          {
-            "name": "kiosk-manager",
-            "status": "Running",
-            "paused": false
           }
         ],
         "wanted": [],
@@ -994,6 +986,30 @@
       }
     },
     "log": [
+      {
+        "t": 1796049157085,
+        "level": "ok",
+        "appId": "joolay-bds-database",
+        "message": "BDS Database updated to 0.3.0 (state: ready)"
+      },
+      {
+        "t": 1796049138860,
+        "level": "info",
+        "appId": "joolay-bds-database",
+        "message": "Updating BDS Database (detected, updating straight away)…"
+      },
+      {
+        "t": 1796049138859,
+        "level": "info",
+        "appId": "joolay-bds-database",
+        "message": "Update available: BDS Database 0.2.0 → 0.3.0"
+      },
+      {
+        "t": 1796049138858,
+        "level": "ok",
+        "appId": "joolay-bds-database",
+        "message": "umbrelOS now sees BDS Database 0.3.0"
+      },
       {
         "t": 1796048956980,
         "level": "warn",
@@ -1329,30 +1345,6 @@
         "level": "info",
         "appId": "joolay-portal-admin",
         "message": "Updating Portal Admin (detected, updating straight away)…"
-      },
-      {
-        "t": 1795979277257,
-        "level": "ok",
-        "appId": "joolay-portal",
-        "message": "JoolzApp Dashboard updated to 0.43.6 (state: ready)"
-      },
-      {
-        "t": 1795979268214,
-        "level": "info",
-        "appId": "joolay-portal",
-        "message": "Updating JoolzApp Dashboard (detected, updating straight away)…"
-      },
-      {
-        "t": 1795979268213,
-        "level": "info",
-        "appId": "joolay-services-manager",
-        "message": "Update available: Services Manager 1.4.1 → 1.4.2"
-      },
-      {
-        "t": 1795979268213,
-        "level": "info",
-        "appId": "joolay-portal-admin",
-        "message": "Update available: Portal Admin 0.43.5 → 0.43.6"
       }
     ],
     "diagnose": [
