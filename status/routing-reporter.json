@@ -1,9 +1,9 @@
 {
   "app": "routing-reporter",
-  "at": "2026-11-30T13:28:39.702Z",
-  "changedAt": "2026-11-30T13:28:39.702Z",
-  "rev": 10174,
-  "sig": "f6c79dae3cf560ebf5cab8e06ef244b8ad8cc1ed307e7b3d8c31e0742d02a6a9",
+  "at": "2026-11-30T13:29:39.708Z",
+  "changedAt": "2026-11-30T13:29:39.708Z",
+  "rev": 10175,
+  "sig": "bce9a9f20fc1e315859708417ca35cb72f461bc748c483c311dfde3d58eca594",
   "seenClaude": 0,
   "data": {
     "tsdproxy": {
@@ -17,70 +17,6 @@
       "pausedByPortMaster": [],
       "writeError": "",
       "proxies": [
-        {
-          "name": "yuvomi",
-          "status": "Running"
-        },
-        {
-          "name": "wallos",
-          "status": "Running"
-        },
-        {
-          "name": "shutterworth",
-          "status": "Running"
-        },
-        {
-          "name": "joolzapp",
-          "status": "Running"
-        },
-        {
-          "name": "cctv",
-          "status": "Running"
-        },
-        {
-          "name": "openclaw",
-          "status": "Running"
-        },
-        {
-          "name": "open-webui",
-          "status": "Running"
-        },
-        {
-          "name": "port-master",
-          "status": "Running"
-        },
-        {
-          "name": "app-updater",
-          "status": "Running"
-        },
-        {
-          "name": "paperclip",
-          "status": "Running"
-        },
-        {
-          "name": "tv-remote",
-          "status": "Running"
-        },
-        {
-          "name": "diner-bell",
-          "status": "Running"
-        },
-        {
-          "name": "gym-guru",
-          "status": "Running"
-        },
-        {
-          "name": "jolly-grocer",
-          "status": "Running"
-        },
-        {
-          "name": "anything-llm",
-          "status": "Running"
-        },
-        {
-          "name": "home-assistant",
-          "status": "Running"
-        },
         {
           "name": "gatekeeper",
           "status": "Running"
@@ -144,12 +80,80 @@
         {
           "name": "atvloadly",
           "status": "Running"
+        },
+        {
+          "name": "yuvomi",
+          "status": "Running"
+        },
+        {
+          "name": "wallos",
+          "status": "Running"
+        },
+        {
+          "name": "shutterworth",
+          "status": "Running"
+        },
+        {
+          "name": "joolzapp",
+          "status": "Running"
+        },
+        {
+          "name": "cctv",
+          "status": "Running"
+        },
+        {
+          "name": "openclaw",
+          "status": "Running"
+        },
+        {
+          "name": "open-webui",
+          "status": "Running"
+        },
+        {
+          "name": "port-master",
+          "status": "Running"
+        },
+        {
+          "name": "app-updater",
+          "status": "Running"
+        },
+        {
+          "name": "bds-database",
+          "status": "Running"
+        },
+        {
+          "name": "paperclip",
+          "status": "Running"
+        },
+        {
+          "name": "tv-remote",
+          "status": "Running"
+        },
+        {
+          "name": "diner-bell",
+          "status": "Running"
+        },
+        {
+          "name": "gym-guru",
+          "status": "Running"
+        },
+        {
+          "name": "jolly-grocer",
+          "status": "Running"
+        },
+        {
+          "name": "anything-llm",
+          "status": "Running"
+        },
+        {
+          "name": "home-assistant",
+          "status": "Running"
         }
       ]
     },
     "names": {
       "auto": true,
-      "keptByPortMaster": 31,
+      "keptByPortMaster": 32,
       "withoutName": 0,
       "problems": [],
       "lastError": "",
@@ -425,6 +429,20 @@
         "name": "JAB Admin",
         "kind": "published",
         "state": "up"
+      },
+      {
+        "port": 3931,
+        "app": "joolay-bds-database",
+        "name": "BDS Database",
+        "kind": "app",
+        "state": "checking"
+      },
+      {
+        "port": 3932,
+        "app": "joolay-bds-database",
+        "name": "BDS Database",
+        "kind": "published",
+        "state": "checking"
       },
       {
         "port": 5400,
@@ -746,6 +764,56 @@
         ]
       },
       {
+        "id": "joolay-bds-database",
+        "name": "BDS Database",
+        "version": "0.1.0",
+        "joolzapp": true,
+        "portal": "locked",
+        "port": 3931,
+        "hostPorts": [
+          3932
+        ],
+        "published": "tailnet",
+        "routes": [
+          {
+            "key": "lan",
+            "url": "http://host.docker.internal:3931/",
+            "state": "up",
+            "ignored": false,
+            "status": 200,
+            "error": "",
+            "since": 1796045345723
+          },
+          {
+            "key": "local",
+            "url": "http://umbrel.local:3931/",
+            "state": "up",
+            "ignored": false,
+            "status": 200,
+            "error": "",
+            "since": 1796045345735
+          },
+          {
+            "key": "tailscale",
+            "url": "http://100.118.10.62:3931/",
+            "state": "up",
+            "ignored": false,
+            "status": 200,
+            "error": "",
+            "since": 1796045345723
+          },
+          {
+            "key": "name",
+            "url": "https://bds-database.macaw-chroma.ts.net/",
+            "state": "checking",
+            "ignored": false,
+            "status": 0,
+            "error": "name not found (DNS)",
+            "since": 1796045349947
+          }
+        ]
+      },
+      {
         "id": "joolay-cctv",
         "name": "JoolzCCTV",
         "version": "1.0.4",
@@ -948,7 +1016,7 @@
       {
         "id": "joolay-jab",
         "name": "JoolzApp Biz",
-        "version": "1.1.0",
+        "version": "1.2.0",
         "joolzapp": true,
         "portal": "locked",
         "port": 3927,
@@ -998,7 +1066,7 @@
       {
         "id": "joolay-jab-admin",
         "name": "JAB Admin",
-        "version": "1.1.0",
+        "version": "1.2.0",
         "joolzapp": true,
         "portal": "locked",
         "port": 3929,
