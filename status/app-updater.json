@@ -1,9 +1,9 @@
 {
   "app": "app-updater",
-  "at": "2026-11-30T18:56:50.238Z",
-  "changedAt": "2026-11-30T18:56:50.238Z",
-  "rev": 10522,
-  "sig": "935f57892b5f15ff8d3d592383d3213f82874d26d87270470d3658d3b00d130b",
+  "at": "2026-11-30T18:57:35.433Z",
+  "changedAt": "2026-11-30T18:57:35.433Z",
+  "rev": 10523,
+  "sig": "e63b0150811be7f01761e003d1ab0be57c79c1b1adbcff1336b0aa12951635b8",
   "seenClaude": 0,
   "data": {
     "version": "1.10.1",
@@ -109,8 +109,8 @@
       {
         "id": "joolay-bds-database",
         "name": "BDS Database",
-        "version": "0.5.0",
-        "latest": "0.5.0",
+        "version": "0.5.1",
+        "latest": "0.5.1",
         "update": false,
         "state": "ready",
         "store": {
@@ -120,13 +120,13 @@
         },
         "mode": "immediate",
         "hidden": false,
-        "busy": false,
+        "busy": true,
         "detectedAt": null,
         "result": {
           "ok": true,
-          "at": 1796064485298,
-          "from": "0.4.1",
-          "to": "0.5.0"
+          "at": 1796065055195,
+          "from": "0.5.0",
+          "to": "0.5.1"
         },
         "waiting": false
       },
@@ -766,7 +766,7 @@
       "at": 1796064976738
     },
     "check": {
-      "at": 1796064976897,
+      "at": 1796065055423,
       "error": null,
       "registryProc": "appStore.registry",
       "registryCount": 412
@@ -779,7 +779,7 @@
     "tsdproxy": {
       "status": {
         "v": 1,
-        "at": 1796065009840,
+        "at": 1796065054841,
         "settings": {
           "autoUpdate": true,
           "time": "03:30"
@@ -803,6 +803,16 @@
           "created": ""
         },
         "proxies": [
+          {
+            "name": "app-updater",
+            "status": "Running",
+            "paused": false
+          },
+          {
+            "name": "bds-database",
+            "status": "Running",
+            "paused": false
+          },
           {
             "name": "paperclip",
             "status": "Running",
@@ -957,16 +967,6 @@
             "name": "port-master",
             "status": "Running",
             "paused": false
-          },
-          {
-            "name": "app-updater",
-            "status": "Running",
-            "paused": false
-          },
-          {
-            "name": "bds-database",
-            "status": "Running",
-            "paused": false
           }
         ],
         "wanted": [],
@@ -986,6 +986,24 @@
       }
     },
     "log": [
+      {
+        "t": 1796065055195,
+        "level": "ok",
+        "appId": "joolay-bds-database",
+        "message": "BDS Database updated to 0.5.1 (state: ready)"
+      },
+      {
+        "t": 1796065037077,
+        "level": "info",
+        "appId": "joolay-bds-database",
+        "message": "Updating BDS Database (detected, updating straight away)…"
+      },
+      {
+        "t": 1796065037075,
+        "level": "info",
+        "appId": "joolay-bds-database",
+        "message": "Update available: BDS Database 0.5.0 → 0.5.1"
+      },
       {
         "t": 1796064485552,
         "level": "info",
@@ -1327,24 +1345,6 @@
         "level": "info",
         "appId": null,
         "message": "Status feed sent after updating JoolzApp Dashboard (2 s)"
-      },
-      {
-        "t": 1795980760824,
-        "level": "info",
-        "appId": "joolay-portal-admin",
-        "message": "Updating Portal Admin (detected, updating straight away)…"
-      },
-      {
-        "t": 1795980760559,
-        "level": "ok",
-        "appId": "joolay-portal",
-        "message": "JoolzApp Dashboard updated to 0.43.7 (state: ready)"
-      },
-      {
-        "t": 1795980751844,
-        "level": "info",
-        "appId": "joolay-portal",
-        "message": "Updating JoolzApp Dashboard (detected, updating straight away)…"
       }
     ],
     "diagnose": [
