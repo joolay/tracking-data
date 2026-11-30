@@ -1,9 +1,9 @@
 {
   "app": "app-updater",
-  "at": "2026-11-30T14:17:48.344Z",
-  "changedAt": "2026-11-30T14:17:48.344Z",
-  "rev": 10260,
-  "sig": "6580c157f2dd57c0733a2b0f4273cfed5169a9ad98ad42621d229833aacf6f80",
+  "at": "2026-11-30T14:18:30.775Z",
+  "changedAt": "2026-11-30T14:18:30.775Z",
+  "rev": 10261,
+  "sig": "4233492c72c108dbf8c6808c3aaf5d208c180728c2cc8e5d52b9d57c0bac9c12",
   "seenClaude": 0,
   "data": {
     "version": "1.10.1",
@@ -26,8 +26,8 @@
       "pollSeconds": 60,
       "groupOpen": {
         "other": true,
-        "umbrel": false,
-        "joolzapp": true
+        "umbrel": true,
+        "joolzapp": false
       },
       "ticker": {
         "enabled": false,
@@ -51,25 +51,6 @@
       "retryAt": null
     },
     "apps": [
-      {
-        "id": "joolay-bds-database",
-        "name": "BDS Database",
-        "version": "0.1.0",
-        "latest": "0.2.0",
-        "update": true,
-        "state": "ready",
-        "store": {
-          "id": "joolzapp",
-          "name": "JoolzApp",
-          "raw": "joolay"
-        },
-        "mode": "immediate",
-        "hidden": false,
-        "busy": true,
-        "detectedAt": 1796047673897,
-        "result": null,
-        "waiting": false
-      },
       {
         "id": "adguard-home",
         "name": "AdGuard Home",
@@ -99,7 +80,7 @@
           "id": "umbrel",
           "name": "Umbrel"
         },
-        "mode": "off",
+        "mode": "nightly",
         "hidden": false,
         "busy": false,
         "detectedAt": null,
@@ -123,6 +104,30 @@
         "busy": false,
         "detectedAt": null,
         "result": null,
+        "waiting": false
+      },
+      {
+        "id": "joolay-bds-database",
+        "name": "BDS Database",
+        "version": "0.2.0",
+        "latest": "0.2.0",
+        "update": false,
+        "state": "ready",
+        "store": {
+          "id": "joolzapp",
+          "name": "JoolzApp",
+          "raw": "joolay"
+        },
+        "mode": "immediate",
+        "hidden": false,
+        "busy": false,
+        "detectedAt": null,
+        "result": {
+          "ok": true,
+          "at": 1796048275518,
+          "from": "0.1.0",
+          "to": "0.2.0"
+        },
         "waiting": false
       },
       {
@@ -212,7 +217,7 @@
           "name": "JoolzApp",
           "raw": "joolay"
         },
-        "mode": "off",
+        "mode": "immediate",
         "hidden": false,
         "busy": false,
         "detectedAt": null,
@@ -255,7 +260,7 @@
           "name": "JoolzApp",
           "raw": "joolay"
         },
-        "mode": "off",
+        "mode": "immediate",
         "hidden": false,
         "busy": false,
         "detectedAt": null,
@@ -758,10 +763,10 @@
         }
       ],
       "error": null,
-      "at": 1796048223914
+      "at": 1796048299745
     },
     "check": {
-      "at": 1796048256559,
+      "at": 1796048299874,
       "error": null,
       "registryProc": "appStore.registry",
       "registryCount": 412
@@ -774,7 +779,7 @@
     "tsdproxy": {
       "status": {
         "v": 1,
-        "at": 1796048267900,
+        "at": 1796048297908,
         "settings": {
           "autoUpdate": true,
           "time": "03:30"
@@ -798,6 +803,41 @@
           "created": ""
         },
         "proxies": [
+          {
+            "name": "jab",
+            "status": "Running",
+            "paused": false
+          },
+          {
+            "name": "services-manager",
+            "status": "Running",
+            "paused": false
+          },
+          {
+            "name": "adguard-home",
+            "status": "Running",
+            "paused": false
+          },
+          {
+            "name": "tailscale",
+            "status": "Running",
+            "paused": false
+          },
+          {
+            "name": "kokoro",
+            "status": "Running",
+            "paused": false
+          },
+          {
+            "name": "portaladmin",
+            "status": "Running",
+            "paused": false
+          },
+          {
+            "name": "ollama",
+            "status": "Running",
+            "paused": false
+          },
           {
             "name": "joolztv",
             "status": "Running",
@@ -927,41 +967,6 @@
             "name": "kiosk-manager",
             "status": "Running",
             "paused": false
-          },
-          {
-            "name": "jab",
-            "status": "Running",
-            "paused": false
-          },
-          {
-            "name": "services-manager",
-            "status": "Running",
-            "paused": false
-          },
-          {
-            "name": "adguard-home",
-            "status": "Running",
-            "paused": false
-          },
-          {
-            "name": "tailscale",
-            "status": "Running",
-            "paused": false
-          },
-          {
-            "name": "kokoro",
-            "status": "Running",
-            "paused": false
-          },
-          {
-            "name": "portaladmin",
-            "status": "Running",
-            "paused": false
-          },
-          {
-            "name": "ollama",
-            "status": "Running",
-            "paused": false
           }
         ],
         "wanted": [],
@@ -981,6 +986,18 @@
       }
     },
     "log": [
+      {
+        "t": 1796048275768,
+        "level": "info",
+        "appId": null,
+        "message": "Status feed sent after updating BDS Database (0 s)"
+      },
+      {
+        "t": 1796048275518,
+        "level": "ok",
+        "appId": "joolay-bds-database",
+        "message": "BDS Database updated to 0.2.0 (state: ready)"
+      },
       {
         "t": 1796048256559,
         "level": "info",
@@ -1328,18 +1345,6 @@
         "level": "info",
         "appId": "joolay-portal",
         "message": "Update available: JoolzApp Dashboard 0.43.5 → 0.43.6"
-      },
-      {
-        "t": 1795969972941,
-        "level": "info",
-        "appId": null,
-        "message": "Status feed sent after updating JoolzTV (0 s)"
-      },
-      {
-        "t": 1795969972708,
-        "level": "ok",
-        "appId": "joolay-joolztv",
-        "message": "JoolzTV updated to 1.18.7 (state: ready)"
       }
     ],
     "diagnose": [
