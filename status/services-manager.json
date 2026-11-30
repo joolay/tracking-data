@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-11-30T10:03:58.193Z",
-  "changedAt": "2026-11-30T10:03:58.193Z",
-  "rev": 10428,
-  "sig": "5d9cd25ad7cb4a85fedcdc67a12b3cd0be33fb74fc420ccdf7e0df64ed7f6188",
+  "at": "2026-11-30T10:04:58.182Z",
+  "changedAt": "2026-11-30T10:04:58.182Z",
+  "rev": 10429,
+  "sig": "9e7a77839fb1d4ca52c75d337e3296956aa83528b76c6836106622cd875520fa",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1796033026001,
+      "at": 1796033086009,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,6 +37,51 @@
         "created": ""
       },
       "proxies": [
+        {
+          "name": "paperclip",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "tv-remote",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "diner-bell",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "gym-guru",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "jolly-grocer",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "anything-llm",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "home-assistant",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "gatekeeper",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "kiosk-manager",
+          "status": "Running",
+          "paused": false
+        },
         {
           "name": "jab",
           "status": "Running",
@@ -151,51 +196,6 @@
           "name": "app-updater",
           "status": "Running",
           "paused": false
-        },
-        {
-          "name": "paperclip",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "tv-remote",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "diner-bell",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "gym-guru",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "jolly-grocer",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "anything-llm",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "home-assistant",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "gatekeeper",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "kiosk-manager",
-          "status": "Running",
-          "paused": false
         }
       ],
       "wanted": [],
@@ -209,8 +209,8 @@
       }
     },
     "summary": {
-      "containers": 34,
-      "running": 34,
+      "containers": 35,
+      "running": 35,
       "problems": []
     },
     "services": [
@@ -684,14 +684,24 @@
         "kind": "umbrel",
         "id": "openclaw",
         "name": "OpenClaw",
-        "state": "updating",
-        "busy": true,
+        "state": "ready",
+        "busy": false,
         "on": true,
         "autoStart": true,
-        "policy": null,
+        "policy": "on-failure",
         "pinned": null,
         "protected": false,
-        "containers": []
+        "containers": [
+          {
+            "id": "23941051775f",
+            "name": "openclaw_gateway_1",
+            "image": "ghcr.io/getumbrel/openclaw-umbrel:2026.11.12@sha256:[hidden]",
+            "state": "running",
+            "status": "Up 20 seconds",
+            "policy": "on-failure",
+            "self": false
+          }
+        ]
       },
       {
         "key": "umbrel:paperclip",
@@ -1031,6 +1041,21 @@
       }
     ],
     "containers": [
+      {
+        "id": "23941051775f",
+        "name": "openclaw_gateway_1",
+        "image": "ghcr.io/getumbrel/openclaw-umbrel:2026.11.12@sha256:[hidden]",
+        "state": "running",
+        "status": "Up 20 seconds",
+        "restartPolicy": "on-failure",
+        "restarts": 0,
+        "exitCode": 0,
+        "oomKilled": false,
+        "startedAt": "2026-11-30T10:04:37.534862402Z",
+        "finishedAt": "0001-01-01T00:00:00Z",
+        "error": "",
+        "problem": false
+      },
       {
         "id": "f18a4072c0b6",
         "name": "wallos_server_1",
