@@ -1,9 +1,9 @@
 {
   "app": "app-updater",
-  "at": "2026-11-30T18:47:50.215Z",
-  "changedAt": "2026-11-30T18:47:50.215Z",
-  "rev": 10513,
-  "sig": "70a880e748c95c0cede8e69cef4cacab2becac24aff074cf36d6f09f45b3c13f",
+  "at": "2026-11-30T18:48:40.557Z",
+  "changedAt": "2026-11-30T18:48:40.557Z",
+  "rev": 10514,
+  "sig": "935f57892b5f15ff8d3d592383d3213f82874d26d87270470d3658d3b00d130b",
   "seenClaude": 0,
   "data": {
     "version": "1.10.1",
@@ -51,30 +51,6 @@
       "retryAt": null
     },
     "apps": [
-      {
-        "id": "joolay-bds-database",
-        "name": "BDS Database",
-        "version": "0.4.1",
-        "latest": "0.5.0",
-        "update": true,
-        "state": "ready",
-        "store": {
-          "id": "joolzapp",
-          "name": "JoolzApp",
-          "raw": "joolay"
-        },
-        "mode": "immediate",
-        "hidden": false,
-        "busy": true,
-        "detectedAt": 1796064467577,
-        "result": {
-          "ok": true,
-          "at": 1796056979718,
-          "from": "0.4.0",
-          "to": "0.4.1"
-        },
-        "waiting": false
-      },
       {
         "id": "adguard-home",
         "name": "AdGuard Home",
@@ -128,6 +104,30 @@
         "busy": false,
         "detectedAt": null,
         "result": null,
+        "waiting": false
+      },
+      {
+        "id": "joolay-bds-database",
+        "name": "BDS Database",
+        "version": "0.5.0",
+        "latest": "0.5.0",
+        "update": false,
+        "state": "ready",
+        "store": {
+          "id": "joolzapp",
+          "name": "JoolzApp",
+          "raw": "joolay"
+        },
+        "mode": "immediate",
+        "hidden": false,
+        "busy": false,
+        "detectedAt": null,
+        "result": {
+          "ok": true,
+          "at": 1796064485298,
+          "from": "0.4.1",
+          "to": "0.5.0"
+        },
         "waiting": false
       },
       {
@@ -763,10 +763,10 @@
         }
       ],
       "error": null,
-      "at": 1796064406359
+      "at": 1796064517990
     },
     "check": {
-      "at": 1796064467579,
+      "at": 1796064518119,
       "error": null,
       "registryProc": "appStore.registry",
       "registryCount": 412
@@ -779,7 +779,7 @@
     "tsdproxy": {
       "status": {
         "v": 1,
-        "at": 1796064469777,
+        "at": 1796064514781,
         "settings": {
           "autoUpdate": true,
           "time": "03:30"
@@ -803,6 +803,51 @@
           "created": ""
         },
         "proxies": [
+          {
+            "name": "paperclip",
+            "status": "Running",
+            "paused": false
+          },
+          {
+            "name": "tv-remote",
+            "status": "Running",
+            "paused": false
+          },
+          {
+            "name": "diner-bell",
+            "status": "Running",
+            "paused": false
+          },
+          {
+            "name": "gym-guru",
+            "status": "Running",
+            "paused": false
+          },
+          {
+            "name": "jolly-grocer",
+            "status": "Running",
+            "paused": false
+          },
+          {
+            "name": "anything-llm",
+            "status": "Running",
+            "paused": false
+          },
+          {
+            "name": "home-assistant",
+            "status": "Running",
+            "paused": false
+          },
+          {
+            "name": "gatekeeper",
+            "status": "Running",
+            "paused": false
+          },
+          {
+            "name": "kiosk-manager",
+            "status": "Running",
+            "paused": false
+          },
           {
             "name": "jab",
             "status": "Running",
@@ -922,51 +967,6 @@
             "name": "bds-database",
             "status": "Running",
             "paused": false
-          },
-          {
-            "name": "paperclip",
-            "status": "Running",
-            "paused": false
-          },
-          {
-            "name": "tv-remote",
-            "status": "Running",
-            "paused": false
-          },
-          {
-            "name": "diner-bell",
-            "status": "Running",
-            "paused": false
-          },
-          {
-            "name": "gym-guru",
-            "status": "Running",
-            "paused": false
-          },
-          {
-            "name": "jolly-grocer",
-            "status": "Running",
-            "paused": false
-          },
-          {
-            "name": "anything-llm",
-            "status": "Running",
-            "paused": false
-          },
-          {
-            "name": "home-assistant",
-            "status": "Running",
-            "paused": false
-          },
-          {
-            "name": "gatekeeper",
-            "status": "Running",
-            "paused": false
-          },
-          {
-            "name": "kiosk-manager",
-            "status": "Running",
-            "paused": false
           }
         ],
         "wanted": [],
@@ -986,6 +986,18 @@
       }
     },
     "log": [
+      {
+        "t": 1796064485552,
+        "level": "info",
+        "appId": null,
+        "message": "Status feed sent after updating BDS Database (0 s)"
+      },
+      {
+        "t": 1796064485298,
+        "level": "ok",
+        "appId": "joolay-bds-database",
+        "message": "BDS Database updated to 0.5.0 (state: ready)"
+      },
       {
         "t": 1796064467580,
         "level": "info",
@@ -1333,18 +1345,6 @@
         "level": "info",
         "appId": "joolay-portal",
         "message": "Updating JoolzApp Dashboard (detected, updating straight away)…"
-      },
-      {
-        "t": 1795980751844,
-        "level": "info",
-        "appId": "joolay-portal-admin",
-        "message": "Update available: Portal Admin 0.43.6 → 0.43.7"
-      },
-      {
-        "t": 1795980751843,
-        "level": "info",
-        "appId": "joolay-portal",
-        "message": "Update available: JoolzApp Dashboard 0.43.6 → 0.43.7"
       }
     ],
     "diagnose": [
