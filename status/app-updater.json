@@ -1,9 +1,9 @@
 {
   "app": "app-updater",
-  "at": "2026-11-30T19:20:50.257Z",
-  "changedAt": "2026-11-30T19:20:50.257Z",
-  "rev": 10548,
-  "sig": "114e3c3953da677277dbe7503deba923777e2424e250a100ca3dc5810e230ace",
+  "at": "2026-11-30T19:21:50.257Z",
+  "changedAt": "2026-11-30T19:21:50.257Z",
+  "rev": 10549,
+  "sig": "8534a738a6a83cfb495e9ed4822f3fba3a7fe07d0d035d0a4854309e299458cd",
   "seenClaude": 0,
   "data": {
     "version": "1.10.1",
@@ -763,23 +763,31 @@
         }
       ],
       "error": null,
-      "at": 1796066445643
+      "at": 1796066507005
     },
     "check": {
-      "at": 1796066445854,
+      "at": 1796066507164,
       "error": null,
       "registryProc": "appStore.registry",
       "registryCount": 412
     },
     "repo": {
-      "at": 1796066385201,
+      "at": 1796066506995,
       "error": null,
-      "pending": []
+      "pending": [
+        {
+          "id": "joolay-app-updater",
+          "name": "App Updater",
+          "repo": "1.10.2",
+          "umbrel": "1.10.1",
+          "kind": "update"
+        }
+      ]
     },
     "tsdproxy": {
       "status": {
         "v": 1,
-        "at": 1796066449997,
+        "at": 1796066510005,
         "settings": {
           "autoUpdate": true,
           "time": "03:30"
@@ -803,6 +811,86 @@
           "created": ""
         },
         "proxies": [
+          {
+            "name": "project-tracker",
+            "status": "Running",
+            "paused": false
+          },
+          {
+            "name": "listify",
+            "status": "Running",
+            "paused": false
+          },
+          {
+            "name": "webcheck",
+            "status": "Running",
+            "paused": false
+          },
+          {
+            "name": "jab-admin",
+            "status": "Running",
+            "paused": false
+          },
+          {
+            "name": "pocketbase",
+            "status": "Running",
+            "paused": false
+          },
+          {
+            "name": "atvloadly",
+            "status": "Running",
+            "paused": false
+          },
+          {
+            "name": "yuvomi",
+            "status": "Running",
+            "paused": false
+          },
+          {
+            "name": "wallos",
+            "status": "Running",
+            "paused": false
+          },
+          {
+            "name": "shutterworth",
+            "status": "Running",
+            "paused": false
+          },
+          {
+            "name": "joolzapp",
+            "status": "Running",
+            "paused": false
+          },
+          {
+            "name": "cctv",
+            "status": "Running",
+            "paused": false
+          },
+          {
+            "name": "openclaw",
+            "status": "Running",
+            "paused": false
+          },
+          {
+            "name": "open-webui",
+            "status": "Running",
+            "paused": false
+          },
+          {
+            "name": "port-master",
+            "status": "Running",
+            "paused": false
+          },
+          {
+            "name": "app-updater",
+            "status": "Running",
+            "paused": false
+          },
+          {
+            "name": "bds-database",
+            "status": "Running",
+            "paused": false
+          },
           {
             "name": "paperclip",
             "status": "Running",
@@ -887,86 +975,6 @@
             "name": "joolztv",
             "status": "Running",
             "paused": false
-          },
-          {
-            "name": "project-tracker",
-            "status": "Running",
-            "paused": false
-          },
-          {
-            "name": "listify",
-            "status": "Running",
-            "paused": false
-          },
-          {
-            "name": "webcheck",
-            "status": "Running",
-            "paused": false
-          },
-          {
-            "name": "jab-admin",
-            "status": "Running",
-            "paused": false
-          },
-          {
-            "name": "pocketbase",
-            "status": "Running",
-            "paused": false
-          },
-          {
-            "name": "atvloadly",
-            "status": "Running",
-            "paused": false
-          },
-          {
-            "name": "yuvomi",
-            "status": "Running",
-            "paused": false
-          },
-          {
-            "name": "wallos",
-            "status": "Running",
-            "paused": false
-          },
-          {
-            "name": "shutterworth",
-            "status": "Running",
-            "paused": false
-          },
-          {
-            "name": "joolzapp",
-            "status": "Running",
-            "paused": false
-          },
-          {
-            "name": "cctv",
-            "status": "Running",
-            "paused": false
-          },
-          {
-            "name": "openclaw",
-            "status": "Running",
-            "paused": false
-          },
-          {
-            "name": "open-webui",
-            "status": "Running",
-            "paused": false
-          },
-          {
-            "name": "port-master",
-            "status": "Running",
-            "paused": false
-          },
-          {
-            "name": "app-updater",
-            "status": "Running",
-            "paused": false
-          },
-          {
-            "name": "bds-database",
-            "status": "Running",
-            "paused": false
           }
         ],
         "wanted": [],
@@ -986,6 +994,12 @@
       }
     },
     "log": [
+      {
+        "t": 1796066506995,
+        "level": "warn",
+        "appId": "joolay-app-updater",
+        "message": "New version on the repo, umbrelOS has not seen it yet: App Updater 1.10.2 (umbrelOS lists 1.10.1)"
+      },
       {
         "t": 1796065645885,
         "level": "info",
@@ -1339,12 +1353,6 @@
         "level": "info",
         "appId": "joolay-portal",
         "message": "Updating JoolzApp Dashboard (detected, updating straight away)…"
-      },
-      {
-        "t": 1795981630879,
-        "level": "info",
-        "appId": "joolay-portal-admin",
-        "message": "Update available: Portal Admin 0.43.7 → 0.43.8"
       }
     ],
     "diagnose": [
