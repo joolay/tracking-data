@@ -1,9 +1,9 @@
 {
   "app": "app-updater",
-  "at": "2026-11-30T04:41:44.076Z",
-  "changedAt": "2026-11-30T04:41:44.076Z",
-  "rev": 9725,
-  "sig": "c592e8804ac4802e6da3d0300aa66b2a9f5b7e4a090267e1c136867f98dac869",
+  "at": "2026-11-30T04:42:44.078Z",
+  "changedAt": "2026-11-30T04:42:44.078Z",
+  "rev": 9726,
+  "sig": "b6c730eff5e96f3eab59965626c88b5d40a8c7bafab0c742c2bf8e4b4a86f203",
   "seenClaude": 0,
   "data": {
     "version": "1.10.1",
@@ -51,6 +51,24 @@
       "retryAt": null
     },
     "apps": [
+      {
+        "id": "openclaw",
+        "name": "OpenClaw",
+        "version": "2026.11.10",
+        "latest": "2026.11.12",
+        "update": true,
+        "state": "ready",
+        "store": {
+          "id": "umbrel",
+          "name": "Umbrel"
+        },
+        "mode": "nightly",
+        "hidden": false,
+        "busy": false,
+        "detectedAt": 1796013719959,
+        "result": null,
+        "waiting": true
+      },
       {
         "id": "adguard-home",
         "name": "AdGuard Home",
@@ -408,24 +426,6 @@
         "waiting": false
       },
       {
-        "id": "openclaw",
-        "name": "OpenClaw",
-        "version": "2026.11.10",
-        "latest": "2026.11.10",
-        "update": false,
-        "state": "ready",
-        "store": {
-          "id": "umbrel",
-          "name": "Umbrel"
-        },
-        "mode": "nightly",
-        "hidden": false,
-        "busy": false,
-        "detectedAt": null,
-        "result": null,
-        "waiting": false
-      },
-      {
         "id": "paperclip",
         "name": "Paperclip",
         "version": "2026.1106.0",
@@ -739,23 +739,23 @@
         }
       ],
       "error": null,
-      "at": 1796013659038
+      "at": 1796013750583
     },
     "check": {
-      "at": 1796013659327,
+      "at": 1796013750719,
       "error": null,
       "registryProc": "appStore.registry",
       "registryCount": 410
     },
     "repo": {
-      "at": 1796013598632,
+      "at": 1796013719959,
       "error": null,
       "pending": []
     },
     "tsdproxy": {
       "status": {
         "v": 1,
-        "at": 1796013703957,
+        "at": 1796013763970,
         "settings": {
           "autoUpdate": true,
           "time": "03:30"
@@ -779,6 +779,26 @@
           "created": ""
         },
         "proxies": [
+          {
+            "name": "open-webui",
+            "status": "Running",
+            "paused": false
+          },
+          {
+            "name": "port-master",
+            "status": "Running",
+            "paused": false
+          },
+          {
+            "name": "app-updater",
+            "status": "Running",
+            "paused": false
+          },
+          {
+            "name": "paperclip",
+            "status": "Running",
+            "paused": false
+          },
           {
             "name": "tv-remote",
             "status": "Running",
@@ -918,26 +938,6 @@
             "name": "openclaw",
             "status": "Running",
             "paused": false
-          },
-          {
-            "name": "open-webui",
-            "status": "Running",
-            "paused": false
-          },
-          {
-            "name": "port-master",
-            "status": "Running",
-            "paused": false
-          },
-          {
-            "name": "app-updater",
-            "status": "Running",
-            "paused": false
-          },
-          {
-            "name": "paperclip",
-            "status": "Running",
-            "paused": false
           }
         ],
         "wanted": [],
@@ -957,6 +957,12 @@
       }
     },
     "log": [
+      {
+        "t": 1796013719959,
+        "level": "info",
+        "appId": "openclaw",
+        "message": "Update available: OpenClaw 2026.11.10 → 2026.11.12"
+      },
       {
         "t": 1796000435300,
         "level": "info",
@@ -1310,12 +1316,6 @@
         "level": "info",
         "appId": "joolay-joolztv",
         "message": "Update available: JoolzTV 1.18.5 → 1.18.6"
-      },
-      {
-        "t": 1795951312692,
-        "level": "ok",
-        "appId": "joolay-joolztv",
-        "message": "umbrelOS now sees JoolzTV 1.18.6"
       }
     ],
     "diagnose": [
