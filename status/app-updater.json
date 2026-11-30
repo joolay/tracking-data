@@ -1,9 +1,9 @@
 {
   "app": "app-updater",
-  "at": "2026-11-30T13:26:48.236Z",
-  "changedAt": "2026-11-30T13:26:48.236Z",
-  "rev": 10211,
-  "sig": "5046aa4ab7084cd42b87a8acae42ca8586684b64eaa5820ca839f1744d818830",
+  "at": "2026-11-30T13:27:48.241Z",
+  "changedAt": "2026-11-30T13:27:48.241Z",
+  "rev": 10212,
+  "sig": "181eb6427379bf2aca279b44f1c9ce8f4d0ea532c25a54b9a38311929c595a13",
   "seenClaude": 0,
   "data": {
     "version": "1.10.1",
@@ -51,44 +51,6 @@
       "retryAt": null
     },
     "apps": [
-      {
-        "id": "joolay-jab-admin",
-        "name": "JAB Admin",
-        "version": "1.1.0",
-        "latest": "1.2.0",
-        "update": true,
-        "state": "ready",
-        "store": {
-          "id": "joolzapp",
-          "name": "JoolzApp",
-          "raw": "joolay"
-        },
-        "mode": "off",
-        "hidden": false,
-        "busy": false,
-        "detectedAt": 1796044331208,
-        "result": null,
-        "waiting": false
-      },
-      {
-        "id": "joolay-jab",
-        "name": "JoolzApp Biz",
-        "version": "1.1.0",
-        "latest": "1.2.0",
-        "update": true,
-        "state": "ready",
-        "store": {
-          "id": "joolzapp",
-          "name": "JoolzApp",
-          "raw": "joolay"
-        },
-        "mode": "off",
-        "hidden": false,
-        "busy": false,
-        "detectedAt": 1796044331209,
-        "result": null,
-        "waiting": false
-      },
       {
         "id": "adguard-home",
         "name": "AdGuard Home",
@@ -220,6 +182,25 @@
         "waiting": false
       },
       {
+        "id": "joolay-jab-admin",
+        "name": "JAB Admin",
+        "version": "1.2.0",
+        "latest": "1.2.0",
+        "update": false,
+        "state": "updating",
+        "store": {
+          "id": "joolzapp",
+          "name": "JoolzApp",
+          "raw": "joolay"
+        },
+        "mode": "off",
+        "hidden": false,
+        "busy": true,
+        "detectedAt": null,
+        "result": null,
+        "waiting": false
+      },
+      {
         "id": "joolay-jolly-grocer",
         "name": "Jolly Grocer",
         "version": "1.6.0",
@@ -241,6 +222,25 @@
           "from": "1.5.0",
           "to": "1.6.0"
         },
+        "waiting": false
+      },
+      {
+        "id": "joolay-jab",
+        "name": "JoolzApp Biz",
+        "version": "1.2.0",
+        "latest": "1.2.0",
+        "update": false,
+        "state": "updating",
+        "store": {
+          "id": "joolzapp",
+          "name": "JoolzApp",
+          "raw": "joolay"
+        },
+        "mode": "off",
+        "hidden": false,
+        "busy": true,
+        "detectedAt": null,
+        "result": null,
         "waiting": false
       },
       {
@@ -739,10 +739,10 @@
         }
       ],
       "error": null,
-      "at": 1796045183617
+      "at": 1796045244542
     },
     "check": {
-      "at": 1796045183836,
+      "at": 1796045245119,
       "error": null,
       "registryProc": "appStore.registry",
       "registryCount": 412
@@ -755,7 +755,7 @@
     "tsdproxy": {
       "status": {
         "v": 1,
-        "at": 1796045207589,
+        "at": 1796045267593,
         "settings": {
           "autoUpdate": true,
           "time": "03:30"
@@ -779,6 +779,61 @@
           "created": ""
         },
         "proxies": [
+          {
+            "name": "webcheck",
+            "status": "Running",
+            "paused": false
+          },
+          {
+            "name": "jab-admin",
+            "status": "Running",
+            "paused": false
+          },
+          {
+            "name": "pocketbase",
+            "status": "Running",
+            "paused": false
+          },
+          {
+            "name": "atvloadly",
+            "status": "Running",
+            "paused": false
+          },
+          {
+            "name": "yuvomi",
+            "status": "Running",
+            "paused": false
+          },
+          {
+            "name": "wallos",
+            "status": "Running",
+            "paused": false
+          },
+          {
+            "name": "shutterworth",
+            "status": "Running",
+            "paused": false
+          },
+          {
+            "name": "joolzapp",
+            "status": "Running",
+            "paused": false
+          },
+          {
+            "name": "cctv",
+            "status": "Running",
+            "paused": false
+          },
+          {
+            "name": "openclaw",
+            "status": "Running",
+            "paused": false
+          },
+          {
+            "name": "open-webui",
+            "status": "Running",
+            "paused": false
+          },
           {
             "name": "port-master",
             "status": "Running",
@@ -881,61 +936,6 @@
           },
           {
             "name": "listify",
-            "status": "Running",
-            "paused": false
-          },
-          {
-            "name": "webcheck",
-            "status": "Running",
-            "paused": false
-          },
-          {
-            "name": "jab-admin",
-            "status": "Running",
-            "paused": false
-          },
-          {
-            "name": "pocketbase",
-            "status": "Running",
-            "paused": false
-          },
-          {
-            "name": "atvloadly",
-            "status": "Running",
-            "paused": false
-          },
-          {
-            "name": "yuvomi",
-            "status": "Running",
-            "paused": false
-          },
-          {
-            "name": "wallos",
-            "status": "Running",
-            "paused": false
-          },
-          {
-            "name": "shutterworth",
-            "status": "Running",
-            "paused": false
-          },
-          {
-            "name": "joolzapp",
-            "status": "Running",
-            "paused": false
-          },
-          {
-            "name": "cctv",
-            "status": "Running",
-            "paused": false
-          },
-          {
-            "name": "openclaw",
-            "status": "Running",
-            "paused": false
-          },
-          {
-            "name": "open-webui",
             "status": "Running",
             "paused": false
           }
