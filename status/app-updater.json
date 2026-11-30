@@ -1,9 +1,9 @@
 {
   "app": "app-updater",
-  "at": "2026-11-30T13:11:48.171Z",
-  "changedAt": "2026-11-30T13:11:48.171Z",
-  "rev": 10196,
-  "sig": "14e61fc2ece63818ba7c7aaa5d7be3a677aa256fa00640cc65b5ba9d883987fd",
+  "at": "2026-11-30T13:12:48.180Z",
+  "changedAt": "2026-11-30T13:12:48.180Z",
+  "rev": 10197,
+  "sig": "b81c271e3a7972ec8f85cb0a7f1540a0439cd7986b34c4e0569ae81c78e7e3a5",
   "seenClaude": 0,
   "data": {
     "version": "1.10.1",
@@ -51,6 +51,44 @@
       "retryAt": null
     },
     "apps": [
+      {
+        "id": "joolay-jab-admin",
+        "name": "JAB Admin",
+        "version": "1.1.0",
+        "latest": "1.2.0",
+        "update": true,
+        "state": "ready",
+        "store": {
+          "id": "joolzapp",
+          "name": "JoolzApp",
+          "raw": "joolay"
+        },
+        "mode": "off",
+        "hidden": false,
+        "busy": false,
+        "detectedAt": 1796044331208,
+        "result": null,
+        "waiting": false
+      },
+      {
+        "id": "joolay-jab",
+        "name": "JoolzApp Biz",
+        "version": "1.1.0",
+        "latest": "1.2.0",
+        "update": true,
+        "state": "ready",
+        "store": {
+          "id": "joolzapp",
+          "name": "JoolzApp",
+          "raw": "joolay"
+        },
+        "mode": "off",
+        "hidden": false,
+        "busy": false,
+        "detectedAt": 1796044331209,
+        "result": null,
+        "waiting": false
+      },
       {
         "id": "adguard-home",
         "name": "AdGuard Home",
@@ -182,25 +220,6 @@
         "waiting": false
       },
       {
-        "id": "joolay-jab-admin",
-        "name": "JAB Admin",
-        "version": "1.1.0",
-        "latest": "1.1.0",
-        "update": false,
-        "state": "ready",
-        "store": {
-          "id": "joolzapp",
-          "name": "JoolzApp",
-          "raw": "joolay"
-        },
-        "mode": "off",
-        "hidden": false,
-        "busy": false,
-        "detectedAt": null,
-        "result": null,
-        "waiting": false
-      },
-      {
         "id": "joolay-jolly-grocer",
         "name": "Jolly Grocer",
         "version": "1.6.0",
@@ -222,25 +241,6 @@
           "from": "1.5.0",
           "to": "1.6.0"
         },
-        "waiting": false
-      },
-      {
-        "id": "joolay-jab",
-        "name": "JoolzApp Biz",
-        "version": "1.1.0",
-        "latest": "1.1.0",
-        "update": false,
-        "state": "ready",
-        "store": {
-          "id": "joolzapp",
-          "name": "JoolzApp",
-          "raw": "joolay"
-        },
-        "mode": "off",
-        "hidden": false,
-        "busy": false,
-        "detectedAt": null,
-        "result": null,
         "waiting": false
       },
       {
@@ -739,31 +739,23 @@
         }
       ],
       "error": null,
-      "at": 1796044270355
+      "at": 1796044361902
     },
     "check": {
-      "at": 1796044270526,
+      "at": 1796044362055,
       "error": null,
       "registryProc": "appStore.registry",
-      "registryCount": 411
+      "registryCount": 412
     },
     "repo": {
-      "at": 1796044210002,
+      "at": 1796044331207,
       "error": null,
-      "pending": [
-        {
-          "id": "joolay-bds-database",
-          "name": "BDS Database",
-          "repo": "0.1.0",
-          "umbrel": null,
-          "kind": "new"
-        }
-      ]
+      "pending": []
     },
     "tsdproxy": {
       "status": {
         "v": 1,
-        "at": 1796044307478,
+        "at": 1796044367485,
         "settings": {
           "autoUpdate": true,
           "time": "03:30"
@@ -787,16 +779,6 @@
           "created": ""
         },
         "proxies": [
-          {
-            "name": "openclaw",
-            "status": "Running",
-            "paused": false
-          },
-          {
-            "name": "open-webui",
-            "status": "Running",
-            "paused": false
-          },
           {
             "name": "port-master",
             "status": "Running",
@@ -946,6 +928,16 @@
             "name": "cctv",
             "status": "Running",
             "paused": false
+          },
+          {
+            "name": "openclaw",
+            "status": "Running",
+            "paused": false
+          },
+          {
+            "name": "open-webui",
+            "status": "Running",
+            "paused": false
           }
         ],
         "wanted": [],
@@ -965,6 +957,24 @@
       }
     },
     "log": [
+      {
+        "t": 1796044331209,
+        "level": "info",
+        "appId": "joolay-jab",
+        "message": "Update available: JoolzApp Biz 1.1.0 → 1.2.0"
+      },
+      {
+        "t": 1796044331208,
+        "level": "info",
+        "appId": "joolay-jab-admin",
+        "message": "Update available: JAB Admin 1.1.0 → 1.2.0"
+      },
+      {
+        "t": 1796044331207,
+        "level": "ok",
+        "appId": "joolay-bds-database",
+        "message": "umbrelOS now sees BDS Database 0.1.0"
+      },
       {
         "t": 1796044210002,
         "level": "warn",
@@ -1306,24 +1316,6 @@
         "level": "info",
         "appId": "joolay-joolztv",
         "message": "Update available: JoolzTV 1.18.6 → 1.18.7"
-      },
-      {
-        "t": 1795951360620,
-        "level": "info",
-        "appId": null,
-        "message": "Status feed sent after updating JoolzTV (0 s)"
-      },
-      {
-        "t": 1795951360414,
-        "level": "ok",
-        "appId": "joolay-joolztv",
-        "message": "JoolzTV updated to 1.18.6 (state: ready)"
-      },
-      {
-        "t": 1795951327877,
-        "level": "info",
-        "appId": "joolay-joolztv",
-        "message": "Updating JoolzTV (detected, updating straight away)…"
       }
     ],
     "diagnose": [
