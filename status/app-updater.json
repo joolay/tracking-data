@@ -1,9 +1,9 @@
 {
   "app": "app-updater",
-  "at": "2026-11-30T00:59:42.488Z",
-  "changedAt": "2026-11-30T00:59:42.488Z",
-  "rev": 9518,
-  "sig": "12a88a54c3da02ad92c73c5a60a6ff72084ea13225deba47cdd2eef27c314c73",
+  "at": "2026-11-30T01:00:33.155Z",
+  "changedAt": "2026-11-30T01:00:33.155Z",
+  "rev": 9519,
+  "sig": "81fe24f773b89badb5fa66fad9f13792d5c2f628a63f4bef24d1d7405b5dbe4c",
   "seenClaude": 0,
   "data": {
     "version": "1.10.1",
@@ -51,24 +51,6 @@
       "retryAt": null
     },
     "apps": [
-      {
-        "id": "wallos",
-        "name": "Wallos",
-        "version": "5.11.3",
-        "latest": "5.13.0",
-        "update": true,
-        "state": "ready",
-        "store": {
-          "id": "umbrel",
-          "name": "Umbrel"
-        },
-        "mode": "nightly",
-        "hidden": false,
-        "busy": false,
-        "detectedAt": 1795994823401,
-        "result": null,
-        "waiting": true
-      },
       {
         "id": "adguard-home",
         "name": "AdGuard Home",
@@ -626,6 +608,29 @@
         "waiting": false
       },
       {
+        "id": "wallos",
+        "name": "Wallos",
+        "version": "5.13.0",
+        "latest": "5.13.0",
+        "update": false,
+        "state": "ready",
+        "store": {
+          "id": "umbrel",
+          "name": "Umbrel"
+        },
+        "mode": "nightly",
+        "hidden": false,
+        "busy": true,
+        "detectedAt": null,
+        "result": {
+          "ok": true,
+          "at": 1796000432932,
+          "from": "5.11.3",
+          "to": "5.13.0"
+        },
+        "waiting": false
+      },
+      {
         "id": "webcheck",
         "name": "WebCheck",
         "version": "2.4.0",
@@ -737,7 +742,7 @@
       "at": 1796000345122
     },
     "check": {
-      "at": 1796000345274,
+      "at": 1796000433143,
       "error": null,
       "registryProc": "appStore.registry",
       "registryCount": 408
@@ -750,7 +755,7 @@
     "tsdproxy": {
       "status": {
         "v": 1,
-        "at": 1796000367770,
+        "at": 1796000427778,
         "settings": {
           "autoUpdate": true,
           "time": "03:30"
@@ -774,66 +779,6 @@
           "created": ""
         },
         "proxies": [
-          {
-            "name": "services-manager",
-            "status": "Running",
-            "paused": false
-          },
-          {
-            "name": "adguard-home",
-            "status": "Running",
-            "paused": false
-          },
-          {
-            "name": "tailscale",
-            "status": "Running",
-            "paused": false
-          },
-          {
-            "name": "kokoro",
-            "status": "Running",
-            "paused": false
-          },
-          {
-            "name": "portaladmin",
-            "status": "Running",
-            "paused": false
-          },
-          {
-            "name": "ollama",
-            "status": "Running",
-            "paused": false
-          },
-          {
-            "name": "joolztv",
-            "status": "Running",
-            "paused": false
-          },
-          {
-            "name": "project-tracker",
-            "status": "Running",
-            "paused": false
-          },
-          {
-            "name": "listify",
-            "status": "Running",
-            "paused": false
-          },
-          {
-            "name": "webcheck",
-            "status": "Running",
-            "paused": false
-          },
-          {
-            "name": "jab-admin",
-            "status": "Running",
-            "paused": false
-          },
-          {
-            "name": "pocketbase",
-            "status": "Running",
-            "paused": false
-          },
           {
             "name": "atvloadly",
             "status": "Running",
@@ -933,6 +878,66 @@
             "name": "jab",
             "status": "Running",
             "paused": false
+          },
+          {
+            "name": "services-manager",
+            "status": "Running",
+            "paused": false
+          },
+          {
+            "name": "adguard-home",
+            "status": "Running",
+            "paused": false
+          },
+          {
+            "name": "tailscale",
+            "status": "Running",
+            "paused": false
+          },
+          {
+            "name": "kokoro",
+            "status": "Running",
+            "paused": false
+          },
+          {
+            "name": "portaladmin",
+            "status": "Running",
+            "paused": false
+          },
+          {
+            "name": "ollama",
+            "status": "Running",
+            "paused": false
+          },
+          {
+            "name": "joolztv",
+            "status": "Running",
+            "paused": false
+          },
+          {
+            "name": "project-tracker",
+            "status": "Running",
+            "paused": false
+          },
+          {
+            "name": "listify",
+            "status": "Running",
+            "paused": false
+          },
+          {
+            "name": "webcheck",
+            "status": "Running",
+            "paused": false
+          },
+          {
+            "name": "jab-admin",
+            "status": "Running",
+            "paused": false
+          },
+          {
+            "name": "pocketbase",
+            "status": "Running",
+            "paused": false
           }
         ],
         "wanted": [],
@@ -952,6 +957,18 @@
       }
     },
     "log": [
+      {
+        "t": 1796000432932,
+        "level": "ok",
+        "appId": "wallos",
+        "message": "Wallos updated to 5.13.0 (state: ready)"
+      },
+      {
+        "t": 1796000405481,
+        "level": "info",
+        "appId": "wallos",
+        "message": "Updating Wallos (nightly window)…"
+      },
       {
         "t": 1795994823401,
         "level": "info",
@@ -1299,18 +1316,6 @@
         "level": "warn",
         "appId": "joolay-joolztv",
         "message": "New version on the repo, umbrelOS has not seen it yet: JoolzTV 1.18.6 (umbrelOS lists 1.18.5)"
-      },
-      {
-        "t": 1795949556531,
-        "level": "info",
-        "appId": null,
-        "message": "Status feed sent after updating JoolzTV (2 s)"
-      },
-      {
-        "t": 1795949553492,
-        "level": "ok",
-        "appId": "joolay-joolztv",
-        "message": "JoolzTV updated to 1.18.5 (state: ready)"
       }
     ],
     "diagnose": [
