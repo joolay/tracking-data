@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-11-30T14:16:58.789Z",
-  "changedAt": "2026-11-30T14:16:58.789Z",
-  "rev": 10666,
-  "sig": "22202a91b17b383baee95db9e8b7f218005b1cd15ffd6bf7cb3d5c9410260ef2",
+  "at": "2026-11-30T14:17:58.860Z",
+  "changedAt": "2026-11-30T14:17:58.860Z",
+  "rev": 10667,
+  "sig": "95acc7ecf1a4bd7c6a55df21158f76f789a6e3454328b38a4b63cb85909bd3a6",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1796048207893,
+      "at": 1796048267900,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,6 +37,51 @@
         "created": ""
       },
       "proxies": [
+        {
+          "name": "joolztv",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "project-tracker",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "listify",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "webcheck",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "jab-admin",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "pocketbase",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "atvloadly",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "yuvomi",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "wallos",
+          "status": "Running",
+          "paused": false
+        },
         {
           "name": "shutterworth",
           "status": "Running",
@@ -154,51 +199,6 @@
         },
         {
           "name": "ollama",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "joolztv",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "project-tracker",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "listify",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "webcheck",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "jab-admin",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "pocketbase",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "atvloadly",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "yuvomi",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "wallos",
           "status": "Running",
           "paused": false
         }
@@ -329,11 +329,11 @@
         "protected": false,
         "containers": [
           {
-            "id": "c760a5250c86",
+            "id": "0264a3ac9068",
             "name": "joolay-bds-database_web_1",
-            "image": "ghcr.io/joolay/bds-database:0.1.0",
+            "image": "ghcr.io/joolay/bds-database:0.2.0",
             "state": "running",
-            "status": "Up 49 minutes (healthy)",
+            "status": "Up 4 seconds (health: starting)",
             "policy": "on-failure",
             "self": false
           }
@@ -453,7 +453,7 @@
             "name": "joolay-jab-admin_web_1",
             "image": "ghcr.io/joolay/jab:1.2.0",
             "state": "running",
-            "status": "Up 49 minutes (healthy)",
+            "status": "Up 50 minutes (healthy)",
             "policy": "on-failure",
             "self": false
           }
@@ -501,7 +501,7 @@
             "name": "joolay-jab_web_1",
             "image": "ghcr.io/joolay/jab:1.2.0",
             "state": "running",
-            "status": "Up 49 minutes (healthy)",
+            "status": "Up 50 minutes (healthy)",
             "policy": "on-failure",
             "self": false
           }
@@ -1071,17 +1071,17 @@
     ],
     "containers": [
       {
-        "id": "c760a5250c86",
+        "id": "0264a3ac9068",
         "name": "joolay-bds-database_web_1",
-        "image": "ghcr.io/joolay/bds-database:0.1.0",
+        "image": "ghcr.io/joolay/bds-database:0.2.0",
         "state": "running",
-        "status": "Up 49 minutes (healthy)",
+        "status": "Up 4 seconds (health: starting)",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
         "oomKilled": false,
-        "health": "healthy",
-        "startedAt": "2026-11-30T13:27:45.156252781Z",
+        "health": "starting",
+        "startedAt": "2026-11-30T14:17:53.930137118Z",
         "finishedAt": "0001-01-01T00:00:00Z",
         "error": "",
         "problem": false
@@ -1091,7 +1091,7 @@
         "name": "joolay-jab-admin_web_1",
         "image": "ghcr.io/joolay/jab:1.2.0",
         "state": "running",
-        "status": "Up 49 minutes (healthy)",
+        "status": "Up 50 minutes (healthy)",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
@@ -1107,7 +1107,7 @@
         "name": "joolay-jab_web_1",
         "image": "ghcr.io/joolay/jab:1.2.0",
         "state": "running",
-        "status": "Up 49 minutes (healthy)",
+        "status": "Up 50 minutes (healthy)",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
