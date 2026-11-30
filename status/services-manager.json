@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-11-30T15:10:58.879Z",
-  "changedAt": "2026-11-30T15:10:58.879Z",
-  "rev": 10720,
-  "sig": "df0fdef86a9b5b62f613b7747976f5c46bb3f7de481d12b28f1341d66092b577",
+  "at": "2026-11-30T15:11:58.883Z",
+  "changedAt": "2026-11-30T15:11:58.883Z",
+  "rev": 10721,
+  "sig": "06c3f947f921f2aaafb1832821fc01414a343662662a61cf863fe016fcd880be",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1796051448121,
+      "at": 1796051508123,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,6 +37,11 @@
         "created": ""
       },
       "proxies": [
+        {
+          "name": "port-master",
+          "status": "Running",
+          "paused": false
+        },
         {
           "name": "app-updater",
           "status": "Running",
@@ -196,11 +201,6 @@
           "name": "open-webui",
           "status": "Running",
           "paused": false
-        },
-        {
-          "name": "port-master",
-          "status": "Running",
-          "paused": false
         }
       ],
       "wanted": [],
@@ -333,7 +333,7 @@
             "name": "joolay-bds-database_web_1",
             "image": "ghcr.io/joolay/bds-database:0.4.0",
             "state": "running",
-            "status": "Up 3 minutes (healthy)",
+            "status": "Up 4 minutes (healthy)",
             "policy": "on-failure",
             "self": false
           }
@@ -1075,7 +1075,7 @@
         "name": "joolay-bds-database_web_1",
         "image": "ghcr.io/joolay/bds-database:0.4.0",
         "state": "running",
-        "status": "Up 3 minutes (healthy)",
+        "status": "Up 4 minutes (healthy)",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
