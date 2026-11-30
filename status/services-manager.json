@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-11-30T01:05:57.071Z",
-  "changedAt": "2026-11-30T01:05:57.071Z",
-  "rev": 9921,
-  "sig": "b50ca815b9202126dcca5bfea8c06b9342ba7d43705a9dd421ee26e817bfb126",
+  "at": "2026-11-30T01:06:57.087Z",
+  "changedAt": "2026-11-30T01:06:57.087Z",
+  "rev": 9922,
+  "sig": "24ec0bcab5bca5a46a3ccec079fb0eb7498d68fa10731f5a940ac850a4fdcffa",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1796000742821,
+      "at": 1796000802831,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,6 +37,11 @@
         "created": ""
       },
       "proxies": [
+        {
+          "name": "tailscale",
+          "status": "Running",
+          "paused": false
+        },
         {
           "name": "kokoro",
           "status": "Running",
@@ -189,11 +194,6 @@
         },
         {
           "name": "adguard-home",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "tailscale",
           "status": "Running",
           "paused": false
         }
@@ -937,7 +937,7 @@
             "name": "wallos_server_1",
             "image": "bellamy/wallos:5.13.0@sha256:[hidden]",
             "state": "running",
-            "status": "Up 5 minutes (healthy)",
+            "status": "Up 6 minutes (healthy)",
             "policy": "on-failure",
             "self": false
           }
@@ -1046,7 +1046,7 @@
         "name": "wallos_server_1",
         "image": "bellamy/wallos:5.13.0@sha256:[hidden]",
         "state": "running",
-        "status": "Up 5 minutes (healthy)",
+        "status": "Up 6 minutes (healthy)",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
