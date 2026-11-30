@@ -1,9 +1,9 @@
 {
   "app": "app-updater",
-  "at": "2026-11-30T13:09:48.156Z",
-  "changedAt": "2026-11-30T13:09:48.156Z",
-  "rev": 10194,
-  "sig": "e69cfb5400542410bf162e679c41f2279455b5cd19479fef956798078a3fbb32",
+  "at": "2026-11-30T13:10:48.163Z",
+  "changedAt": "2026-11-30T13:10:48.163Z",
+  "rev": 10195,
+  "sig": "9ddcb57d7e7fc0f1759c237398f47058a7fb02ecac689acf380e1a166ab6df12",
   "seenClaude": 0,
   "data": {
     "version": "1.10.1",
@@ -739,23 +739,31 @@
         }
       ],
       "error": null,
-      "at": 1796044148790
+      "at": 1796044210014
     },
     "check": {
-      "at": 1796044148967,
+      "at": 1796044210165,
       "error": null,
       "registryProc": "appStore.registry",
       "registryCount": 411
     },
     "repo": {
-      "at": 1796044088385,
+      "at": 1796044210002,
       "error": null,
-      "pending": []
+      "pending": [
+        {
+          "id": "joolay-bds-database",
+          "name": "BDS Database",
+          "repo": "0.1.0",
+          "umbrel": null,
+          "kind": "new"
+        }
+      ]
     },
     "tsdproxy": {
       "status": {
         "v": 1,
-        "at": 1796044187465,
+        "at": 1796044247473,
         "settings": {
           "autoUpdate": true,
           "time": "03:30"
@@ -779,6 +787,56 @@
           "created": ""
         },
         "proxies": [
+          {
+            "name": "cctv",
+            "status": "Running",
+            "paused": false
+          },
+          {
+            "name": "openclaw",
+            "status": "Running",
+            "paused": false
+          },
+          {
+            "name": "open-webui",
+            "status": "Running",
+            "paused": false
+          },
+          {
+            "name": "port-master",
+            "status": "Running",
+            "paused": false
+          },
+          {
+            "name": "app-updater",
+            "status": "Running",
+            "paused": false
+          },
+          {
+            "name": "paperclip",
+            "status": "Running",
+            "paused": false
+          },
+          {
+            "name": "tv-remote",
+            "status": "Running",
+            "paused": false
+          },
+          {
+            "name": "diner-bell",
+            "status": "Running",
+            "paused": false
+          },
+          {
+            "name": "gym-guru",
+            "status": "Running",
+            "paused": false
+          },
+          {
+            "name": "jolly-grocer",
+            "status": "Running",
+            "paused": false
+          },
           {
             "name": "anything-llm",
             "status": "Running",
@@ -888,56 +946,6 @@
             "name": "joolzapp",
             "status": "Running",
             "paused": false
-          },
-          {
-            "name": "cctv",
-            "status": "Running",
-            "paused": false
-          },
-          {
-            "name": "openclaw",
-            "status": "Running",
-            "paused": false
-          },
-          {
-            "name": "open-webui",
-            "status": "Running",
-            "paused": false
-          },
-          {
-            "name": "port-master",
-            "status": "Running",
-            "paused": false
-          },
-          {
-            "name": "app-updater",
-            "status": "Running",
-            "paused": false
-          },
-          {
-            "name": "paperclip",
-            "status": "Running",
-            "paused": false
-          },
-          {
-            "name": "tv-remote",
-            "status": "Running",
-            "paused": false
-          },
-          {
-            "name": "diner-bell",
-            "status": "Running",
-            "paused": false
-          },
-          {
-            "name": "gym-guru",
-            "status": "Running",
-            "paused": false
-          },
-          {
-            "name": "jolly-grocer",
-            "status": "Running",
-            "paused": false
           }
         ],
         "wanted": [],
@@ -957,6 +965,12 @@
       }
     },
     "log": [
+      {
+        "t": 1796044210002,
+        "level": "warn",
+        "appId": "joolay-bds-database",
+        "message": "New app on the repo, umbrelOS has not seen it yet: BDS Database 0.1.0"
+      },
       {
         "t": 1796013719959,
         "level": "info",
@@ -1310,12 +1324,6 @@
         "level": "info",
         "appId": "joolay-joolztv",
         "message": "Updating JoolzTV (detected, updating straight away)…"
-      },
-      {
-        "t": 1795951312694,
-        "level": "info",
-        "appId": "joolay-joolztv",
-        "message": "Update available: JoolzTV 1.18.5 → 1.18.6"
       }
     ],
     "diagnose": [
