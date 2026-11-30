@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-11-30T18:58:59.597Z",
-  "changedAt": "2026-11-30T18:58:59.597Z",
-  "rev": 10945,
-  "sig": "bd1094f3d6671aaf0ca3522054bfc2a59eecde5f80ee60e815b39d5ef2d24edc",
+  "at": "2026-11-30T18:59:59.605Z",
+  "changedAt": "2026-11-30T18:59:59.605Z",
+  "rev": 10946,
+  "sig": "b846023a754eb25b82d821e83253e4564eacfa4d8ce5badb5ab89b9a0125ff26",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1796065129849,
+      "at": 1796065189858,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,6 +37,26 @@
         "created": ""
       },
       "proxies": [
+        {
+          "name": "open-webui",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "port-master",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "app-updater",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "bds-database",
+          "status": "Running",
+          "paused": false
+        },
         {
           "name": "paperclip",
           "status": "Running",
@@ -181,26 +201,6 @@
           "name": "openclaw",
           "status": "Running",
           "paused": false
-        },
-        {
-          "name": "open-webui",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "port-master",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "app-updater",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "bds-database",
-          "status": "Running",
-          "paused": false
         }
       ],
       "wanted": [],
@@ -333,7 +333,7 @@
             "name": "joolay-bds-database_web_1",
             "image": "ghcr.io/joolay/bds-database:0.5.1",
             "state": "running",
-            "status": "Up About a minute (healthy)",
+            "status": "Up 2 minutes (healthy)",
             "policy": "on-failure",
             "self": false
           }
@@ -1075,7 +1075,7 @@
         "name": "joolay-bds-database_web_1",
         "image": "ghcr.io/joolay/bds-database:0.5.1",
         "state": "running",
-        "status": "Up About a minute (healthy)",
+        "status": "Up 2 minutes (healthy)",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
