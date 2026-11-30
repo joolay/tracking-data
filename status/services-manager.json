@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-11-30T00:59:57.058Z",
-  "changedAt": "2026-11-30T00:59:57.058Z",
-  "rev": 9915,
-  "sig": "107fc414c30e3bb340c24dd9ea701fd9d531c7645dbfda2d15dfe922927bbdab",
+  "at": "2026-11-30T01:00:57.072Z",
+  "changedAt": "2026-11-30T01:00:57.072Z",
+  "rev": 9916,
+  "sig": "c8460ae734ad2fc6eb7f4114c438ec3eae8a1af01dba347b1c8946c6f99b530a",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1796000382776,
+      "at": 1796000442781,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -933,11 +933,11 @@
         "protected": false,
         "containers": [
           {
-            "id": "0d55625bdbf7",
+            "id": "f18a4072c0b6",
             "name": "wallos_server_1",
-            "image": "bellamy/wallos:5.11.3@sha256:[hidden]",
+            "image": "bellamy/wallos:5.13.0@sha256:[hidden]",
             "state": "running",
-            "status": "Up 6 days (healthy)",
+            "status": "Up 25 seconds (health: starting)",
             "policy": "on-failure",
             "self": false
           }
@@ -1041,6 +1041,22 @@
       }
     ],
     "containers": [
+      {
+        "id": "f18a4072c0b6",
+        "name": "wallos_server_1",
+        "image": "bellamy/wallos:5.13.0@sha256:[hidden]",
+        "state": "running",
+        "status": "Up 25 seconds (health: starting)",
+        "restartPolicy": "on-failure",
+        "restarts": 0,
+        "exitCode": 0,
+        "oomKilled": false,
+        "health": "starting",
+        "startedAt": "2026-11-30T01:00:31.516737842Z",
+        "finishedAt": "0001-01-01T00:00:00Z",
+        "error": "",
+        "problem": false
+      },
       {
         "id": "362cdc4783df",
         "name": "joolay-services-manager_web_1",
@@ -1424,22 +1440,6 @@
         "exitCode": 0,
         "oomKilled": false,
         "startedAt": "2026-11-24T02:36:41.020563455Z",
-        "finishedAt": "0001-01-01T00:00:00Z",
-        "error": "",
-        "problem": false
-      },
-      {
-        "id": "0d55625bdbf7",
-        "name": "wallos_server_1",
-        "image": "bellamy/wallos:5.11.3@sha256:[hidden]",
-        "state": "running",
-        "status": "Up 6 days (healthy)",
-        "restartPolicy": "on-failure",
-        "restarts": 0,
-        "exitCode": 0,
-        "oomKilled": false,
-        "health": "healthy",
-        "startedAt": "2026-11-23T07:37:47.296900129Z",
         "finishedAt": "0001-01-01T00:00:00Z",
         "error": "",
         "problem": false
