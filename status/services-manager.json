@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-12-01T06:23:00.906Z",
-  "changedAt": "2026-12-01T06:23:00.906Z",
-  "rev": 11610,
-  "sig": "db106a5ca5f88f3710cbda2b440967f906d5bf65296a7dfaed5f7ff21184f89b",
+  "at": "2026-12-01T06:24:00.918Z",
+  "changedAt": "2026-12-01T06:24:00.918Z",
+  "rev": 11611,
+  "sig": "34359aeb2abfb3615c261d292f00a76c1f4ef6ce4ffba7f63917e4b3558ac586",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1796106173837,
+      "at": 1796106233851,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,6 +37,71 @@
         "created": ""
       },
       "proxies": [
+        {
+          "name": "app-updater",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "bds-database",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "paperclip",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "tv-remote",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "diner-bell",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "gym-guru",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "jolly-grocer",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "anything-llm",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "home-assistant",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "gatekeeper",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "kiosk-manager",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "jab",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "services-manager",
+          "status": "Running",
+          "paused": false
+        },
         {
           "name": "adguard-home",
           "status": "Running",
@@ -134,71 +199,6 @@
         },
         {
           "name": "port-master",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "app-updater",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "bds-database",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "paperclip",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "tv-remote",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "diner-bell",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "gym-guru",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "jolly-grocer",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "anything-llm",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "home-assistant",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "gatekeeper",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "kiosk-manager",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "jab",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "services-manager",
           "status": "Running",
           "paused": false
         }
@@ -305,11 +305,11 @@
         "protected": false,
         "containers": [
           {
-            "id": "8e52633a89ba",
+            "id": "63c499a4a5ec",
             "name": "joolay-app-updater_web_1",
-            "image": "ghcr.io/joolay/app-updater:1.10.2",
+            "image": "ghcr.io/joolay/app-updater:1.10.3",
             "state": "running",
-            "status": "Up 11 hours (healthy)",
+            "status": "Up 38 seconds (healthy)",
             "policy": "on-failure",
             "self": false
           }
@@ -357,7 +357,7 @@
             "name": "joolay-bds-database_web_1",
             "image": "ghcr.io/joolay/bds-database:0.8.4",
             "state": "running",
-            "status": "Up 5 seconds (health: starting)",
+            "status": "Up About a minute (healthy)",
             "policy": "on-failure",
             "self": false
           }
@@ -477,7 +477,7 @@
             "name": "joolay-jab_web_1",
             "image": "ghcr.io/joolay/jab:1.2.1",
             "state": "running",
-            "status": "Up 34 minutes (healthy)",
+            "status": "Up 35 minutes (healthy)",
             "policy": "on-failure",
             "self": false
           }
@@ -501,7 +501,7 @@
             "name": "joolay-jab-admin_web_1",
             "image": "ghcr.io/joolay/jab:1.2.1",
             "state": "running",
-            "status": "Up 35 minutes (healthy)",
+            "status": "Up 36 minutes (healthy)",
             "policy": "on-failure",
             "self": false
           }
@@ -1071,16 +1071,32 @@
     ],
     "containers": [
       {
-        "id": "024b8166bf11",
-        "name": "joolay-bds-database_web_1",
-        "image": "ghcr.io/joolay/bds-database:0.8.4",
+        "id": "63c499a4a5ec",
+        "name": "joolay-app-updater_web_1",
+        "image": "ghcr.io/joolay/app-updater:1.10.3",
         "state": "running",
-        "status": "Up 5 seconds (health: starting)",
+        "status": "Up 38 seconds (healthy)",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
         "oomKilled": false,
-        "health": "starting",
+        "health": "healthy",
+        "startedAt": "2026-12-01T06:23:22.713525356Z",
+        "finishedAt": "0001-01-01T00:00:00Z",
+        "error": "",
+        "problem": false
+      },
+      {
+        "id": "024b8166bf11",
+        "name": "joolay-bds-database_web_1",
+        "image": "ghcr.io/joolay/bds-database:0.8.4",
+        "state": "running",
+        "status": "Up About a minute (healthy)",
+        "restartPolicy": "on-failure",
+        "restarts": 0,
+        "exitCode": 0,
+        "oomKilled": false,
+        "health": "healthy",
         "startedAt": "2026-12-01T06:22:55.675369102Z",
         "finishedAt": "0001-01-01T00:00:00Z",
         "error": "",
@@ -1091,7 +1107,7 @@
         "name": "joolay-jab_web_1",
         "image": "ghcr.io/joolay/jab:1.2.1",
         "state": "running",
-        "status": "Up 34 minutes (healthy)",
+        "status": "Up 35 minutes (healthy)",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
@@ -1107,7 +1123,7 @@
         "name": "joolay-jab-admin_web_1",
         "image": "ghcr.io/joolay/jab:1.2.1",
         "state": "running",
-        "status": "Up 35 minutes (healthy)",
+        "status": "Up 36 minutes (healthy)",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
@@ -1129,22 +1145,6 @@
         "exitCode": 0,
         "oomKilled": false,
         "startedAt": "2026-12-01T01:00:49.737057247Z",
-        "finishedAt": "0001-01-01T00:00:00Z",
-        "error": "",
-        "problem": false
-      },
-      {
-        "id": "8e52633a89ba",
-        "name": "joolay-app-updater_web_1",
-        "image": "ghcr.io/joolay/app-updater:1.10.2",
-        "state": "running",
-        "status": "Up 11 hours (healthy)",
-        "restartPolicy": "on-failure",
-        "restarts": 0,
-        "exitCode": 0,
-        "oomKilled": false,
-        "health": "healthy",
-        "startedAt": "2026-11-30T19:23:04.476894786Z",
         "finishedAt": "0001-01-01T00:00:00Z",
         "error": "",
         "problem": false
