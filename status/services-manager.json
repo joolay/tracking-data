@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-12-01T07:59:01.029Z",
-  "changedAt": "2026-12-01T07:59:01.029Z",
-  "rev": 11705,
-  "sig": "fbecf5dd12ebae55708fe886239e067b0fe5824e5ae53272bef7eedbb3b982cf",
+  "at": "2026-12-01T08:00:01.042Z",
+  "changedAt": "2026-12-01T08:00:01.042Z",
+  "rev": 11706,
+  "sig": "5374b4aa39652e57bbf7e43b994d3f795609f549f0bfae602afbf03ccad6e0a7",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1796111934909,
+      "at": 1796111994928,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,6 +37,11 @@
         "created": ""
       },
       "proxies": [
+        {
+          "name": "bds-database",
+          "status": "Running",
+          "paused": false
+        },
         {
           "name": "paperclip",
           "status": "Running",
@@ -196,11 +201,6 @@
           "name": "app-updater",
           "status": "Running",
           "paused": false
-        },
-        {
-          "name": "bds-database",
-          "status": "Running",
-          "paused": false
         }
       ],
       "wanted": [],
@@ -357,7 +357,7 @@
             "name": "joolay-bds-database_web_1",
             "image": "ghcr.io/joolay/bds-database:0.8.6",
             "state": "running",
-            "status": "Up 58 seconds (healthy)",
+            "status": "Up About a minute (healthy)",
             "policy": "on-failure",
             "self": false
           }
@@ -1075,7 +1075,7 @@
         "name": "joolay-bds-database_web_1",
         "image": "ghcr.io/joolay/bds-database:0.8.6",
         "state": "running",
-        "status": "Up 58 seconds (healthy)",
+        "status": "Up About a minute (healthy)",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
