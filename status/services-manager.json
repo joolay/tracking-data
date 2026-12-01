@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-12-01T14:12:01.600Z",
-  "changedAt": "2026-12-01T14:12:01.600Z",
-  "rev": 12066,
-  "sig": "6e553b719f78ec7080e7015419fc4006d70ab9fb12d42351b05e159912f913b4",
+  "at": "2026-12-01T14:13:01.586Z",
+  "changedAt": "2026-12-01T14:13:01.586Z",
+  "rev": 12067,
+  "sig": "57ee5dae36adbbdbfe65337ca96d3deceb19250731cd95c31b178826793ef280",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1796134318127,
+      "at": 1796134378127,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,6 +37,71 @@
         "created": ""
       },
       "proxies": [
+        {
+          "name": "paperclip",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "tv-remote",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "diner-bell",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "gym-guru",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "jolly-grocer",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "anything-llm",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "home-assistant",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "gatekeeper",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "kiosk-manager",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "jab",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "services-manager",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "adguard-home",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "tailscale",
+          "status": "Running",
+          "paused": false
+        },
         {
           "name": "kokoro",
           "status": "Running",
@@ -136,71 +201,6 @@
           "name": "bds-database",
           "status": "Running",
           "paused": false
-        },
-        {
-          "name": "paperclip",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "tv-remote",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "diner-bell",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "gym-guru",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "jolly-grocer",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "anything-llm",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "home-assistant",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "gatekeeper",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "kiosk-manager",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "jab",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "services-manager",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "adguard-home",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "tailscale",
-          "status": "Running",
-          "paused": false
         }
       ],
       "wanted": [],
@@ -214,8 +214,8 @@
       }
     },
     "summary": {
-      "containers": 36,
-      "running": 36,
+      "containers": 35,
+      "running": 35,
       "problems": []
     },
     "services": [
@@ -334,30 +334,6 @@
             "image": "bitxeno/atvloadly:v0.3.7",
             "state": "running",
             "status": "Up 13 days",
-            "policy": "on-failure",
-            "self": false
-          }
-        ]
-      },
-      {
-        "key": "docker:joolay-bds-database",
-        "kind": "docker",
-        "id": "joolay-bds-database",
-        "name": "joolay-bds-database",
-        "state": "running",
-        "busy": false,
-        "on": true,
-        "autoStart": null,
-        "policy": "on-failure",
-        "pinned": null,
-        "protected": false,
-        "containers": [
-          {
-            "id": "953889312ece",
-            "name": "joolay-bds-database_web_1",
-            "image": "ghcr.io/joolay/bds-database:0.8.6",
-            "state": "running",
-            "status": "Up 6 hours (healthy)",
             "policy": "on-failure",
             "self": false
           }
@@ -1070,22 +1046,6 @@
       }
     ],
     "containers": [
-      {
-        "id": "953889312ece",
-        "name": "joolay-bds-database_web_1",
-        "image": "ghcr.io/joolay/bds-database:0.8.6",
-        "state": "running",
-        "status": "Up 6 hours (healthy)",
-        "restartPolicy": "on-failure",
-        "restarts": 0,
-        "exitCode": 0,
-        "oomKilled": false,
-        "health": "healthy",
-        "startedAt": "2026-12-01T07:58:02.566631148Z",
-        "finishedAt": "0001-01-01T00:00:00Z",
-        "error": "",
-        "problem": false
-      },
       {
         "id": "63c499a4a5ec",
         "name": "joolay-app-updater_web_1",
