@@ -1,9 +1,9 @@
 {
   "app": "app-updater",
-  "at": "2026-12-01T20:48:24.811Z",
-  "changedAt": "2026-12-01T20:48:24.811Z",
-  "rev": 10597,
-  "sig": "6a605436370f68d73e28526b3ac4b2e7d503b8e68f2a40d56c8f12f4f2d78c98",
+  "at": "2026-12-01T20:52:24.816Z",
+  "changedAt": "2026-12-01T20:52:24.816Z",
+  "rev": 10598,
+  "sig": "0f4d04d6df0adc09dceb144752a9425e74ccdd570fdccd23a1b751f3f0d16da6",
   "seenClaude": 0,
   "data": {
     "version": "1.10.3",
@@ -38,9 +38,9 @@
     },
     "self": {
       "version": "1.10.3",
-      "latest": "1.10.3",
-      "update": false,
-      "phase": "idle",
+      "latest": "1.11.0",
+      "update": true,
+      "phase": "updating",
       "enabled": true,
       "result": {
         "ok": true,
@@ -706,20 +706,26 @@
         }
       ],
       "error": null,
-      "at": 1796158097836
+      "at": 1796158340820
     },
     "check": {
-      "at": 1796158098039,
+      "at": 1796158341014,
       "error": null,
       "registryProc": "appStore.registry",
       "registryCount": 413
     },
     "repo": {
-      "at": 1796158037488,
+      "at": 1796158280417,
       "error": null,
       "pending": []
     },
     "log": [
+      {
+        "t": 1796158341014,
+        "level": "info",
+        "appId": "joolay-app-updater",
+        "message": "Every other update is done. Pausing checks and updating App Updater itself: 1.10.3 → 1.11.0…"
+      },
       {
         "t": 1796156881321,
         "level": "info",
@@ -1073,12 +1079,6 @@
         "level": "info",
         "appId": null,
         "message": "Status feed sent after updating BDS Database (2 s)"
-      },
-      {
-        "t": 1796103171162,
-        "level": "ok",
-        "appId": "joolay-bds-database",
-        "message": "BDS Database updated to 0.8.2 (state: ready)"
       }
     ],
     "diagnose": [
