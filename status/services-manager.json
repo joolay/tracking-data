@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-12-01T20:03:02.113Z",
-  "changedAt": "2026-12-01T20:03:02.113Z",
-  "rev": 12410,
-  "sig": "173c7a015634159aa7350d7be603209178d6aad009fb4097080fe4126403e0fd",
+  "at": "2026-12-01T20:04:02.127Z",
+  "changedAt": "2026-12-01T20:04:02.127Z",
+  "rev": 12411,
+  "sig": "cabf8e1c6634980b42916a85d448c9b56547a11efd2167e11fe3c30ccc5e2fe9",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1796155367241,
+      "at": 1796155427249,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,6 +37,16 @@
         "created": ""
       },
       "proxies": [
+        {
+          "name": "app-updater",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "bds-database",
+          "status": "Running",
+          "paused": false
+        },
         {
           "name": "paperclip",
           "status": "Running",
@@ -191,21 +201,11 @@
           "name": "port-master",
           "status": "Running",
           "paused": false
-        },
-        {
-          "name": "app-updater",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "bds-database",
-          "status": "Running",
-          "paused": false
         }
       ],
       "wanted": [],
       "update": {
-        "checkedAt": 1796112207078,
+        "checkedAt": 1796155414902,
         "latestImage": "33631a10f74b",
         "latestVersion": "2.3.4",
         "available": false,
@@ -357,7 +357,7 @@
             "name": "joolay-bds-database_web_1",
             "image": "ghcr.io/joolay/bds-database:0.9.3",
             "state": "running",
-            "status": "Up 29 minutes (healthy)",
+            "status": "Up 30 minutes (healthy)",
             "policy": "on-failure",
             "self": false
           }
@@ -1075,7 +1075,7 @@
         "name": "joolay-bds-database_web_1",
         "image": "ghcr.io/joolay/bds-database:0.9.3",
         "state": "running",
-        "status": "Up 29 minutes (healthy)",
+        "status": "Up 30 minutes (healthy)",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
