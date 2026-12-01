@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-12-01T07:57:01.011Z",
-  "changedAt": "2026-12-01T07:57:01.011Z",
-  "rev": 11703,
-  "sig": "2669e05efcdb63250b8c01fb8c0ffad2bcb1c636f8b37f2cbeff715cecc28621",
+  "at": "2026-12-01T07:58:01.023Z",
+  "changedAt": "2026-12-01T07:58:01.023Z",
+  "rev": 11704,
+  "sig": "5c82def4d51a802c4dac2d173002387d0006eba6de19debb1f508288b3c1779d",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1796111814889,
+      "at": 1796111874901,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,6 +37,36 @@
         "created": ""
       },
       "proxies": [
+        {
+          "name": "yuvomi",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "wallos",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "shutterworth",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "joolzapp",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "cctv",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "openclaw",
+          "status": "Running",
+          "paused": false
+        },
         {
           "name": "open-webui",
           "status": "Running",
@@ -171,36 +201,6 @@
           "name": "atvloadly",
           "status": "Running",
           "paused": false
-        },
-        {
-          "name": "yuvomi",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "wallos",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "shutterworth",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "joolzapp",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "cctv",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "openclaw",
-          "status": "Running",
-          "paused": false
         }
       ],
       "wanted": [],
@@ -214,8 +214,8 @@
       }
     },
     "summary": {
-      "containers": 36,
-      "running": 36,
+      "containers": 35,
+      "running": 35,
       "problems": []
     },
     "services": [
@@ -334,30 +334,6 @@
             "image": "bitxeno/atvloadly:v0.3.7",
             "state": "running",
             "status": "Up 13 days",
-            "policy": "on-failure",
-            "self": false
-          }
-        ]
-      },
-      {
-        "key": "docker:joolay-bds-database",
-        "kind": "docker",
-        "id": "joolay-bds-database",
-        "name": "joolay-bds-database",
-        "state": "running",
-        "busy": false,
-        "on": true,
-        "autoStart": null,
-        "policy": "on-failure",
-        "pinned": null,
-        "protected": false,
-        "containers": [
-          {
-            "id": "34c89cff4a99",
-            "name": "joolay-bds-database_web_1",
-            "image": "ghcr.io/joolay/bds-database:0.8.5",
-            "state": "running",
-            "status": "Up About an hour (healthy)",
             "policy": "on-failure",
             "self": false
           }
@@ -1070,22 +1046,6 @@
       }
     ],
     "containers": [
-      {
-        "id": "34c89cff4a99",
-        "name": "joolay-bds-database_web_1",
-        "image": "ghcr.io/joolay/bds-database:0.8.5",
-        "state": "running",
-        "status": "Up About an hour (healthy)",
-        "restartPolicy": "on-failure",
-        "restarts": 0,
-        "exitCode": 0,
-        "oomKilled": false,
-        "health": "healthy",
-        "startedAt": "2026-12-01T06:37:51.5842276Z",
-        "finishedAt": "0001-01-01T00:00:00Z",
-        "error": "",
-        "problem": false
-      },
       {
         "id": "63c499a4a5ec",
         "name": "joolay-app-updater_web_1",
