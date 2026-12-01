@@ -1,9 +1,9 @@
 {
   "app": "routing-reporter",
-  "at": "2026-12-01T18:34:40.194Z",
-  "changedAt": "2026-12-01T18:34:40.194Z",
-  "rev": 11804,
-  "sig": "baa2d6b4b4c6407391d41fee115c4923fc63a46a31c5022ae5df345981085d98",
+  "at": "2026-12-01T18:35:40.194Z",
+  "changedAt": "2026-12-01T18:35:40.194Z",
+  "rev": 11805,
+  "sig": "2b082f2e6207b48df7fdda576d0e0e3e6826e3c8dc2092feb5391f6319776182",
   "seenClaude": 0,
   "data": {
     "tsdproxy": {
@@ -17,6 +17,62 @@
       "pausedByPortMaster": [],
       "writeError": "",
       "proxies": [
+        {
+          "name": "paperclip",
+          "status": "Running"
+        },
+        {
+          "name": "tv-remote",
+          "status": "Running"
+        },
+        {
+          "name": "diner-bell",
+          "status": "Running"
+        },
+        {
+          "name": "gym-guru",
+          "status": "Running"
+        },
+        {
+          "name": "jolly-grocer",
+          "status": "Running"
+        },
+        {
+          "name": "anything-llm",
+          "status": "Running"
+        },
+        {
+          "name": "home-assistant",
+          "status": "Running"
+        },
+        {
+          "name": "gatekeeper",
+          "status": "Running"
+        },
+        {
+          "name": "kiosk-manager",
+          "status": "Running"
+        },
+        {
+          "name": "jab",
+          "status": "Running"
+        },
+        {
+          "name": "services-manager",
+          "status": "Running"
+        },
+        {
+          "name": "adguard-home",
+          "status": "Running"
+        },
+        {
+          "name": "tailscale",
+          "status": "Running"
+        },
+        {
+          "name": "kokoro",
+          "status": "Running"
+        },
         {
           "name": "portaladmin",
           "status": "Running"
@@ -88,69 +144,13 @@
         {
           "name": "bds-database",
           "status": "Running"
-        },
-        {
-          "name": "paperclip",
-          "status": "Running"
-        },
-        {
-          "name": "tv-remote",
-          "status": "Running"
-        },
-        {
-          "name": "diner-bell",
-          "status": "Running"
-        },
-        {
-          "name": "gym-guru",
-          "status": "Running"
-        },
-        {
-          "name": "jolly-grocer",
-          "status": "Running"
-        },
-        {
-          "name": "anything-llm",
-          "status": "Running"
-        },
-        {
-          "name": "home-assistant",
-          "status": "Running"
-        },
-        {
-          "name": "gatekeeper",
-          "status": "Running"
-        },
-        {
-          "name": "kiosk-manager",
-          "status": "Running"
-        },
-        {
-          "name": "jab",
-          "status": "Running"
-        },
-        {
-          "name": "services-manager",
-          "status": "Running"
-        },
-        {
-          "name": "adguard-home",
-          "status": "Running"
-        },
-        {
-          "name": "tailscale",
-          "status": "Running"
-        },
-        {
-          "name": "kokoro",
-          "status": "Running"
         }
       ]
     },
     "names": {
       "auto": true,
-      "keptByPortMaster": 31,
-      "withoutName": 0,
+      "keptByPortMaster": 32,
+      "withoutName": 1,
       "problems": [],
       "lastError": "",
       "note": "",
@@ -347,6 +347,13 @@
         "app": "joolay-routing-reporter",
         "name": "Port Master",
         "kind": "published",
+        "state": "up"
+      },
+      {
+        "port": 3908,
+        "app": "joolay-theme-editor",
+        "name": "Theme Editor",
+        "kind": "app",
         "state": "up"
       },
       {
@@ -1539,6 +1546,45 @@
             "status": 200,
             "error": "",
             "since": 1795878161375
+          }
+        ]
+      },
+      {
+        "id": "joolay-theme-editor",
+        "name": "Theme Editor",
+        "version": "1.1.1",
+        "joolzapp": true,
+        "portal": "locked",
+        "port": 3908,
+        "hostPorts": [],
+        "published": "",
+        "routes": [
+          {
+            "key": "lan",
+            "url": "http://host.docker.internal:3908/",
+            "state": "up",
+            "ignored": false,
+            "status": 302,
+            "error": "",
+            "since": 1796150135840
+          },
+          {
+            "key": "local",
+            "url": "http://umbrel.local:3908/",
+            "state": "up",
+            "ignored": false,
+            "status": 302,
+            "error": "",
+            "since": 1796150135845
+          },
+          {
+            "key": "tailscale",
+            "url": "http://100.118.10.62:3908/",
+            "state": "up",
+            "ignored": false,
+            "status": 302,
+            "error": "",
+            "since": 1796150135846
           }
         ]
       },
