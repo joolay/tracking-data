@@ -1,9 +1,9 @@
 {
   "app": "app-updater",
-  "at": "2026-12-01T05:33:28.546Z",
-  "changedAt": "2026-12-01T05:33:28.546Z",
-  "rev": 10567,
-  "sig": "4cea2e9f69f3b71767c4b2466966352e083337c11ae9824e64e9ee368eb37bbc",
+  "at": "2026-12-01T05:45:09.327Z",
+  "changedAt": "2026-12-01T05:45:09.327Z",
+  "rev": 10568,
+  "sig": "81f6fe3a1812a4a8190fb93105dfd017def19f7736e06080deb32bc2b4e134b4",
   "seenClaude": 0,
   "data": {
     "version": "1.10.2",
@@ -663,20 +663,34 @@
       "waiting": {},
       "last": [],
       "error": null,
-      "at": 1796103203230
+      "at": 1796103908981
     },
     "check": {
-      "at": 1796103203367,
+      "at": 1796103909110,
       "error": null,
       "registryProc": "appStore.registry",
       "registryCount": 414
     },
     "repo": {
-      "at": 1796103152463,
+      "at": 1796103902478,
       "error": null,
-      "pending": []
+      "pending": [
+        {
+          "id": "joolay-jab",
+          "name": "JoolzApp Biz",
+          "repo": "1.2.1",
+          "umbrel": "1.2.0",
+          "kind": "update"
+        }
+      ]
     },
     "log": [
+      {
+        "t": 1796103902478,
+        "level": "warn",
+        "appId": "joolay-jab",
+        "message": "New version on the repo, umbrelOS has not seen it yet: JoolzApp Biz 1.2.1 (umbrelOS lists 1.2.0)"
+      },
       {
         "t": 1796103173541,
         "level": "info",
@@ -1030,12 +1044,6 @@
         "level": "info",
         "appId": "joolay-bds-database",
         "message": "Update available: BDS Database 0.1.0 → 0.2.0"
-      },
-      {
-        "t": 1796044331209,
-        "level": "info",
-        "appId": "joolay-jab",
-        "message": "Update available: JoolzApp Biz 1.1.0 → 1.2.0"
       }
     ],
     "diagnose": [
