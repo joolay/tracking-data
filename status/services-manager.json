@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-12-01T01:00:00.437Z",
-  "changedAt": "2026-12-01T01:00:00.437Z",
-  "rev": 11299,
-  "sig": "639b2b15a6b0d1e532c0c72aa97cdb06cad757c583fbc713615e7bd134b897b1",
+  "at": "2026-12-01T01:01:00.487Z",
+  "changedAt": "2026-12-01T01:01:00.487Z",
+  "rev": 11300,
+  "sig": "9cb99d91c79428d95169a2c1f7c4786b1be5e67bb44f887bcfe6fd6b259e6b8c",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1796086791745,
+      "at": 1796086851749,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,6 +37,36 @@
         "created": ""
       },
       "proxies": [
+        {
+          "name": "services-manager",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "adguard-home",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "tailscale",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "kokoro",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "portaladmin",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "ollama",
+          "status": "Running",
+          "paused": false
+        },
         {
           "name": "joolztv",
           "status": "Running",
@@ -169,36 +199,6 @@
         },
         {
           "name": "jab",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "services-manager",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "adguard-home",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "tailscale",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "kokoro",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "portaladmin",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "ollama",
           "status": "Running",
           "paused": false
         }
@@ -1010,11 +1010,11 @@
         "protected": false,
         "containers": [
           {
-            "id": "5dc333b7b55b",
+            "id": "d75daf36901d",
             "name": "yuvomi_web_1",
-            "image": "ghcr.io/ulsklyc/yuvomi:2.96.0@sha256:[hidden]",
+            "image": "ghcr.io/ulsklyc/yuvomi:2.97.0@sha256:[hidden]",
             "state": "running",
-            "status": "Up 4 days",
+            "status": "Up 10 seconds",
             "policy": "on-failure",
             "self": false
           }
@@ -1070,6 +1070,21 @@
       }
     ],
     "containers": [
+      {
+        "id": "d75daf36901d",
+        "name": "yuvomi_web_1",
+        "image": "ghcr.io/ulsklyc/yuvomi:2.97.0@sha256:[hidden]",
+        "state": "running",
+        "status": "Up 10 seconds",
+        "restartPolicy": "on-failure",
+        "restarts": 0,
+        "exitCode": 0,
+        "oomKilled": false,
+        "startedAt": "2026-12-01T01:00:49.737057247Z",
+        "finishedAt": "0001-01-01T00:00:00Z",
+        "error": "",
+        "problem": false
+      },
       {
         "id": "239f8d9a75fc",
         "name": "joolay-bds-database_web_1",
@@ -1285,21 +1300,6 @@
         "oomKilled": false,
         "health": "healthy",
         "startedAt": "2026-11-27T03:46:39.940769607Z",
-        "finishedAt": "0001-01-01T00:00:00Z",
-        "error": "",
-        "problem": false
-      },
-      {
-        "id": "5dc333b7b55b",
-        "name": "yuvomi_web_1",
-        "image": "ghcr.io/ulsklyc/yuvomi:2.96.0@sha256:[hidden]",
-        "state": "running",
-        "status": "Up 4 days",
-        "restartPolicy": "on-failure",
-        "restarts": 0,
-        "exitCode": 0,
-        "oomKilled": false,
-        "startedAt": "2026-11-27T01:08:16.059450235Z",
         "finishedAt": "0001-01-01T00:00:00Z",
         "error": "",
         "problem": false
