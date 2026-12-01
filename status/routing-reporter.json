@@ -1,9 +1,9 @@
 {
   "app": "routing-reporter",
-  "at": "2026-12-01T14:56:40.130Z",
-  "changedAt": "2026-12-01T14:56:40.130Z",
-  "rev": 11607,
-  "sig": "d3f7c578899f08f5e3cebc5476f4d7e4f0ea485843c66215531f59431c9d3b29",
+  "at": "2026-12-01T14:57:40.126Z",
+  "changedAt": "2026-12-01T14:57:40.126Z",
+  "rev": 11608,
+  "sig": "3063ae112d9583ebee1e8e7ea4bb51a0944db6794901c567e0b3f593b0397017",
   "seenClaude": 0,
   "data": {
     "tsdproxy": {
@@ -17,78 +17,6 @@
       "pausedByPortMaster": [],
       "writeError": "",
       "proxies": [
-        {
-          "name": "services-manager",
-          "status": "Running"
-        },
-        {
-          "name": "adguard-home",
-          "status": "Running"
-        },
-        {
-          "name": "tailscale",
-          "status": "Running"
-        },
-        {
-          "name": "kokoro",
-          "status": "Running"
-        },
-        {
-          "name": "portaladmin",
-          "status": "Running"
-        },
-        {
-          "name": "ollama",
-          "status": "Running"
-        },
-        {
-          "name": "joolztv",
-          "status": "Running"
-        },
-        {
-          "name": "project-tracker",
-          "status": "Running"
-        },
-        {
-          "name": "listify",
-          "status": "Running"
-        },
-        {
-          "name": "webcheck",
-          "status": "Running"
-        },
-        {
-          "name": "jab-admin",
-          "status": "Running"
-        },
-        {
-          "name": "pocketbase",
-          "status": "Running"
-        },
-        {
-          "name": "atvloadly",
-          "status": "Running"
-        },
-        {
-          "name": "yuvomi",
-          "status": "Running"
-        },
-        {
-          "name": "wallos",
-          "status": "Running"
-        },
-        {
-          "name": "shutterworth",
-          "status": "Running"
-        },
-        {
-          "name": "joolzapp",
-          "status": "Running"
-        },
-        {
-          "name": "cctv",
-          "status": "Running"
-        },
         {
           "name": "openclaw",
           "status": "Running"
@@ -148,17 +76,87 @@
         {
           "name": "jab",
           "status": "Running"
+        },
+        {
+          "name": "services-manager",
+          "status": "Running"
+        },
+        {
+          "name": "adguard-home",
+          "status": "Running"
+        },
+        {
+          "name": "tailscale",
+          "status": "Running"
+        },
+        {
+          "name": "kokoro",
+          "status": "Running"
+        },
+        {
+          "name": "portaladmin",
+          "status": "Running"
+        },
+        {
+          "name": "ollama",
+          "status": "Running"
+        },
+        {
+          "name": "joolztv",
+          "status": "Running"
+        },
+        {
+          "name": "project-tracker",
+          "status": "Running"
+        },
+        {
+          "name": "listify",
+          "status": "Running"
+        },
+        {
+          "name": "webcheck",
+          "status": "Running"
+        },
+        {
+          "name": "pocketbase",
+          "status": "Running"
+        },
+        {
+          "name": "atvloadly",
+          "status": "Running"
+        },
+        {
+          "name": "yuvomi",
+          "status": "Running"
+        },
+        {
+          "name": "wallos",
+          "status": "Running"
+        },
+        {
+          "name": "shutterworth",
+          "status": "Running"
+        },
+        {
+          "name": "joolzapp",
+          "status": "Running"
+        },
+        {
+          "name": "cctv",
+          "status": "Running"
         }
       ]
     },
     "names": {
       "auto": true,
-      "keptByPortMaster": 32,
+      "keptByPortMaster": 31,
       "withoutName": 0,
       "problems": [],
       "lastError": "",
       "note": "",
-      "fixed": []
+      "fixed": [
+        "Dropped the name jab-admin: joolay-jab-admin is not installed any more."
+      ]
     },
     "intervalMin": 5,
     "config": {
@@ -413,20 +411,6 @@
         "port": 3928,
         "app": "joolay-jab",
         "name": "JoolzApp Biz",
-        "kind": "published",
-        "state": "up"
-      },
-      {
-        "port": 3929,
-        "app": "joolay-jab-admin",
-        "name": "JAB Admin",
-        "kind": "app",
-        "state": "up"
-      },
-      {
-        "port": 3930,
-        "app": "joolay-jab-admin",
-        "name": "JAB Admin",
         "kind": "published",
         "state": "up"
       },
@@ -1060,56 +1044,6 @@
             "status": 200,
             "error": "",
             "since": 1795980794971
-          }
-        ]
-      },
-      {
-        "id": "joolay-jab-admin",
-        "name": "JAB Admin",
-        "version": "1.2.1",
-        "joolzapp": true,
-        "portal": "locked",
-        "port": 3929,
-        "hostPorts": [
-          3930
-        ],
-        "published": "tailnet",
-        "routes": [
-          {
-            "key": "lan",
-            "url": "http://host.docker.internal:3929/",
-            "state": "up",
-            "ignored": false,
-            "status": 302,
-            "error": "",
-            "since": 1795980479377
-          },
-          {
-            "key": "local",
-            "url": "http://umbrel.local:3929/",
-            "state": "up",
-            "ignored": false,
-            "status": 302,
-            "error": "",
-            "since": 1795980479387
-          },
-          {
-            "key": "tailscale",
-            "url": "http://100.118.10.62:3929/",
-            "state": "up",
-            "ignored": false,
-            "status": 302,
-            "error": "",
-            "since": 1795980479385
-          },
-          {
-            "key": "name",
-            "url": "https://jab-admin.macaw-chroma.ts.net/",
-            "state": "up",
-            "ignored": false,
-            "status": 302,
-            "error": "",
-            "since": 1795981417983
           }
         ]
       },
