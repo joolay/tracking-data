@@ -1,9 +1,9 @@
 {
   "app": "app-updater",
-  "at": "2026-12-01T01:00:07.304Z",
-  "changedAt": "2026-12-01T01:00:07.304Z",
-  "rev": 10558,
-  "sig": "fdaef6523582e89747b4dafc4fbf9ed1ad0a447bac7064c541b2d33dbe55020c",
+  "at": "2026-12-01T01:00:52.376Z",
+  "changedAt": "2026-12-01T01:00:52.376Z",
+  "rev": 10559,
+  "sig": "0cd4f54a41f6e2a1a8f65bef7d1ac502fa17a1723988722d25beee6f0b50ba19",
   "seenClaude": 0,
   "data": {
     "version": "1.10.2",
@@ -51,24 +51,6 @@
       "retryAt": null
     },
     "apps": [
-      {
-        "id": "yuvomi",
-        "name": "Yuvomi",
-        "version": "2.96.0",
-        "latest": "2.97.0",
-        "update": true,
-        "state": "ready",
-        "store": {
-          "id": "umbrel",
-          "name": "Umbrel"
-        },
-        "mode": "nightly",
-        "hidden": false,
-        "busy": false,
-        "detectedAt": 1796086027274,
-        "result": null,
-        "waiting": false
-      },
       {
         "id": "adguard-home",
         "name": "AdGuard Home",
@@ -650,6 +632,29 @@
         "detectedAt": null,
         "result": null,
         "waiting": false
+      },
+      {
+        "id": "yuvomi",
+        "name": "Yuvomi",
+        "version": "2.97.0",
+        "latest": "2.97.0",
+        "update": false,
+        "state": "ready",
+        "store": {
+          "id": "umbrel",
+          "name": "Umbrel"
+        },
+        "mode": "nightly",
+        "hidden": false,
+        "busy": true,
+        "detectedAt": null,
+        "result": {
+          "ok": true,
+          "at": 1796086852085,
+          "from": "2.96.0",
+          "to": "2.97.0"
+        },
+        "waiting": false
       }
     ],
     "install": {
@@ -661,7 +666,7 @@
       "at": 1796086757364
     },
     "check": {
-      "at": 1796086757494,
+      "at": 1796086852356,
       "error": null,
       "registryProc": "appStore.registry",
       "registryCount": 412
@@ -672,6 +677,18 @@
       "pending": []
     },
     "log": [
+      {
+        "t": 1796086852085,
+        "level": "ok",
+        "appId": "yuvomi",
+        "message": "Yuvomi updated to 2.97.0 (state: ready)"
+      },
+      {
+        "t": 1796086817676,
+        "level": "info",
+        "appId": "yuvomi",
+        "message": "Updating Yuvomi (nightly window)…"
+      },
       {
         "t": 1796086027274,
         "level": "info",
@@ -1019,18 +1036,6 @@
         "level": "info",
         "appId": "wallos",
         "message": "Updating Wallos (nightly window)…"
-      },
-      {
-        "t": 1795994823401,
-        "level": "info",
-        "appId": "wallos",
-        "message": "Update available: Wallos 5.11.3 → 5.13.0"
-      },
-      {
-        "t": 1795982567894,
-        "level": "error",
-        "appId": "joolay-services-manager",
-        "message": "Services Manager update failed: [apps-settings-blocked] Cannot change settings for app 'joolay-services-manager' while it is updating"
       }
     ],
     "diagnose": [
