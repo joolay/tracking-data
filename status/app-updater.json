@@ -1,9 +1,9 @@
 {
   "app": "app-updater",
-  "at": "2026-12-01T18:33:24.458Z",
-  "changedAt": "2026-12-01T18:33:24.458Z",
-  "rev": 10587,
-  "sig": "5e6fb9c51bc40d9e116c2d389b7e710f6bb291780d0d5e7c0880d258b870c986",
+  "at": "2026-12-01T18:34:24.612Z",
+  "changedAt": "2026-12-01T18:34:24.612Z",
+  "rev": 10588,
+  "sig": "53869b75e1f6b91561a4704da9e5a97a9dc0dbc0349fd99ea096012ee62bef42",
   "seenClaude": 0,
   "data": {
     "version": "1.10.3",
@@ -691,14 +691,25 @@
     ],
     "install": {
       "enabled": true,
-      "queue": [],
-      "waiting": {},
-      "last": [],
+      "queue": [
+        "joolay-jab-admin"
+      ],
+      "waiting": {
+        "joolay-jab-admin": 1796150007560
+      },
+      "last": [
+        {
+          "id": "joolay-jab",
+          "ok": true,
+          "note": "Installed",
+          "at": 1796150007558
+        }
+      ],
       "error": null,
-      "at": 1796149947131
+      "at": 1796150053708
     },
     "check": {
-      "at": 1796149947330,
+      "at": 1796150053891,
       "error": null,
       "registryProc": "appStore.registry",
       "registryCount": 413
@@ -709,6 +720,18 @@
       "pending": []
     },
     "log": [
+      {
+        "t": 1796150007560,
+        "level": "info",
+        "appId": "joolay-jab-admin",
+        "message": "joolay-jab-admin is queued; waiting for umbrelOS to list it in the app store"
+      },
+      {
+        "t": 1796150007558,
+        "level": "info",
+        "appId": "joolay-jab",
+        "message": "Installed joolay-jab"
+      },
       {
         "t": 1796145762162,
         "level": "info",
@@ -1056,25 +1079,13 @@
         "level": "ok",
         "appId": "joolay-bds-database",
         "message": "BDS Database updated to 0.7.0 (state: ready)"
-      },
-      {
-        "t": 1796074349717,
-        "level": "info",
-        "appId": "joolay-bds-database",
-        "message": "Updating BDS Database (detected, updating straight away)…"
-      },
-      {
-        "t": 1796074349575,
-        "level": "info",
-        "appId": "joolay-bds-database",
-        "message": "Update available: BDS Database 0.5.2 → 0.7.0"
       }
     ],
     "diagnose": [
       {
         "proc": "apps.list",
         "ok": true,
-        "shape": "array(32)"
+        "shape": "array(33)"
       },
       {
         "proc": "apps.list item fields",
