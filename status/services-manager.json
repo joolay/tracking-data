@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-12-01T18:49:01.994Z",
-  "changedAt": "2026-12-01T18:49:01.994Z",
-  "rev": 12336,
-  "sig": "f5f142265ddae7c1f38b92669afb884af2b90a9e3c1620e4c618e0fc929aef1f",
+  "at": "2026-12-01T18:50:02.002Z",
+  "changedAt": "2026-12-01T18:50:02.002Z",
+  "rev": 12337,
+  "sig": "d80de2e8367ddefaaa4725abcd4edaf66f8cc4e691aab0c2f494596bb6ef80cf",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1796150941494,
+      "at": 1796151001499,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,6 +37,11 @@
         "created": ""
       },
       "proxies": [
+        {
+          "name": "bds-database",
+          "status": "Running",
+          "paused": false
+        },
         {
           "name": "paperclip",
           "status": "Running",
@@ -196,11 +201,6 @@
           "name": "app-updater",
           "status": "Running",
           "paused": false
-        },
-        {
-          "name": "bds-database",
-          "status": "Running",
-          "paused": false
         }
       ],
       "wanted": [],
@@ -357,7 +357,7 @@
             "name": "joolay-bds-database_web_1",
             "image": "ghcr.io/joolay/bds-database:0.9.2",
             "state": "running",
-            "status": "Up About a minute (healthy)",
+            "status": "Up 2 minutes (healthy)",
             "policy": "on-failure",
             "self": false
           }
@@ -750,7 +750,7 @@
             "name": "joolay-theme-editor_web_1",
             "image": "ghcr.io/joolay/theme-editor:1.1.1",
             "state": "running",
-            "status": "Up 16 minutes (healthy)",
+            "status": "Up 17 minutes (healthy)",
             "policy": "on-failure",
             "self": false
           }
@@ -1075,7 +1075,7 @@
         "name": "joolay-bds-database_web_1",
         "image": "ghcr.io/joolay/bds-database:0.9.2",
         "state": "running",
-        "status": "Up About a minute (healthy)",
+        "status": "Up 2 minutes (healthy)",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
@@ -1091,7 +1091,7 @@
         "name": "joolay-theme-editor_web_1",
         "image": "ghcr.io/joolay/theme-editor:1.1.1",
         "state": "running",
-        "status": "Up 16 minutes (healthy)",
+        "status": "Up 17 minutes (healthy)",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
