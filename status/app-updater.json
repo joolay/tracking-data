@@ -1,9 +1,9 @@
 {
   "app": "app-updater",
-  "at": "2026-12-01T05:47:57.472Z",
-  "changedAt": "2026-12-01T05:47:57.472Z",
-  "rev": 10570,
-  "sig": "78cb34380f3c75c8ecdb21b4f95ffd08be9da2e5c9429cfbd31c730ac2e22b8a",
+  "at": "2026-12-01T05:48:51.228Z",
+  "changedAt": "2026-12-01T05:48:51.228Z",
+  "rev": 10571,
+  "sig": "6f851c10f43aebc1ea567b7e2c191cfdb169ae7dcba068589172e33d1ab8b15e",
   "seenClaude": 0,
   "data": {
     "version": "1.10.2",
@@ -51,25 +51,6 @@
       "retryAt": null
     },
     "apps": [
-      {
-        "id": "joolay-jab",
-        "name": "JoolzApp Biz",
-        "version": "1.2.0",
-        "latest": "1.2.1",
-        "update": true,
-        "state": "ready",
-        "store": {
-          "id": "joolzapp",
-          "name": "JoolzApp",
-          "raw": "joolay"
-        },
-        "mode": "immediate",
-        "hidden": false,
-        "busy": true,
-        "detectedAt": 1796104023614,
-        "result": null,
-        "waiting": false
-      },
       {
         "id": "adguard-home",
         "name": "AdGuard Home",
@@ -265,6 +246,30 @@
         "busy": false,
         "detectedAt": null,
         "result": null,
+        "waiting": false
+      },
+      {
+        "id": "joolay-jab",
+        "name": "JoolzApp Biz",
+        "version": "1.2.1",
+        "latest": "1.2.1",
+        "update": false,
+        "state": "ready",
+        "store": {
+          "id": "joolzapp",
+          "name": "JoolzApp",
+          "raw": "joolay"
+        },
+        "mode": "immediate",
+        "hidden": false,
+        "busy": false,
+        "detectedAt": null,
+        "result": {
+          "ok": true,
+          "at": 1796104095985,
+          "from": "1.2.0",
+          "to": "1.2.1"
+        },
         "waiting": false
       },
       {
@@ -668,10 +673,10 @@
       "waiting": {},
       "last": [],
       "error": null,
-      "at": 1796103962819
+      "at": 1796104127469
     },
     "check": {
-      "at": 1796104070024,
+      "at": 1796104127602,
       "error": null,
       "registryProc": "appStore.registry",
       "registryCount": 414
@@ -682,6 +687,18 @@
       "pending": []
     },
     "log": [
+      {
+        "t": 1796104096222,
+        "level": "info",
+        "appId": null,
+        "message": "Status feed sent after updating JoolzApp Biz (0 s)"
+      },
+      {
+        "t": 1796104095985,
+        "level": "ok",
+        "appId": "joolay-jab",
+        "message": "JoolzApp Biz updated to 1.2.1 (state: ready)"
+      },
       {
         "t": 1796104070024,
         "level": "info",
@@ -1029,18 +1046,6 @@
         "level": "info",
         "appId": "joolay-bds-database",
         "message": "Update available: BDS Database 0.3.0 → 0.4.0"
-      },
-      {
-        "t": 1796051227944,
-        "level": "ok",
-        "appId": "joolay-bds-database",
-        "message": "umbrelOS now sees BDS Database 0.4.0"
-      },
-      {
-        "t": 1796051167551,
-        "level": "warn",
-        "appId": "joolay-bds-database",
-        "message": "New version on the repo, umbrelOS has not seen it yet: BDS Database 0.4.0 (umbrelOS lists 0.3.0)"
       }
     ],
     "diagnose": [
