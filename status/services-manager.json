@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-12-01T14:02:01.568Z",
-  "changedAt": "2026-12-01T14:02:01.568Z",
-  "rev": 12056,
-  "sig": "832e486bd7009eac55eea316bdcb55e073248ee8b8a2b4c8d5c96e813588fa9c",
+  "at": "2026-12-01T14:03:01.571Z",
+  "changedAt": "2026-12-01T14:03:01.571Z",
+  "rev": 12057,
+  "sig": "1e001d979a24e2b4b34673905ca2274efc6530d8f4598ca66120aad11400d15e",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1796133718113,
+      "at": 1796133778115,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,6 +37,21 @@
         "created": ""
       },
       "proxies": [
+        {
+          "name": "home-assistant",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "gatekeeper",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "kiosk-manager",
+          "status": "Running",
+          "paused": false
+        },
         {
           "name": "jab",
           "status": "Running",
@@ -184,21 +199,6 @@
         },
         {
           "name": "anything-llm",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "home-assistant",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "gatekeeper",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "kiosk-manager",
           "status": "Running",
           "paused": false
         }
@@ -549,7 +549,7 @@
             "name": "joolay-joolztv_server_1",
             "image": "tsaridas/stremio-docker:latest",
             "state": "running",
-            "status": "Up 45 hours",
+            "status": "Up 46 hours",
             "policy": "on-failure",
             "self": false
           },
@@ -558,7 +558,7 @@
             "name": "joolay-joolztv_web_1",
             "image": "ghcr.io/joolay/joolztv:1.18.7",
             "state": "running",
-            "status": "Up 45 hours",
+            "status": "Up 46 hours",
             "policy": "on-failure",
             "self": false
           }
@@ -1233,7 +1233,7 @@
         "name": "joolay-joolztv_server_1",
         "image": "tsaridas/stremio-docker:latest",
         "state": "running",
-        "status": "Up 45 hours",
+        "status": "Up 46 hours",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
@@ -1248,7 +1248,7 @@
         "name": "joolay-joolztv_web_1",
         "image": "ghcr.io/joolay/joolztv:1.18.7",
         "state": "running",
-        "status": "Up 45 hours",
+        "status": "Up 46 hours",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
