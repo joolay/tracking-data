@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-12-02T20:22:05.371Z",
-  "changedAt": "2026-12-02T20:22:05.371Z",
-  "rev": 13830,
-  "sig": "48d6235bbc004c3a1e9707141369bbdb8bf4424fddb29e69cea0f87391eaf48a",
+  "at": "2026-12-02T20:23:05.355Z",
+  "changedAt": "2026-12-02T20:23:05.355Z",
+  "rev": 13831,
+  "sig": "29fe6fe1589c539f146786f47da40aae62c9f9215d303a5b38066539415a4a76",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1796242915737,
+      "at": 1796242975741,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,21 +37,6 @@
         "created": ""
       },
       "proxies": [
-        {
-          "name": "joolzapp",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "cctv",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "openclaw",
-          "status": "Running",
-          "paused": false
-        },
         {
           "name": "open-webui",
           "status": "Running",
@@ -201,6 +186,21 @@
           "name": "shutterworth",
           "status": "Running",
           "paused": false
+        },
+        {
+          "name": "joolzapp",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "cctv",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "openclaw",
+          "status": "Running",
+          "paused": false
         }
       ],
       "wanted": [],
@@ -309,7 +309,7 @@
             "name": "joolay-app-updater_web_1",
             "image": "ghcr.io/joolay/app-updater:1.11.0",
             "state": "running",
-            "status": "Up 23 hours (healthy)",
+            "status": "Up 24 hours (healthy)",
             "policy": "on-failure",
             "self": false
           }
@@ -353,11 +353,11 @@
         "protected": false,
         "containers": [
           {
-            "id": "a27f73f706f8",
+            "id": "23b7a0ea6dde",
             "name": "joolay-bds-database_web_1",
-            "image": "ghcr.io/joolay/bds-database:0.11.13",
+            "image": "ghcr.io/joolay/bds-database:0.11.14",
             "state": "running",
-            "status": "Up 9 minutes (healthy)",
+            "status": "Up 43 seconds (healthy)",
             "policy": "on-failure",
             "self": false
           }
@@ -1071,17 +1071,17 @@
     ],
     "containers": [
       {
-        "id": "a27f73f706f8",
+        "id": "23b7a0ea6dde",
         "name": "joolay-bds-database_web_1",
-        "image": "ghcr.io/joolay/bds-database:0.11.13",
+        "image": "ghcr.io/joolay/bds-database:0.11.14",
         "state": "running",
-        "status": "Up 9 minutes (healthy)",
+        "status": "Up 43 seconds (healthy)",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
         "oomKilled": false,
         "health": "healthy",
-        "startedAt": "2026-12-02T20:12:54.573778228Z",
+        "startedAt": "2026-12-02T20:22:22.270886319Z",
         "finishedAt": "0001-01-01T00:00:00Z",
         "error": "",
         "problem": false
@@ -1106,7 +1106,7 @@
         "name": "joolay-app-updater_web_1",
         "image": "ghcr.io/joolay/app-updater:1.11.0",
         "state": "running",
-        "status": "Up 23 hours (healthy)",
+        "status": "Up 24 hours (healthy)",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
