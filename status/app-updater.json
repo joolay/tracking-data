@@ -1,9 +1,9 @@
 {
   "app": "app-updater",
-  "at": "2026-12-02T04:28:13.194Z",
-  "changedAt": "2026-12-02T04:28:13.194Z",
-  "rev": 10616,
-  "sig": "0122bd8df05a35c7a17dfdd411b44060200982da105a07bf54ac0ad1bbd79e28",
+  "at": "2026-12-02T04:52:39.592Z",
+  "changedAt": "2026-12-02T04:52:39.592Z",
+  "rev": 10617,
+  "sig": "373da76b7c1eb37aff2f91d05059a01ddb7ab9a45c95c966c4966244aa20cbd5",
   "seenClaude": 0,
   "data": {
     "version": "1.11.0",
@@ -51,6 +51,25 @@
       "retryAt": null
     },
     "apps": [
+      {
+        "id": "openclaw",
+        "name": "OpenClaw",
+        "version": "2026.11.12",
+        "latest": "2026.11.13",
+        "update": true,
+        "state": "ready",
+        "store": {
+          "id": "umbrel",
+          "name": "Umbrel"
+        },
+        "mode": "nightly",
+        "hidden": false,
+        "busy": false,
+        "progress": null,
+        "detectedAt": 1796187141014,
+        "result": null,
+        "waiting": true
+      },
       {
         "id": "adguard-home",
         "name": "AdGuard Home",
@@ -411,25 +430,6 @@
         "waiting": false
       },
       {
-        "id": "openclaw",
-        "name": "OpenClaw",
-        "version": "2026.11.12",
-        "latest": "2026.11.12",
-        "update": false,
-        "state": "ready",
-        "store": {
-          "id": "umbrel",
-          "name": "Umbrel"
-        },
-        "mode": "nightly",
-        "hidden": false,
-        "busy": false,
-        "progress": null,
-        "detectedAt": null,
-        "result": null,
-        "waiting": false
-      },
-      {
         "id": "paperclip",
         "name": "Paperclip",
         "version": "2026.1106.0",
@@ -694,16 +694,16 @@
       },
       "last": [],
       "error": null,
-      "at": 1796185690951
+      "at": 1796187157706
     },
     "check": {
-      "at": 1796185691122,
+      "at": 1796187157884,
       "error": null,
       "registryProc": "appStore.registry",
-      "registryCount": 419
+      "registryCount": 418
     },
     "repo": {
-      "at": 1796185572793,
+      "at": 1796187079561,
       "error": null,
       "pending": []
     },
@@ -719,6 +719,12 @@
       "removed": false
     },
     "log": [
+      {
+        "t": 1796187141015,
+        "level": "info",
+        "appId": "openclaw",
+        "message": "Update available: OpenClaw 2026.11.12 → 2026.11.13"
+      },
       {
         "t": 1796185658183,
         "level": "info",
@@ -1072,12 +1078,6 @@
         "level": "info",
         "appId": "joolay-bds-database",
         "message": "Updating BDS Database (detected, updating straight away)…"
-      },
-      {
-        "t": 1796107054903,
-        "level": "info",
-        "appId": "joolay-bds-database",
-        "message": "Update available: BDS Database 0.8.4 → 0.8.5"
       }
     ],
     "diagnose": [
