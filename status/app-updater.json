@@ -1,9 +1,9 @@
 {
   "app": "app-updater",
-  "at": "2026-12-02T20:33:26.748Z",
-  "changedAt": "2026-12-02T20:33:26.748Z",
-  "rev": 10666,
-  "sig": "c9b1a2548aa9474bf2a919db721efdb475a13db114737d375257efda58228e9a",
+  "at": "2026-12-02T20:53:41.559Z",
+  "changedAt": "2026-12-02T20:53:41.559Z",
+  "rev": 10667,
+  "sig": "a854a07f2c909f2f9201fe42791a792eb115d3164fe7832690ec446d36e6dcf2",
   "seenClaude": 0,
   "data": {
     "version": "1.11.0",
@@ -686,24 +686,27 @@
     ],
     "install": {
       "enabled": true,
-      "queue": [
-        "joolay-jab-admin"
+      "queue": [],
+      "waiting": {},
+      "last": [
+        {
+          "id": "joolay-jab-admin",
+          "ok": false,
+          "note": "Not listed in the app store after 24 hours",
+          "at": 1796244792170
+        }
       ],
-      "waiting": {
-        "joolay-jab-admin": 1796158362760
-      },
-      "last": [],
       "error": null,
-      "at": 1796243603033
+      "at": 1796244807611
     },
     "check": {
-      "at": 1796243603207,
+      "at": 1796244807746,
       "error": null,
       "registryProc": "appStore.registry",
       "registryCount": 418
     },
     "repo": {
-      "at": 1796243495064,
+      "at": 1796244731676,
       "error": null,
       "pending": []
     },
@@ -719,6 +722,12 @@
       "removed": false
     },
     "log": [
+      {
+        "t": 1796244792170,
+        "level": "error",
+        "appId": "joolay-jab-admin",
+        "message": "joolay-jab-admin: Not listed in the app store after 24 hours"
+      },
       {
         "t": 1796243571742,
         "level": "info",
@@ -1072,12 +1081,6 @@
         "level": "info",
         "appId": "joolay-bds-database",
         "message": "Update available: BDS Database 0.11.2 → 0.11.3"
-      },
-      {
-        "t": 1796196752911,
-        "level": "ok",
-        "appId": "joolay-bds-database",
-        "message": "umbrelOS now sees BDS Database 0.11.3"
       }
     ],
     "diagnose": [
