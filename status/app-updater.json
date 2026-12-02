@@ -1,9 +1,9 @@
 {
   "app": "app-updater",
-  "at": "2026-12-02T18:35:41.153Z",
-  "changedAt": "2026-12-02T18:35:41.153Z",
-  "rev": 10649,
-  "sig": "56a37b2301a14b3bc8c50ec608a048aeaa0c82e9f5cd44bdc3a7f47404247826",
+  "at": "2026-12-02T18:37:41.167Z",
+  "changedAt": "2026-12-02T18:37:41.167Z",
+  "rev": 10650,
+  "sig": "7fefdd08f3d23fb65800761a6df5ec003ed34703bc0c9be768a28fe25da03db2",
   "seenClaude": 0,
   "data": {
     "version": "1.11.0",
@@ -51,6 +51,35 @@
       "retryAt": null
     },
     "apps": [
+      {
+        "id": "joolay-bds-database",
+        "name": "BDS Database",
+        "version": "0.11.7",
+        "latest": "0.11.8",
+        "update": true,
+        "state": "ready",
+        "store": {
+          "id": "joolzapp",
+          "name": "JoolzApp",
+          "raw": "joolay"
+        },
+        "mode": "immediate",
+        "hidden": false,
+        "busy": true,
+        "progress": {
+          "phase": "starting",
+          "since": 1796236660324,
+          "pct": null
+        },
+        "detectedAt": 1796236660322,
+        "result": {
+          "ok": true,
+          "at": 1796230391898,
+          "from": "0.11.6",
+          "to": "0.11.7"
+        },
+        "waiting": false
+      },
       {
         "id": "adguard-home",
         "name": "AdGuard Home",
@@ -107,31 +136,6 @@
         "progress": null,
         "detectedAt": null,
         "result": null,
-        "waiting": false
-      },
-      {
-        "id": "joolay-bds-database",
-        "name": "BDS Database",
-        "version": "0.11.7",
-        "latest": "0.11.7",
-        "update": false,
-        "state": "ready",
-        "store": {
-          "id": "joolzapp",
-          "name": "JoolzApp",
-          "raw": "joolay"
-        },
-        "mode": "immediate",
-        "hidden": false,
-        "busy": false,
-        "progress": null,
-        "detectedAt": null,
-        "result": {
-          "ok": true,
-          "at": 1796230391898,
-          "from": "0.11.6",
-          "to": "0.11.7"
-        },
         "waiting": false
       },
       {
@@ -694,29 +698,21 @@
       },
       "last": [],
       "error": null,
-      "at": 1796236538754
+      "at": 1796236599283
     },
     "check": {
-      "at": 1796236539055,
+      "at": 1796236660323,
       "error": null,
       "registryProc": "appStore.registry",
       "registryCount": 418
     },
     "repo": {
-      "at": 1796236538746,
+      "at": 1796236660321,
       "error": null,
-      "pending": [
-        {
-          "id": "joolay-bds-database",
-          "name": "BDS Database",
-          "repo": "0.11.8",
-          "umbrel": "0.11.7",
-          "kind": "update"
-        }
-      ]
+      "pending": []
     },
     "storeRefresh": {
-      "ask": true,
+      "ask": false,
       "phase": "idle",
       "running": false,
       "result": {
@@ -727,6 +723,24 @@
       "removed": false
     },
     "log": [
+      {
+        "t": 1796236660324,
+        "level": "info",
+        "appId": "joolay-bds-database",
+        "message": "Updating BDS Database (detected, updating straight away)…"
+      },
+      {
+        "t": 1796236660323,
+        "level": "info",
+        "appId": "joolay-bds-database",
+        "message": "Update available: BDS Database 0.11.7 → 0.11.8"
+      },
+      {
+        "t": 1796236660321,
+        "level": "ok",
+        "appId": "joolay-bds-database",
+        "message": "umbrelOS now sees BDS Database 0.11.8"
+      },
       {
         "t": 1796236538747,
         "level": "warn",
@@ -1068,24 +1082,6 @@
         "level": "info",
         "appId": "joolay-bds-database",
         "message": "Update available: BDS Database 0.10.1 → 0.10.2"
-      },
-      {
-        "t": 1796158641403,
-        "level": "ok",
-        "appId": "joolay-bds-database",
-        "message": "umbrelOS now sees BDS Database 0.10.2"
-      },
-      {
-        "t": 1796158633535,
-        "level": "ok",
-        "appId": null,
-        "message": "Force App Store refresh: The store was added again and umbrelOS lists its apps."
-      },
-      {
-        "t": 1796158632107,
-        "level": "info",
-        "appId": null,
-        "message": "Force App Store refresh started (removing and re-adding the JoolzApp store)"
       }
     ],
     "diagnose": [
