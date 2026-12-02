@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-12-02T10:16:03.828Z",
-  "changedAt": "2026-12-02T10:16:03.828Z",
-  "rev": 13238,
-  "sig": "f528e6f6975c6f74d7c15d3c05fa1a7566a144cc935afb7b7ff303d61b68df82",
+  "at": "2026-12-02T10:17:03.820Z",
+  "changedAt": "2026-12-02T10:17:03.820Z",
+  "rev": 13239,
+  "sig": "ff8b310bf18e8cc7fdc5506fcf428512ac8e69beffefe33c6654bcc33f9e6203",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1796206552293,
+      "at": 1796206612300,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,6 +37,21 @@
         "created": ""
       },
       "proxies": [
+        {
+          "name": "open-webui",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "port-master",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "app-updater",
+          "status": "Running",
+          "paused": false
+        },
         {
           "name": "bds-database",
           "status": "Running",
@@ -184,21 +199,6 @@
         },
         {
           "name": "openclaw",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "open-webui",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "port-master",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "app-updater",
           "status": "Running",
           "paused": false
         }
@@ -357,7 +357,7 @@
             "name": "joolay-bds-database_web_1",
             "image": "ghcr.io/joolay/bds-database:0.11.4",
             "state": "running",
-            "status": "Up 2 minutes (healthy)",
+            "status": "Up 3 minutes (healthy)",
             "policy": "on-failure",
             "self": false
           }
@@ -1075,7 +1075,7 @@
         "name": "joolay-bds-database_web_1",
         "image": "ghcr.io/joolay/bds-database:0.11.4",
         "state": "running",
-        "status": "Up 2 minutes (healthy)",
+        "status": "Up 3 minutes (healthy)",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
