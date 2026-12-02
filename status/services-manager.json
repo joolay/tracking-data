@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-12-02T06:57:03.550Z",
-  "changedAt": "2026-12-02T06:57:03.550Z",
-  "rev": 13044,
-  "sig": "2295224e5fec5e2e70de6bb8ec74f93db3e9719bd6cdb8233b8a42cd399de7fc",
+  "at": "2026-12-02T06:58:03.506Z",
+  "changedAt": "2026-12-02T06:58:03.506Z",
+  "rev": 13045,
+  "sig": "713b60fe83c2bdc0e49cbf7c9a464848552c0fd37127b44191a7864d00f6fb0e",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1796194611272,
+      "at": 1796194671273,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,86 +37,6 @@
         "created": ""
       },
       "proxies": [
-        {
-          "name": "cctv",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "openclaw",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "open-webui",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "port-master",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "app-updater",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "bds-database",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "paperclip",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "tv-remote",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "diner-bell",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "gym-guru",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "jolly-grocer",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "anything-llm",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "home-assistant",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "gatekeeper",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "kiosk-manager",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "theme-editor",
-          "status": "Running",
-          "paused": false
-        },
         {
           "name": "jab",
           "status": "Running",
@@ -201,6 +121,86 @@
           "name": "joolzapp",
           "status": "Running",
           "paused": false
+        },
+        {
+          "name": "cctv",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "openclaw",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "open-webui",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "port-master",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "app-updater",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "bds-database",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "paperclip",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "tv-remote",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "diner-bell",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "gym-guru",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "jolly-grocer",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "anything-llm",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "home-assistant",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "gatekeeper",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "kiosk-manager",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "theme-editor",
+          "status": "Running",
+          "paused": false
         }
       ],
       "wanted": [],
@@ -214,8 +214,8 @@
       }
     },
     "summary": {
-      "containers": 36,
-      "running": 36,
+      "containers": 35,
+      "running": 35,
       "problems": []
     },
     "services": [
@@ -357,7 +357,7 @@
             "name": "joolay-bds-database_web_1",
             "image": "ghcr.io/joolay/bds-database:0.11.0",
             "state": "running",
-            "status": "Up 19 minutes (healthy)",
+            "status": "Up 20 minutes (healthy)",
             "policy": "on-failure",
             "self": false
           }
@@ -853,30 +853,6 @@
         ]
       },
       {
-        "key": "docker:openclaw",
-        "kind": "docker",
-        "id": "openclaw",
-        "name": "openclaw",
-        "state": "running",
-        "busy": false,
-        "on": true,
-        "autoStart": null,
-        "policy": "on-failure",
-        "pinned": null,
-        "protected": false,
-        "containers": [
-          {
-            "id": "23941051775f",
-            "name": "openclaw_gateway_1",
-            "image": "ghcr.io/getumbrel/openclaw-umbrel:2026.11.12@sha256:[hidden]",
-            "state": "running",
-            "status": "Up 45 hours",
-            "policy": "on-failure",
-            "self": false
-          }
-        ]
-      },
-      {
         "key": "docker:paperclip",
         "kind": "docker",
         "id": "paperclip",
@@ -1075,7 +1051,7 @@
         "name": "joolay-bds-database_web_1",
         "image": "ghcr.io/joolay/bds-database:0.11.0",
         "state": "running",
-        "status": "Up 19 minutes (healthy)",
+        "status": "Up 20 minutes (healthy)",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
@@ -1145,21 +1121,6 @@
         "exitCode": 0,
         "oomKilled": false,
         "startedAt": "2026-12-01T01:00:49.737057247Z",
-        "finishedAt": "0001-01-01T00:00:00Z",
-        "error": "",
-        "problem": false
-      },
-      {
-        "id": "23941051775f",
-        "name": "openclaw_gateway_1",
-        "image": "ghcr.io/getumbrel/openclaw-umbrel:2026.11.12@sha256:[hidden]",
-        "state": "running",
-        "status": "Up 45 hours",
-        "restartPolicy": "on-failure",
-        "restarts": 0,
-        "exitCode": 0,
-        "oomKilled": false,
-        "startedAt": "2026-11-30T10:04:37.534862402Z",
         "finishedAt": "0001-01-01T00:00:00Z",
         "error": "",
         "problem": false
