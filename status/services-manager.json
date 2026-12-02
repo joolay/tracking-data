@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-12-02T07:03:03.630Z",
-  "changedAt": "2026-12-02T07:03:03.630Z",
-  "rev": 13050,
-  "sig": "7ce17f7eecc7ec44fd25d3119da8ffca03754e44f7c4e72d31ac6fe75449f9a0",
+  "at": "2026-12-02T07:04:03.535Z",
+  "changedAt": "2026-12-02T07:04:03.535Z",
+  "rev": 13051,
+  "sig": "66017063b08ee5df88b649af63f4715e512c68d2adb838b9ae1cff36dd56f4f7",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1796194971284,
+      "at": 1796195031287,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,6 +37,16 @@
         "created": ""
       },
       "proxies": [
+        {
+          "name": "listify",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "webcheck",
+          "status": "Running",
+          "paused": false
+        },
         {
           "name": "pocketbase",
           "status": "Running",
@@ -191,16 +201,6 @@
           "name": "project-tracker",
           "status": "Running",
           "paused": false
-        },
-        {
-          "name": "listify",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "webcheck",
-          "status": "Running",
-          "paused": false
         }
       ],
       "wanted": [],
@@ -214,8 +214,8 @@
       }
     },
     "summary": {
-      "containers": 35,
-      "running": 35,
+      "containers": 36,
+      "running": 36,
       "problems": []
     },
     "services": [
@@ -334,6 +334,30 @@
             "image": "bitxeno/atvloadly:v0.3.7",
             "state": "running",
             "status": "Up 2 weeks",
+            "policy": "on-failure",
+            "self": false
+          }
+        ]
+      },
+      {
+        "key": "docker:joolay-bds-database",
+        "kind": "docker",
+        "id": "joolay-bds-database",
+        "name": "joolay-bds-database",
+        "state": "running",
+        "busy": false,
+        "on": true,
+        "autoStart": null,
+        "policy": "on-failure",
+        "pinned": null,
+        "protected": false,
+        "containers": [
+          {
+            "id": "8dbf96511f58",
+            "name": "joolay-bds-database_web_1",
+            "image": "ghcr.io/joolay/bds-database:0.11.2",
+            "state": "running",
+            "status": "Up 59 seconds (healthy)",
             "policy": "on-failure",
             "self": false
           }
@@ -846,7 +870,7 @@
             "name": "openclaw_gateway_1",
             "image": "ghcr.io/getumbrel/openclaw-umbrel:2026.11.13@sha256:[hidden]",
             "state": "running",
-            "status": "Up 2 minutes",
+            "status": "Up 3 minutes",
             "policy": "on-failure",
             "self": false
           }
@@ -1047,11 +1071,27 @@
     ],
     "containers": [
       {
+        "id": "8dbf96511f58",
+        "name": "joolay-bds-database_web_1",
+        "image": "ghcr.io/joolay/bds-database:0.11.2",
+        "state": "running",
+        "status": "Up 59 seconds (healthy)",
+        "restartPolicy": "on-failure",
+        "restarts": 0,
+        "exitCode": 0,
+        "oomKilled": false,
+        "health": "healthy",
+        "startedAt": "2026-12-02T07:03:04.18738336Z",
+        "finishedAt": "0001-01-01T00:00:00Z",
+        "error": "",
+        "problem": false
+      },
+      {
         "id": "5c4496ec4d8b",
         "name": "openclaw_gateway_1",
         "image": "ghcr.io/getumbrel/openclaw-umbrel:2026.11.13@sha256:[hidden]",
         "state": "running",
-        "status": "Up 2 minutes",
+        "status": "Up 3 minutes",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
