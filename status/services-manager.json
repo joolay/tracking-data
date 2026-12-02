@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-12-02T16:53:04.803Z",
-  "changedAt": "2026-12-02T16:53:04.803Z",
-  "rev": 13622,
-  "sig": "32c2dafe39e1540d1f718fcc6b03f1763d4fc3238e506093e08990590f9b96ee",
+  "at": "2026-12-02T16:54:04.801Z",
+  "changedAt": "2026-12-02T16:54:04.801Z",
+  "rev": 13623,
+  "sig": "847740296e0868ce7f9f01e6a1eb067c81aa019e712cda33aa511a3b11272bd7",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1796230374822,
+      "at": 1796230434825,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,11 +37,6 @@
         "created": ""
       },
       "proxies": [
-        {
-          "name": "ollama",
-          "status": "Running",
-          "paused": false
-        },
         {
           "name": "joolztv",
           "status": "Running",
@@ -201,6 +196,11 @@
           "name": "portaladmin",
           "status": "Running",
           "paused": false
+        },
+        {
+          "name": "ollama",
+          "status": "Running",
+          "paused": false
         }
       ],
       "wanted": [],
@@ -214,8 +214,8 @@
       }
     },
     "summary": {
-      "containers": 35,
-      "running": 35,
+      "containers": 36,
+      "running": 36,
       "problems": []
     },
     "services": [
@@ -334,6 +334,30 @@
             "image": "bitxeno/atvloadly:v0.3.7",
             "state": "running",
             "status": "Up 2 weeks",
+            "policy": "on-failure",
+            "self": false
+          }
+        ]
+      },
+      {
+        "key": "docker:joolay-bds-database",
+        "kind": "docker",
+        "id": "joolay-bds-database",
+        "name": "joolay-bds-database",
+        "state": "running",
+        "busy": false,
+        "on": true,
+        "autoStart": null,
+        "policy": "on-failure",
+        "pinned": null,
+        "protected": false,
+        "containers": [
+          {
+            "id": "626032c4907f",
+            "name": "joolay-bds-database_web_1",
+            "image": "ghcr.io/joolay/bds-database:0.11.7",
+            "state": "running",
+            "status": "Up 54 seconds (healthy)",
             "policy": "on-failure",
             "self": false
           }
@@ -1046,6 +1070,22 @@
       }
     ],
     "containers": [
+      {
+        "id": "626032c4907f",
+        "name": "joolay-bds-database_web_1",
+        "image": "ghcr.io/joolay/bds-database:0.11.7",
+        "state": "running",
+        "status": "Up 54 seconds (healthy)",
+        "restartPolicy": "on-failure",
+        "restarts": 0,
+        "exitCode": 0,
+        "oomKilled": false,
+        "health": "healthy",
+        "startedAt": "2026-12-02T16:53:10.240370018Z",
+        "finishedAt": "0001-01-01T00:00:00Z",
+        "error": "",
+        "problem": false
+      },
       {
         "id": "5c4496ec4d8b",
         "name": "openclaw_gateway_1",
