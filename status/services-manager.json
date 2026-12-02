@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-12-02T19:42:05.205Z",
-  "changedAt": "2026-12-02T19:42:05.205Z",
-  "rev": 13790,
-  "sig": "e913eed9248ea11e2f6f2dd03cb61b1056f52f464a74327786b96b746df1cbe9",
+  "at": "2026-12-02T19:43:05.233Z",
+  "changedAt": "2026-12-02T19:43:05.233Z",
+  "rev": 13791,
+  "sig": "11da250aeec8688af676890d691a48c0401bb2a44442f65d7fdfd0cabe89ec7b",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1796240515461,
+      "at": 1796240575469,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,6 +37,41 @@
         "created": ""
       },
       "proxies": [
+        {
+          "name": "openclaw",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "open-webui",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "port-master",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "app-updater",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "bds-database",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "paperclip",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "tv-remote",
+          "status": "Running",
+          "paused": false
+        },
         {
           "name": "diner-bell",
           "status": "Running",
@@ -164,41 +199,6 @@
         },
         {
           "name": "cctv",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "openclaw",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "open-webui",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "port-master",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "app-updater",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "bds-database",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "paperclip",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "tv-remote",
           "status": "Running",
           "paused": false
         }
@@ -353,11 +353,11 @@
         "protected": false,
         "containers": [
           {
-            "id": "c4efe64925f4",
+            "id": "8acea1cdd4bf",
             "name": "joolay-bds-database_web_1",
-            "image": "ghcr.io/joolay/bds-database:0.11.10",
+            "image": "ghcr.io/joolay/bds-database:0.11.11",
             "state": "running",
-            "status": "Up 14 minutes (healthy)",
+            "status": "Up 11 seconds (healthy)",
             "policy": "on-failure",
             "self": false
           }
@@ -1071,17 +1071,17 @@
     ],
     "containers": [
       {
-        "id": "c4efe64925f4",
+        "id": "8acea1cdd4bf",
         "name": "joolay-bds-database_web_1",
-        "image": "ghcr.io/joolay/bds-database:0.11.10",
+        "image": "ghcr.io/joolay/bds-database:0.11.11",
         "state": "running",
-        "status": "Up 14 minutes (healthy)",
+        "status": "Up 11 seconds (healthy)",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
         "oomKilled": false,
         "health": "healthy",
-        "startedAt": "2026-12-02T19:27:22.044967722Z",
+        "startedAt": "2026-12-02T19:42:53.91921459Z",
         "finishedAt": "0001-01-01T00:00:00Z",
         "error": "",
         "problem": false
