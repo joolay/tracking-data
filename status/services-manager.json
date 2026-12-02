@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-12-02T07:44:03.627Z",
-  "changedAt": "2026-12-02T07:44:03.627Z",
-  "rev": 13091,
-  "sig": "5930b68d91eee6b50bed539e9da16710c68bdf26a028b849844e3270eb64b4e8",
+  "at": "2026-12-02T07:45:03.604Z",
+  "changedAt": "2026-12-02T07:45:03.604Z",
+  "rev": 13092,
+  "sig": "0188266868df3a89968e1998190a13e009b52b9f69bfd98df537e62bce04d3b6",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1796197431393,
+      "at": 1796197491394,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,6 +37,16 @@
         "created": ""
       },
       "proxies": [
+        {
+          "name": "portaladmin",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "ollama",
+          "status": "Running",
+          "paused": false
+        },
         {
           "name": "joolztv",
           "status": "Running",
@@ -189,16 +199,6 @@
         },
         {
           "name": "kokoro",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "portaladmin",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "ollama",
           "status": "Running",
           "paused": false
         }
@@ -357,7 +357,7 @@
             "name": "joolay-bds-database_web_1",
             "image": "ghcr.io/joolay/bds-database:0.11.3",
             "state": "running",
-            "status": "Up 11 minutes (healthy)",
+            "status": "Up 12 minutes (healthy)",
             "policy": "on-failure",
             "self": false
           }
@@ -870,7 +870,7 @@
             "name": "openclaw_gateway_1",
             "image": "ghcr.io/getumbrel/openclaw-umbrel:2026.11.13@sha256:[hidden]",
             "state": "running",
-            "status": "Up 43 minutes",
+            "status": "Up 44 minutes",
             "policy": "on-failure",
             "self": false
           }
@@ -1075,7 +1075,7 @@
         "name": "joolay-bds-database_web_1",
         "image": "ghcr.io/joolay/bds-database:0.11.3",
         "state": "running",
-        "status": "Up 11 minutes (healthy)",
+        "status": "Up 12 minutes (healthy)",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
@@ -1091,7 +1091,7 @@
         "name": "openclaw_gateway_1",
         "image": "ghcr.io/getumbrel/openclaw-umbrel:2026.11.13@sha256:[hidden]",
         "state": "running",
-        "status": "Up 43 minutes",
+        "status": "Up 44 minutes",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
