@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-12-02T15:27:04.546Z",
-  "changedAt": "2026-12-02T15:27:04.546Z",
-  "rev": 13538,
-  "sig": "4989cc1349d4db011bcf43bcd5be55ca4a3ecb2f8917d7511c67ff0c4840c4c9",
+  "at": "2026-12-02T15:28:04.559Z",
+  "changedAt": "2026-12-02T15:28:04.559Z",
+  "rev": 13539,
+  "sig": "b11e76fc9c562e038d2bc43bbe3e06bebb5d937d9d5b47fcf0c4dd291f8dd0bb",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1796225214229,
+      "at": 1796225274239,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,6 +37,11 @@
         "created": ""
       },
       "proxies": [
+        {
+          "name": "kiosk-manager",
+          "status": "Running",
+          "paused": false
+        },
         {
           "name": "theme-editor",
           "status": "Running",
@@ -196,11 +201,6 @@
           "name": "gatekeeper",
           "status": "Running",
           "paused": false
-        },
-        {
-          "name": "kiosk-manager",
-          "status": "Running",
-          "paused": false
         }
       ],
       "wanted": [],
@@ -357,7 +357,7 @@
             "name": "joolay-bds-database_web_1",
             "image": "ghcr.io/joolay/bds-database:0.11.6",
             "state": "running",
-            "status": "Up 4 minutes (healthy)",
+            "status": "Up 5 minutes (healthy)",
             "policy": "on-failure",
             "self": false
           }
@@ -1075,7 +1075,7 @@
         "name": "joolay-bds-database_web_1",
         "image": "ghcr.io/joolay/bds-database:0.11.6",
         "state": "running",
-        "status": "Up 4 minutes (healthy)",
+        "status": "Up 5 minutes (healthy)",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
