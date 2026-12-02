@@ -1,9 +1,9 @@
 {
   "app": "app-updater",
-  "at": "2026-12-02T20:53:41.559Z",
-  "changedAt": "2026-12-02T20:53:41.559Z",
-  "rev": 10667,
-  "sig": "a854a07f2c909f2f9201fe42791a792eb115d3164fe7832690ec446d36e6dcf2",
+  "at": "2026-12-02T21:12:41.422Z",
+  "changedAt": "2026-12-02T21:12:41.422Z",
+  "rev": 10668,
+  "sig": "028d36638ec85b4695b637c75c9b8111942aa49d9bc9c5d5db410e39395d36b9",
   "seenClaude": 0,
   "data": {
     "version": "1.11.0",
@@ -51,6 +51,35 @@
       "retryAt": null
     },
     "apps": [
+      {
+        "id": "joolay-bds-database",
+        "name": "BDS Database",
+        "version": "0.11.15",
+        "latest": "0.11.16",
+        "update": true,
+        "state": "ready",
+        "store": {
+          "id": "joolzapp",
+          "name": "JoolzApp",
+          "raw": "joolay"
+        },
+        "mode": "immediate",
+        "hidden": false,
+        "busy": true,
+        "progress": {
+          "phase": "updating",
+          "since": 1796245950402,
+          "pct": 99
+        },
+        "detectedAt": 1796245950400,
+        "result": {
+          "ok": true,
+          "at": 1796243571499,
+          "from": "0.11.14",
+          "to": "0.11.15"
+        },
+        "waiting": false
+      },
       {
         "id": "adguard-home",
         "name": "AdGuard Home",
@@ -107,31 +136,6 @@
         "progress": null,
         "detectedAt": null,
         "result": null,
-        "waiting": false
-      },
-      {
-        "id": "joolay-bds-database",
-        "name": "BDS Database",
-        "version": "0.11.15",
-        "latest": "0.11.15",
-        "update": false,
-        "state": "ready",
-        "store": {
-          "id": "joolzapp",
-          "name": "JoolzApp",
-          "raw": "joolay"
-        },
-        "mode": "immediate",
-        "hidden": false,
-        "busy": false,
-        "progress": null,
-        "detectedAt": null,
-        "result": {
-          "ok": true,
-          "at": 1796243571499,
-          "from": "0.11.14",
-          "to": "0.11.15"
-        },
         "waiting": false
       },
       {
@@ -697,16 +701,16 @@
         }
       ],
       "error": null,
-      "at": 1796244807611
+      "at": 1796245889221
     },
     "check": {
-      "at": 1796244807746,
+      "at": 1796245950402,
       "error": null,
       "registryProc": "appStore.registry",
       "registryCount": 418
     },
     "repo": {
-      "at": 1796244731676,
+      "at": 1796245950400,
       "error": null,
       "pending": []
     },
@@ -722,6 +726,18 @@
       "removed": false
     },
     "log": [
+      {
+        "t": 1796245950403,
+        "level": "info",
+        "appId": "joolay-bds-database",
+        "message": "Updating BDS Database (detected, updating straight away)…"
+      },
+      {
+        "t": 1796245950401,
+        "level": "info",
+        "appId": "joolay-bds-database",
+        "message": "Update available: BDS Database 0.11.15 → 0.11.16"
+      },
       {
         "t": 1796244792170,
         "level": "error",
@@ -1069,18 +1085,6 @@
         "level": "ok",
         "appId": "joolay-bds-database",
         "message": "BDS Database updated to 0.11.3 (state: ready)"
-      },
-      {
-        "t": 1796196752914,
-        "level": "info",
-        "appId": "joolay-bds-database",
-        "message": "Updating BDS Database (detected, updating straight away)…"
-      },
-      {
-        "t": 1796196752911,
-        "level": "info",
-        "appId": "joolay-bds-database",
-        "message": "Update available: BDS Database 0.11.2 → 0.11.3"
       }
     ],
     "diagnose": [
