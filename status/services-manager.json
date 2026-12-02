@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-12-02T13:08:04.233Z",
-  "changedAt": "2026-12-02T13:08:04.233Z",
-  "rev": 13405,
-  "sig": "6c2bf64dea9acc2bad31cba88e52942ead24abaafdeace3229f1db4885b20d58",
+  "at": "2026-12-02T13:09:04.242Z",
+  "changedAt": "2026-12-02T13:09:04.242Z",
+  "rev": 13406,
+  "sig": "1c7c68f7e9c202193315b4ebdbd52ab104b106428934733a583e33dcd4948986",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1796216873076,
+      "at": 1796216933085,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,6 +37,21 @@
         "created": ""
       },
       "proxies": [
+        {
+          "name": "webcheck",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "pocketbase",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "atvloadly",
+          "status": "Running",
+          "paused": false
+        },
         {
           "name": "yuvomi",
           "status": "Running",
@@ -184,21 +199,6 @@
         },
         {
           "name": "listify",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "webcheck",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "pocketbase",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "atvloadly",
           "status": "Running",
           "paused": false
         }
@@ -357,7 +357,7 @@
             "name": "joolay-bds-database_web_1",
             "image": "ghcr.io/joolay/bds-database:0.11.5",
             "state": "running",
-            "status": "Up 26 seconds (healthy)",
+            "status": "Up About a minute (healthy)",
             "policy": "on-failure",
             "self": false
           }
@@ -1075,7 +1075,7 @@
         "name": "joolay-bds-database_web_1",
         "image": "ghcr.io/joolay/bds-database:0.11.5",
         "state": "running",
-        "status": "Up 26 seconds (healthy)",
+        "status": "Up About a minute (healthy)",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
