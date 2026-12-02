@@ -1,9 +1,9 @@
 {
   "app": "routing-reporter",
-  "at": "2026-12-02T18:37:40.948Z",
-  "changedAt": "2026-12-02T18:37:40.948Z",
-  "rev": 13152,
-  "sig": "56abd5a5f42c781f9c5b94b2d11bb35a0a5462f7bf5d4c8dae61dd610d1010ba",
+  "at": "2026-12-02T18:38:40.949Z",
+  "changedAt": "2026-12-02T18:38:40.949Z",
+  "rev": 13153,
+  "sig": "0c4c47bd334eb1017b2ed0d4b873c7b7a9fe73019dd8cd7788d0ecb236b34fff",
   "seenClaude": 0,
   "data": {
     "tsdproxy": {
@@ -17,10 +17,6 @@
       "pausedByPortMaster": [],
       "writeError": "",
       "proxies": [
-        {
-          "name": "app-updater",
-          "status": "Running"
-        },
         {
           "name": "bds-database",
           "status": "Running"
@@ -147,6 +143,10 @@
         },
         {
           "name": "port-master",
+          "status": "Running"
+        },
+        {
+          "name": "app-updater",
           "status": "Running"
         }
       ]
@@ -759,7 +759,7 @@
       {
         "id": "joolay-bds-database",
         "name": "BDS Database",
-        "version": "0.11.7",
+        "version": "0.11.8",
         "joolzapp": true,
         "portal": "locked",
         "port": 3931,
@@ -773,8 +773,8 @@
             "url": "http://host.docker.internal:3931/",
             "state": "up",
             "ignored": false,
-            "status": 200,
-            "error": "",
+            "status": 0,
+            "error": "connection refused (nothing listening)",
             "since": 1796045345723
           },
           {
@@ -782,8 +782,8 @@
             "url": "http://umbrel.local:3931/",
             "state": "up",
             "ignored": false,
-            "status": 200,
-            "error": "",
+            "status": 0,
+            "error": "connection refused (nothing listening)",
             "since": 1796045345735
           },
           {
@@ -791,8 +791,8 @@
             "url": "http://100.118.10.62:3931/",
             "state": "up",
             "ignored": false,
-            "status": 200,
-            "error": "",
+            "status": 0,
+            "error": "connection refused (nothing listening)",
             "since": 1796045345723
           },
           {
@@ -800,8 +800,8 @@
             "url": "https://bds-database.macaw-chroma.ts.net/",
             "state": "up",
             "ignored": false,
-            "status": 200,
-            "error": "",
+            "status": 502,
+            "error": "the app behind it is not answering (502)",
             "since": 1796045654464
           }
         ]
