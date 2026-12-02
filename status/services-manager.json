@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-12-02T13:34:04.249Z",
-  "changedAt": "2026-12-02T13:34:04.249Z",
-  "rev": 13431,
-  "sig": "214b1e9ce75e8a46153eaeaa962f6569657e40715ce446df5732b7ec9cdf3d57",
+  "at": "2026-12-02T13:35:04.272Z",
+  "changedAt": "2026-12-02T13:35:04.272Z",
+  "rev": 13432,
+  "sig": "05c0f163f35d17a0f1b5cf4814f9729e5dc8a28dc448250bfe1f3f8a2ff98a21",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1796218433306,
+      "at": 1796218493313,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,6 +37,16 @@
         "created": ""
       },
       "proxies": [
+        {
+          "name": "app-updater",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "bds-database",
+          "status": "Running",
+          "paused": false
+        },
         {
           "name": "paperclip",
           "status": "Running",
@@ -189,16 +199,6 @@
         },
         {
           "name": "port-master",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "app-updater",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "bds-database",
           "status": "Running",
           "paused": false
         }
@@ -357,7 +357,7 @@
             "name": "joolay-bds-database_web_1",
             "image": "ghcr.io/joolay/bds-database:0.11.5",
             "state": "running",
-            "status": "Up 26 minutes (healthy)",
+            "status": "Up 27 minutes (healthy)",
             "policy": "on-failure",
             "self": false
           }
@@ -1075,7 +1075,7 @@
         "name": "joolay-bds-database_web_1",
         "image": "ghcr.io/joolay/bds-database:0.11.5",
         "state": "running",
-        "status": "Up 26 minutes (healthy)",
+        "status": "Up 27 minutes (healthy)",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
