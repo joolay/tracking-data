@@ -1,9 +1,9 @@
 {
   "app": "app-updater",
-  "at": "2026-12-02T07:03:39.930Z",
-  "changedAt": "2026-12-02T07:03:39.930Z",
-  "rev": 10632,
-  "sig": "01f02a4a2a9f0cfcda2c65c0fa65c0fab7b6632cb8f428d5c2116448b6bf7d7d",
+  "at": "2026-12-02T07:31:39.840Z",
+  "changedAt": "2026-12-02T07:31:39.840Z",
+  "rev": 10633,
+  "sig": "06d37052f9574733b44cba274966184c8f56aa2127f1717a50c364eec2b7c48d",
   "seenClaude": 0,
   "data": {
     "version": "1.11.0",
@@ -694,21 +694,29 @@
       },
       "last": [],
       "error": null,
-      "at": 1796195017346
+      "at": 1796196692416
     },
     "check": {
-      "at": 1796195017587,
+      "at": 1796196692730,
       "error": null,
       "registryProc": "appStore.registry",
       "registryCount": 418
     },
     "repo": {
-      "at": 1796194966527,
+      "at": 1796196692407,
       "error": null,
-      "pending": []
+      "pending": [
+        {
+          "id": "joolay-bds-database",
+          "name": "BDS Database",
+          "repo": "0.11.3",
+          "umbrel": "0.11.2",
+          "kind": "update"
+        }
+      ]
     },
     "storeRefresh": {
-      "ask": false,
+      "ask": true,
       "phase": "idle",
       "running": false,
       "result": {
@@ -719,6 +727,12 @@
       "removed": false
     },
     "log": [
+      {
+        "t": 1796196692407,
+        "level": "warn",
+        "appId": "joolay-bds-database",
+        "message": "New version on the repo, umbrelOS has not seen it yet: BDS Database 0.11.3 (umbrelOS lists 0.11.2)"
+      },
       {
         "t": 1796194988413,
         "level": "info",
@@ -1072,12 +1086,6 @@
         "level": "ok",
         "appId": "joolay-bds-database",
         "message": "umbrelOS now sees BDS Database 0.9.1"
-      },
-      {
-        "t": 1796145562729,
-        "level": "warn",
-        "appId": "joolay-bds-database",
-        "message": "New version on the repo, umbrelOS has not seen it yet: BDS Database 0.9.1 (umbrelOS lists 0.9.0)"
       }
     ],
     "diagnose": [
