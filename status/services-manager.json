@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-12-02T21:32:05.560Z",
-  "changedAt": "2026-12-02T21:32:05.560Z",
-  "rev": 13900,
-  "sig": "76c09b6b2d3b8150952b315decb6bc8f1dc29d9f8b551d9e84a7394db507a34e",
+  "at": "2026-12-02T21:33:05.568Z",
+  "changedAt": "2026-12-02T21:33:05.568Z",
+  "rev": 13901,
+  "sig": "952b9db6ffb34e39d1704c3e18d779ea6962c5386aafa53f781d5b5824a460b5",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1796247116126,
+      "at": 1796247176130,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,6 +37,26 @@
         "created": ""
       },
       "proxies": [
+        {
+          "name": "home-assistant",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "gatekeeper",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "kiosk-manager",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "theme-editor",
+          "status": "Running",
+          "paused": false
+        },
         {
           "name": "jab",
           "status": "Running",
@@ -179,26 +199,6 @@
         },
         {
           "name": "anything-llm",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "home-assistant",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "gatekeeper",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "kiosk-manager",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "theme-editor",
           "status": "Running",
           "paused": false
         }
@@ -353,11 +353,11 @@
         "protected": false,
         "containers": [
           {
-            "id": "4b0f268ac4a0",
+            "id": "7771c8a42ced",
             "name": "joolay-bds-database_web_1",
-            "image": "ghcr.io/joolay/bds-database:0.11.17",
+            "image": "ghcr.io/joolay/bds-database:0.11.18",
             "state": "running",
-            "status": "Up 14 minutes (healthy)",
+            "status": "Up 37 seconds (healthy)",
             "policy": "on-failure",
             "self": false
           }
@@ -1071,17 +1071,17 @@
     ],
     "containers": [
       {
-        "id": "4b0f268ac4a0",
+        "id": "7771c8a42ced",
         "name": "joolay-bds-database_web_1",
-        "image": "ghcr.io/joolay/bds-database:0.11.17",
+        "image": "ghcr.io/joolay/bds-database:0.11.18",
         "state": "running",
-        "status": "Up 14 minutes (healthy)",
+        "status": "Up 37 seconds (healthy)",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
         "oomKilled": false,
         "health": "healthy",
-        "startedAt": "2026-12-02T21:18:00.237747413Z",
+        "startedAt": "2026-12-02T21:32:27.946120973Z",
         "finishedAt": "0001-01-01T00:00:00Z",
         "error": "",
         "problem": false
