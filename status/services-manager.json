@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-12-02T18:40:04.953Z",
-  "changedAt": "2026-12-02T18:40:04.953Z",
-  "rev": 13728,
-  "sig": "160c8c6709e022610ff24e73ad48a7c4916c7f5dbfbb08f369c472c967cf616b",
+  "at": "2026-12-02T18:41:04.958Z",
+  "changedAt": "2026-12-02T18:41:04.958Z",
+  "rev": 13729,
+  "sig": "9d18c9767c51fd644bd069ffcca0bcb5e0b21c0447572675108c53abe3de383d",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1796236795128,
+      "at": 1796236855128,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,6 +37,16 @@
         "created": ""
       },
       "proxies": [
+        {
+          "name": "app-updater",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "bds-database",
+          "status": "Running",
+          "paused": false
+        },
         {
           "name": "paperclip",
           "status": "Running",
@@ -189,16 +199,6 @@
         },
         {
           "name": "port-master",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "app-updater",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "bds-database",
           "status": "Running",
           "paused": false
         }
@@ -357,7 +357,7 @@
             "name": "joolay-bds-database_web_1",
             "image": "ghcr.io/joolay/bds-database:0.11.8",
             "state": "running",
-            "status": "Up 2 minutes (healthy)",
+            "status": "Up 3 minutes (healthy)",
             "policy": "on-failure",
             "self": false
           }
@@ -381,7 +381,7 @@
             "name": "joolay-cctv_web_1",
             "image": "ghcr.io/joolay/cctv:1.0.4",
             "state": "running",
-            "status": "Up 6 days",
+            "status": "Up 7 days",
             "policy": "on-failure",
             "self": false
           }
@@ -1075,7 +1075,7 @@
         "name": "joolay-bds-database_web_1",
         "image": "ghcr.io/joolay/bds-database:0.11.8",
         "state": "running",
-        "status": "Up 2 minutes (healthy)",
+        "status": "Up 3 minutes (healthy)",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
@@ -1464,7 +1464,7 @@
         "name": "joolay-cctv_web_1",
         "image": "ghcr.io/joolay/cctv:1.0.4",
         "state": "running",
-        "status": "Up 6 days",
+        "status": "Up 7 days",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
