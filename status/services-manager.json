@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-12-02T07:21:03.556Z",
-  "changedAt": "2026-12-02T07:21:03.556Z",
-  "rev": 13068,
-  "sig": "f07d41ae55915f8ed8a53e5ded34a6555161195c5c64c77cf29c922cefcdfc5d",
+  "at": "2026-12-02T07:22:03.581Z",
+  "changedAt": "2026-12-02T07:22:03.581Z",
+  "rev": 13069,
+  "sig": "9fec6bd94c89f2a91b68626188a63f09656cf61d28891ef517f28a11aba98f32",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1796196051346,
+      "at": 1796196111348,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,11 +37,6 @@
         "created": ""
       },
       "proxies": [
-        {
-          "name": "app-updater",
-          "status": "Running",
-          "paused": false
-        },
         {
           "name": "bds-database",
           "status": "Running",
@@ -201,6 +196,11 @@
           "name": "port-master",
           "status": "Running",
           "paused": false
+        },
+        {
+          "name": "app-updater",
+          "status": "Running",
+          "paused": false
         }
       ],
       "wanted": [],
@@ -357,7 +357,7 @@
             "name": "joolay-bds-database_web_1",
             "image": "ghcr.io/joolay/bds-database:0.11.2",
             "state": "running",
-            "status": "Up 17 minutes (healthy)",
+            "status": "Up 18 minutes (healthy)",
             "policy": "on-failure",
             "self": false
           }
@@ -870,7 +870,7 @@
             "name": "openclaw_gateway_1",
             "image": "ghcr.io/getumbrel/openclaw-umbrel:2026.11.13@sha256:[hidden]",
             "state": "running",
-            "status": "Up 20 minutes",
+            "status": "Up 21 minutes",
             "policy": "on-failure",
             "self": false
           }
@@ -1075,7 +1075,7 @@
         "name": "joolay-bds-database_web_1",
         "image": "ghcr.io/joolay/bds-database:0.11.2",
         "state": "running",
-        "status": "Up 17 minutes (healthy)",
+        "status": "Up 18 minutes (healthy)",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
@@ -1091,7 +1091,7 @@
         "name": "openclaw_gateway_1",
         "image": "ghcr.io/getumbrel/openclaw-umbrel:2026.11.13@sha256:[hidden]",
         "state": "running",
-        "status": "Up 20 minutes",
+        "status": "Up 21 minutes",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
