@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-12-02T19:57:05.258Z",
-  "changedAt": "2026-12-02T19:57:05.258Z",
-  "rev": 13805,
-  "sig": "ce7338382b562880bca37776cfb8f29c87001b3b7e159099c470dcb7e98a243b",
+  "at": "2026-12-02T19:58:05.267Z",
+  "changedAt": "2026-12-02T19:58:05.267Z",
+  "rev": 13806,
+  "sig": "d0d91e969e61c447cb2a1db7b8f542e770bd60dc244936b774c74cee60b8118c",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1796241415569,
+      "at": 1796241475577,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,6 +37,11 @@
         "created": ""
       },
       "proxies": [
+        {
+          "name": "bds-database",
+          "status": "Running",
+          "paused": false
+        },
         {
           "name": "paperclip",
           "status": "Running",
@@ -196,11 +201,6 @@
           "name": "app-updater",
           "status": "Running",
           "paused": false
-        },
-        {
-          "name": "bds-database",
-          "status": "Running",
-          "paused": false
         }
       ],
       "wanted": [],
@@ -353,11 +353,11 @@
         "protected": false,
         "containers": [
           {
-            "id": "8acea1cdd4bf",
+            "id": "b9542143031a",
             "name": "joolay-bds-database_web_1",
-            "image": "ghcr.io/joolay/bds-database:0.11.11",
+            "image": "ghcr.io/joolay/bds-database:0.11.12",
             "state": "running",
-            "status": "Up 14 minutes (healthy)",
+            "status": "Up 40 seconds (healthy)",
             "policy": "on-failure",
             "self": false
           }
@@ -1071,17 +1071,17 @@
     ],
     "containers": [
       {
-        "id": "8acea1cdd4bf",
+        "id": "b9542143031a",
         "name": "joolay-bds-database_web_1",
-        "image": "ghcr.io/joolay/bds-database:0.11.11",
+        "image": "ghcr.io/joolay/bds-database:0.11.12",
         "state": "running",
-        "status": "Up 14 minutes (healthy)",
+        "status": "Up 40 seconds (healthy)",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
         "oomKilled": false,
         "health": "healthy",
-        "startedAt": "2026-12-02T19:42:53.91921459Z",
+        "startedAt": "2026-12-02T19:57:24.763955962Z",
         "finishedAt": "0001-01-01T00:00:00Z",
         "error": "",
         "problem": false
