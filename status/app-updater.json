@@ -1,9 +1,9 @@
 {
   "app": "app-updater",
-  "at": "2026-12-03T23:35:45.856Z",
-  "changedAt": "2026-12-03T21:35:44.949Z",
-  "rev": 10744,
-  "sig": "6af18b14d34974dc574cd54ec2dc2555844d138f20d098c481fc533f24fe481c",
+  "at": "2026-12-03T23:40:46.076Z",
+  "changedAt": "2026-12-03T23:40:46.076Z",
+  "rev": 10745,
+  "sig": "8cac8d558411c6584a893682e2149783ee3a6d96d322953b27b130dd4bb350a5",
   "seenClaude": 0,
   "data": {
     "version": "1.11.0",
@@ -65,6 +65,25 @@
         "detectedAt": 1796333718254,
         "result": null,
         "waiting": false
+      },
+      {
+        "id": "tailscale",
+        "name": "Tailscale",
+        "version": "v1.104.7",
+        "latest": "v1.106.3",
+        "update": true,
+        "state": "ready",
+        "store": {
+          "id": "umbrel",
+          "name": "Umbrel"
+        },
+        "mode": "nightly",
+        "hidden": false,
+        "busy": false,
+        "progress": null,
+        "detectedAt": 1796341196516,
+        "result": null,
+        "waiting": true
       },
       {
         "id": "adguard-home",
@@ -588,25 +607,6 @@
         "waiting": false
       },
       {
-        "id": "tailscale",
-        "name": "Tailscale",
-        "version": "v1.104.7",
-        "latest": "v1.104.7",
-        "update": false,
-        "state": "ready",
-        "store": {
-          "id": "umbrel",
-          "name": "Umbrel"
-        },
-        "mode": "nightly",
-        "hidden": false,
-        "busy": false,
-        "progress": null,
-        "detectedAt": null,
-        "result": null,
-        "waiting": false
-      },
-      {
         "id": "joolay-theme-editor",
         "name": "Theme Editor",
         "version": "1.1.1",
@@ -710,16 +710,16 @@
       "waiting": {},
       "last": [],
       "error": null,
-      "at": 1796340892331
+      "at": 1796341242555
     },
     "check": {
-      "at": 1796340892456,
+      "at": 1796341242719,
       "error": null,
       "registryProc": "appStore.registry",
       "registryCount": 425
     },
     "repo": {
-      "at": 1796340831978,
+      "at": 1796341196516,
       "error": null,
       "pending": []
     },
@@ -731,6 +731,12 @@
       "removed": false
     },
     "log": [
+      {
+        "t": 1796341196517,
+        "level": "info",
+        "appId": "tailscale",
+        "message": "Update available: Tailscale v1.104.7 → v1.106.3"
+      },
       {
         "t": 1796333718254,
         "level": "info",
@@ -1084,12 +1090,6 @@
         "level": "ok",
         "appId": "joolay-project-tracker",
         "message": "umbrelOS now sees Project Pilot 1.10.0"
-      },
-      {
-        "t": 1796288522221,
-        "level": "ok",
-        "appId": "joolay-portal-admin",
-        "message": "umbrelOS now sees Portal Admin 0.43.9"
       }
     ],
     "diagnose": [
