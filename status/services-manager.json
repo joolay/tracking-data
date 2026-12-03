@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-12-03T08:18:06.801Z",
-  "changedAt": "2026-12-03T08:18:06.801Z",
-  "rev": 14523,
-  "sig": "8ffc9cc2f9a750fe54098028de7c541b83c37a20f8b40820580a224e4eb292d4",
+  "at": "2026-12-03T08:19:06.805Z",
+  "changedAt": "2026-12-03T08:19:06.805Z",
+  "rev": 14524,
+  "sig": "77e7143e5159976f3328520d452849cf1847086728f3b13922628e04b0900719",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1796285880349,
+      "at": 1796285940353,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,31 +37,6 @@
         "created": ""
       },
       "proxies": [
-        {
-          "name": "openclaw",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "open-webui",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "port-master",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "app-updater",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "bds-database",
-          "status": "Running",
-          "paused": false
-        },
         {
           "name": "paperclip",
           "status": "Running",
@@ -199,6 +174,31 @@
         },
         {
           "name": "cctv",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "openclaw",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "open-webui",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "port-master",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "app-updater",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "bds-database",
           "status": "Running",
           "paused": false
         }
@@ -357,7 +357,7 @@
             "name": "joolay-bds-database_web_1",
             "image": "ghcr.io/joolay/bds-database:0.11.23",
             "state": "running",
-            "status": "Up 2 seconds (health: starting)",
+            "status": "Up About a minute (healthy)",
             "policy": "on-failure",
             "self": false
           }
@@ -1075,12 +1075,12 @@
         "name": "joolay-bds-database_web_1",
         "image": "ghcr.io/joolay/bds-database:0.11.23",
         "state": "running",
-        "status": "Up 2 seconds (health: starting)",
+        "status": "Up About a minute (healthy)",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
         "oomKilled": false,
-        "health": "starting",
+        "health": "healthy",
         "startedAt": "2026-12-03T08:18:04.747607476Z",
         "finishedAt": "0001-01-01T00:00:00Z",
         "error": "",
