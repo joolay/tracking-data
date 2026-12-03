@@ -1,9 +1,9 @@
 {
   "app": "app-updater",
-  "at": "2026-12-03T01:40:41.928Z",
-  "changedAt": "2026-12-03T01:40:41.928Z",
-  "rev": 10679,
-  "sig": "c014965aea55b9ed9e20be19ac295de98476f6b1d51643329fd0260840beb421",
+  "at": "2026-12-03T01:41:34.878Z",
+  "changedAt": "2026-12-03T01:41:34.878Z",
+  "rev": 10680,
+  "sig": "7e64a78462a0ac771ad3d9828b560dd1d9a69405f877081686cdb6a19bf407c3",
   "seenClaude": 0,
   "data": {
     "version": "1.11.0",
@@ -52,29 +52,6 @@
     },
     "apps": [
       {
-        "id": "home-assistant",
-        "name": "Home Assistant",
-        "version": "2026.11.3",
-        "latest": "2026.12.0",
-        "update": true,
-        "state": "ready",
-        "store": {
-          "id": "umbrel",
-          "name": "Umbrel"
-        },
-        "mode": "nightly",
-        "hidden": false,
-        "busy": true,
-        "progress": {
-          "phase": "updating",
-          "since": 1796261884739,
-          "pct": 93
-        },
-        "detectedAt": 1796261870595,
-        "result": null,
-        "waiting": false
-      },
-      {
         "id": "yuvomi",
         "name": "Yuvomi",
         "version": "2.97.0",
@@ -87,8 +64,12 @@
         },
         "mode": "nightly",
         "hidden": false,
-        "busy": false,
-        "progress": null,
+        "busy": true,
+        "progress": {
+          "phase": "starting",
+          "since": 1796262059805,
+          "pct": null
+        },
         "detectedAt": 1796261870595,
         "result": null,
         "waiting": false
@@ -239,6 +220,30 @@
         "progress": null,
         "detectedAt": null,
         "result": null,
+        "waiting": false
+      },
+      {
+        "id": "home-assistant",
+        "name": "Home Assistant",
+        "version": "2026.12.0",
+        "latest": "2026.12.0",
+        "update": false,
+        "state": "ready",
+        "store": {
+          "id": "umbrel",
+          "name": "Umbrel"
+        },
+        "mode": "nightly",
+        "hidden": false,
+        "busy": false,
+        "progress": null,
+        "detectedAt": null,
+        "result": {
+          "ok": true,
+          "at": 1796262058760,
+          "from": "2026.11.3",
+          "to": "2026.12.0"
+        },
         "waiting": false
       },
       {
@@ -709,13 +714,13 @@
       "at": 1796261810282
     },
     "check": {
-      "at": 1796261884736,
+      "at": 1796262059803,
       "error": null,
       "registryProc": "appStore.registry",
       "registryCount": 418
     },
     "repo": {
-      "at": 1796261810272,
+      "at": 1796262059803,
       "error": null,
       "pending": []
     },
@@ -731,6 +736,24 @@
       "removed": false
     },
     "log": [
+      {
+        "t": 1796262059871,
+        "level": "info",
+        "appId": null,
+        "message": "Status feed sent after updating Home Assistant (0 s)"
+      },
+      {
+        "t": 1796262059805,
+        "level": "info",
+        "appId": "yuvomi",
+        "message": "Updating Yuvomi (nightly window)…"
+      },
+      {
+        "t": 1796262058760,
+        "level": "ok",
+        "appId": "home-assistant",
+        "message": "Home Assistant updated to 2026.12.0 (state: ready)"
+      },
       {
         "t": 1796261886881,
         "level": "info",
@@ -1072,24 +1095,6 @@
         "level": "ok",
         "appId": "joolay-bds-database",
         "message": "umbrelOS now sees BDS Database 0.11.8"
-      },
-      {
-        "t": 1796236538747,
-        "level": "warn",
-        "appId": "joolay-bds-database",
-        "message": "New version on the repo, umbrelOS has not seen it yet: BDS Database 0.11.8 (umbrelOS lists 0.11.7)"
-      },
-      {
-        "t": 1796230394949,
-        "level": "info",
-        "appId": null,
-        "message": "Status feed sent after updating BDS Database (3 s)"
-      },
-      {
-        "t": 1796230391898,
-        "level": "ok",
-        "appId": "joolay-bds-database",
-        "message": "BDS Database updated to 0.11.7 (state: ready)"
       }
     ],
     "diagnose": [
