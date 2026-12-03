@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-12-03T11:36:07.115Z",
-  "changedAt": "2026-12-03T11:36:07.115Z",
-  "rev": 14718,
-  "sig": "35f782506d47b4a23c3935c6b30c21c26d3bde3411ff2d76ce2e84ad1b752862",
+  "at": "2026-12-03T11:37:07.113Z",
+  "changedAt": "2026-12-03T11:37:07.113Z",
+  "rev": 14719,
+  "sig": "f5faf3df82497364a7b5be2517f3cbdeb3f5492439134b81ad1616302c7a8af5",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1796297762405,
+      "at": 1796297822418,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,6 +37,11 @@
         "created": ""
       },
       "proxies": [
+        {
+          "name": "cctv",
+          "status": "Running",
+          "paused": false
+        },
         {
           "name": "openclaw",
           "status": "Running",
@@ -196,11 +201,6 @@
           "name": "joolzapp",
           "status": "Running",
           "paused": false
-        },
-        {
-          "name": "cctv",
-          "status": "Running",
-          "paused": false
         }
       ],
       "wanted": [],
@@ -357,7 +357,7 @@
             "name": "joolay-bds-database_web_1",
             "image": "ghcr.io/joolay/bds-database:0.11.30",
             "state": "running",
-            "status": "Up 3 minutes (healthy)",
+            "status": "Up 4 minutes (healthy)",
             "policy": "on-failure",
             "self": false
           }
@@ -1075,7 +1075,7 @@
         "name": "joolay-bds-database_web_1",
         "image": "ghcr.io/joolay/bds-database:0.11.30",
         "state": "running",
-        "status": "Up 3 minutes (healthy)",
+        "status": "Up 4 minutes (healthy)",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
