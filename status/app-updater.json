@@ -1,9 +1,9 @@
 {
   "app": "app-updater",
-  "at": "2026-12-03T21:32:44.938Z",
-  "changedAt": "2026-12-03T21:32:44.938Z",
-  "rev": 10743,
-  "sig": "871907d7ddcb1bed18df18950b6ff4172eba87f620cd1de697bc1d166f66750b",
+  "at": "2026-12-03T21:35:44.949Z",
+  "changedAt": "2026-12-03T21:35:44.949Z",
+  "rev": 10744,
+  "sig": "6af18b14d34974dc574cd54ec2dc2555844d138f20d098c481fc533f24fe481c",
   "seenClaude": 0,
   "data": {
     "version": "1.11.0",
@@ -46,6 +46,26 @@
       "retryAt": null
     },
     "apps": [
+      {
+        "id": "joolay-neighbourhood-watch",
+        "name": "Neighbourhood Watch",
+        "version": "1.2.0",
+        "latest": "1.2.1",
+        "update": true,
+        "state": "ready",
+        "store": {
+          "id": "joolzapp",
+          "name": "JoolzApp",
+          "raw": "joolay"
+        },
+        "mode": "off",
+        "hidden": false,
+        "busy": false,
+        "progress": null,
+        "detectedAt": 1796333718254,
+        "result": null,
+        "waiting": false
+      },
       {
         "id": "adguard-home",
         "name": "AdGuard Home",
@@ -360,26 +380,6 @@
           "raw": "joolay"
         },
         "mode": "immediate",
-        "hidden": false,
-        "busy": false,
-        "progress": null,
-        "detectedAt": null,
-        "result": null,
-        "waiting": false
-      },
-      {
-        "id": "joolay-neighbourhood-watch",
-        "name": "Neighbourhood Watch",
-        "version": "1.2.0",
-        "latest": "1.2.0",
-        "update": false,
-        "state": "ready",
-        "store": {
-          "id": "joolzapp",
-          "name": "JoolzApp",
-          "raw": "joolay"
-        },
-        "mode": "off",
         "hidden": false,
         "busy": false,
         "progress": null,
@@ -710,35 +710,39 @@
       "waiting": {},
       "last": [],
       "error": null,
-      "at": 1796333536352
+      "at": 1796333733566
     },
     "check": {
-      "at": 1796333536496,
+      "at": 1796333733726,
       "error": null,
       "registryProc": "appStore.registry",
       "registryCount": 425
     },
     "repo": {
-      "at": 1796333536342,
+      "at": 1796333657846,
       "error": null,
-      "pending": [
-        {
-          "id": "joolay-neighbourhood-watch",
-          "name": "Neighbourhood Watch",
-          "repo": "1.2.1",
-          "umbrel": "1.2.0",
-          "kind": "update"
-        }
-      ]
+      "pending": []
     },
     "storeRefresh": {
-      "ask": true,
+      "ask": false,
       "phase": "idle",
       "running": false,
       "result": null,
       "removed": false
     },
     "log": [
+      {
+        "t": 1796333718254,
+        "level": "info",
+        "appId": "joolay-neighbourhood-watch",
+        "message": "Update available: Neighbourhood Watch 1.2.0 → 1.2.1"
+      },
+      {
+        "t": 1796333718253,
+        "level": "ok",
+        "appId": "joolay-neighbourhood-watch",
+        "message": "umbrelOS now sees Neighbourhood Watch 1.2.1"
+      },
       {
         "t": 1796333536342,
         "level": "warn",
@@ -1086,18 +1090,6 @@
         "level": "ok",
         "appId": "joolay-portal-admin",
         "message": "umbrelOS now sees Portal Admin 0.43.9"
-      },
-      {
-        "t": 1796288522220,
-        "level": "ok",
-        "appId": "joolay-routing-reporter",
-        "message": "umbrelOS now sees Port Master 1.10.3"
-      },
-      {
-        "t": 1796288522220,
-        "level": "ok",
-        "appId": "joolay-listify",
-        "message": "umbrelOS now sees Listify 1.2.0"
       }
     ],
     "diagnose": [
