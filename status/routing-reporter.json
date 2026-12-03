@@ -1,9 +1,9 @@
 {
   "app": "routing-reporter",
-  "at": "2026-12-03T19:34:43.247Z",
-  "changedAt": "2026-12-03T19:34:43.247Z",
-  "rev": 14559,
-  "sig": "72503c3d2373b65bb85666f04828591e6bc3253b372ef67195b73d1bb0056a7b",
+  "at": "2026-12-03T19:35:43.246Z",
+  "changedAt": "2026-12-03T19:35:43.246Z",
+  "rev": 14560,
+  "sig": "b5469b6b63b482ec170c156ccf527eb8c882a24d4164de02989ec7c6b663c8f8",
   "seenClaude": 0,
   "data": {
     "tsdproxy": {
@@ -17,54 +17,6 @@
       "pausedByPortMaster": [],
       "writeError": "",
       "proxies": [
-        {
-          "name": "home-assistant",
-          "status": "Running"
-        },
-        {
-          "name": "joolztv",
-          "status": "Running"
-        },
-        {
-          "name": "joolzapp",
-          "status": "Running"
-        },
-        {
-          "name": "webcheck",
-          "status": "Running"
-        },
-        {
-          "name": "cctv",
-          "status": "Running"
-        },
-        {
-          "name": "shutterworth",
-          "status": "Running"
-        },
-        {
-          "name": "atvloadly",
-          "status": "Running"
-        },
-        {
-          "name": "wallos",
-          "status": "Running"
-        },
-        {
-          "name": "anything-llm",
-          "status": "Running"
-        },
-        {
-          "name": "openclaw",
-          "status": "Running"
-        },
-        {
-          "name": "theme-editor",
-          "status": "Running"
-        },
-        {
-          "name": "listify",
-          "status": "Running"
-        },
         {
           "name": "app-updater",
           "status": "Running"
@@ -99,6 +51,10 @@
         },
         {
           "name": "tv-remote",
+          "status": "Running"
+        },
+        {
+          "name": "neighbourhood-watch",
           "status": "Running"
         },
         {
@@ -148,12 +104,60 @@
         {
           "name": "port-master",
           "status": "Running"
+        },
+        {
+          "name": "home-assistant",
+          "status": "Running"
+        },
+        {
+          "name": "joolztv",
+          "status": "Running"
+        },
+        {
+          "name": "joolzapp",
+          "status": "Running"
+        },
+        {
+          "name": "webcheck",
+          "status": "Running"
+        },
+        {
+          "name": "cctv",
+          "status": "Running"
+        },
+        {
+          "name": "shutterworth",
+          "status": "Running"
+        },
+        {
+          "name": "atvloadly",
+          "status": "Running"
+        },
+        {
+          "name": "wallos",
+          "status": "Running"
+        },
+        {
+          "name": "anything-llm",
+          "status": "Running"
+        },
+        {
+          "name": "openclaw",
+          "status": "Running"
+        },
+        {
+          "name": "theme-editor",
+          "status": "Running"
+        },
+        {
+          "name": "listify",
+          "status": "Running"
         }
       ]
     },
     "names": {
       "auto": true,
-      "keptByPortMaster": 32,
+      "keptByPortMaster": 33,
       "withoutName": 0,
       "problems": [],
       "lastError": "",
@@ -436,6 +440,20 @@
         "name": "BDS Database",
         "kind": "published",
         "state": "up"
+      },
+      {
+        "port": 3935,
+        "app": "joolay-neighbourhood-watch",
+        "name": "Neighbourhood Watch",
+        "kind": "app",
+        "state": "checking"
+      },
+      {
+        "port": 3936,
+        "app": "joolay-neighbourhood-watch",
+        "name": "Neighbourhood Watch",
+        "kind": "published",
+        "state": "checking"
       },
       {
         "port": 5400,
@@ -759,7 +777,7 @@
       {
         "id": "joolay-bds-database",
         "name": "BDS Database",
-        "version": "0.11.31",
+        "version": "0.11.32",
         "joolzapp": true,
         "portal": "locked",
         "port": 3931,
@@ -1251,6 +1269,56 @@
             "status": 200,
             "error": "",
             "since": 1796325290196
+          }
+        ]
+      },
+      {
+        "id": "joolay-neighbourhood-watch",
+        "name": "Neighbourhood Watch",
+        "version": "1.0.0",
+        "joolzapp": true,
+        "portal": "auto",
+        "port": 3935,
+        "hostPorts": [
+          3936
+        ],
+        "published": "public",
+        "routes": [
+          {
+            "key": "lan",
+            "url": "http://host.docker.internal:3935/",
+            "state": "up",
+            "ignored": false,
+            "status": 200,
+            "error": "",
+            "since": 1796326502981
+          },
+          {
+            "key": "local",
+            "url": "http://umbrel.local:3935/",
+            "state": "up",
+            "ignored": false,
+            "status": 200,
+            "error": "",
+            "since": 1796326502987
+          },
+          {
+            "key": "tailscale",
+            "url": "http://100.118.10.62:3935/",
+            "state": "up",
+            "ignored": false,
+            "status": 200,
+            "error": "",
+            "since": 1796326502990
+          },
+          {
+            "key": "public",
+            "url": "https://neighbourhood-watch.macaw-chroma.ts.net/",
+            "state": "checking",
+            "ignored": false,
+            "status": 0,
+            "error": "name not found (DNS)",
+            "since": 1796326506740
           }
         ]
       },
