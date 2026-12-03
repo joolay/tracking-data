@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-12-03T02:22:06.311Z",
-  "changedAt": "2026-12-03T02:22:06.311Z",
-  "rev": 14185,
-  "sig": "51cbcda9a3447822c3e9c16e83917e6a43e26a8894fc04bab989cfbb02b902da",
+  "at": "2026-12-03T02:23:06.309Z",
+  "changedAt": "2026-12-03T02:23:06.309Z",
+  "rev": 14186,
+  "sig": "9589435aa3fed4d06bcc7a851196d73a9deff20d35f180a3cc27a55821943f7d",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1796264517758,
+      "at": 1796264577766,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,6 +37,21 @@
         "created": ""
       },
       "proxies": [
+        {
+          "name": "cctv",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "openclaw",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "open-webui",
+          "status": "Running",
+          "paused": false
+        },
         {
           "name": "port-master",
           "status": "Running",
@@ -186,21 +201,6 @@
           "name": "joolzapp",
           "status": "Running",
           "paused": false
-        },
-        {
-          "name": "cctv",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "openclaw",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "open-webui",
-          "status": "Running",
-          "paused": false
         }
       ],
       "wanted": [],
@@ -237,7 +237,7 @@
             "name": "adguard-home_server_1",
             "image": "adguard/adguardhome:v1.0.1@sha256:[hidden]",
             "state": "running",
-            "status": "Up 44 minutes",
+            "status": "Up 45 minutes",
             "policy": "on-failure",
             "self": false
           }
@@ -285,7 +285,7 @@
             "name": "home-assistant_server_1",
             "image": "homeassistant/home-assistant:2026.12.0@sha256:[hidden]",
             "state": "running",
-            "status": "Up 41 minutes",
+            "status": "Up 42 minutes",
             "policy": "no",
             "self": false
           }
@@ -309,7 +309,7 @@
             "name": "joolay-app-updater_web_1",
             "image": "ghcr.io/joolay/app-updater:1.11.0",
             "state": "running",
-            "status": "Up 29 hours (healthy)",
+            "status": "Up 30 hours (healthy)",
             "policy": "on-failure",
             "self": false
           }
@@ -1062,7 +1062,7 @@
             "name": "yuvomi_web_1",
             "image": "ghcr.io/ulsklyc/yuvomi:2.98.0@sha256:[hidden]",
             "state": "running",
-            "status": "Up 37 minutes",
+            "status": "Up 38 minutes",
             "policy": "on-failure",
             "self": false
           }
@@ -1075,7 +1075,7 @@
         "name": "yuvomi_web_1",
         "image": "ghcr.io/ulsklyc/yuvomi:2.98.0@sha256:[hidden]",
         "state": "running",
-        "status": "Up 37 minutes",
+        "status": "Up 38 minutes",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
@@ -1090,7 +1090,7 @@
         "name": "home-assistant_server_1",
         "image": "homeassistant/home-assistant:2026.12.0@sha256:[hidden]",
         "state": "running",
-        "status": "Up 41 minutes",
+        "status": "Up 42 minutes",
         "restartPolicy": "no",
         "restarts": 0,
         "exitCode": 0,
@@ -1105,7 +1105,7 @@
         "name": "adguard-home_server_1",
         "image": "adguard/adguardhome:v1.0.1@sha256:[hidden]",
         "state": "running",
-        "status": "Up 44 minutes",
+        "status": "Up 45 minutes",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
@@ -1151,7 +1151,7 @@
         "name": "joolay-app-updater_web_1",
         "image": "ghcr.io/joolay/app-updater:1.11.0",
         "state": "running",
-        "status": "Up 29 hours (healthy)",
+        "status": "Up 30 hours (healthy)",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
