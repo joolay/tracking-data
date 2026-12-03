@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-12-03T11:12:07.006Z",
-  "changedAt": "2026-12-03T11:12:07.006Z",
-  "rev": 14694,
-  "sig": "db88b6a40ca0f92e1d1d33748c04eaa533d08c04b11989cb0d63cb50436a7336",
+  "at": "2026-12-03T11:13:07.023Z",
+  "changedAt": "2026-12-03T11:13:07.023Z",
+  "rev": 14695,
+  "sig": "5461ae1f78caf7950d2f415e63934fed2489f43efd050399c46630fb840634fd",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1796296322069,
+      "at": 1796296382081,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,6 +37,26 @@
         "created": ""
       },
       "proxies": [
+        {
+          "name": "open-webui",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "port-master",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "app-updater",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "bds-database",
+          "status": "Running",
+          "paused": false
+        },
         {
           "name": "paperclip",
           "status": "Running",
@@ -179,26 +199,6 @@
         },
         {
           "name": "openclaw",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "open-webui",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "port-master",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "app-updater",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "bds-database",
           "status": "Running",
           "paused": false
         }
@@ -353,11 +353,11 @@
         "protected": false,
         "containers": [
           {
-            "id": "e0e0d56def42",
+            "id": "5cf744143c44",
             "name": "joolay-bds-database_web_1",
-            "image": "ghcr.io/joolay/bds-database:0.11.28",
+            "image": "ghcr.io/joolay/bds-database:0.11.29",
             "state": "running",
-            "status": "Up 29 minutes (healthy)",
+            "status": "Up 2 seconds (health: starting)",
             "policy": "on-failure",
             "self": false
           }
@@ -1071,17 +1071,17 @@
     ],
     "containers": [
       {
-        "id": "e0e0d56def42",
+        "id": "5cf744143c44",
         "name": "joolay-bds-database_web_1",
-        "image": "ghcr.io/joolay/bds-database:0.11.28",
+        "image": "ghcr.io/joolay/bds-database:0.11.29",
         "state": "running",
-        "status": "Up 29 minutes (healthy)",
+        "status": "Up 2 seconds (health: starting)",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
         "oomKilled": false,
-        "health": "healthy",
-        "startedAt": "2026-12-03T10:42:20.915654745Z",
+        "health": "starting",
+        "startedAt": "2026-12-03T11:13:04.416193732Z",
         "finishedAt": "0001-01-01T00:00:00Z",
         "error": "",
         "problem": false
