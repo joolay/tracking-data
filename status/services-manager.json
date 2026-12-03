@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-12-03T01:44:06.176Z",
-  "changedAt": "2026-12-03T01:44:06.176Z",
-  "rev": 14147,
-  "sig": "1041dc918213f631935ad413a9361048af4e1801e5eb511221196a42c470c296",
+  "at": "2026-12-03T01:45:06.198Z",
+  "changedAt": "2026-12-03T01:45:06.198Z",
+  "rev": 14148,
+  "sig": "966018db09e81cc2fac3caa257147fdda7a175d15bf48e1d89cfb0482b5c9d95",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1796262237497,
+      "at": 1796262297509,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,11 +37,6 @@
         "created": ""
       },
       "proxies": [
-        {
-          "name": "atvloadly",
-          "status": "Running",
-          "paused": false
-        },
         {
           "name": "yuvomi",
           "status": "Running",
@@ -201,6 +196,11 @@
           "name": "pocketbase",
           "status": "Running",
           "paused": false
+        },
+        {
+          "name": "atvloadly",
+          "status": "Running",
+          "paused": false
         }
       ],
       "wanted": [],
@@ -237,7 +237,7 @@
             "name": "adguard-home_server_1",
             "image": "adguard/adguardhome:v1.0.1@sha256:[hidden]",
             "state": "running",
-            "status": "Up 6 minutes",
+            "status": "Up 7 minutes",
             "policy": "on-failure",
             "self": false
           }
@@ -285,7 +285,7 @@
             "name": "home-assistant_server_1",
             "image": "homeassistant/home-assistant:2026.12.0@sha256:[hidden]",
             "state": "running",
-            "status": "Up 3 minutes",
+            "status": "Up 4 minutes",
             "policy": "no",
             "self": false
           }
@@ -1058,11 +1058,11 @@
         "protected": false,
         "containers": [
           {
-            "id": "d75daf36901d",
+            "id": "e9a90e0b522d",
             "name": "yuvomi_web_1",
-            "image": "ghcr.io/ulsklyc/yuvomi:2.97.0@sha256:[hidden]",
+            "image": "ghcr.io/ulsklyc/yuvomi:2.98.0@sha256:[hidden]",
             "state": "running",
-            "status": "Up 2 days",
+            "status": "Up 18 seconds",
             "policy": "on-failure",
             "self": false
           }
@@ -1071,11 +1071,26 @@
     ],
     "containers": [
       {
+        "id": "e9a90e0b522d",
+        "name": "yuvomi_web_1",
+        "image": "ghcr.io/ulsklyc/yuvomi:2.98.0@sha256:[hidden]",
+        "state": "running",
+        "status": "Up 18 seconds",
+        "restartPolicy": "on-failure",
+        "restarts": 0,
+        "exitCode": 0,
+        "oomKilled": false,
+        "startedAt": "2026-12-03T01:44:47.207235913Z",
+        "finishedAt": "0001-01-01T00:00:00Z",
+        "error": "",
+        "problem": false
+      },
+      {
         "id": "e44c18cc3f90",
         "name": "home-assistant_server_1",
         "image": "homeassistant/home-assistant:2026.12.0@sha256:[hidden]",
         "state": "running",
-        "status": "Up 3 minutes",
+        "status": "Up 4 minutes",
         "restartPolicy": "no",
         "restarts": 0,
         "exitCode": 0,
@@ -1090,7 +1105,7 @@
         "name": "adguard-home_server_1",
         "image": "adguard/adguardhome:v1.0.1@sha256:[hidden]",
         "state": "running",
-        "status": "Up 6 minutes",
+        "status": "Up 7 minutes",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
@@ -1175,21 +1190,6 @@
         "oomKilled": false,
         "health": "healthy",
         "startedAt": "2026-12-01T14:13:37.026819128Z",
-        "finishedAt": "0001-01-01T00:00:00Z",
-        "error": "",
-        "problem": false
-      },
-      {
-        "id": "d75daf36901d",
-        "name": "yuvomi_web_1",
-        "image": "ghcr.io/ulsklyc/yuvomi:2.97.0@sha256:[hidden]",
-        "state": "running",
-        "status": "Up 2 days",
-        "restartPolicy": "on-failure",
-        "restarts": 0,
-        "exitCode": 0,
-        "oomKilled": false,
-        "startedAt": "2026-12-01T01:00:49.737057247Z",
         "finishedAt": "0001-01-01T00:00:00Z",
         "error": "",
         "problem": false
