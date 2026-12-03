@@ -1,19 +1,19 @@
 {
   "app": "services-manager",
-  "at": "2026-12-03T17:06:07.931Z",
-  "changedAt": "2026-12-03T17:06:07.931Z",
-  "rev": 15034,
-  "sig": "350ced94fe5ae32a1201ef3b21c3b0c26169a987acab701900e270b5b2bbaf4f",
+  "at": "2026-12-03T17:10:23.687Z",
+  "changedAt": "2026-12-03T17:10:23.687Z",
+  "rev": 15035,
+  "sig": "8d94280ca2d106d7b32de8c5681a7fd48e128d422f112d17e0a2017c4df384da",
   "seenClaude": 0,
   "data": {
     "umbrel": {
       "connected": false,
-      "base": "http://host.docker.internal",
-      "error": "Invalid token"
+      "base": null,
+      "error": null
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1796317566642,
+      "at": 1796317626653,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,6 +37,46 @@
         "created": ""
       },
       "proxies": [
+        {
+          "name": "webcheck",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "pocketbase",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "atvloadly",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "yuvomi",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "wallos",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "shutterworth",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "joolzapp",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "cctv",
+          "status": "Running",
+          "paused": false
+        },
         {
           "name": "openclaw",
           "status": "Running",
@@ -161,46 +201,6 @@
           "name": "listify",
           "status": "Running",
           "paused": false
-        },
-        {
-          "name": "webcheck",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "pocketbase",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "atvloadly",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "yuvomi",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "wallos",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "shutterworth",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "joolzapp",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "cctv",
-          "status": "Running",
-          "paused": false
         }
       ],
       "wanted": [],
@@ -233,11 +233,11 @@
         "protected": false,
         "containers": [
           {
-            "id": "85dca24e1367",
+            "id": "b3cd5ea34825",
             "name": "adguard-home_server_1",
             "image": "adguard/adguardhome:v1.0.1@sha256:[hidden]",
             "state": "running",
-            "status": "Up 15 hours",
+            "status": "Up 23 seconds",
             "policy": "on-failure",
             "self": false
           }
@@ -248,20 +248,20 @@
         "kind": "docker",
         "id": "anything-llm",
         "name": "anything-llm",
-        "state": "running",
+        "state": "stopped",
         "busy": false,
-        "on": true,
+        "on": false,
         "autoStart": null,
         "policy": "on-failure",
         "pinned": null,
         "protected": false,
         "containers": [
           {
-            "id": "cf586fbea545",
+            "id": "da6c2e2b8fa5",
             "name": "anything-llm_app_1",
             "image": "mintplexlabs/anythingllm:1.20.0@sha256:[hidden]",
-            "state": "running",
-            "status": "Up 6 days (healthy)",
+            "state": "created",
+            "status": "Created",
             "policy": "on-failure",
             "self": false
           }
@@ -281,11 +281,11 @@
         "protected": false,
         "containers": [
           {
-            "id": "e44c18cc3f90",
+            "id": "044a472d9cb3",
             "name": "home-assistant_server_1",
             "image": "homeassistant/home-assistant:2026.12.0@sha256:[hidden]",
             "state": "running",
-            "status": "Up 15 hours",
+            "status": "Up 18 seconds",
             "policy": "no",
             "self": false
           }
@@ -305,11 +305,11 @@
         "protected": false,
         "containers": [
           {
-            "id": "64fc77663398",
+            "id": "032f2803e06c",
             "name": "joolay-app-updater_web_1",
             "image": "ghcr.io/joolay/app-updater:1.11.0",
             "state": "running",
-            "status": "Up 44 hours (healthy)",
+            "status": "Up 29 seconds (health: starting)",
             "policy": "on-failure",
             "self": false
           }
@@ -329,11 +329,11 @@
         "protected": false,
         "containers": [
           {
-            "id": "3b58a099c68f",
+            "id": "74278363625e",
             "name": "joolay-atvloadly_web_1",
             "image": "bitxeno/atvloadly:v0.3.7",
             "state": "running",
-            "status": "Up 2 weeks",
+            "status": "Up 33 seconds",
             "policy": "on-failure",
             "self": false
           }
@@ -353,11 +353,11 @@
         "protected": false,
         "containers": [
           {
-            "id": "c98ac92a62c7",
+            "id": "e54c48ca0801",
             "name": "joolay-bds-database_web_1",
             "image": "ghcr.io/joolay/bds-database:0.11.31",
             "state": "running",
-            "status": "Up 3 hours (healthy)",
+            "status": "Up 27 seconds (health: starting)",
             "policy": "on-failure",
             "self": false
           }
@@ -377,11 +377,11 @@
         "protected": false,
         "containers": [
           {
-            "id": "bb3f8cc3bcdd",
+            "id": "d904c81b0c62",
             "name": "joolay-cctv_web_1",
             "image": "ghcr.io/joolay/cctv:1.0.4",
             "state": "running",
-            "status": "Up 7 days",
+            "status": "Up 22 seconds",
             "policy": "on-failure",
             "self": false
           }
@@ -392,20 +392,20 @@
         "kind": "docker",
         "id": "joolay-diner-bell",
         "name": "joolay-diner-bell",
-        "state": "running",
+        "state": "stopped",
         "busy": false,
-        "on": true,
+        "on": false,
         "autoStart": null,
         "policy": "on-failure",
         "pinned": null,
         "protected": false,
         "containers": [
           {
-            "id": "a8e4b3c8629d",
+            "id": "ad465f6d2afa",
             "name": "joolay-diner-bell_web_1",
             "image": "ghcr.io/joolay/diner-bell:2.2.0",
-            "state": "running",
-            "status": "Up 7 days",
+            "state": "created",
+            "status": "Created",
             "policy": "on-failure",
             "self": false
           }
@@ -416,20 +416,20 @@
         "kind": "docker",
         "id": "joolay-gatekeeper",
         "name": "joolay-gatekeeper",
-        "state": "running",
+        "state": "stopped",
         "busy": false,
-        "on": true,
+        "on": false,
         "autoStart": null,
         "policy": "on-failure",
         "pinned": null,
         "protected": false,
         "containers": [
           {
-            "id": "0b81c4f6d3b8",
+            "id": "400178b18543",
             "name": "joolay-gatekeeper_web_1",
             "image": "ghcr.io/joolay/gatekeeper:1.0.2",
-            "state": "running",
-            "status": "Up 7 days (healthy)",
+            "state": "created",
+            "status": "Created",
             "policy": "on-failure",
             "self": false
           }
@@ -449,11 +449,11 @@
         "protected": false,
         "containers": [
           {
-            "id": "6a254d7a25e6",
+            "id": "9a610141ff59",
             "name": "joolay-gym-guru_web_1",
             "image": "ghcr.io/joolay/gym-guru:1.0.0",
             "state": "running",
-            "status": "Up 7 days",
+            "status": "Up 19 seconds",
             "policy": "on-failure",
             "self": false
           }
@@ -464,20 +464,20 @@
         "kind": "docker",
         "id": "joolay-jab",
         "name": "joolay-jab",
-        "state": "running",
+        "state": "stopped",
         "busy": false,
-        "on": true,
+        "on": false,
         "autoStart": null,
         "policy": "on-failure",
         "pinned": null,
         "protected": false,
         "containers": [
           {
-            "id": "141c0a3db73c",
+            "id": "54466cf8b3fe",
             "name": "joolay-jab_web_1",
             "image": "ghcr.io/joolay/jab:1.3.0",
-            "state": "running",
-            "status": "Up 2 days (healthy)",
+            "state": "created",
+            "status": "Created",
             "policy": "on-failure",
             "self": false
           }
@@ -497,11 +497,11 @@
         "protected": false,
         "containers": [
           {
-            "id": "c88cd1d754ef",
+            "id": "76a734e47fa8",
             "name": "joolay-jolly-grocer_web_1",
             "image": "ghcr.io/joolay/jolly-grocer:1.6.0",
             "state": "running",
-            "status": "Up 4 days",
+            "status": "Up 22 seconds",
             "policy": "on-failure",
             "self": false
           }
@@ -521,20 +521,20 @@
         "protected": false,
         "containers": [
           {
-            "id": "e92d34d92dc4",
+            "id": "ef64847e8cc7",
             "name": "joolay-joolztv_server_1",
             "image": "tsaridas/stremio-docker:latest",
             "state": "running",
-            "status": "Up 4 days",
+            "status": "Up 21 seconds",
             "policy": "on-failure",
             "self": false
           },
           {
-            "id": "3ae89f98e8d2",
+            "id": "3e3cad0f2d83",
             "name": "joolay-joolztv_web_1",
             "image": "ghcr.io/joolay/joolztv:1.18.7",
-            "state": "running",
-            "status": "Up 4 days",
+            "state": "created",
+            "status": "Created",
             "policy": "on-failure",
             "self": false
           }
@@ -554,11 +554,11 @@
         "protected": false,
         "containers": [
           {
-            "id": "0946d5594baa",
+            "id": "0cc68174d5f8",
             "name": "joolay-kiosk-manager_web_1",
             "image": "ghcr.io/joolay/kiosk-manager:1.2.1",
             "state": "running",
-            "status": "Up 7 days (healthy)",
+            "status": "Up 32 seconds (health: starting)",
             "policy": "on-failure",
             "self": false
           }
@@ -569,20 +569,20 @@
         "kind": "docker",
         "id": "joolay-listify",
         "name": "joolay-listify",
-        "state": "running",
+        "state": "stopped",
         "busy": false,
-        "on": true,
+        "on": false,
         "autoStart": null,
         "policy": "on-failure",
         "pinned": null,
         "protected": false,
         "containers": [
           {
-            "id": "4069ce2c72d3",
+            "id": "32ce10eaee51",
             "name": "joolay-listify_web_1",
             "image": "ghcr.io/joolay/listify:1.2.0",
-            "state": "running",
-            "status": "Up 7 days",
+            "state": "created",
+            "status": "Created",
             "policy": "on-failure",
             "self": false
           }
@@ -602,11 +602,11 @@
         "protected": false,
         "containers": [
           {
-            "id": "c652c53bbf98",
+            "id": "55b4edbe9ba8",
             "name": "joolay-portal_web_1",
             "image": "ghcr.io/joolay/portal-admin:0.43.9",
             "state": "running",
-            "status": "Up 3 days (healthy)",
+            "status": "Up 31 seconds (health: starting)",
             "policy": "on-failure",
             "self": false
           }
@@ -626,11 +626,11 @@
         "protected": false,
         "containers": [
           {
-            "id": "c65716bd054d",
+            "id": "2cf7849e4519",
             "name": "joolay-portal-admin_web_1",
             "image": "ghcr.io/joolay/portal-admin:0.43.9",
             "state": "running",
-            "status": "Up 3 days (healthy)",
+            "status": "Up 20 seconds (health: starting)",
             "policy": "on-failure",
             "self": false
           }
@@ -641,20 +641,20 @@
         "kind": "docker",
         "id": "joolay-project-tracker",
         "name": "joolay-project-tracker",
-        "state": "running",
+        "state": "stopped",
         "busy": false,
-        "on": true,
+        "on": false,
         "autoStart": null,
         "policy": "on-failure",
         "pinned": null,
         "protected": false,
         "containers": [
           {
-            "id": "86f22b040b02",
+            "id": "1be89e38f375",
             "name": "joolay-project-tracker_web_1",
             "image": "ghcr.io/joolay/project-tracker:1.10.0",
-            "state": "running",
-            "status": "Up 7 days",
+            "state": "created",
+            "status": "Created",
             "policy": "on-failure",
             "self": false
           }
@@ -674,11 +674,11 @@
         "protected": false,
         "containers": [
           {
-            "id": "e591b00cab05",
+            "id": "4cf4925c7f12",
             "name": "joolay-routing-reporter_web_1",
             "image": "ghcr.io/joolay/routing-reporter:1.10.3",
             "state": "running",
-            "status": "Up 7 days (healthy)",
+            "status": "Up 21 seconds (health: starting)",
             "policy": "on-failure",
             "self": false
           }
@@ -698,11 +698,11 @@
         "protected": true,
         "containers": [
           {
-            "id": "362cdc4783df",
+            "id": "60038297089c",
             "name": "joolay-services-manager_web_1",
             "image": "ghcr.io/joolay/services-manager:1.4.3",
             "state": "running",
-            "status": "Up 3 days (healthy)",
+            "status": "Up 28 seconds (health: starting)",
             "policy": "on-failure",
             "self": true
           }
@@ -722,11 +722,11 @@
         "protected": false,
         "containers": [
           {
-            "id": "baf370c99c1f",
+            "id": "4d60f757e1bb",
             "name": "joolay-shutterworth_web_1",
             "image": "ghcr.io/joolay/shutterworth:1.9.0",
             "state": "running",
-            "status": "Up 7 days",
+            "status": "Up 24 seconds",
             "policy": "on-failure",
             "self": false
           }
@@ -746,11 +746,11 @@
         "protected": false,
         "containers": [
           {
-            "id": "a342cc2e54ea",
+            "id": "11c39b0b2d59",
             "name": "joolay-theme-editor_web_1",
             "image": "ghcr.io/joolay/theme-editor:1.1.1",
             "state": "running",
-            "status": "Up 47 hours (healthy)",
+            "status": "Up 29 seconds (health: starting)",
             "policy": "on-failure",
             "self": false
           }
@@ -770,11 +770,11 @@
         "protected": false,
         "containers": [
           {
-            "id": "d25aa595ce68",
+            "id": "0c94f6770f74",
             "name": "joolay-tv-remote_web_1",
             "image": "ghcr.io/joolay/tv-remote:0.3.1",
             "state": "running",
-            "status": "Up 7 days (healthy)",
+            "status": "Up 22 seconds (health: starting)",
             "policy": "on-failure",
             "self": false
           }
@@ -794,11 +794,11 @@
         "protected": false,
         "containers": [
           {
-            "id": "d582aafd1172",
+            "id": "3f9e78ae7d11",
             "name": "kokoro_web_1",
             "image": "ghcr.io/remsky/kokoro-fastapi-cpu:v0.10.0@sha256:[hidden]",
             "state": "running",
-            "status": "Up 2 weeks",
+            "status": "Up 34 seconds",
             "policy": "on-failure",
             "self": false
           }
@@ -818,11 +818,11 @@
         "protected": false,
         "containers": [
           {
-            "id": "f0e9d8e1f43c",
+            "id": "0e7b907a37ca",
             "name": "ollama_ollama_1",
             "image": "ollama/ollama:0.40.19@sha256:[hidden]",
             "state": "running",
-            "status": "Up 4 days",
+            "status": "Up 20 seconds",
             "policy": "on-failure",
             "self": false
           }
@@ -833,20 +833,20 @@
         "kind": "docker",
         "id": "open-webui",
         "name": "open-webui",
-        "state": "running",
+        "state": "stopped",
         "busy": false,
-        "on": true,
+        "on": false,
         "autoStart": null,
         "policy": "on-failure",
         "pinned": null,
         "protected": false,
         "containers": [
           {
-            "id": "a3cc92068d5a",
+            "id": "9fd4612415cd",
             "name": "open-webui_web_1",
             "image": "ghcr.io/open-webui/open-webui:v0.13.5@sha256:[hidden]",
-            "state": "running",
-            "status": "Up 7 days (healthy)",
+            "state": "created",
+            "status": "Created",
             "policy": "on-failure",
             "self": false
           }
@@ -857,20 +857,20 @@
         "kind": "docker",
         "id": "openclaw",
         "name": "openclaw",
-        "state": "running",
+        "state": "stopped",
         "busy": false,
-        "on": true,
+        "on": false,
         "autoStart": null,
         "policy": "on-failure",
         "pinned": null,
         "protected": false,
         "containers": [
           {
-            "id": "5c4496ec4d8b",
+            "id": "3296e7c96aeb",
             "name": "openclaw_gateway_1",
             "image": "ghcr.io/getumbrel/openclaw-umbrel:2026.11.13@sha256:[hidden]",
-            "state": "running",
-            "status": "Up 34 hours",
+            "state": "created",
+            "status": "Created",
             "policy": "on-failure",
             "self": false
           }
@@ -881,20 +881,20 @@
         "kind": "docker",
         "id": "paperclip",
         "name": "paperclip",
-        "state": "running",
+        "state": "stopped",
         "busy": false,
-        "on": true,
+        "on": false,
         "autoStart": null,
         "policy": "on-failure",
         "pinned": null,
         "protected": false,
         "containers": [
           {
-            "id": "181305614cd1",
+            "id": "73e849a7628c",
             "name": "paperclip_server_1",
             "image": "ghcr.io/paperclipai/paperclip:2026.1106.0@sha256:[hidden]",
-            "state": "running",
-            "status": "Up 2 weeks",
+            "state": "created",
+            "status": "Created",
             "policy": "on-failure",
             "self": false
           }
@@ -914,11 +914,11 @@
         "protected": false,
         "containers": [
           {
-            "id": "3f742eff2717",
+            "id": "7bb70dd73ae6",
             "name": "pocketbase_app_1",
             "image": "ghcr.io/muchobien/pocketbase:0.40.6@sha256:[hidden]",
             "state": "running",
-            "status": "Up 2 weeks",
+            "status": "Up 20 seconds",
             "policy": "on-failure",
             "self": false
           }
@@ -938,11 +938,11 @@
         "protected": false,
         "containers": [
           {
-            "id": "ac90c464aae6",
+            "id": "07705d67f510",
             "name": "tailscale_web_1",
             "image": "tailscale/tailscale:v1.104.7@sha256:[hidden]",
             "state": "running",
-            "status": "Up 13 days",
+            "status": "Up 18 seconds",
             "policy": "on-failure",
             "self": false
           }
@@ -966,7 +966,7 @@
             "name": "tsdproxy-tsdproxy-1",
             "image": "almeidapaulopt/tsdproxy:2",
             "state": "running",
-            "status": "Up 3 days (healthy)",
+            "status": "Up 57 seconds (health: starting)",
             "policy": "unless-stopped",
             "self": false
           }
@@ -986,11 +986,11 @@
         "protected": false,
         "containers": [
           {
-            "id": "9496cccad953",
+            "id": "1bc3efeb5f11",
             "name": "tor_proxy",
             "image": "ghcr.io/getumbrel/tor:0.4.9.11@sha256:[hidden]",
             "state": "running",
-            "status": "Up 2 weeks",
+            "status": "Up 48 seconds",
             "policy": "on-failure",
             "self": false
           }
@@ -1001,20 +1001,20 @@
         "kind": "docker",
         "id": "wallos",
         "name": "wallos",
-        "state": "running",
+        "state": "stopped",
         "busy": false,
-        "on": true,
+        "on": false,
         "autoStart": null,
         "policy": "on-failure",
         "pinned": null,
         "protected": false,
         "containers": [
           {
-            "id": "f18a4072c0b6",
+            "id": "61e9099509e8",
             "name": "wallos_server_1",
             "image": "bellamy/wallos:5.13.0@sha256:[hidden]",
-            "state": "running",
-            "status": "Up 3 days (healthy)",
+            "state": "created",
+            "status": "Created",
             "policy": "on-failure",
             "self": false
           }
@@ -1034,11 +1034,11 @@
         "protected": false,
         "containers": [
           {
-            "id": "404de50cea2f",
+            "id": "44d3d27445f4",
             "name": "webcheck_server_1",
             "image": "ghcr.io/lissy93/web-check:2.4.0@sha256:[hidden]",
             "state": "running",
-            "status": "Up 2 weeks (healthy)",
+            "status": "Up 32 seconds (health: starting)",
             "policy": "on-failure",
             "self": false
           }
@@ -1058,11 +1058,11 @@
         "protected": false,
         "containers": [
           {
-            "id": "e9a90e0b522d",
+            "id": "b5517791718a",
             "name": "yuvomi_web_1",
             "image": "ghcr.io/ulsklyc/yuvomi:2.98.0@sha256:[hidden]",
             "state": "running",
-            "status": "Up 15 hours",
+            "status": "Up 33 seconds",
             "policy": "on-failure",
             "self": false
           }
@@ -1071,465 +1071,541 @@
     ],
     "containers": [
       {
-        "id": "c98ac92a62c7",
-        "name": "joolay-bds-database_web_1",
-        "image": "ghcr.io/joolay/bds-database:0.11.31",
+        "id": "9fd4612415cd",
+        "name": "open-webui_web_1",
+        "image": "ghcr.io/open-webui/open-webui:v0.13.5@sha256:[hidden]",
         "state": "running",
-        "status": "Up 3 hours (healthy)",
+        "status": "Up 37 seconds (health: starting)",
+        "restartPolicy": "on-failure",
+        "restarts": 0,
+        "exitCode": 0,
+        "oomKilled": false,
+        "health": "starting",
+        "startedAt": "2026-12-03T17:09:46.547392633Z",
+        "finishedAt": "0001-01-01T00:00:00Z",
+        "error": "",
+        "problem": false
+      },
+      {
+        "id": "b5517791718a",
+        "name": "yuvomi_web_1",
+        "image": "ghcr.io/ulsklyc/yuvomi:2.98.0@sha256:[hidden]",
+        "state": "running",
+        "status": "Up 54 seconds",
+        "restartPolicy": "on-failure",
+        "restarts": 0,
+        "exitCode": 0,
+        "oomKilled": false,
+        "startedAt": "2026-12-03T17:09:29.050707387Z",
+        "finishedAt": "0001-01-01T00:00:00Z",
+        "error": "",
+        "problem": false
+      },
+      {
+        "id": "da6c2e2b8fa5",
+        "name": "anything-llm_app_1",
+        "image": "mintplexlabs/anythingllm:1.20.0@sha256:[hidden]",
+        "state": "running",
+        "status": "Up 38 seconds (health: starting)",
+        "restartPolicy": "on-failure",
+        "restarts": 0,
+        "exitCode": 0,
+        "oomKilled": false,
+        "health": "starting",
+        "startedAt": "2026-12-03T17:09:44.836986712Z",
+        "finishedAt": "0001-01-01T00:00:00Z",
+        "error": "",
+        "problem": false
+      },
+      {
+        "id": "032f2803e06c",
+        "name": "joolay-app-updater_web_1",
+        "image": "ghcr.io/joolay/app-updater:1.11.0",
+        "state": "running",
+        "status": "Up 50 seconds (healthy)",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
         "oomKilled": false,
         "health": "healthy",
-        "startedAt": "2026-12-03T14:28:08.480766377Z",
+        "startedAt": "2026-12-03T17:09:33.175789157Z",
         "finishedAt": "0001-01-01T00:00:00Z",
         "error": "",
         "problem": false
       },
       {
-        "id": "e9a90e0b522d",
-        "name": "yuvomi_web_1",
-        "image": "ghcr.io/ulsklyc/yuvomi:2.98.0@sha256:[hidden]",
+        "id": "0c94f6770f74",
+        "name": "joolay-tv-remote_web_1",
+        "image": "ghcr.io/joolay/tv-remote:0.3.1",
         "state": "running",
-        "status": "Up 15 hours",
+        "status": "Up 42 seconds (healthy)",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
         "oomKilled": false,
-        "startedAt": "2026-12-03T01:44:47.207235913Z",
+        "health": "healthy",
+        "startedAt": "2026-12-03T17:09:40.986252482Z",
         "finishedAt": "0001-01-01T00:00:00Z",
         "error": "",
         "problem": false
       },
       {
-        "id": "e44c18cc3f90",
+        "id": "9a610141ff59",
+        "name": "joolay-gym-guru_web_1",
+        "image": "ghcr.io/joolay/gym-guru:1.0.0",
+        "state": "running",
+        "status": "Up 39 seconds",
+        "restartPolicy": "on-failure",
+        "restarts": 0,
+        "exitCode": 0,
+        "oomKilled": false,
+        "startedAt": "2026-12-03T17:09:43.831378162Z",
+        "finishedAt": "0001-01-01T00:00:00Z",
+        "error": "",
+        "problem": false
+      },
+      {
+        "id": "0e7b907a37ca",
+        "name": "ollama_ollama_1",
+        "image": "ollama/ollama:0.40.19@sha256:[hidden]",
+        "state": "running",
+        "status": "Up 40 seconds",
+        "restartPolicy": "on-failure",
+        "restarts": 0,
+        "exitCode": 0,
+        "oomKilled": false,
+        "startedAt": "2026-12-03T17:09:42.688029673Z",
+        "finishedAt": "0001-01-01T00:00:00Z",
+        "error": "",
+        "problem": false
+      },
+      {
+        "id": "4d60f757e1bb",
+        "name": "joolay-shutterworth_web_1",
+        "image": "ghcr.io/joolay/shutterworth:1.9.0",
+        "state": "running",
+        "status": "Up 45 seconds",
+        "restartPolicy": "on-failure",
+        "restarts": 0,
+        "exitCode": 0,
+        "oomKilled": false,
+        "startedAt": "2026-12-03T17:09:38.266216363Z",
+        "finishedAt": "0001-01-01T00:00:00Z",
+        "error": "",
+        "problem": false
+      },
+      {
+        "id": "44d3d27445f4",
+        "name": "webcheck_server_1",
+        "image": "ghcr.io/lissy93/web-check:2.4.0@sha256:[hidden]",
+        "state": "running",
+        "status": "Up 53 seconds (health: starting)",
+        "restartPolicy": "on-failure",
+        "restarts": 0,
+        "exitCode": 0,
+        "oomKilled": false,
+        "health": "starting",
+        "startedAt": "2026-12-03T17:09:30.446693222Z",
+        "finishedAt": "0001-01-01T00:00:00Z",
+        "error": "",
+        "problem": false
+      },
+      {
+        "id": "7bb70dd73ae6",
+        "name": "pocketbase_app_1",
+        "image": "ghcr.io/muchobien/pocketbase:0.40.6@sha256:[hidden]",
+        "state": "running",
+        "status": "Up 41 seconds",
+        "restartPolicy": "on-failure",
+        "restarts": 0,
+        "exitCode": 0,
+        "oomKilled": false,
+        "startedAt": "2026-12-03T17:09:42.451879975Z",
+        "finishedAt": "0001-01-01T00:00:00Z",
+        "error": "",
+        "problem": false
+      },
+      {
+        "id": "3296e7c96aeb",
+        "name": "openclaw_gateway_1",
+        "image": "ghcr.io/getumbrel/openclaw-umbrel:2026.11.13@sha256:[hidden]",
+        "state": "running",
+        "status": "Up 37 seconds",
+        "restartPolicy": "on-failure",
+        "restarts": 0,
+        "exitCode": 0,
+        "oomKilled": false,
+        "startedAt": "2026-12-03T17:09:46.133842156Z",
+        "finishedAt": "0001-01-01T00:00:00Z",
+        "error": "",
+        "problem": false
+      },
+      {
+        "id": "74278363625e",
+        "name": "joolay-atvloadly_web_1",
+        "image": "bitxeno/atvloadly:v0.3.7",
+        "state": "running",
+        "status": "Up 53 seconds",
+        "restartPolicy": "on-failure",
+        "restarts": 0,
+        "exitCode": 0,
+        "oomKilled": false,
+        "startedAt": "2026-12-03T17:09:29.88254952Z",
+        "finishedAt": "0001-01-01T00:00:00Z",
+        "error": "",
+        "problem": false
+      },
+      {
+        "id": "ad465f6d2afa",
+        "name": "joolay-diner-bell_web_1",
+        "image": "ghcr.io/joolay/diner-bell:2.2.0",
+        "state": "running",
+        "status": "Up 35 seconds",
+        "restartPolicy": "on-failure",
+        "restarts": 0,
+        "exitCode": 0,
+        "oomKilled": false,
+        "startedAt": "2026-12-03T17:09:48.398864752Z",
+        "finishedAt": "0001-01-01T00:00:00Z",
+        "error": "",
+        "problem": false
+      },
+      {
+        "id": "32ce10eaee51",
+        "name": "joolay-listify_web_1",
+        "image": "ghcr.io/joolay/listify:1.2.0",
+        "state": "running",
+        "status": "Up 37 seconds",
+        "restartPolicy": "on-failure",
+        "restarts": 0,
+        "exitCode": 0,
+        "oomKilled": false,
+        "startedAt": "2026-12-03T17:09:45.765494621Z",
+        "finishedAt": "0001-01-01T00:00:00Z",
+        "error": "",
+        "problem": false
+      },
+      {
+        "id": "54466cf8b3fe",
+        "name": "joolay-jab_web_1",
+        "image": "ghcr.io/joolay/jab:1.3.0",
+        "state": "running",
+        "status": "Up 39 seconds (health: starting)",
+        "restartPolicy": "on-failure",
+        "restarts": 0,
+        "exitCode": 0,
+        "oomKilled": false,
+        "health": "starting",
+        "startedAt": "2026-12-03T17:09:44.033124718Z",
+        "finishedAt": "0001-01-01T00:00:00Z",
+        "error": "",
+        "problem": false
+      },
+      {
+        "id": "76a734e47fa8",
+        "name": "joolay-jolly-grocer_web_1",
+        "image": "ghcr.io/joolay/jolly-grocer:1.6.0",
+        "state": "running",
+        "status": "Up 43 seconds",
+        "restartPolicy": "on-failure",
+        "restarts": 0,
+        "exitCode": 0,
+        "oomKilled": false,
+        "startedAt": "2026-12-03T17:09:40.546831148Z",
+        "finishedAt": "0001-01-01T00:00:00Z",
+        "error": "",
+        "problem": false
+      },
+      {
+        "id": "60038297089c",
+        "name": "joolay-services-manager_web_1",
+        "image": "ghcr.io/joolay/services-manager:1.4.3",
+        "state": "running",
+        "status": "Up 49 seconds (healthy)",
+        "restartPolicy": "on-failure",
+        "restarts": 0,
+        "exitCode": 0,
+        "oomKilled": false,
+        "health": "healthy",
+        "startedAt": "2026-12-03T17:09:34.542849885Z",
+        "finishedAt": "0001-01-01T00:00:00Z",
+        "error": "",
+        "problem": false
+      },
+      {
+        "id": "4cf4925c7f12",
+        "name": "joolay-routing-reporter_web_1",
+        "image": "ghcr.io/joolay/routing-reporter:1.10.3",
+        "state": "running",
+        "status": "Up 42 seconds (healthy)",
+        "restartPolicy": "on-failure",
+        "restarts": 0,
+        "exitCode": 0,
+        "oomKilled": false,
+        "health": "healthy",
+        "startedAt": "2026-12-03T17:09:41.295416522Z",
+        "finishedAt": "0001-01-01T00:00:00Z",
+        "error": "",
+        "problem": false
+      },
+      {
+        "id": "ef64847e8cc7",
+        "name": "joolay-joolztv_server_1",
+        "image": "tsaridas/stremio-docker:latest",
+        "state": "running",
+        "status": "Up 42 seconds",
+        "restartPolicy": "on-failure",
+        "restarts": 0,
+        "exitCode": 0,
+        "oomKilled": false,
+        "startedAt": "2026-12-03T17:09:41.511432738Z",
+        "finishedAt": "0001-01-01T00:00:00Z",
+        "error": "",
+        "problem": false
+      },
+      {
+        "id": "3e3cad0f2d83",
+        "name": "joolay-joolztv_web_1",
+        "image": "ghcr.io/joolay/joolztv:1.18.7",
+        "state": "running",
+        "status": "Up 24 seconds",
+        "restartPolicy": "on-failure",
+        "restarts": 0,
+        "exitCode": 0,
+        "oomKilled": false,
+        "startedAt": "2026-12-03T17:09:58.842897829Z",
+        "finishedAt": "0001-01-01T00:00:00Z",
+        "error": "",
+        "problem": false
+      },
+      {
+        "id": "55b4edbe9ba8",
+        "name": "joolay-portal_web_1",
+        "image": "ghcr.io/joolay/portal-admin:0.43.9",
+        "state": "running",
+        "status": "Up 51 seconds (healthy)",
+        "restartPolicy": "on-failure",
+        "restarts": 0,
+        "exitCode": 0,
+        "oomKilled": false,
+        "health": "healthy",
+        "startedAt": "2026-12-03T17:09:32.007722603Z",
+        "finishedAt": "0001-01-01T00:00:00Z",
+        "error": "",
+        "problem": false
+      },
+      {
+        "id": "b3cd5ea34825",
+        "name": "adguard-home_server_1",
+        "image": "adguard/adguardhome:v1.0.1@sha256:[hidden]",
+        "state": "running",
+        "status": "Up 44 seconds",
+        "restartPolicy": "on-failure",
+        "restarts": 0,
+        "exitCode": 0,
+        "oomKilled": false,
+        "startedAt": "2026-12-03T17:09:39.037258235Z",
+        "finishedAt": "0001-01-01T00:00:00Z",
+        "error": "",
+        "problem": false
+      },
+      {
+        "id": "e54c48ca0801",
+        "name": "joolay-bds-database_web_1",
+        "image": "ghcr.io/joolay/bds-database:0.11.31",
+        "state": "running",
+        "status": "Up 47 seconds (healthy)",
+        "restartPolicy": "on-failure",
+        "restarts": 0,
+        "exitCode": 0,
+        "oomKilled": false,
+        "health": "healthy",
+        "startedAt": "2026-12-03T17:09:35.666373428Z",
+        "finishedAt": "0001-01-01T00:00:00Z",
+        "error": "",
+        "problem": false
+      },
+      {
+        "id": "07705d67f510",
+        "name": "tailscale_web_1",
+        "image": "tailscale/tailscale:v1.104.7@sha256:[hidden]",
+        "state": "running",
+        "status": "Up 39 seconds",
+        "restartPolicy": "on-failure",
+        "restarts": 0,
+        "exitCode": 0,
+        "oomKilled": false,
+        "startedAt": "2026-12-03T17:09:44.266852702Z",
+        "finishedAt": "0001-01-01T00:00:00Z",
+        "error": "",
+        "problem": false
+      },
+      {
+        "id": "d904c81b0c62",
+        "name": "joolay-cctv_web_1",
+        "image": "ghcr.io/joolay/cctv:1.0.4",
+        "state": "running",
+        "status": "Up 43 seconds",
+        "restartPolicy": "on-failure",
+        "restarts": 0,
+        "exitCode": 0,
+        "oomKilled": false,
+        "startedAt": "2026-12-03T17:09:40.188701633Z",
+        "finishedAt": "0001-01-01T00:00:00Z",
+        "error": "",
+        "problem": false
+      },
+      {
+        "id": "400178b18543",
+        "name": "joolay-gatekeeper_web_1",
+        "image": "ghcr.io/joolay/gatekeeper:1.0.2",
+        "state": "running",
+        "status": "Up 38 seconds (health: starting)",
+        "restartPolicy": "on-failure",
+        "restarts": 0,
+        "exitCode": 0,
+        "oomKilled": false,
+        "health": "starting",
+        "startedAt": "2026-12-03T17:09:45.463874894Z",
+        "finishedAt": "0001-01-01T00:00:00Z",
+        "error": "",
+        "problem": false
+      },
+      {
+        "id": "2cf7849e4519",
+        "name": "joolay-portal-admin_web_1",
+        "image": "ghcr.io/joolay/portal-admin:0.43.9",
+        "state": "running",
+        "status": "Up 41 seconds (health: starting)",
+        "restartPolicy": "on-failure",
+        "restarts": 0,
+        "exitCode": 0,
+        "oomKilled": false,
+        "health": "starting",
+        "startedAt": "2026-12-03T17:09:42.204689914Z",
+        "finishedAt": "0001-01-01T00:00:00Z",
+        "error": "",
+        "problem": false
+      },
+      {
+        "id": "11c39b0b2d59",
+        "name": "joolay-theme-editor_web_1",
+        "image": "ghcr.io/joolay/theme-editor:1.1.1",
+        "state": "running",
+        "status": "Up 49 seconds (healthy)",
+        "restartPolicy": "on-failure",
+        "restarts": 0,
+        "exitCode": 0,
+        "oomKilled": false,
+        "health": "healthy",
+        "startedAt": "2026-12-03T17:09:33.837337698Z",
+        "finishedAt": "0001-01-01T00:00:00Z",
+        "error": "",
+        "problem": false
+      },
+      {
+        "id": "1be89e38f375",
+        "name": "joolay-project-tracker_web_1",
+        "image": "ghcr.io/joolay/project-tracker:1.10.0",
+        "state": "running",
+        "status": "Up 35 seconds",
+        "restartPolicy": "on-failure",
+        "restarts": 0,
+        "exitCode": 0,
+        "oomKilled": false,
+        "startedAt": "2026-12-03T17:09:47.808603091Z",
+        "finishedAt": "0001-01-01T00:00:00Z",
+        "error": "",
+        "problem": false
+      },
+      {
+        "id": "0cc68174d5f8",
+        "name": "joolay-kiosk-manager_web_1",
+        "image": "ghcr.io/joolay/kiosk-manager:1.2.1",
+        "state": "running",
+        "status": "Up 52 seconds (healthy)",
+        "restartPolicy": "on-failure",
+        "restarts": 0,
+        "exitCode": 0,
+        "oomKilled": false,
+        "health": "healthy",
+        "startedAt": "2026-12-03T17:09:30.686983902Z",
+        "finishedAt": "0001-01-01T00:00:00Z",
+        "error": "",
+        "problem": false
+      },
+      {
+        "id": "61e9099509e8",
+        "name": "wallos_server_1",
+        "image": "bellamy/wallos:5.13.0@sha256:[hidden]",
+        "state": "running",
+        "status": "Up 38 seconds (health: starting)",
+        "restartPolicy": "on-failure",
+        "restarts": 0,
+        "exitCode": 0,
+        "oomKilled": false,
+        "health": "starting",
+        "startedAt": "2026-12-03T17:09:45.106679797Z",
+        "finishedAt": "0001-01-01T00:00:00Z",
+        "error": "",
+        "problem": false
+      },
+      {
+        "id": "73e849a7628c",
+        "name": "paperclip_server_1",
+        "image": "ghcr.io/paperclipai/paperclip:2026.1106.0@sha256:[hidden]",
+        "state": "running",
+        "status": "Up 36 seconds",
+        "restartPolicy": "on-failure",
+        "restarts": 0,
+        "exitCode": 0,
+        "oomKilled": false,
+        "startedAt": "2026-12-03T17:09:47.180856061Z",
+        "finishedAt": "0001-01-01T00:00:00Z",
+        "error": "",
+        "problem": false
+      },
+      {
+        "id": "3f9e78ae7d11",
+        "name": "kokoro_web_1",
+        "image": "ghcr.io/remsky/kokoro-fastapi-cpu:v0.10.0@sha256:[hidden]",
+        "state": "running",
+        "status": "Up 54 seconds",
+        "restartPolicy": "on-failure",
+        "restarts": 0,
+        "exitCode": 0,
+        "oomKilled": false,
+        "startedAt": "2026-12-03T17:09:28.911936726Z",
+        "finishedAt": "0001-01-01T00:00:00Z",
+        "error": "",
+        "problem": false
+      },
+      {
+        "id": "044a472d9cb3",
         "name": "home-assistant_server_1",
         "image": "homeassistant/home-assistant:2026.12.0@sha256:[hidden]",
         "state": "running",
-        "status": "Up 15 hours",
+        "status": "Up 39 seconds",
         "restartPolicy": "no",
         "restarts": 0,
         "exitCode": 0,
         "oomKilled": false,
-        "startedAt": "2026-12-03T01:40:56.928207736Z",
+        "startedAt": "2026-12-03T17:09:44.568313755Z",
         "finishedAt": "0001-01-01T00:00:00Z",
         "error": "",
         "problem": false
       },
       {
-        "id": "85dca24e1367",
-        "name": "adguard-home_server_1",
-        "image": "adguard/adguardhome:v1.0.1@sha256:[hidden]",
+        "id": "1bc3efeb5f11",
+        "name": "tor_proxy",
+        "image": "ghcr.io/getumbrel/tor:0.4.9.11@sha256:[hidden]",
         "state": "running",
-        "status": "Up 15 hours",
+        "status": "Up About a minute",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
         "oomKilled": false,
-        "startedAt": "2026-12-03T01:38:03.303876813Z",
-        "finishedAt": "0001-01-01T00:00:00Z",
-        "error": "",
-        "problem": false
-      },
-      {
-        "id": "5c4496ec4d8b",
-        "name": "openclaw_gateway_1",
-        "image": "ghcr.io/getumbrel/openclaw-umbrel:2026.11.13@sha256:[hidden]",
-        "state": "running",
-        "status": "Up 34 hours",
-        "restartPolicy": "on-failure",
-        "restarts": 0,
-        "exitCode": 0,
-        "oomKilled": false,
-        "startedAt": "2026-12-02T07:00:26.405988513Z",
-        "finishedAt": "0001-01-01T00:00:00Z",
-        "error": "",
-        "problem": false
-      },
-      {
-        "id": "64fc77663398",
-        "name": "joolay-app-updater_web_1",
-        "image": "ghcr.io/joolay/app-updater:1.11.0",
-        "state": "running",
-        "status": "Up 44 hours (healthy)",
-        "restartPolicy": "on-failure",
-        "restarts": 0,
-        "exitCode": 0,
-        "oomKilled": false,
-        "health": "healthy",
-        "startedAt": "2026-12-01T20:52:38.05062316Z",
-        "finishedAt": "0001-01-01T00:00:00Z",
-        "error": "",
-        "problem": false
-      },
-      {
-        "id": "a342cc2e54ea",
-        "name": "joolay-theme-editor_web_1",
-        "image": "ghcr.io/joolay/theme-editor:1.1.1",
-        "state": "running",
-        "status": "Up 47 hours (healthy)",
-        "restartPolicy": "on-failure",
-        "restarts": 0,
-        "exitCode": 0,
-        "oomKilled": false,
-        "health": "healthy",
-        "startedAt": "2026-12-01T18:32:11.906466436Z",
-        "finishedAt": "0001-01-01T00:00:00Z",
-        "error": "",
-        "problem": false
-      },
-      {
-        "id": "141c0a3db73c",
-        "name": "joolay-jab_web_1",
-        "image": "ghcr.io/joolay/jab:1.3.0",
-        "state": "running",
-        "status": "Up 2 days (healthy)",
-        "restartPolicy": "on-failure",
-        "restarts": 0,
-        "exitCode": 0,
-        "oomKilled": false,
-        "health": "healthy",
-        "startedAt": "2026-12-01T14:13:37.026819128Z",
-        "finishedAt": "0001-01-01T00:00:00Z",
-        "error": "",
-        "problem": false
-      },
-      {
-        "id": "f18a4072c0b6",
-        "name": "wallos_server_1",
-        "image": "bellamy/wallos:5.13.0@sha256:[hidden]",
-        "state": "running",
-        "status": "Up 3 days (healthy)",
-        "restartPolicy": "on-failure",
-        "restarts": 0,
-        "exitCode": 0,
-        "oomKilled": false,
-        "health": "healthy",
-        "startedAt": "2026-11-30T01:00:31.516737842Z",
-        "finishedAt": "0001-01-01T00:00:00Z",
-        "error": "",
-        "problem": false
-      },
-      {
-        "id": "362cdc4783df",
-        "name": "joolay-services-manager_web_1",
-        "image": "ghcr.io/joolay/services-manager:1.4.3",
-        "state": "running",
-        "status": "Up 3 days (healthy)",
-        "restartPolicy": "on-failure",
-        "restarts": 0,
-        "exitCode": 0,
-        "oomKilled": false,
-        "health": "healthy",
-        "startedAt": "2026-11-29T20:02:55.858201641Z",
-        "finishedAt": "0001-01-01T00:00:00Z",
-        "error": "",
-        "problem": false
-      },
-      {
-        "id": "c652c53bbf98",
-        "name": "joolay-portal_web_1",
-        "image": "ghcr.io/joolay/portal-admin:0.43.9",
-        "state": "running",
-        "status": "Up 3 days (healthy)",
-        "restartPolicy": "on-failure",
-        "restarts": 0,
-        "exitCode": 0,
-        "oomKilled": false,
-        "health": "healthy",
-        "startedAt": "2026-11-29T20:02:51.123679701Z",
-        "finishedAt": "0001-01-01T00:00:00Z",
-        "error": "",
-        "problem": false
-      },
-      {
-        "id": "c65716bd054d",
-        "name": "joolay-portal-admin_web_1",
-        "image": "ghcr.io/joolay/portal-admin:0.43.9",
-        "state": "running",
-        "status": "Up 3 days (healthy)",
-        "restartPolicy": "on-failure",
-        "restarts": 0,
-        "exitCode": 0,
-        "oomKilled": false,
-        "health": "healthy",
-        "startedAt": "2026-11-29T20:02:51.075545156Z",
-        "finishedAt": "0001-01-01T00:00:00Z",
-        "error": "",
-        "problem": false
-      },
-      {
-        "id": "e92d34d92dc4",
-        "name": "joolay-joolztv_server_1",
-        "image": "tsaridas/stremio-docker:latest",
-        "state": "running",
-        "status": "Up 4 days",
-        "restartPolicy": "on-failure",
-        "restarts": 0,
-        "exitCode": 0,
-        "oomKilled": false,
-        "startedAt": "2026-11-29T16:32:50.977338271Z",
-        "finishedAt": "0001-01-01T00:00:00Z",
-        "error": "",
-        "problem": false
-      },
-      {
-        "id": "3ae89f98e8d2",
-        "name": "joolay-joolztv_web_1",
-        "image": "ghcr.io/joolay/joolztv:1.18.7",
-        "state": "running",
-        "status": "Up 4 days",
-        "restartPolicy": "on-failure",
-        "restarts": 0,
-        "exitCode": 0,
-        "oomKilled": false,
-        "startedAt": "2026-11-29T16:32:50.433455058Z",
-        "finishedAt": "0001-01-01T00:00:00Z",
-        "error": "",
-        "problem": false
-      },
-      {
-        "id": "c88cd1d754ef",
-        "name": "joolay-jolly-grocer_web_1",
-        "image": "ghcr.io/joolay/jolly-grocer:1.6.0",
-        "state": "running",
-        "status": "Up 4 days",
-        "restartPolicy": "on-failure",
-        "restarts": 0,
-        "exitCode": 0,
-        "oomKilled": false,
-        "startedAt": "2026-11-29T08:18:34.038846384Z",
-        "finishedAt": "0001-01-01T00:00:00Z",
-        "error": "",
-        "problem": false
-      },
-      {
-        "id": "f0e9d8e1f43c",
-        "name": "ollama_ollama_1",
-        "image": "ollama/ollama:0.40.19@sha256:[hidden]",
-        "state": "running",
-        "status": "Up 4 days",
-        "restartPolicy": "on-failure",
-        "restarts": 0,
-        "exitCode": 0,
-        "oomKilled": false,
-        "startedAt": "2026-11-29T01:14:46.424619755Z",
-        "finishedAt": "0001-01-01T00:00:00Z",
-        "error": "",
-        "problem": false
-      },
-      {
-        "id": "cf586fbea545",
-        "name": "anything-llm_app_1",
-        "image": "mintplexlabs/anythingllm:1.20.0@sha256:[hidden]",
-        "state": "running",
-        "status": "Up 6 days (healthy)",
-        "restartPolicy": "on-failure",
-        "restarts": 0,
-        "exitCode": 0,
-        "oomKilled": false,
-        "health": "healthy",
-        "startedAt": "2026-11-27T03:46:39.940769607Z",
-        "finishedAt": "0001-01-01T00:00:00Z",
-        "error": "",
-        "problem": false
-      },
-      {
-        "id": "a3cc92068d5a",
-        "name": "open-webui_web_1",
-        "image": "ghcr.io/open-webui/open-webui:v0.13.5@sha256:[hidden]",
-        "state": "running",
-        "status": "Up 7 days (healthy)",
-        "restartPolicy": "on-failure",
-        "restarts": 0,
-        "exitCode": 0,
-        "oomKilled": false,
-        "health": "healthy",
-        "startedAt": "2026-11-26T16:47:24.328612903Z",
-        "finishedAt": "0001-01-01T00:00:00Z",
-        "error": "",
-        "problem": false
-      },
-      {
-        "id": "0b81c4f6d3b8",
-        "name": "joolay-gatekeeper_web_1",
-        "image": "ghcr.io/joolay/gatekeeper:1.0.2",
-        "state": "running",
-        "status": "Up 7 days (healthy)",
-        "restartPolicy": "on-failure",
-        "restarts": 0,
-        "exitCode": 0,
-        "oomKilled": false,
-        "health": "healthy",
-        "startedAt": "2026-11-26T16:40:01.165171343Z",
-        "finishedAt": "0001-01-01T00:00:00Z",
-        "error": "",
-        "problem": false
-      },
-      {
-        "id": "6a254d7a25e6",
-        "name": "joolay-gym-guru_web_1",
-        "image": "ghcr.io/joolay/gym-guru:1.0.0",
-        "state": "running",
-        "status": "Up 7 days",
-        "restartPolicy": "on-failure",
-        "restarts": 0,
-        "exitCode": 0,
-        "oomKilled": false,
-        "startedAt": "2026-11-26T08:15:47.92280947Z",
-        "finishedAt": "0001-01-01T00:00:00Z",
-        "error": "",
-        "problem": false
-      },
-      {
-        "id": "e591b00cab05",
-        "name": "joolay-routing-reporter_web_1",
-        "image": "ghcr.io/joolay/routing-reporter:1.10.3",
-        "state": "running",
-        "status": "Up 7 days (healthy)",
-        "restartPolicy": "on-failure",
-        "restarts": 0,
-        "exitCode": 0,
-        "oomKilled": false,
-        "health": "healthy",
-        "startedAt": "2026-11-26T07:47:11.936047037Z",
-        "finishedAt": "0001-01-01T00:00:00Z",
-        "error": "",
-        "problem": false
-      },
-      {
-        "id": "d25aa595ce68",
-        "name": "joolay-tv-remote_web_1",
-        "image": "ghcr.io/joolay/tv-remote:0.3.1",
-        "state": "running",
-        "status": "Up 7 days (healthy)",
-        "restartPolicy": "on-failure",
-        "restarts": 0,
-        "exitCode": 0,
-        "oomKilled": false,
-        "health": "healthy",
-        "startedAt": "2026-11-25T21:49:36.340990099Z",
-        "finishedAt": "0001-01-01T00:00:00Z",
-        "error": "",
-        "problem": false
-      },
-      {
-        "id": "baf370c99c1f",
-        "name": "joolay-shutterworth_web_1",
-        "image": "ghcr.io/joolay/shutterworth:1.9.0",
-        "state": "running",
-        "status": "Up 7 days",
-        "restartPolicy": "on-failure",
-        "restarts": 0,
-        "exitCode": 0,
-        "oomKilled": false,
-        "startedAt": "2026-11-25T21:49:11.063819605Z",
-        "finishedAt": "0001-01-01T00:00:00Z",
-        "error": "",
-        "problem": false
-      },
-      {
-        "id": "86f22b040b02",
-        "name": "joolay-project-tracker_web_1",
-        "image": "ghcr.io/joolay/project-tracker:1.10.0",
-        "state": "running",
-        "status": "Up 7 days",
-        "restartPolicy": "on-failure",
-        "restarts": 0,
-        "exitCode": 0,
-        "oomKilled": false,
-        "startedAt": "2026-11-25T21:48:29.116382421Z",
-        "finishedAt": "0001-01-01T00:00:00Z",
-        "error": "",
-        "problem": false
-      },
-      {
-        "id": "4069ce2c72d3",
-        "name": "joolay-listify_web_1",
-        "image": "ghcr.io/joolay/listify:1.2.0",
-        "state": "running",
-        "status": "Up 7 days",
-        "restartPolicy": "on-failure",
-        "restarts": 0,
-        "exitCode": 0,
-        "oomKilled": false,
-        "startedAt": "2026-11-25T21:46:33.485907661Z",
-        "finishedAt": "0001-01-01T00:00:00Z",
-        "error": "",
-        "problem": false
-      },
-      {
-        "id": "0946d5594baa",
-        "name": "joolay-kiosk-manager_web_1",
-        "image": "ghcr.io/joolay/kiosk-manager:1.2.1",
-        "state": "running",
-        "status": "Up 7 days (healthy)",
-        "restartPolicy": "on-failure",
-        "restarts": 0,
-        "exitCode": 0,
-        "oomKilled": false,
-        "health": "healthy",
-        "startedAt": "2026-11-25T21:45:17.860643651Z",
-        "finishedAt": "0001-01-01T00:00:00Z",
-        "error": "",
-        "problem": false
-      },
-      {
-        "id": "a8e4b3c8629d",
-        "name": "joolay-diner-bell_web_1",
-        "image": "ghcr.io/joolay/diner-bell:2.2.0",
-        "state": "running",
-        "status": "Up 7 days",
-        "restartPolicy": "on-failure",
-        "restarts": 0,
-        "exitCode": 0,
-        "oomKilled": false,
-        "startedAt": "2026-11-25T21:43:30.465822978Z",
-        "finishedAt": "0001-01-01T00:00:00Z",
-        "error": "",
-        "problem": false
-      },
-      {
-        "id": "bb3f8cc3bcdd",
-        "name": "joolay-cctv_web_1",
-        "image": "ghcr.io/joolay/cctv:1.0.4",
-        "state": "running",
-        "status": "Up 7 days",
-        "restartPolicy": "on-failure",
-        "restarts": 0,
-        "exitCode": 0,
-        "oomKilled": false,
-        "startedAt": "2026-11-25T19:10:24.965856454Z",
-        "finishedAt": "0001-01-01T00:00:00Z",
-        "error": "",
-        "problem": false
-      },
-      {
-        "id": "ac90c464aae6",
-        "name": "tailscale_web_1",
-        "image": "tailscale/tailscale:v1.104.7@sha256:[hidden]",
-        "state": "running",
-        "status": "Up 13 days",
-        "restartPolicy": "on-failure",
-        "restarts": 0,
-        "exitCode": 0,
-        "oomKilled": false,
-        "startedAt": "2026-11-20T15:14:28.583291682Z",
-        "finishedAt": "0001-01-01T00:00:00Z",
-        "error": "",
-        "problem": false
-      },
-      {
-        "id": "181305614cd1",
-        "name": "paperclip_server_1",
-        "image": "ghcr.io/paperclipai/paperclip:2026.1106.0@sha256:[hidden]",
-        "state": "running",
-        "status": "Up 2 weeks",
-        "restartPolicy": "on-failure",
-        "restarts": 0,
-        "exitCode": 0,
-        "oomKilled": false,
-        "startedAt": "2026-11-18T05:57:01.697655626Z",
+        "startedAt": "2026-12-03T17:09:14.038951539Z",
         "finishedAt": "0001-01-01T00:00:00Z",
         "error": "",
         "problem": false
@@ -1539,90 +1615,14 @@
         "name": "tsdproxy-tsdproxy-1",
         "image": "almeidapaulopt/tsdproxy:2",
         "state": "running",
-        "status": "Up 3 days (healthy)",
+        "status": "Up About a minute (healthy)",
         "restartPolicy": "unless-stopped",
         "restarts": 0,
         "exitCode": 0,
         "oomKilled": false,
         "health": "healthy",
-        "startedAt": "2026-11-29T20:04:08.652935234Z",
-        "finishedAt": "2026-11-29T20:04:07.436832892Z",
-        "error": "",
-        "problem": false
-      },
-      {
-        "id": "3b58a099c68f",
-        "name": "joolay-atvloadly_web_1",
-        "image": "bitxeno/atvloadly:v0.3.7",
-        "state": "running",
-        "status": "Up 2 weeks",
-        "restartPolicy": "on-failure",
-        "restarts": 0,
-        "exitCode": 0,
-        "oomKilled": false,
-        "startedAt": "2026-11-18T05:55:39.697930667Z",
-        "finishedAt": "2026-11-18T05:55:12.749846634Z",
-        "error": "",
-        "problem": false
-      },
-      {
-        "id": "404de50cea2f",
-        "name": "webcheck_server_1",
-        "image": "ghcr.io/lissy93/web-check:2.4.0@sha256:[hidden]",
-        "state": "running",
-        "status": "Up 2 weeks (healthy)",
-        "restartPolicy": "on-failure",
-        "restarts": 0,
-        "exitCode": 0,
-        "oomKilled": false,
-        "health": "healthy",
-        "startedAt": "2026-11-18T05:55:43.622550547Z",
-        "finishedAt": "2026-11-18T05:55:12.750203137Z",
-        "error": "",
-        "problem": false
-      },
-      {
-        "id": "d582aafd1172",
-        "name": "kokoro_web_1",
-        "image": "ghcr.io/remsky/kokoro-fastapi-cpu:v0.10.0@sha256:[hidden]",
-        "state": "running",
-        "status": "Up 2 weeks",
-        "restartPolicy": "on-failure",
-        "restarts": 0,
-        "exitCode": 0,
-        "oomKilled": false,
-        "startedAt": "2026-11-18T05:55:40.442161806Z",
-        "finishedAt": "2026-11-18T05:55:12.690466532Z",
-        "error": "",
-        "problem": false
-      },
-      {
-        "id": "3f742eff2717",
-        "name": "pocketbase_app_1",
-        "image": "ghcr.io/muchobien/pocketbase:0.40.6@sha256:[hidden]",
-        "state": "running",
-        "status": "Up 2 weeks",
-        "restartPolicy": "on-failure",
-        "restarts": 0,
-        "exitCode": 0,
-        "oomKilled": false,
-        "startedAt": "2026-11-18T05:55:34.709789845Z",
-        "finishedAt": "2026-11-18T05:55:12.690791465Z",
-        "error": "",
-        "problem": false
-      },
-      {
-        "id": "9496cccad953",
-        "name": "tor_proxy",
-        "image": "ghcr.io/getumbrel/tor:0.4.9.11@sha256:[hidden]",
-        "state": "running",
-        "status": "Up 2 weeks",
-        "restartPolicy": "on-failure",
-        "restarts": 0,
-        "exitCode": 0,
-        "oomKilled": false,
-        "startedAt": "2026-11-18T05:55:29.632311196Z",
-        "finishedAt": "2026-11-18T05:55:12.663628812Z",
+        "startedAt": "2026-12-03T17:09:05.306615176Z",
+        "finishedAt": "2026-12-03T17:08:17.412430729Z",
         "error": "",
         "problem": false
       }
