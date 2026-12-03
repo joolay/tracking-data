@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-12-03T08:17:06.804Z",
-  "changedAt": "2026-12-03T08:17:06.804Z",
-  "rev": 14522,
-  "sig": "705735e7ff8fe19a2d54cf4693804c802df48730e41e76f9dad16726576c4d80",
+  "at": "2026-12-03T08:18:06.801Z",
+  "changedAt": "2026-12-03T08:18:06.801Z",
+  "rev": 14523,
+  "sig": "8ffc9cc2f9a750fe54098028de7c541b83c37a20f8b40820580a224e4eb292d4",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1796285820347,
+      "at": 1796285880349,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,6 +37,21 @@
         "created": ""
       },
       "proxies": [
+        {
+          "name": "openclaw",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "open-webui",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "port-master",
+          "status": "Running",
+          "paused": false
+        },
         {
           "name": "app-updater",
           "status": "Running",
@@ -184,21 +199,6 @@
         },
         {
           "name": "cctv",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "openclaw",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "open-webui",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "port-master",
           "status": "Running",
           "paused": false
         }
@@ -353,11 +353,11 @@
         "protected": false,
         "containers": [
           {
-            "id": "ba435a79d745",
+            "id": "f4c118116b05",
             "name": "joolay-bds-database_web_1",
-            "image": "ghcr.io/joolay/bds-database:0.11.22",
+            "image": "ghcr.io/joolay/bds-database:0.11.23",
             "state": "running",
-            "status": "Up 3 hours (healthy)",
+            "status": "Up 2 seconds (health: starting)",
             "policy": "on-failure",
             "self": false
           }
@@ -1071,17 +1071,17 @@
     ],
     "containers": [
       {
-        "id": "ba435a79d745",
+        "id": "f4c118116b05",
         "name": "joolay-bds-database_web_1",
-        "image": "ghcr.io/joolay/bds-database:0.11.22",
+        "image": "ghcr.io/joolay/bds-database:0.11.23",
         "state": "running",
-        "status": "Up 3 hours (healthy)",
+        "status": "Up 2 seconds (health: starting)",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
         "oomKilled": false,
-        "health": "healthy",
-        "startedAt": "2026-12-03T05:07:16.944138549Z",
+        "health": "starting",
+        "startedAt": "2026-12-03T08:18:04.747607476Z",
         "finishedAt": "0001-01-01T00:00:00Z",
         "error": "",
         "problem": false
