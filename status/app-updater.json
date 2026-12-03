@@ -1,9 +1,9 @@
 {
   "app": "app-updater",
-  "at": "2026-12-03T19:11:44.153Z",
-  "changedAt": "2026-12-03T19:11:44.153Z",
-  "rev": 10723,
-  "sig": "76709744465ec341ddac40e6ac72f935d6b56c6d7acf167b5bc1109de181de41",
+  "at": "2026-12-03T19:13:44.159Z",
+  "changedAt": "2026-12-03T19:13:44.159Z",
+  "rev": 10724,
+  "sig": "72e995eb2541c81286cf0061358e1bcb4d6eb8ce1777fdc1b8d0eb4b965c53bd",
   "seenClaude": 0,
   "data": {
     "version": "1.11.0",
@@ -680,16 +680,16 @@
       "waiting": {},
       "last": [],
       "error": null,
-      "at": 1796325084975
+      "at": 1796325206614
     },
     "check": {
-      "at": 1796325085126,
+      "at": 1796325206789,
       "error": null,
       "registryProc": "appStore.registry",
       "registryCount": 424
     },
     "repo": {
-      "at": 1796325084959,
+      "at": 1796325206602,
       "error": null,
       "pending": [
         {
@@ -698,6 +698,13 @@
           "repo": "1.0.0",
           "umbrel": null,
           "kind": "new"
+        },
+        {
+          "id": "joolay-routing-reporter",
+          "name": "Port Master",
+          "repo": "1.10.4",
+          "umbrel": "1.10.3",
+          "kind": "update"
         }
       ]
     },
@@ -709,6 +716,12 @@
       "removed": false
     },
     "log": [
+      {
+        "t": 1796325206602,
+        "level": "warn",
+        "appId": "joolay-routing-reporter",
+        "message": "New version on the repo, umbrelOS has not seen it yet: Port Master 1.10.4 (umbrelOS lists 1.10.3)"
+      },
       {
         "t": 1796325084960,
         "level": "warn",
@@ -1062,12 +1075,6 @@
         "level": "warn",
         "appId": "joolay-routing-reporter",
         "message": "New app on the repo, umbrelOS has not seen it yet: Port Master 1.10.3"
-      },
-      {
-        "t": 1796288522031,
-        "level": "warn",
-        "appId": "joolay-listify",
-        "message": "New app on the repo, umbrelOS has not seen it yet: Listify 1.2.0"
       }
     ],
     "diagnose": [
