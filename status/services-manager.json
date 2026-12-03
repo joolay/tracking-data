@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-12-03T14:28:07.625Z",
-  "changedAt": "2026-12-03T14:28:07.625Z",
-  "rev": 14883,
-  "sig": "edb3870f131147254927b9298d0cb819c2906e94fd978b1ba9b236c0c89aee4c",
+  "at": "2026-12-03T14:29:07.640Z",
+  "changedAt": "2026-12-03T14:29:07.640Z",
+  "rev": 14884,
+  "sig": "f3f270442f97080eb5c5605145a77c3cde2601193b018c12a67633486ddffc00",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1796308084711,
+      "at": 1796308144722,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,6 +37,21 @@
         "created": ""
       },
       "proxies": [
+        {
+          "name": "joolztv",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "project-tracker",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "listify",
+          "status": "Running",
+          "paused": false
+        },
         {
           "name": "webcheck",
           "status": "Running",
@@ -186,21 +201,6 @@
           "name": "ollama",
           "status": "Running",
           "paused": false
-        },
-        {
-          "name": "joolztv",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "project-tracker",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "listify",
-          "status": "Running",
-          "paused": false
         }
       ],
       "wanted": [],
@@ -214,8 +214,8 @@
       }
     },
     "summary": {
-      "containers": 35,
-      "running": 35,
+      "containers": 36,
+      "running": 36,
       "problems": []
     },
     "services": [
@@ -334,6 +334,30 @@
             "image": "bitxeno/atvloadly:v0.3.7",
             "state": "running",
             "status": "Up 2 weeks",
+            "policy": "on-failure",
+            "self": false
+          }
+        ]
+      },
+      {
+        "key": "docker:joolay-bds-database",
+        "kind": "docker",
+        "id": "joolay-bds-database",
+        "name": "joolay-bds-database",
+        "state": "running",
+        "busy": false,
+        "on": true,
+        "autoStart": null,
+        "policy": "on-failure",
+        "pinned": null,
+        "protected": false,
+        "containers": [
+          {
+            "id": "c98ac92a62c7",
+            "name": "joolay-bds-database_web_1",
+            "image": "ghcr.io/joolay/bds-database:0.11.31",
+            "state": "running",
+            "status": "Up 59 seconds (healthy)",
             "policy": "on-failure",
             "self": false
           }
@@ -1046,6 +1070,22 @@
       }
     ],
     "containers": [
+      {
+        "id": "c98ac92a62c7",
+        "name": "joolay-bds-database_web_1",
+        "image": "ghcr.io/joolay/bds-database:0.11.31",
+        "state": "running",
+        "status": "Up 59 seconds (healthy)",
+        "restartPolicy": "on-failure",
+        "restarts": 0,
+        "exitCode": 0,
+        "oomKilled": false,
+        "health": "healthy",
+        "startedAt": "2026-12-03T14:28:08.480766377Z",
+        "finishedAt": "0001-01-01T00:00:00Z",
+        "error": "",
+        "problem": false
+      },
       {
         "id": "e9a90e0b522d",
         "name": "yuvomi_web_1",
