@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-12-03T09:03:06.860Z",
-  "changedAt": "2026-12-03T09:03:06.860Z",
-  "rev": 14568,
-  "sig": "12fb45749df0dc4610124af724e1bc0dd79937b3cc0b0a81caaf30f2f6976368",
+  "at": "2026-12-03T09:04:06.862Z",
+  "changedAt": "2026-12-03T09:04:06.862Z",
+  "rev": 14569,
+  "sig": "f62d1cbd4d4a337b7bbf42df7a927be329ab5656ed866f2702c755532e2108e4",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1796288580581,
+      "at": 1796288640593,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,6 +37,21 @@
         "created": ""
       },
       "proxies": [
+        {
+          "name": "portaladmin",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "ollama",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "joolztv",
+          "status": "Running",
+          "paused": false
+        },
         {
           "name": "project-tracker",
           "status": "Running",
@@ -184,21 +199,6 @@
         },
         {
           "name": "kokoro",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "portaladmin",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "ollama",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "joolztv",
           "status": "Running",
           "paused": false
         }
@@ -357,7 +357,7 @@
             "name": "joolay-bds-database_web_1",
             "image": "ghcr.io/joolay/bds-database:0.11.25",
             "state": "running",
-            "status": "Up 36 seconds (healthy)",
+            "status": "Up About a minute (healthy)",
             "policy": "on-failure",
             "self": false
           }
@@ -1075,7 +1075,7 @@
         "name": "joolay-bds-database_web_1",
         "image": "ghcr.io/joolay/bds-database:0.11.25",
         "state": "running",
-        "status": "Up 37 seconds (healthy)",
+        "status": "Up About a minute (healthy)",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
