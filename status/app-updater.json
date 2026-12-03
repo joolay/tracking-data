@@ -1,9 +1,9 @@
 {
   "app": "app-updater",
-  "at": "2026-12-03T21:29:44.927Z",
-  "changedAt": "2026-12-03T20:59:44.771Z",
-  "rev": 10742,
-  "sig": "be3e91b08151c85455036afc27e17449ce9cfecefb6eb0eff0b272277cfb4a22",
+  "at": "2026-12-03T21:32:44.938Z",
+  "changedAt": "2026-12-03T21:32:44.938Z",
+  "rev": 10743,
+  "sig": "871907d7ddcb1bed18df18950b6ff4172eba87f620cd1de697bc1d166f66750b",
   "seenClaude": 0,
   "data": {
     "version": "1.11.0",
@@ -710,27 +710,41 @@
       "waiting": {},
       "last": [],
       "error": null,
-      "at": 1796333352921
+      "at": 1796333536352
     },
     "check": {
-      "at": 1796333353059,
+      "at": 1796333536496,
       "error": null,
       "registryProc": "appStore.registry",
       "registryCount": 425
     },
     "repo": {
-      "at": 1796333292503,
+      "at": 1796333536342,
       "error": null,
-      "pending": []
+      "pending": [
+        {
+          "id": "joolay-neighbourhood-watch",
+          "name": "Neighbourhood Watch",
+          "repo": "1.2.1",
+          "umbrel": "1.2.0",
+          "kind": "update"
+        }
+      ]
     },
     "storeRefresh": {
-      "ask": false,
+      "ask": true,
       "phase": "idle",
       "running": false,
       "result": null,
       "removed": false
     },
     "log": [
+      {
+        "t": 1796333536342,
+        "level": "warn",
+        "appId": "joolay-neighbourhood-watch",
+        "message": "New version on the repo, umbrelOS has not seen it yet: Neighbourhood Watch 1.2.1 (umbrelOS lists 1.2.0)"
+      },
       {
         "t": 1796330374102,
         "level": "info",
@@ -1084,12 +1098,6 @@
         "level": "ok",
         "appId": "joolay-listify",
         "message": "umbrelOS now sees Listify 1.2.0"
-      },
-      {
-        "t": 1796288522219,
-        "level": "ok",
-        "appId": "joolay-kiosk-manager",
-        "message": "umbrelOS now sees Kiosk Manager 1.2.1"
       }
     ],
     "diagnose": [
