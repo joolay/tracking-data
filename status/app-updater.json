@@ -1,9 +1,9 @@
 {
   "app": "app-updater",
-  "at": "2026-12-03T04:19:42.200Z",
-  "changedAt": "2026-12-03T04:19:42.200Z",
-  "rev": 10692,
-  "sig": "b18275f22e087edc99dfda0346043f132b44fb110488761fae0e53aba1c657d8",
+  "at": "2026-12-03T04:23:06.210Z",
+  "changedAt": "2026-12-03T04:23:06.210Z",
+  "rev": 10693,
+  "sig": "44fef48829b7aca2c00f47357cd1ac5f1bd594f6b95b28116155761fcd2a010c",
   "seenClaude": 0,
   "data": {
     "version": "1.11.0",
@@ -117,8 +117,8 @@
       {
         "id": "joolay-bds-database",
         "name": "BDS Database",
-        "version": "0.11.18",
-        "latest": "0.11.18",
+        "version": "0.11.20",
+        "latest": "0.11.20",
         "update": false,
         "state": "ready",
         "store": {
@@ -128,14 +128,18 @@
         },
         "mode": "immediate",
         "hidden": false,
-        "busy": false,
-        "progress": null,
+        "busy": true,
+        "progress": {
+          "phase": "finishing",
+          "since": 1796271772376,
+          "pct": 99
+        },
         "detectedAt": null,
         "result": {
           "ok": true,
-          "at": 1796247149827,
-          "from": "0.11.17",
-          "to": "0.11.18"
+          "at": 1796271785942,
+          "from": "0.11.18",
+          "to": "0.11.20"
         },
         "waiting": false
       },
@@ -712,29 +716,21 @@
         }
       ],
       "error": null,
-      "at": 1796271529372
+      "at": 1796271711175
     },
     "check": {
-      "at": 1796271529533,
+      "at": 1796271786196,
       "error": null,
       "registryProc": "appStore.registry",
       "registryCount": 424
     },
     "repo": {
-      "at": 1796271529331,
+      "at": 1796271772373,
       "error": null,
-      "pending": [
-        {
-          "id": "joolay-bds-database",
-          "name": "BDS Database",
-          "repo": "0.11.20",
-          "umbrel": "0.11.18",
-          "kind": "update"
-        }
-      ]
+      "pending": []
     },
     "storeRefresh": {
-      "ask": true,
+      "ask": false,
       "phase": "idle",
       "running": false,
       "result": {
@@ -745,6 +741,30 @@
       "removed": false
     },
     "log": [
+      {
+        "t": 1796271785942,
+        "level": "ok",
+        "appId": "joolay-bds-database",
+        "message": "BDS Database updated to 0.11.20 (state: ready)"
+      },
+      {
+        "t": 1796271772376,
+        "level": "info",
+        "appId": "joolay-bds-database",
+        "message": "Updating BDS Database (detected, updating straight away)…"
+      },
+      {
+        "t": 1796271772374,
+        "level": "info",
+        "appId": "joolay-bds-database",
+        "message": "Update available: BDS Database 0.11.18 → 0.11.20"
+      },
+      {
+        "t": 1796271772373,
+        "level": "ok",
+        "appId": "joolay-bds-database",
+        "message": "umbrelOS now sees BDS Database 0.11.20"
+      },
       {
         "t": 1796271529331,
         "level": "warn",
@@ -1080,30 +1100,6 @@
         "level": "ok",
         "appId": "joolay-bds-database",
         "message": "BDS Database updated to 0.11.9 (state: ready)"
-      },
-      {
-        "t": 1796239055182,
-        "level": "info",
-        "appId": "joolay-bds-database",
-        "message": "Updating BDS Database (detected, updating straight away)…"
-      },
-      {
-        "t": 1796239055181,
-        "level": "info",
-        "appId": "joolay-bds-database",
-        "message": "Update available: BDS Database 0.11.8 → 0.11.9"
-      },
-      {
-        "t": 1796236677814,
-        "level": "info",
-        "appId": null,
-        "message": "Status feed sent after updating BDS Database (0 s)"
-      },
-      {
-        "t": 1796236677576,
-        "level": "ok",
-        "appId": "joolay-bds-database",
-        "message": "BDS Database updated to 0.11.8 (state: ready)"
       }
     ],
     "diagnose": [
