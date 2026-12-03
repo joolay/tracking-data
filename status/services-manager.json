@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-12-03T04:22:06.528Z",
-  "changedAt": "2026-12-03T04:22:06.528Z",
-  "rev": 14295,
-  "sig": "eb8c4475b0f391a4a256daae0a1a555113e1cb6e33940360a0bcdc7777ba8065",
+  "at": "2026-12-03T04:23:06.593Z",
+  "changedAt": "2026-12-03T04:23:06.593Z",
+  "rev": 14296,
+  "sig": "18af141bbf8655e04398521e785d8c1b6f8fa4e3a3e1b3f560baf0b5c49ad661",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1796271718778,
+      "at": 1796271778785,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,46 +37,6 @@
         "created": ""
       },
       "proxies": [
-        {
-          "name": "webcheck",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "pocketbase",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "atvloadly",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "yuvomi",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "wallos",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "shutterworth",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "joolzapp",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "cctv",
-          "status": "Running",
-          "paused": false
-        },
         {
           "name": "openclaw",
           "status": "Running",
@@ -201,6 +161,46 @@
           "name": "listify",
           "status": "Running",
           "paused": false
+        },
+        {
+          "name": "webcheck",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "pocketbase",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "atvloadly",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "yuvomi",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "wallos",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "shutterworth",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "joolzapp",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "cctv",
+          "status": "Running",
+          "paused": false
         }
       ],
       "wanted": [],
@@ -309,7 +309,7 @@
             "name": "joolay-app-updater_web_1",
             "image": "ghcr.io/joolay/app-updater:1.11.0",
             "state": "running",
-            "status": "Up 31 hours (healthy)",
+            "status": "Up 32 hours (healthy)",
             "policy": "on-failure",
             "self": false
           }
@@ -353,11 +353,11 @@
         "protected": false,
         "containers": [
           {
-            "id": "7771c8a42ced",
+            "id": "52d2f220eb97",
             "name": "joolay-bds-database_web_1",
-            "image": "ghcr.io/joolay/bds-database:0.11.18",
+            "image": "ghcr.io/joolay/bds-database:0.11.20",
             "state": "running",
-            "status": "Up 7 hours (healthy)",
+            "status": "Up 1 second (health: starting)",
             "policy": "on-failure",
             "self": false
           }
@@ -1071,6 +1071,22 @@
     ],
     "containers": [
       {
+        "id": "52d2f220eb97",
+        "name": "joolay-bds-database_web_1",
+        "image": "ghcr.io/joolay/bds-database:0.11.20",
+        "state": "running",
+        "status": "Up 1 second (health: starting)",
+        "restartPolicy": "on-failure",
+        "restarts": 0,
+        "exitCode": 0,
+        "oomKilled": false,
+        "health": "starting",
+        "startedAt": "2026-12-03T04:23:04.677573554Z",
+        "finishedAt": "0001-01-01T00:00:00Z",
+        "error": "",
+        "problem": false
+      },
+      {
         "id": "e9a90e0b522d",
         "name": "yuvomi_web_1",
         "image": "ghcr.io/ulsklyc/yuvomi:2.98.0@sha256:[hidden]",
@@ -1116,22 +1132,6 @@
         "problem": false
       },
       {
-        "id": "7771c8a42ced",
-        "name": "joolay-bds-database_web_1",
-        "image": "ghcr.io/joolay/bds-database:0.11.18",
-        "state": "running",
-        "status": "Up 7 hours (healthy)",
-        "restartPolicy": "on-failure",
-        "restarts": 0,
-        "exitCode": 0,
-        "oomKilled": false,
-        "health": "healthy",
-        "startedAt": "2026-12-02T21:32:27.946120973Z",
-        "finishedAt": "0001-01-01T00:00:00Z",
-        "error": "",
-        "problem": false
-      },
-      {
         "id": "5c4496ec4d8b",
         "name": "openclaw_gateway_1",
         "image": "ghcr.io/getumbrel/openclaw-umbrel:2026.11.13@sha256:[hidden]",
@@ -1151,7 +1151,7 @@
         "name": "joolay-app-updater_web_1",
         "image": "ghcr.io/joolay/app-updater:1.11.0",
         "state": "running",
-        "status": "Up 31 hours (healthy)",
+        "status": "Up 32 hours (healthy)",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
