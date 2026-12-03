@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-12-03T19:13:42.951Z",
-  "changedAt": "2026-12-03T19:13:42.951Z",
-  "rev": 15154,
-  "sig": "5b0ad64c07affe4b5a315ace11ba988029551c31bf5410ab9d74d7eafa151aca",
+  "at": "2026-12-03T19:14:43.260Z",
+  "changedAt": "2026-12-03T19:14:43.260Z",
+  "rev": 15155,
+  "sig": "df3f4b6bdf3e3e0bd57170be3ec021ada43acb0a76fbb24193644de6b1c5b193",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1796325208801,
+      "at": 1796325268806,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,6 +37,51 @@
         "created": ""
       },
       "proxies": [
+        {
+          "name": "pocketbase",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "jab",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "yuvomi",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "kiosk-manager",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "bds-database",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "port-master",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "home-assistant",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "joolztv",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "joolzapp",
+          "status": "Running",
+          "paused": false
+        },
         {
           "name": "webcheck",
           "status": "Running",
@@ -154,51 +199,6 @@
         },
         {
           "name": "paperclip",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "pocketbase",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "jab",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "yuvomi",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "kiosk-manager",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "bds-database",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "port-master",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "home-assistant",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "joolztv",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "joolzapp",
           "status": "Running",
           "paused": false
         }
@@ -665,20 +665,20 @@
         "kind": "docker",
         "id": "joolay-routing-reporter",
         "name": "joolay-routing-reporter",
-        "state": "running",
+        "state": "stopped",
         "busy": false,
-        "on": true,
+        "on": false,
         "autoStart": null,
         "policy": "on-failure",
         "pinned": null,
         "protected": false,
         "containers": [
           {
-            "id": "4cf4925c7f12",
+            "id": "4a209cda1a2a",
             "name": "joolay-routing-reporter_web_1",
-            "image": "ghcr.io/joolay/routing-reporter:1.10.3",
-            "state": "running",
-            "status": "Up 2 hours (healthy)",
+            "image": "ghcr.io/joolay/routing-reporter:1.10.4",
+            "state": "created",
+            "status": "Created",
             "policy": "on-failure",
             "self": false
           }
@@ -1071,6 +1071,22 @@
     ],
     "containers": [
       {
+        "id": "4a209cda1a2a",
+        "name": "joolay-routing-reporter_web_1",
+        "image": "ghcr.io/joolay/routing-reporter:1.10.4",
+        "state": "running",
+        "status": "Up Less than a second (health: starting)",
+        "restartPolicy": "on-failure",
+        "restarts": 0,
+        "exitCode": 0,
+        "oomKilled": false,
+        "health": "starting",
+        "startedAt": "2026-12-03T19:14:42.823864052Z",
+        "finishedAt": "0001-01-01T00:00:00Z",
+        "error": "",
+        "problem": false
+      },
+      {
         "id": "9fd4612415cd",
         "name": "open-webui_web_1",
         "image": "ghcr.io/open-webui/open-webui:v0.13.5@sha256:[hidden]",
@@ -1328,22 +1344,6 @@
         "oomKilled": false,
         "health": "healthy",
         "startedAt": "2026-12-03T17:09:34.542849885Z",
-        "finishedAt": "0001-01-01T00:00:00Z",
-        "error": "",
-        "problem": false
-      },
-      {
-        "id": "4cf4925c7f12",
-        "name": "joolay-routing-reporter_web_1",
-        "image": "ghcr.io/joolay/routing-reporter:1.10.3",
-        "state": "running",
-        "status": "Up 2 hours (healthy)",
-        "restartPolicy": "on-failure",
-        "restarts": 0,
-        "exitCode": 0,
-        "oomKilled": false,
-        "health": "healthy",
-        "startedAt": "2026-12-03T17:09:41.295416522Z",
         "finishedAt": "0001-01-01T00:00:00Z",
         "error": "",
         "problem": false
