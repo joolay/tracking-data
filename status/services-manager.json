@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-12-03T05:07:06.614Z",
-  "changedAt": "2026-12-03T05:07:06.614Z",
-  "rev": 14340,
-  "sig": "e32bae0089001e0b85d10383518c0bd84d5f41f8554bee4e56760d718ef38912",
+  "at": "2026-12-03T05:08:06.646Z",
+  "changedAt": "2026-12-03T05:08:06.646Z",
+  "rev": 14341,
+  "sig": "84331d20184cbb937a6ab2323838b9dfaba045a1f6b540b1d425f21603bfb96a",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1796274419064,
+      "at": 1796274479070,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,6 +37,26 @@
         "created": ""
       },
       "proxies": [
+        {
+          "name": "cctv",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "openclaw",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "open-webui",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "port-master",
+          "status": "Running",
+          "paused": false
+        },
         {
           "name": "app-updater",
           "status": "Running",
@@ -181,26 +201,6 @@
           "name": "joolzapp",
           "status": "Running",
           "paused": false
-        },
-        {
-          "name": "cctv",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "openclaw",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "open-webui",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "port-master",
-          "status": "Running",
-          "paused": false
         }
       ],
       "wanted": [],
@@ -214,8 +214,8 @@
       }
     },
     "summary": {
-      "containers": 35,
-      "running": 35,
+      "containers": 36,
+      "running": 36,
       "problems": []
     },
     "services": [
@@ -237,7 +237,7 @@
             "name": "adguard-home_server_1",
             "image": "adguard/adguardhome:v1.0.1@sha256:[hidden]",
             "state": "running",
-            "status": "Up 3 hours",
+            "status": "Up 4 hours",
             "policy": "on-failure",
             "self": false
           }
@@ -334,6 +334,30 @@
             "image": "bitxeno/atvloadly:v0.3.7",
             "state": "running",
             "status": "Up 2 weeks",
+            "policy": "on-failure",
+            "self": false
+          }
+        ]
+      },
+      {
+        "key": "docker:joolay-bds-database",
+        "kind": "docker",
+        "id": "joolay-bds-database",
+        "name": "joolay-bds-database",
+        "state": "running",
+        "busy": false,
+        "on": true,
+        "autoStart": null,
+        "policy": "on-failure",
+        "pinned": null,
+        "protected": false,
+        "containers": [
+          {
+            "id": "ba435a79d745",
+            "name": "joolay-bds-database_web_1",
+            "image": "ghcr.io/joolay/bds-database:0.11.22",
+            "state": "running",
+            "status": "Up 49 seconds (healthy)",
             "policy": "on-failure",
             "self": false
           }
@@ -1047,6 +1071,22 @@
     ],
     "containers": [
       {
+        "id": "ba435a79d745",
+        "name": "joolay-bds-database_web_1",
+        "image": "ghcr.io/joolay/bds-database:0.11.22",
+        "state": "running",
+        "status": "Up 49 seconds (healthy)",
+        "restartPolicy": "on-failure",
+        "restarts": 0,
+        "exitCode": 0,
+        "oomKilled": false,
+        "health": "healthy",
+        "startedAt": "2026-12-03T05:07:16.944138549Z",
+        "finishedAt": "0001-01-01T00:00:00Z",
+        "error": "",
+        "problem": false
+      },
+      {
         "id": "e9a90e0b522d",
         "name": "yuvomi_web_1",
         "image": "ghcr.io/ulsklyc/yuvomi:2.98.0@sha256:[hidden]",
@@ -1081,7 +1121,7 @@
         "name": "adguard-home_server_1",
         "image": "adguard/adguardhome:v1.0.1@sha256:[hidden]",
         "state": "running",
-        "status": "Up 3 hours",
+        "status": "Up 4 hours",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
