@@ -1,9 +1,9 @@
 {
   "app": "app-updater",
-  "at": "2026-12-03T20:31:00.738Z",
-  "changedAt": "2026-12-03T20:31:00.738Z",
-  "rev": 10737,
-  "sig": "42fe8697cad5ed3bde3ff73f05387171361d9c10ebddce30761ae96298bc1d21",
+  "at": "2026-12-03T20:37:44.680Z",
+  "changedAt": "2026-12-03T20:37:44.680Z",
+  "rev": 10738,
+  "sig": "b85fc4728decd1e98681c4a4ea8138617f2d9bd6dfee6224f9f453f019edab67",
   "seenClaude": 0,
   "data": {
     "version": "1.11.0",
@@ -710,27 +710,41 @@
       "waiting": {},
       "last": [],
       "error": null,
-      "at": 1796329853954
+      "at": 1796330252481
     },
     "check": {
-      "at": 1796329854093,
+      "at": 1796330252647,
       "error": null,
       "registryProc": "appStore.registry",
       "registryCount": 425
     },
     "repo": {
-      "at": 1796329745458,
+      "at": 1796330252472,
       "error": null,
-      "pending": []
+      "pending": [
+        {
+          "id": "joolay-neighbourhood-watch",
+          "name": "Neighbourhood Watch",
+          "repo": "1.2.0",
+          "umbrel": "1.1.0",
+          "kind": "update"
+        }
+      ]
     },
     "storeRefresh": {
-      "ask": false,
+      "ask": true,
       "phase": "idle",
       "running": false,
       "result": null,
       "removed": false
     },
     "log": [
+      {
+        "t": 1796330252473,
+        "level": "warn",
+        "appId": "joolay-neighbourhood-watch",
+        "message": "New version on the repo, umbrelOS has not seen it yet: Neighbourhood Watch 1.2.0 (umbrelOS lists 1.1.0)"
+      },
       {
         "t": 1796329825731,
         "level": "info",
@@ -1084,12 +1098,6 @@
         "level": "ok",
         "appId": "joolay-cctv",
         "message": "umbrelOS now sees JoolzCCTV 1.0.4"
-      },
-      {
-        "t": 1796288522217,
-        "level": "ok",
-        "appId": "joolay-portal",
-        "message": "umbrelOS now sees JoolzApp Dashboard 0.43.9"
       }
     ],
     "diagnose": [
