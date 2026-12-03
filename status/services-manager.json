@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-12-03T12:23:07.303Z",
-  "changedAt": "2026-12-03T12:23:07.303Z",
-  "rev": 14765,
-  "sig": "b41958bd21d3905dfb339d7dcf812f45925070cf40d6dcf80a04720f7e9451b6",
+  "at": "2026-12-03T12:24:07.326Z",
+  "changedAt": "2026-12-03T12:24:07.326Z",
+  "rev": 14766,
+  "sig": "d0607a7778e0b6939fa55b7803838c652182434fa0e77a137118b2dcd9331e68",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1796300582997,
+      "at": 1796300643008,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,6 +37,11 @@
         "created": ""
       },
       "proxies": [
+        {
+          "name": "listify",
+          "status": "Running",
+          "paused": false
+        },
         {
           "name": "webcheck",
           "status": "Running",
@@ -196,11 +201,6 @@
           "name": "project-tracker",
           "status": "Running",
           "paused": false
-        },
-        {
-          "name": "listify",
-          "status": "Running",
-          "paused": false
         }
       ],
       "wanted": [],
@@ -357,7 +357,7 @@
             "name": "joolay-bds-database_web_1",
             "image": "ghcr.io/joolay/bds-database:0.11.30",
             "state": "running",
-            "status": "Up 50 minutes (healthy)",
+            "status": "Up 51 minutes (healthy)",
             "policy": "on-failure",
             "self": false
           }
@@ -1075,7 +1075,7 @@
         "name": "joolay-bds-database_web_1",
         "image": "ghcr.io/joolay/bds-database:0.11.30",
         "state": "running",
-        "status": "Up 50 minutes (healthy)",
+        "status": "Up 51 minutes (healthy)",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
