@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-12-03T12:10:07.245Z",
-  "changedAt": "2026-12-03T12:10:07.245Z",
-  "rev": 14752,
-  "sig": "1187a75a702e0cd0a9ac350103e116a809d159a28661612d3265c02c236393d0",
+  "at": "2026-12-03T12:11:07.253Z",
+  "changedAt": "2026-12-03T12:11:07.253Z",
+  "rev": 14753,
+  "sig": "ee24ea20aa09a0271b3abaefa1743fe01873e182a9c29fbd2f26f9ae7021ad8b",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1796299802853,
+      "at": 1796299862866,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,6 +37,41 @@
         "created": ""
       },
       "proxies": [
+        {
+          "name": "joolzapp",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "cctv",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "openclaw",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "open-webui",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "port-master",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "app-updater",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "bds-database",
+          "status": "Running",
+          "paused": false
+        },
         {
           "name": "paperclip",
           "status": "Running",
@@ -166,41 +201,6 @@
           "name": "shutterworth",
           "status": "Running",
           "paused": false
-        },
-        {
-          "name": "joolzapp",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "cctv",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "openclaw",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "open-webui",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "port-master",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "app-updater",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "bds-database",
-          "status": "Running",
-          "paused": false
         }
       ],
       "wanted": [],
@@ -285,7 +285,7 @@
             "name": "home-assistant_server_1",
             "image": "homeassistant/home-assistant:2026.12.0@sha256:[hidden]",
             "state": "running",
-            "status": "Up 10 hours",
+            "status": "Up 11 hours",
             "policy": "no",
             "self": false
           }
@@ -357,7 +357,7 @@
             "name": "joolay-bds-database_web_1",
             "image": "ghcr.io/joolay/bds-database:0.11.30",
             "state": "running",
-            "status": "Up 37 minutes (healthy)",
+            "status": "Up 38 minutes (healthy)",
             "policy": "on-failure",
             "self": false
           }
@@ -1075,7 +1075,7 @@
         "name": "joolay-bds-database_web_1",
         "image": "ghcr.io/joolay/bds-database:0.11.30",
         "state": "running",
-        "status": "Up 37 minutes (healthy)",
+        "status": "Up 38 minutes (healthy)",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
@@ -1106,7 +1106,7 @@
         "name": "home-assistant_server_1",
         "image": "homeassistant/home-assistant:2026.12.0@sha256:[hidden]",
         "state": "running",
-        "status": "Up 10 hours",
+        "status": "Up 11 hours",
         "restartPolicy": "no",
         "restarts": 0,
         "exitCode": 0,
