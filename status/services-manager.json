@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-12-03T16:08:07.837Z",
-  "changedAt": "2026-12-03T16:08:07.837Z",
-  "rev": 14981,
-  "sig": "643a8ca0ca1aaddfdadf5d161ec374c47eb11b89879203e63e0cb1c68923b8a5",
+  "at": "2026-12-03T16:10:07.848Z",
+  "changedAt": "2026-12-03T16:10:07.848Z",
+  "rev": 14982,
+  "sig": "b3fe5b01ea56b1d27aed0ffbf5164a700a42293766e4c8505fa5a4d209971029",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1796314085869,
+      "at": 1796314205901,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,6 +37,16 @@
         "created": ""
       },
       "proxies": [
+        {
+          "name": "joolzapp",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "cctv",
+          "status": "Running",
+          "paused": false
+        },
         {
           "name": "openclaw",
           "status": "Running",
@@ -189,16 +199,6 @@
         },
         {
           "name": "shutterworth",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "joolzapp",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "cctv",
           "status": "Running",
           "paused": false
         }
@@ -429,7 +429,7 @@
             "name": "joolay-gatekeeper_web_1",
             "image": "ghcr.io/joolay/gatekeeper:1.0.2",
             "state": "running",
-            "status": "Up 6 days (healthy)",
+            "status": "Up 7 days (healthy)",
             "policy": "on-failure",
             "self": false
           }
@@ -1355,7 +1355,7 @@
         "name": "joolay-gatekeeper_web_1",
         "image": "ghcr.io/joolay/gatekeeper:1.0.2",
         "state": "running",
-        "status": "Up 6 days (healthy)",
+        "status": "Up 7 days (healthy)",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
