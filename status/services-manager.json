@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-12-03T08:29:06.833Z",
-  "changedAt": "2026-12-03T08:29:06.833Z",
-  "rev": 14534,
-  "sig": "335649f25c74e83d9bb13dc31064ae75a1a4bc6ba53334cf5d684a365e157854",
+  "at": "2026-12-03T08:30:06.830Z",
+  "changedAt": "2026-12-03T08:30:06.830Z",
+  "rev": 14535,
+  "sig": "27f9ed4116c95398a68a00c5602ad14bbeb40b4b60812ef2fdbe659b446faebe",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1796286540383,
+      "at": 1796286600386,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,6 +37,21 @@
         "created": ""
       },
       "proxies": [
+        {
+          "name": "gatekeeper",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "kiosk-manager",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "theme-editor",
+          "status": "Running",
+          "paused": false
+        },
         {
           "name": "jab",
           "status": "Running",
@@ -184,21 +199,6 @@
         },
         {
           "name": "home-assistant",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "gatekeeper",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "kiosk-manager",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "theme-editor",
           "status": "Running",
           "paused": false
         }
@@ -357,7 +357,7 @@
             "name": "joolay-bds-database_web_1",
             "image": "ghcr.io/joolay/bds-database:0.11.23",
             "state": "running",
-            "status": "Up 11 minutes (healthy)",
+            "status": "Up 12 minutes (healthy)",
             "policy": "on-failure",
             "self": false
           }
@@ -1075,7 +1075,7 @@
         "name": "joolay-bds-database_web_1",
         "image": "ghcr.io/joolay/bds-database:0.11.23",
         "state": "running",
-        "status": "Up 11 minutes (healthy)",
+        "status": "Up 12 minutes (healthy)",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
