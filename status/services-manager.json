@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-12-03T01:40:06.333Z",
-  "changedAt": "2026-12-03T01:40:06.333Z",
-  "rev": 14143,
-  "sig": "d6c8c632142f013a4ea69e2a013c16bb0bd203c510ec217ef99ce522cf72b3df",
+  "at": "2026-12-03T01:41:06.196Z",
+  "changedAt": "2026-12-03T01:41:06.196Z",
+  "rev": 14144,
+  "sig": "d4773bd796fa62eda164272b57f37c6d0e859f2404ebeb6fc780b78b360226df",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1796261997469,
+      "at": 1796262057478,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,6 +37,66 @@
         "created": ""
       },
       "proxies": [
+        {
+          "name": "openclaw",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "open-webui",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "port-master",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "app-updater",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "bds-database",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "paperclip",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "tv-remote",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "diner-bell",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "gym-guru",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "jolly-grocer",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "anything-llm",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "home-assistant",
+          "status": "Running",
+          "paused": false
+        },
         {
           "name": "gatekeeper",
           "status": "Running",
@@ -141,66 +201,6 @@
           "name": "cctv",
           "status": "Running",
           "paused": false
-        },
-        {
-          "name": "openclaw",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "open-webui",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "port-master",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "app-updater",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "bds-database",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "paperclip",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "tv-remote",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "diner-bell",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "gym-guru",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "jolly-grocer",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "anything-llm",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "home-assistant",
-          "status": "Running",
-          "paused": false
         }
       ],
       "wanted": [],
@@ -214,8 +214,8 @@
       }
     },
     "summary": {
-      "containers": 35,
-      "running": 35,
+      "containers": 36,
+      "running": 36,
       "problems": []
     },
     "services": [
@@ -237,7 +237,7 @@
             "name": "adguard-home_server_1",
             "image": "adguard/adguardhome:v1.0.1@sha256:[hidden]",
             "state": "running",
-            "status": "Up 2 minutes",
+            "status": "Up 3 minutes",
             "policy": "on-failure",
             "self": false
           }
@@ -263,6 +263,30 @@
             "state": "running",
             "status": "Up 5 days (healthy)",
             "policy": "on-failure",
+            "self": false
+          }
+        ]
+      },
+      {
+        "key": "docker:home-assistant",
+        "kind": "docker",
+        "id": "home-assistant",
+        "name": "home-assistant",
+        "state": "running",
+        "busy": false,
+        "on": true,
+        "autoStart": null,
+        "policy": "no",
+        "pinned": null,
+        "protected": false,
+        "containers": [
+          {
+            "id": "e44c18cc3f90",
+            "name": "home-assistant_server_1",
+            "image": "homeassistant/home-assistant:2026.12.0@sha256:[hidden]",
+            "state": "running",
+            "status": "Up 9 seconds",
+            "policy": "no",
             "self": false
           }
         ]
@@ -1047,11 +1071,26 @@
     ],
     "containers": [
       {
+        "id": "e44c18cc3f90",
+        "name": "home-assistant_server_1",
+        "image": "homeassistant/home-assistant:2026.12.0@sha256:[hidden]",
+        "state": "running",
+        "status": "Up 9 seconds",
+        "restartPolicy": "no",
+        "restarts": 0,
+        "exitCode": 0,
+        "oomKilled": false,
+        "startedAt": "2026-12-03T01:40:56.928207736Z",
+        "finishedAt": "0001-01-01T00:00:00Z",
+        "error": "",
+        "problem": false
+      },
+      {
         "id": "85dca24e1367",
         "name": "adguard-home_server_1",
         "image": "adguard/adguardhome:v1.0.1@sha256:[hidden]",
         "state": "running",
-        "status": "Up 2 minutes",
+        "status": "Up 3 minutes",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
