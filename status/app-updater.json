@@ -1,9 +1,9 @@
 {
   "app": "app-updater",
-  "at": "2026-12-03T20:10:44.725Z",
-  "changedAt": "2026-12-03T19:40:44.532Z",
-  "rev": 10732,
-  "sig": "a0d6733da8dbb8a53ccb854f936b74c7939d7b3774f9a5935f40fc10a76487f0",
+  "at": "2026-12-03T20:15:44.552Z",
+  "changedAt": "2026-12-03T20:15:44.552Z",
+  "rev": 10733,
+  "sig": "874cfd24fec3626b293eea9d9622742fa1c3fcf39d7098dde2cc16a9dbdb59f7",
   "seenClaude": 0,
   "data": {
     "version": "1.11.0",
@@ -46,6 +46,26 @@
       "retryAt": null
     },
     "apps": [
+      {
+        "id": "joolay-neighbourhood-watch",
+        "name": "Neighbourhood Watch",
+        "version": "1.0.0",
+        "latest": "1.1.0",
+        "update": true,
+        "state": "ready",
+        "store": {
+          "id": "joolzapp",
+          "name": "JoolzApp",
+          "raw": "joolay"
+        },
+        "mode": "off",
+        "hidden": false,
+        "busy": false,
+        "progress": null,
+        "detectedAt": 1796328892026,
+        "result": null,
+        "waiting": false
+      },
       {
         "id": "adguard-home",
         "name": "AdGuard Home",
@@ -360,26 +380,6 @@
           "raw": "joolay"
         },
         "mode": "immediate",
-        "hidden": false,
-        "busy": false,
-        "progress": null,
-        "detectedAt": null,
-        "result": null,
-        "waiting": false
-      },
-      {
-        "id": "joolay-neighbourhood-watch",
-        "name": "Neighbourhood Watch",
-        "version": "1.0.0",
-        "latest": "1.0.0",
-        "update": false,
-        "state": "ready",
-        "store": {
-          "id": "joolzapp",
-          "name": "JoolzApp",
-          "raw": "joolay"
-        },
-        "mode": "off",
         "hidden": false,
         "busy": false,
         "progress": null,
@@ -710,16 +710,16 @@
       "waiting": {},
       "last": [],
       "error": null,
-      "at": 1796328587546
+      "at": 1796328938172
     },
     "check": {
-      "at": 1796328587699,
+      "at": 1796328938332,
       "error": null,
       "registryProc": "appStore.registry",
       "registryCount": 425
     },
     "repo": {
-      "at": 1796328527198,
+      "at": 1796328892026,
       "error": null,
       "pending": []
     },
@@ -731,6 +731,12 @@
       "removed": false
     },
     "log": [
+      {
+        "t": 1796328892026,
+        "level": "info",
+        "appId": "joolay-neighbourhood-watch",
+        "message": "Update available: Neighbourhood Watch 1.0.0 → 1.1.0"
+      },
       {
         "t": 1796326216777,
         "level": "info",
@@ -1084,12 +1090,6 @@
         "level": "ok",
         "appId": "joolay-gatekeeper",
         "message": "umbrelOS now sees Gatekeeper 1.0.2"
-      },
-      {
-        "t": 1796288522215,
-        "level": "ok",
-        "appId": "joolay-diner-bell",
-        "message": "umbrelOS now sees Diner Bell 2.2.0"
       }
     ],
     "diagnose": [
