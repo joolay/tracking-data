@@ -1,9 +1,9 @@
 {
   "app": "app-updater",
-  "at": "2026-12-03T01:38:04.750Z",
-  "changedAt": "2026-12-03T01:38:04.750Z",
-  "rev": 10676,
-  "sig": "b358c39f79219a10f6fb54e678658681f5f05acf0634a4cdda4948e6c11de5cf",
+  "at": "2026-12-03T01:38:41.897Z",
+  "changedAt": "2026-12-03T01:38:41.897Z",
+  "rev": 10677,
+  "sig": "cfeebb9e28094a70724f5ff47bdc6db8fe0ba28cc22ca736169738ed1d721ec3",
   "seenClaude": 0,
   "data": {
     "version": "1.11.0",
@@ -64,8 +64,12 @@
         },
         "mode": "nightly",
         "hidden": false,
-        "busy": false,
-        "progress": null,
+        "busy": true,
+        "progress": {
+          "phase": "updating",
+          "since": 1796261884739,
+          "pct": 52
+        },
         "detectedAt": 1796261870595,
         "result": null,
         "waiting": false
@@ -102,12 +106,8 @@
         },
         "mode": "nightly",
         "hidden": false,
-        "busy": true,
-        "progress": {
-          "phase": "finishing",
-          "since": 1796261870597,
-          "pct": 99
-        },
+        "busy": false,
+        "progress": null,
         "detectedAt": null,
         "result": {
           "ok": true,
@@ -732,6 +732,18 @@
     },
     "log": [
       {
+        "t": 1796261886881,
+        "level": "info",
+        "appId": null,
+        "message": "Status feed sent after updating AdGuard Home (2 s)"
+      },
+      {
+        "t": 1796261884739,
+        "level": "info",
+        "appId": "home-assistant",
+        "message": "Updating Home Assistant (nightly window)…"
+      },
+      {
         "t": 1796261884498,
         "level": "ok",
         "appId": "adguard-home",
@@ -1078,18 +1090,6 @@
         "level": "ok",
         "appId": "joolay-bds-database",
         "message": "BDS Database updated to 0.11.7 (state: ready)"
-      },
-      {
-        "t": 1796230376726,
-        "level": "info",
-        "appId": "joolay-bds-database",
-        "message": "Updating BDS Database (detected, updating straight away)…"
-      },
-      {
-        "t": 1796230376725,
-        "level": "info",
-        "appId": "joolay-bds-database",
-        "message": "Update available: BDS Database 0.11.6 → 0.11.7"
       }
     ],
     "diagnose": [
