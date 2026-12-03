@@ -1,13 +1,13 @@
 {
   "app": "routing-reporter",
-  "at": "2026-12-03T17:06:42.981Z",
-  "changedAt": "2026-12-03T17:06:42.981Z",
-  "rev": 14416,
-  "sig": "b16785746ea7fc903d4ab64f9f53bd380ee27f2ba064d3aaf39ce796a26d5efe",
+  "at": "2026-12-03T17:10:14.347Z",
+  "changedAt": "2026-12-03T17:10:14.347Z",
+  "rev": 14417,
+  "sig": "f8c913fa71bc88c1aaf936bab4069ef6278a149dcdfd91c93360ce4e0abc10b7",
   "seenClaude": 0,
   "data": {
     "tsdproxy": {
-      "fresh": true,
+      "fresh": false,
       "apiReachable": true,
       "apiError": "",
       "version": "2.3.4",
@@ -17,30 +17,6 @@
       "pausedByPortMaster": [],
       "writeError": "",
       "proxies": [
-        {
-          "name": "kokoro",
-          "status": "Running"
-        },
-        {
-          "name": "portaladmin",
-          "status": "Running"
-        },
-        {
-          "name": "ollama",
-          "status": "Running"
-        },
-        {
-          "name": "joolztv",
-          "status": "Running"
-        },
-        {
-          "name": "project-tracker",
-          "status": "Running"
-        },
-        {
-          "name": "listify",
-          "status": "Running"
-        },
         {
           "name": "webcheck",
           "status": "Running"
@@ -148,6 +124,30 @@
         {
           "name": "tailscale",
           "status": "Running"
+        },
+        {
+          "name": "kokoro",
+          "status": "Running"
+        },
+        {
+          "name": "portaladmin",
+          "status": "Running"
+        },
+        {
+          "name": "ollama",
+          "status": "Running"
+        },
+        {
+          "name": "joolztv",
+          "status": "Running"
+        },
+        {
+          "name": "project-tracker",
+          "status": "Running"
+        },
+        {
+          "name": "listify",
+          "status": "Running"
         }
       ]
     },
@@ -183,14 +183,14 @@
         "app": "open-webui",
         "name": "Open WebUI",
         "kind": "app",
-        "state": "up"
+        "state": "checking"
       },
       {
         "port": 3031,
         "app": "anything-llm",
         "name": "AnythingLLM",
         "kind": "app",
-        "state": "up"
+        "state": "checking"
       },
       {
         "port": 3093,
@@ -232,14 +232,14 @@
         "app": "joolay-listify",
         "name": "Listify",
         "kind": "published",
-        "state": "up"
+        "state": "checking"
       },
       {
         "port": 3890,
         "app": "joolay-portal-admin",
         "name": "Portal Admin",
         "kind": "app",
-        "state": "up"
+        "state": "checking"
       },
       {
         "port": 3891,
@@ -253,21 +253,21 @@
         "app": "joolay-diner-bell",
         "name": "Diner Bell",
         "kind": "app",
-        "state": "up"
+        "state": "checking"
       },
       {
         "port": 3894,
         "app": "joolay-diner-bell",
         "name": "Diner Bell",
         "kind": "published",
-        "state": "up"
+        "state": "checking"
       },
       {
         "port": 3895,
         "app": "joolay-listify",
         "name": "Listify",
         "kind": "app",
-        "state": "up"
+        "state": "checking"
       },
       {
         "port": 3896,
@@ -295,21 +295,21 @@
         "app": "joolay-portal-admin",
         "name": "Portal Admin",
         "kind": "published",
-        "state": "up"
+        "state": "checking"
       },
       {
         "port": 3900,
         "app": "joolay-joolztv",
         "name": "JoolzTV",
         "kind": "app",
-        "state": "up"
+        "state": "checking"
       },
       {
         "port": 3901,
         "app": "joolay-joolztv",
         "name": "JoolzTV",
         "kind": "published",
-        "state": "up"
+        "state": "checking"
       },
       {
         "port": 3902,
@@ -365,21 +365,21 @@
         "app": "joolay-portal-admin",
         "name": "Portal Admin",
         "kind": "published",
-        "state": "up"
+        "state": "checking"
       },
       {
         "port": 3915,
         "app": "joolay-project-tracker",
         "name": "Project Pilot",
         "kind": "app",
-        "state": "up"
+        "state": "checking"
       },
       {
         "port": 3916,
         "app": "joolay-project-tracker",
         "name": "Project Pilot",
         "kind": "published",
-        "state": "up"
+        "state": "checking"
       },
       {
         "port": 3920,
@@ -393,35 +393,35 @@
         "app": "joolay-gatekeeper",
         "name": "Gatekeeper",
         "kind": "app",
-        "state": "up"
+        "state": "checking"
       },
       {
         "port": 3925,
         "app": "joolay-gym-guru",
         "name": "Gym Guru",
         "kind": "app",
-        "state": "up"
+        "state": "checking"
       },
       {
         "port": 3926,
         "app": "joolay-gym-guru",
         "name": "Gym Guru",
         "kind": "published",
-        "state": "up"
+        "state": "checking"
       },
       {
         "port": 3927,
         "app": "joolay-jab",
         "name": "JoolzApp Biz",
         "kind": "app",
-        "state": "up"
+        "state": "checking"
       },
       {
         "port": 3928,
         "app": "joolay-jab",
         "name": "JoolzApp Biz",
         "kind": "published",
-        "state": "up"
+        "state": "checking"
       },
       {
         "port": 3931,
@@ -442,7 +442,7 @@
         "app": "pocketbase",
         "name": "PocketBase",
         "kind": "app",
-        "state": "up"
+        "state": "checking"
       },
       {
         "port": 5533,
@@ -463,14 +463,14 @@
         "app": "home-assistant",
         "name": "Home Assistant",
         "kind": "app",
-        "state": "up"
+        "state": "checking"
       },
       {
         "port": 8180,
         "app": "yuvomi",
         "name": "Yuvomi",
         "kind": "app",
-        "state": "up"
+        "state": "checking"
       },
       {
         "port": 8240,
@@ -484,21 +484,21 @@
         "app": "wallos",
         "name": "Wallos",
         "kind": "app",
-        "state": "up"
+        "state": "checking"
       },
       {
         "port": 8860,
         "app": "paperclip",
         "name": "Paperclip",
         "kind": "app",
-        "state": "up"
+        "state": "checking"
       },
       {
         "port": 8877,
         "app": "kokoro",
         "name": "Kokoro",
         "kind": "app",
-        "state": "up"
+        "state": "checking"
       },
       {
         "port": 11434,
@@ -512,7 +512,7 @@
         "app": "openclaw",
         "name": "OpenClaw",
         "kind": "app",
-        "state": "up"
+        "state": "checking"
       }
     ],
     "apps": [
@@ -533,7 +533,7 @@
             "ignored": false,
             "status": 302,
             "error": "",
-            "since": 1795679237375
+            "since": 1796317799247
           },
           {
             "key": "local",
@@ -542,7 +542,7 @@
             "ignored": false,
             "status": 302,
             "error": "",
-            "since": 1795679237381
+            "since": 1796317799252
           },
           {
             "key": "tailscale",
@@ -551,7 +551,7 @@
             "ignored": false,
             "status": 302,
             "error": "",
-            "since": 1795679237377
+            "since": 1796317799248
           },
           {
             "key": "name",
@@ -560,7 +560,7 @@
             "ignored": false,
             "status": 302,
             "error": "",
-            "since": 1795679237404
+            "since": 1796317799461
           }
         ]
       },
@@ -577,38 +577,38 @@
           {
             "key": "lan",
             "url": "http://host.docker.internal:3031/",
-            "state": "up",
+            "state": "checking",
             "ignored": false,
-            "status": 302,
-            "error": "",
-            "since": 1795751513366
+            "status": 0,
+            "error": "connection refused (nothing listening)",
+            "since": 1796317799237
           },
           {
             "key": "local",
             "url": "http://umbrel.local:3031/",
-            "state": "up",
+            "state": "checking",
             "ignored": false,
-            "status": 302,
-            "error": "",
-            "since": 1795751513371
+            "status": 0,
+            "error": "connection refused (nothing listening)",
+            "since": 1796317799250
           },
           {
             "key": "tailscale",
             "url": "http://100.118.10.62:3031/",
-            "state": "up",
+            "state": "checking",
             "ignored": false,
-            "status": 302,
-            "error": "",
-            "since": 1795751513362
+            "status": 0,
+            "error": "connection refused (nothing listening)",
+            "since": 1796317799250
           },
           {
             "key": "name",
             "url": "https://anything-llm.macaw-chroma.ts.net/",
-            "state": "up",
+            "state": "checking",
             "ignored": false,
-            "status": 302,
-            "error": "",
-            "since": 1795751513579
+            "status": 502,
+            "error": "the app behind it is not answering (502)",
+            "since": 1796317799471
           }
         ]
       },
@@ -625,38 +625,38 @@
           {
             "key": "lan",
             "url": "http://host.docker.internal:8123/",
-            "state": "up",
+            "state": "checking",
             "ignored": false,
-            "status": 200,
-            "error": "",
-            "since": 1795679237376
+            "status": 0,
+            "error": "connection reset",
+            "since": 1796317799411
           },
           {
             "key": "local",
             "url": "http://umbrel.local:8123/",
-            "state": "up",
+            "state": "checking",
             "ignored": false,
-            "status": 200,
-            "error": "",
-            "since": 1795679237381
+            "status": 0,
+            "error": "connection reset",
+            "since": 1796317799420
           },
           {
             "key": "tailscale",
             "url": "http://100.118.10.62:8123/",
-            "state": "up",
+            "state": "checking",
             "ignored": false,
-            "status": 200,
-            "error": "",
-            "since": 1795679237383
+            "status": 0,
+            "error": "connection reset",
+            "since": 1796317799254
           },
           {
             "key": "name",
             "url": "https://home-assistant.macaw-chroma.ts.net/",
-            "state": "up",
+            "state": "checking",
             "ignored": false,
-            "status": 400,
-            "error": "",
-            "since": 1795679237424
+            "status": 502,
+            "error": "the app behind it is not answering (502)",
+            "since": 1796317799642
           }
         ]
       },
@@ -677,7 +677,7 @@
             "ignored": false,
             "status": 302,
             "error": "",
-            "since": 1795679237385
+            "since": 1796317799440
           },
           {
             "key": "local",
@@ -686,7 +686,7 @@
             "ignored": false,
             "status": 302,
             "error": "",
-            "since": 1795679237403
+            "since": 1796317799444
           },
           {
             "key": "tailscale",
@@ -695,7 +695,7 @@
             "ignored": false,
             "status": 302,
             "error": "",
-            "since": 1795679237386
+            "since": 1796317799427
           },
           {
             "key": "name",
@@ -704,7 +704,7 @@
             "ignored": false,
             "status": 302,
             "error": "",
-            "since": 1795679237427
+            "since": 1796317799668
           }
         ]
       },
@@ -725,7 +725,7 @@
             "ignored": false,
             "status": 302,
             "error": "",
-            "since": 1795679237402
+            "since": 1796317799601
           },
           {
             "key": "local",
@@ -734,7 +734,7 @@
             "ignored": false,
             "status": 302,
             "error": "",
-            "since": 1795679237407
+            "since": 1796317799604
           },
           {
             "key": "tailscale",
@@ -743,7 +743,7 @@
             "ignored": false,
             "status": 302,
             "error": "",
-            "since": 1795679237414
+            "since": 1796317799474
           },
           {
             "key": "name",
@@ -752,7 +752,7 @@
             "ignored": false,
             "status": 302,
             "error": "",
-            "since": 1795679237496
+            "since": 1796317799856
           }
         ]
       },
@@ -775,7 +775,7 @@
             "ignored": false,
             "status": 200,
             "error": "",
-            "since": 1796045345723
+            "since": 1796317799642
           },
           {
             "key": "local",
@@ -784,7 +784,7 @@
             "ignored": false,
             "status": 200,
             "error": "",
-            "since": 1796045345735
+            "since": 1796317799646
           },
           {
             "key": "tailscale",
@@ -793,7 +793,7 @@
             "ignored": false,
             "status": 200,
             "error": "",
-            "since": 1796045345723
+            "since": 1796317799615
           },
           {
             "key": "name",
@@ -802,7 +802,7 @@
             "ignored": false,
             "status": 200,
             "error": "",
-            "since": 1796045654464
+            "since": 1796317799970
           }
         ]
       },
@@ -825,7 +825,7 @@
             "ignored": false,
             "status": 200,
             "error": "",
-            "since": 1795679237423
+            "since": 1796317799882
           },
           {
             "key": "local",
@@ -834,7 +834,7 @@
             "ignored": false,
             "status": 200,
             "error": "",
-            "since": 1795679237432
+            "since": 1796317799883
           },
           {
             "key": "tailscale",
@@ -843,7 +843,7 @@
             "ignored": false,
             "status": 200,
             "error": "",
-            "since": 1795679237428
+            "since": 1796317799871
           },
           {
             "key": "name",
@@ -852,7 +852,7 @@
             "ignored": false,
             "status": 200,
             "error": "",
-            "since": 1795679237456
+            "since": 1796317800020
           }
         ]
       },
@@ -871,38 +871,38 @@
           {
             "key": "lan",
             "url": "http://host.docker.internal:3893/",
-            "state": "up",
+            "state": "checking",
             "ignored": false,
-            "status": 200,
-            "error": "",
-            "since": 1795679237433
+            "status": 0,
+            "error": "connection refused (nothing listening)",
+            "since": 1796317799858
           },
           {
             "key": "local",
             "url": "http://umbrel.local:3893/",
-            "state": "up",
+            "state": "checking",
             "ignored": false,
-            "status": 200,
-            "error": "",
-            "since": 1795679237448
+            "status": 0,
+            "error": "connection refused (nothing listening)",
+            "since": 1796317799872
           },
           {
             "key": "tailscale",
             "url": "http://100.118.10.62:3893/",
-            "state": "up",
+            "state": "checking",
             "ignored": false,
-            "status": 200,
-            "error": "",
-            "since": 1795679237435
+            "status": 0,
+            "error": "connection refused (nothing listening)",
+            "since": 1796317799873
           },
           {
             "key": "public",
             "url": "https://diner-bell.macaw-chroma.ts.net/",
-            "state": "up",
+            "state": "checking",
             "ignored": false,
-            "status": 200,
-            "error": "",
-            "since": 1795878159322
+            "status": 502,
+            "error": "the app behind it is not answering (502)",
+            "since": 1796317801504
           }
         ]
       },
@@ -921,38 +921,38 @@
           {
             "key": "lan",
             "url": "http://host.docker.internal:3921/",
-            "state": "up",
+            "state": "checking",
             "ignored": false,
-            "status": 200,
-            "error": "",
-            "since": 1795711335886
+            "status": 0,
+            "error": "connection refused (nothing listening)",
+            "since": 1796317799989
           },
           {
             "key": "local",
             "url": "http://umbrel.local:3921/",
-            "state": "up",
+            "state": "checking",
             "ignored": false,
-            "status": 200,
-            "error": "",
-            "since": 1795711335899
+            "status": 0,
+            "error": "connection refused (nothing listening)",
+            "since": 1796317799993
           },
           {
             "key": "tailscale",
             "url": "http://100.118.10.62:3921/",
-            "state": "up",
+            "state": "checking",
             "ignored": false,
-            "status": 200,
-            "error": "",
-            "since": 1795711335885
+            "status": 0,
+            "error": "connection refused (nothing listening)",
+            "since": 1796317799884
           },
           {
             "key": "name",
             "url": "https://gatekeeper.macaw-chroma.ts.net/",
-            "state": "up",
+            "state": "checking",
             "ignored": false,
-            "status": 200,
-            "error": "",
-            "since": 1795711336114
+            "status": 502,
+            "error": "the app behind it is not answering (502)",
+            "since": 1796317800219
           }
         ]
       },
@@ -971,29 +971,29 @@
           {
             "key": "lan",
             "url": "http://host.docker.internal:3925/",
-            "state": "up",
+            "state": "checking",
             "ignored": false,
-            "status": 200,
-            "error": "",
-            "since": 1795681058812
+            "status": 0,
+            "error": "connection refused (nothing listening)",
+            "since": 1796317800059
           },
           {
             "key": "local",
             "url": "http://umbrel.local:3925/",
-            "state": "up",
+            "state": "checking",
             "ignored": false,
-            "status": 200,
-            "error": "",
-            "since": 1795681058820
+            "status": 0,
+            "error": "connection refused (nothing listening)",
+            "since": 1796317800064
           },
           {
             "key": "tailscale",
             "url": "http://100.118.10.62:3925/",
-            "state": "up",
+            "state": "checking",
             "ignored": false,
-            "status": 200,
-            "error": "",
-            "since": 1795681058792
+            "status": 0,
+            "error": "connection refused (nothing listening)",
+            "since": 1796317799993
           },
           {
             "key": "public",
@@ -1002,7 +1002,7 @@
             "ignored": false,
             "status": 200,
             "error": "",
-            "since": 1795878159510
+            "since": 1796317801701
           }
         ]
       },
@@ -1021,38 +1021,38 @@
           {
             "key": "lan",
             "url": "http://host.docker.internal:3927/",
-            "state": "up",
+            "state": "checking",
             "ignored": false,
-            "status": 200,
-            "error": "",
-            "since": 1795980479380
+            "status": 0,
+            "error": "connection refused (nothing listening)",
+            "since": 1796317800178
           },
           {
             "key": "local",
             "url": "http://umbrel.local:3927/",
-            "state": "up",
+            "state": "checking",
             "ignored": false,
-            "status": 200,
-            "error": "",
-            "since": 1795980479388
+            "status": 0,
+            "error": "connection refused (nothing listening)",
+            "since": 1796317800181
           },
           {
             "key": "tailscale",
             "url": "http://100.118.10.62:3927/",
-            "state": "up",
+            "state": "checking",
             "ignored": false,
-            "status": 200,
-            "error": "",
-            "since": 1795980479373
+            "status": 0,
+            "error": "connection refused (nothing listening)",
+            "since": 1796317800064
           },
           {
             "key": "name",
             "url": "https://jab.macaw-chroma.ts.net/",
-            "state": "up",
+            "state": "checking",
             "ignored": false,
-            "status": 200,
-            "error": "",
-            "since": 1795980794971
+            "status": 502,
+            "error": "the app behind it is not answering (502)",
+            "since": 1796317800414
           }
         ]
       },
@@ -1075,7 +1075,7 @@
             "ignored": false,
             "status": 200,
             "error": "",
-            "since": 1795679237501
+            "since": 1796317800256
           },
           {
             "key": "local",
@@ -1084,7 +1084,7 @@
             "ignored": false,
             "status": 200,
             "error": "",
-            "since": 1795679237517
+            "since": 1796317800260
           },
           {
             "key": "tailscale",
@@ -1093,7 +1093,7 @@
             "ignored": false,
             "status": 200,
             "error": "",
-            "since": 1795679237517
+            "since": 1796317800244
           },
           {
             "key": "public",
@@ -1102,7 +1102,7 @@
             "ignored": false,
             "status": 200,
             "error": "",
-            "since": 1795878159529
+            "since": 1796317801879
           }
         ]
       },
@@ -1121,38 +1121,38 @@
           {
             "key": "lan",
             "url": "http://host.docker.internal:3900/",
-            "state": "up",
+            "state": "checking",
             "ignored": false,
-            "status": 200,
-            "error": "",
-            "since": 1795679237519
+            "status": 0,
+            "error": "connection refused (nothing listening)",
+            "since": 1796317800368
           },
           {
             "key": "local",
             "url": "http://umbrel.local:3900/",
-            "state": "up",
+            "state": "checking",
             "ignored": false,
-            "status": 200,
-            "error": "",
-            "since": 1795679237526
+            "status": 0,
+            "error": "connection refused (nothing listening)",
+            "since": 1796317800372
           },
           {
             "key": "tailscale",
             "url": "http://100.118.10.62:3900/",
-            "state": "up",
+            "state": "checking",
             "ignored": false,
-            "status": 200,
-            "error": "",
-            "since": 1795679237524
+            "status": 0,
+            "error": "connection refused (nothing listening)",
+            "since": 1796317800369
           },
           {
             "key": "public",
             "url": "https://joolztv.macaw-chroma.ts.net/",
-            "state": "up",
+            "state": "checking",
             "ignored": false,
-            "status": 200,
-            "error": "",
-            "since": 1795878159713
+            "status": 502,
+            "error": "the app behind it is not answering (502)",
+            "since": 1796317802002
           }
         ]
       },
@@ -1173,7 +1173,7 @@
             "ignored": false,
             "status": 302,
             "error": "",
-            "since": 1795679237522
+            "since": 1796317800451
           },
           {
             "key": "local",
@@ -1182,7 +1182,7 @@
             "ignored": false,
             "status": 302,
             "error": "",
-            "since": 1795679237533
+            "since": 1796317800458
           },
           {
             "key": "tailscale",
@@ -1191,7 +1191,7 @@
             "ignored": false,
             "status": 302,
             "error": "",
-            "since": 1795679237527
+            "since": 1796317800456
           },
           {
             "key": "name",
@@ -1200,7 +1200,7 @@
             "ignored": false,
             "status": 302,
             "error": "",
-            "since": 1795679237551
+            "since": 1796317800679
           }
         ]
       },
@@ -1219,38 +1219,38 @@
           {
             "key": "lan",
             "url": "http://host.docker.internal:3895/",
-            "state": "up",
+            "state": "checking",
             "ignored": false,
-            "status": 200,
-            "error": "",
-            "since": 1795679237534
+            "status": 0,
+            "error": "connection refused (nothing listening)",
+            "since": 1796317800556
           },
           {
             "key": "local",
             "url": "http://umbrel.local:3895/",
-            "state": "up",
+            "state": "checking",
             "ignored": false,
-            "status": 200,
-            "error": "",
-            "since": 1795679237540
+            "status": 0,
+            "error": "connection refused (nothing listening)",
+            "since": 1796317800562
           },
           {
             "key": "tailscale",
             "url": "http://100.118.10.62:3895/",
-            "state": "up",
+            "state": "checking",
             "ignored": false,
-            "status": 200,
-            "error": "",
-            "since": 1795679237538
+            "status": 0,
+            "error": "connection refused (nothing listening)",
+            "since": 1796317800564
           },
           {
             "key": "public",
             "url": "https://listify.macaw-chroma.ts.net/",
-            "state": "up",
+            "state": "checking",
             "ignored": false,
-            "status": 200,
-            "error": "",
-            "since": 1795878159922
+            "status": 502,
+            "error": "the app behind it is not answering (502)",
+            "since": 1796317802197
           }
         ]
       },
@@ -1273,7 +1273,7 @@
             "ignored": false,
             "status": 200,
             "error": "",
-            "since": 1795679237549
+            "since": 1796317800689
           },
           {
             "key": "local",
@@ -1282,7 +1282,7 @@
             "ignored": false,
             "status": 200,
             "error": "",
-            "since": 1795679237559
+            "since": 1796317800698
           },
           {
             "key": "tailscale",
@@ -1291,7 +1291,7 @@
             "ignored": false,
             "status": 200,
             "error": "",
-            "since": 1795679237555
+            "since": 1796317800702
           },
           {
             "key": "public",
@@ -1300,7 +1300,7 @@
             "ignored": false,
             "status": 200,
             "error": "",
-            "since": 1795878159980
+            "since": 1796317802378
           }
         ]
       },
@@ -1320,38 +1320,38 @@
           {
             "key": "lan",
             "url": "http://host.docker.internal:3890/",
-            "state": "up",
+            "state": "checking",
             "ignored": false,
-            "status": 302,
-            "error": "",
-            "since": 1795679237561
+            "status": 0,
+            "error": "connection refused (nothing listening)",
+            "since": 1796317801505
           },
           {
             "key": "local",
             "url": "http://umbrel.local:3890/",
-            "state": "up",
+            "state": "checking",
             "ignored": false,
-            "status": 302,
-            "error": "",
-            "since": 1795679237567
+            "status": 0,
+            "error": "connection refused (nothing listening)",
+            "since": 1796317801510
           },
           {
             "key": "tailscale",
             "url": "http://100.118.10.62:3890/",
-            "state": "up",
+            "state": "checking",
             "ignored": false,
-            "status": 302,
-            "error": "",
-            "since": 1795679237568
+            "status": 0,
+            "error": "connection refused (nothing listening)",
+            "since": 1796317801511
           },
           {
             "key": "name",
             "url": "https://portaladmin.macaw-chroma.ts.net/",
-            "state": "up",
+            "state": "checking",
             "ignored": false,
-            "status": 200,
-            "error": "",
-            "since": 1795679237590
+            "status": 502,
+            "error": "the app behind it is not answering (502)",
+            "since": 1796317801741
           }
         ]
       },
@@ -1370,38 +1370,38 @@
           {
             "key": "lan",
             "url": "http://host.docker.internal:3915/",
-            "state": "up",
+            "state": "checking",
             "ignored": false,
-            "status": 200,
-            "error": "",
-            "since": 1795679237597
+            "status": 0,
+            "error": "connection refused (nothing listening)",
+            "since": 1796317801703
           },
           {
             "key": "local",
             "url": "http://umbrel.local:3915/",
-            "state": "up",
+            "state": "checking",
             "ignored": false,
-            "status": 200,
-            "error": "",
-            "since": 1795679237604
+            "status": 0,
+            "error": "connection refused (nothing listening)",
+            "since": 1796317801709
           },
           {
             "key": "tailscale",
             "url": "http://100.118.10.62:3915/",
-            "state": "up",
+            "state": "checking",
             "ignored": false,
-            "status": 200,
-            "error": "",
-            "since": 1795679237608
+            "status": 0,
+            "error": "connection refused (nothing listening)",
+            "since": 1796317801710
           },
           {
             "key": "public",
             "url": "https://project-tracker.macaw-chroma.ts.net/",
-            "state": "up",
+            "state": "checking",
             "ignored": false,
-            "status": 200,
-            "error": "",
-            "since": 1795878161121
+            "status": 502,
+            "error": "the app behind it is not answering (502)",
+            "since": 1796317803333
           }
         ]
       },
@@ -1424,7 +1424,7 @@
             "ignored": false,
             "status": 302,
             "error": "",
-            "since": 1795679238875
+            "since": 1796317801747
           },
           {
             "key": "local",
@@ -1433,7 +1433,7 @@
             "ignored": false,
             "status": 302,
             "error": "",
-            "since": 1795679238881
+            "since": 1796317801753
           },
           {
             "key": "tailscale",
@@ -1442,7 +1442,7 @@
             "ignored": false,
             "status": 302,
             "error": "",
-            "since": 1795679238883
+            "since": 1796317801757
           },
           {
             "key": "name",
@@ -1451,7 +1451,7 @@
             "ignored": false,
             "status": 200,
             "error": "",
-            "since": 1795679238912
+            "since": 1796317801997
           }
         ]
       },
@@ -1472,7 +1472,7 @@
             "ignored": false,
             "status": 302,
             "error": "",
-            "since": 1795679238887
+            "since": 1796317801902
           },
           {
             "key": "local",
@@ -1481,7 +1481,7 @@
             "ignored": false,
             "status": 302,
             "error": "",
-            "since": 1795679238893
+            "since": 1796317801908
           },
           {
             "key": "tailscale",
@@ -1490,7 +1490,7 @@
             "ignored": false,
             "status": 302,
             "error": "",
-            "since": 1795679238895
+            "since": 1796317801911
           },
           {
             "key": "name",
@@ -1499,7 +1499,7 @@
             "ignored": false,
             "status": 302,
             "error": "",
-            "since": 1795679238926
+            "since": 1796317802145
           }
         ]
       },
@@ -1522,7 +1522,7 @@
             "ignored": false,
             "status": 200,
             "error": "",
-            "since": 1795679238922
+            "since": 1796317802017
           },
           {
             "key": "local",
@@ -1531,7 +1531,7 @@
             "ignored": false,
             "status": 200,
             "error": "",
-            "since": 1795679238931
+            "since": 1796317802018
           },
           {
             "key": "tailscale",
@@ -1540,7 +1540,7 @@
             "ignored": false,
             "status": 200,
             "error": "",
-            "since": 1795679238930
+            "since": 1796317802021
           },
           {
             "key": "public",
@@ -1549,7 +1549,7 @@
             "ignored": false,
             "status": 200,
             "error": "",
-            "since": 1795878161375
+            "since": 1796317803648
           }
         ]
       },
@@ -1570,7 +1570,7 @@
             "ignored": false,
             "status": 302,
             "error": "",
-            "since": 1796150135840
+            "since": 1796317802106
           },
           {
             "key": "local",
@@ -1579,7 +1579,7 @@
             "ignored": false,
             "status": 302,
             "error": "",
-            "since": 1796150135845
+            "since": 1796317802116
           },
           {
             "key": "tailscale",
@@ -1588,7 +1588,7 @@
             "ignored": false,
             "status": 302,
             "error": "",
-            "since": 1796150135846
+            "since": 1796317802120
           },
           {
             "key": "name",
@@ -1597,7 +1597,7 @@
             "ignored": false,
             "status": 302,
             "error": "",
-            "since": 1796150463628
+            "since": 1796317802358
           }
         ]
       },
@@ -1620,7 +1620,7 @@
             "ignored": false,
             "status": 302,
             "error": "",
-            "since": 1795679238933
+            "since": 1796317802208
           },
           {
             "key": "local",
@@ -1629,7 +1629,7 @@
             "ignored": false,
             "status": 302,
             "error": "",
-            "since": 1795679238937
+            "since": 1796317802211
           },
           {
             "key": "tailscale",
@@ -1638,7 +1638,7 @@
             "ignored": false,
             "status": 302,
             "error": "",
-            "since": 1795679238940
+            "since": 1796317802209
           },
           {
             "key": "name",
@@ -1647,7 +1647,7 @@
             "ignored": false,
             "status": 302,
             "error": "",
-            "since": 1795679238963
+            "since": 1796317802451
           }
         ]
       },
@@ -1664,38 +1664,38 @@
           {
             "key": "lan",
             "url": "http://host.docker.internal:8877/",
-            "state": "up",
+            "state": "checking",
             "ignored": false,
-            "status": 404,
-            "error": "",
-            "since": 1795679238962
+            "status": 0,
+            "error": "connection refused (nothing listening)",
+            "since": 1796317802315
           },
           {
             "key": "local",
             "url": "http://umbrel.local:8877/",
-            "state": "up",
+            "state": "checking",
             "ignored": false,
-            "status": 404,
-            "error": "",
-            "since": 1795679238967
+            "status": 0,
+            "error": "connection refused (nothing listening)",
+            "since": 1796317802320
           },
           {
             "key": "tailscale",
             "url": "http://100.118.10.62:8877/",
-            "state": "up",
+            "state": "checking",
             "ignored": false,
-            "status": 404,
-            "error": "",
-            "since": 1795679238966
+            "status": 0,
+            "error": "connection refused (nothing listening)",
+            "since": 1796317802321
           },
           {
             "key": "name",
             "url": "https://kokoro.macaw-chroma.ts.net/",
-            "state": "up",
+            "state": "checking",
             "ignored": false,
-            "status": 404,
-            "error": "",
-            "since": 1795679239169
+            "status": 502,
+            "error": "the app behind it is not answering (502)",
+            "since": 1796317802551
           }
         ]
       },
@@ -1716,7 +1716,7 @@
             "ignored": false,
             "status": 200,
             "error": "",
-            "since": 1795914982083
+            "since": 1796317802406
           },
           {
             "key": "local",
@@ -1725,7 +1725,7 @@
             "ignored": false,
             "status": 200,
             "error": "",
-            "since": 1795914982087
+            "since": 1796317802404
           },
           {
             "key": "tailscale",
@@ -1734,7 +1734,7 @@
             "ignored": false,
             "status": 200,
             "error": "",
-            "since": 1795914982087
+            "since": 1796317802409
           },
           {
             "key": "name",
@@ -1743,7 +1743,7 @@
             "ignored": false,
             "status": 200,
             "error": "",
-            "since": 1795914982318
+            "since": 1796317802639
           }
         ]
       },
@@ -1760,38 +1760,38 @@
           {
             "key": "lan",
             "url": "http://host.docker.internal:2876/",
-            "state": "up",
+            "state": "checking",
             "ignored": false,
-            "status": 200,
-            "error": "",
-            "since": 1795711947682
+            "status": 0,
+            "error": "connection refused (nothing listening)",
+            "since": 1796317802515
           },
           {
             "key": "local",
             "url": "http://umbrel.local:2876/",
-            "state": "up",
+            "state": "checking",
             "ignored": false,
-            "status": 200,
-            "error": "",
-            "since": 1795711947693
+            "status": 0,
+            "error": "connection refused (nothing listening)",
+            "since": 1796317802521
           },
           {
             "key": "tailscale",
             "url": "http://100.118.10.62:2876/",
-            "state": "up",
+            "state": "checking",
             "ignored": false,
-            "status": 200,
-            "error": "",
-            "since": 1795711947694
+            "status": 0,
+            "error": "connection refused (nothing listening)",
+            "since": 1796317802515
           },
           {
             "key": "name",
             "url": "https://open-webui.macaw-chroma.ts.net/",
-            "state": "up",
+            "state": "checking",
             "ignored": false,
-            "status": 200,
-            "error": "",
-            "since": 1795711947931
+            "status": 502,
+            "error": "the app behind it is not answering (502)",
+            "since": 1796317802749
           }
         ]
       },
@@ -1808,38 +1808,38 @@
           {
             "key": "lan",
             "url": "http://host.docker.internal:18789/",
-            "state": "up",
+            "state": "checking",
             "ignored": false,
-            "status": 302,
-            "error": "",
-            "since": 1795751516565
+            "status": 0,
+            "error": "connection refused (nothing listening)",
+            "since": 1796317802592
           },
           {
             "key": "local",
             "url": "http://umbrel.local:18789/",
-            "state": "up",
+            "state": "checking",
             "ignored": false,
-            "status": 302,
-            "error": "",
-            "since": 1795751516570
+            "status": 0,
+            "error": "connection refused (nothing listening)",
+            "since": 1796317802597
           },
           {
             "key": "tailscale",
             "url": "http://100.118.10.62:18789/",
-            "state": "up",
+            "state": "checking",
             "ignored": false,
-            "status": 302,
-            "error": "",
-            "since": 1795751516568
+            "status": 0,
+            "error": "connection refused (nothing listening)",
+            "since": 1796317802594
           },
           {
             "key": "name",
             "url": "https://openclaw.macaw-chroma.ts.net/",
-            "state": "up",
+            "state": "checking",
             "ignored": false,
-            "status": 200,
-            "error": "",
-            "since": 1795981420100
+            "status": 502,
+            "error": "the app behind it is not answering (502)",
+            "since": 1796317802834
           }
         ]
       },
@@ -1856,38 +1856,38 @@
           {
             "key": "lan",
             "url": "http://host.docker.internal:8860/",
-            "state": "up",
+            "state": "checking",
             "ignored": false,
-            "status": 403,
-            "error": "",
-            "since": 1795679239056
+            "status": 0,
+            "error": "connection refused (nothing listening)",
+            "since": 1796317802709
           },
           {
             "key": "local",
             "url": "http://umbrel.local:8860/",
-            "state": "up",
+            "state": "checking",
             "ignored": false,
-            "status": 200,
-            "error": "",
-            "since": 1795679239068
+            "status": 0,
+            "error": "connection refused (nothing listening)",
+            "since": 1796317802716
           },
           {
             "key": "tailscale",
             "url": "http://100.118.10.62:8860/",
-            "state": "up",
+            "state": "checking",
             "ignored": false,
-            "status": 200,
-            "error": "",
-            "since": 1795679239066
+            "status": 0,
+            "error": "connection refused (nothing listening)",
+            "since": 1796317802710
           },
           {
             "key": "name",
             "url": "https://paperclip.macaw-chroma.ts.net/",
-            "state": "up",
+            "state": "checking",
             "ignored": false,
-            "status": 403,
-            "error": "",
-            "since": 1795679239167
+            "status": 502,
+            "error": "the app behind it is not answering (502)",
+            "since": 1796317802932
           }
         ]
       },
@@ -1904,38 +1904,38 @@
           {
             "key": "lan",
             "url": "http://host.docker.internal:5400/",
-            "state": "up",
+            "state": "checking",
             "ignored": false,
-            "status": 404,
-            "error": "",
-            "since": 1795679239133
+            "status": 0,
+            "error": "connection refused (nothing listening)",
+            "since": 1796317802784
           },
           {
             "key": "local",
             "url": "http://umbrel.local:5400/",
-            "state": "up",
+            "state": "checking",
             "ignored": false,
-            "status": 404,
-            "error": "",
-            "since": 1795679239135
+            "status": 0,
+            "error": "connection refused (nothing listening)",
+            "since": 1796317802787
           },
           {
             "key": "tailscale",
             "url": "http://100.118.10.62:5400/",
-            "state": "up",
+            "state": "checking",
             "ignored": false,
-            "status": 404,
-            "error": "",
-            "since": 1795679239151
+            "status": 0,
+            "error": "connection refused (nothing listening)",
+            "since": 1796317802785
           },
           {
             "key": "name",
             "url": "https://pocketbase.macaw-chroma.ts.net/",
-            "state": "up",
+            "state": "checking",
             "ignored": false,
-            "status": 404,
-            "error": "",
-            "since": 1795679239168
+            "status": 502,
+            "error": "the app behind it is not answering (502)",
+            "since": 1796317803037
           }
         ]
       },
@@ -1956,7 +1956,7 @@
             "ignored": false,
             "status": 200,
             "error": "",
-            "since": 1795679239165
+            "since": 1796317802920
           },
           {
             "key": "local",
@@ -1965,7 +1965,7 @@
             "ignored": false,
             "status": 200,
             "error": "",
-            "since": 1795679239166
+            "since": 1796317802921
           },
           {
             "key": "tailscale",
@@ -1974,7 +1974,7 @@
             "ignored": false,
             "status": 200,
             "error": "",
-            "since": 1795679239171
+            "since": 1796317802925
           },
           {
             "key": "name",
@@ -1983,7 +1983,7 @@
             "ignored": false,
             "status": 200,
             "error": "",
-            "since": 1795679239197
+            "since": 1796317803158
           }
         ]
       },
@@ -2000,38 +2000,38 @@
           {
             "key": "lan",
             "url": "http://host.docker.internal:8282/",
-            "state": "up",
+            "state": "checking",
             "ignored": false,
-            "status": 302,
-            "error": "",
-            "since": 1795679239171
+            "status": 0,
+            "error": "connection refused (nothing listening)",
+            "since": 1796317802983
           },
           {
             "key": "local",
             "url": "http://umbrel.local:8282/",
-            "state": "up",
+            "state": "checking",
             "ignored": false,
-            "status": 302,
-            "error": "",
-            "since": 1795679239178
+            "status": 0,
+            "error": "connection refused (nothing listening)",
+            "since": 1796317802986
           },
           {
             "key": "tailscale",
             "url": "http://100.118.10.62:8282/",
-            "state": "up",
+            "state": "checking",
             "ignored": false,
-            "status": 302,
-            "error": "",
-            "since": 1795679239174
+            "status": 0,
+            "error": "connection refused (nothing listening)",
+            "since": 1796317802986
           },
           {
             "key": "name",
             "url": "https://wallos.macaw-chroma.ts.net/",
-            "state": "up",
+            "state": "checking",
             "ignored": false,
-            "status": 302,
-            "error": "",
-            "since": 1795679239203
+            "status": 502,
+            "error": "the app behind it is not answering (502)",
+            "since": 1796317803211
           }
         ]
       },
@@ -2052,7 +2052,7 @@
             "ignored": false,
             "status": 302,
             "error": "",
-            "since": 1795679239176
+            "since": 1796317803120
           },
           {
             "key": "local",
@@ -2061,7 +2061,7 @@
             "ignored": false,
             "status": 302,
             "error": "",
-            "since": 1795679239181
+            "since": 1796317803126
           },
           {
             "key": "tailscale",
@@ -2070,7 +2070,7 @@
             "ignored": false,
             "status": 302,
             "error": "",
-            "since": 1795679239181
+            "since": 1796317803124
           },
           {
             "key": "name",
@@ -2079,7 +2079,7 @@
             "ignored": false,
             "status": 302,
             "error": "",
-            "since": 1795679239222
+            "since": 1796317803354
           }
         ]
       },
@@ -2096,38 +2096,38 @@
           {
             "key": "lan",
             "url": "http://host.docker.internal:8180/",
-            "state": "up",
+            "state": "checking",
             "ignored": false,
-            "status": 302,
-            "error": "",
-            "since": 1795679239191
+            "status": 0,
+            "error": "connection refused (nothing listening)",
+            "since": 1796317803175
           },
           {
             "key": "local",
             "url": "http://umbrel.local:8180/",
-            "state": "up",
+            "state": "checking",
             "ignored": false,
-            "status": 302,
-            "error": "",
-            "since": 1795679239203
+            "status": 0,
+            "error": "connection refused (nothing listening)",
+            "since": 1796317803180
           },
           {
             "key": "tailscale",
             "url": "http://100.118.10.62:8180/",
-            "state": "up",
+            "state": "checking",
             "ignored": false,
-            "status": 302,
-            "error": "",
-            "since": 1795679239201
+            "status": 0,
+            "error": "connection refused (nothing listening)",
+            "since": 1796317803176
           },
           {
             "key": "name",
             "url": "https://yuvomi.macaw-chroma.ts.net/",
-            "state": "up",
+            "state": "checking",
             "ignored": false,
-            "status": 302,
-            "error": "",
-            "since": 1795679239224
+            "status": 502,
+            "error": "the app behind it is not answering (502)",
+            "since": 1796317803409
           }
         ]
       }
