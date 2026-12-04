@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-12-04T14:54:45.907Z",
-  "changedAt": "2026-12-04T14:54:45.907Z",
-  "rev": 16315,
-  "sig": "a6298ae7268e4278064ac174f9409279ba09f871a5e53149ebe648b4a2ba8dff",
+  "at": "2026-12-04T14:55:45.945Z",
+  "changedAt": "2026-12-04T14:55:45.945Z",
+  "rev": 16316,
+  "sig": "f3b295529549c342d12ddbd27c7e80843684570c2b7caa0ef620396a7bd293a5",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1796396077051,
+      "at": 1796396137059,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,6 +37,56 @@
         "created": ""
       },
       "proxies": [
+        {
+          "name": "atvloadly",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "wallos",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "anything-llm",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "openclaw",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "theme-editor",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "listify",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "app-updater",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "portaladmin",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "open-webui",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "adguard-home",
+          "status": "Running",
+          "paused": false
+        },
         {
           "name": "diner-bell",
           "status": "Running",
@@ -154,56 +204,6 @@
         },
         {
           "name": "shutterworth",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "atvloadly",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "wallos",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "anything-llm",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "openclaw",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "theme-editor",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "listify",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "app-updater",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "portaladmin",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "open-webui",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "adguard-home",
           "status": "Running",
           "paused": false
         }
@@ -358,11 +358,11 @@
         "protected": false,
         "containers": [
           {
-            "id": "62f4220a6ccd",
+            "id": "7adfa566ef3f",
             "name": "joolay-bds-database_web_1",
-            "image": "ghcr.io/joolay/bds-database:0.11.35",
+            "image": "ghcr.io/joolay/bds-database:0.11.36",
             "state": "running",
-            "status": "Up 8 hours (healthy)",
+            "status": "Up 31 seconds (healthy)",
             "policy": "on-failure",
             "self": false
           }
@@ -611,7 +611,7 @@
             "name": "joolay-neighbourhood-watch_web_1",
             "image": "ghcr.io/joolay/neighbourhood-watch:1.3.6",
             "state": "running",
-            "status": "Up 34 minutes",
+            "status": "Up 35 minutes",
             "policy": "on-failure",
             "self": false
           }
@@ -1100,32 +1100,32 @@
     ],
     "containers": [
       {
-        "id": "85e75e98a95f",
-        "name": "joolay-neighbourhood-watch_web_1",
-        "image": "ghcr.io/joolay/neighbourhood-watch:1.3.6",
-        "state": "running",
-        "status": "Up 34 minutes",
-        "restartPolicy": "on-failure",
-        "restarts": 0,
-        "exitCode": 0,
-        "oomKilled": false,
-        "startedAt": "2026-12-04T14:20:29.858800335Z",
-        "finishedAt": "0001-01-01T00:00:00Z",
-        "error": "",
-        "problem": false
-      },
-      {
-        "id": "62f4220a6ccd",
+        "id": "7adfa566ef3f",
         "name": "joolay-bds-database_web_1",
-        "image": "ghcr.io/joolay/bds-database:0.11.35",
+        "image": "ghcr.io/joolay/bds-database:0.11.36",
         "state": "running",
-        "status": "Up 8 hours (healthy)",
+        "status": "Up 31 seconds (healthy)",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
         "oomKilled": false,
         "health": "healthy",
-        "startedAt": "2026-12-04T06:49:55.481658161Z",
+        "startedAt": "2026-12-04T14:55:14.249632419Z",
+        "finishedAt": "0001-01-01T00:00:00Z",
+        "error": "",
+        "problem": false
+      },
+      {
+        "id": "85e75e98a95f",
+        "name": "joolay-neighbourhood-watch_web_1",
+        "image": "ghcr.io/joolay/neighbourhood-watch:1.3.6",
+        "state": "running",
+        "status": "Up 35 minutes",
+        "restartPolicy": "on-failure",
+        "restarts": 0,
+        "exitCode": 0,
+        "oomKilled": false,
+        "startedAt": "2026-12-04T14:20:29.858800335Z",
         "finishedAt": "0001-01-01T00:00:00Z",
         "error": "",
         "problem": false
