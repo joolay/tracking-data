@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-12-04T14:19:45.836Z",
-  "changedAt": "2026-12-04T14:19:45.836Z",
-  "rev": 16280,
-  "sig": "b02d05d3d7ce7e91626b7033a68d1be6c8d1cb9c4a50cadde8d38c35a1e3025a",
+  "at": "2026-12-04T14:20:45.815Z",
+  "changedAt": "2026-12-04T14:20:45.815Z",
+  "rev": 16281,
+  "sig": "ab644f86739a7352d0e22a07c0f775cf3771c43c18ca4248377ec4310e12e6dc",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1796393976771,
+      "at": 1796394036775,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,16 +37,6 @@
         "created": ""
       },
       "proxies": [
-        {
-          "name": "yuvomi",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "kiosk-manager",
-          "status": "Running",
-          "paused": false
-        },
         {
           "name": "bds-database",
           "status": "Running",
@@ -206,6 +196,16 @@
           "name": "jab",
           "status": "Running",
           "paused": false
+        },
+        {
+          "name": "yuvomi",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "kiosk-manager",
+          "status": "Running",
+          "paused": false
         }
       ],
       "wanted": [],
@@ -362,7 +362,7 @@
             "name": "joolay-bds-database_web_1",
             "image": "ghcr.io/joolay/bds-database:0.11.35",
             "state": "running",
-            "status": "Up 7 hours (healthy)",
+            "status": "Up 8 hours (healthy)",
             "policy": "on-failure",
             "self": false
           }
@@ -607,11 +607,11 @@
         "protected": false,
         "containers": [
           {
-            "id": "e340b0b5f6ef",
+            "id": "85e75e98a95f",
             "name": "joolay-neighbourhood-watch_web_1",
-            "image": "ghcr.io/joolay/neighbourhood-watch:1.3.5",
+            "image": "ghcr.io/joolay/neighbourhood-watch:1.3.6",
             "state": "running",
-            "status": "Up 2 hours",
+            "status": "Up 15 seconds",
             "policy": "on-failure",
             "self": false
           }
@@ -1100,16 +1100,16 @@
     ],
     "containers": [
       {
-        "id": "e340b0b5f6ef",
+        "id": "85e75e98a95f",
         "name": "joolay-neighbourhood-watch_web_1",
-        "image": "ghcr.io/joolay/neighbourhood-watch:1.3.5",
+        "image": "ghcr.io/joolay/neighbourhood-watch:1.3.6",
         "state": "running",
-        "status": "Up 2 hours",
+        "status": "Up 15 seconds",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
         "oomKilled": false,
-        "startedAt": "2026-12-04T11:56:25.978246514Z",
+        "startedAt": "2026-12-04T14:20:29.858800335Z",
         "finishedAt": "0001-01-01T00:00:00Z",
         "error": "",
         "problem": false
@@ -1119,7 +1119,7 @@
         "name": "joolay-bds-database_web_1",
         "image": "ghcr.io/joolay/bds-database:0.11.35",
         "state": "running",
-        "status": "Up 7 hours (healthy)",
+        "status": "Up 8 hours (healthy)",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
