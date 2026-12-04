@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-12-04T05:17:44.392Z",
-  "changedAt": "2026-12-04T05:17:44.392Z",
-  "rev": 15746,
-  "sig": "e6db4ca73963cc3779c6dbb4884a77bffcaada9607fe4f844e85d507eb7e603e",
+  "at": "2026-12-04T05:18:44.407Z",
+  "changedAt": "2026-12-04T05:18:44.407Z",
+  "rev": 15747,
+  "sig": "ef79f667c88158e57458f620a456e3b94d95e70e089ea91964319eed25bf71b0",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1796361453134,
+      "at": 1796361513139,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,6 +37,21 @@
         "created": ""
       },
       "proxies": [
+        {
+          "name": "yuvomi",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "kiosk-manager",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "bds-database",
+          "status": "Running",
+          "paused": false
+        },
         {
           "name": "port-master",
           "status": "Running",
@@ -189,21 +204,6 @@
         },
         {
           "name": "jab",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "yuvomi",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "kiosk-manager",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "bds-database",
           "status": "Running",
           "paused": false
         }
@@ -611,7 +611,7 @@
             "name": "joolay-neighbourhood-watch_web_1",
             "image": "ghcr.io/joolay/neighbourhood-watch:1.3.0",
             "state": "running",
-            "status": "Up 12 minutes",
+            "status": "Up 13 minutes",
             "policy": "on-failure",
             "self": false
           }
@@ -899,7 +899,7 @@
             "name": "openclaw_gateway_1",
             "image": "ghcr.io/getumbrel/openclaw-umbrel:2026.12.2@sha256:[hidden]",
             "state": "running",
-            "status": "Up 34 minutes",
+            "status": "Up 35 minutes",
             "policy": "on-failure",
             "self": false
           }
@@ -1104,7 +1104,7 @@
         "name": "joolay-neighbourhood-watch_web_1",
         "image": "ghcr.io/joolay/neighbourhood-watch:1.3.0",
         "state": "running",
-        "status": "Up 12 minutes",
+        "status": "Up 13 minutes",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
@@ -1119,7 +1119,7 @@
         "name": "openclaw_gateway_1",
         "image": "ghcr.io/getumbrel/openclaw-umbrel:2026.12.2@sha256:[hidden]",
         "state": "running",
-        "status": "Up 34 minutes",
+        "status": "Up 35 minutes",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
