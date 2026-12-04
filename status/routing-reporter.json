@@ -1,9 +1,9 @@
 {
   "app": "routing-reporter",
-  "at": "2026-12-04T06:24:44.495Z",
-  "changedAt": "2026-12-04T06:24:44.495Z",
-  "rev": 15171,
-  "sig": "531626691b8268223b67e4b3add95f3b24c59a418100d673f57ca24bd04327ff",
+  "at": "2026-12-04T06:25:44.491Z",
+  "changedAt": "2026-12-04T06:25:44.491Z",
+  "rev": 15172,
+  "sig": "fbcb6ddb9374bef5d1573aad340531d27abf3eb66ee7f0dc12eda2a80a8269ea",
   "seenClaude": 0,
   "data": {
     "tsdproxy": {
@@ -17,38 +17,6 @@
       "pausedByPortMaster": [],
       "writeError": "",
       "proxies": [
-        {
-          "name": "port-master",
-          "status": "Running"
-        },
-        {
-          "name": "home-assistant",
-          "status": "Running"
-        },
-        {
-          "name": "joolztv",
-          "status": "Running"
-        },
-        {
-          "name": "joolzapp",
-          "status": "Running"
-        },
-        {
-          "name": "webcheck",
-          "status": "Running"
-        },
-        {
-          "name": "cctv",
-          "status": "Running"
-        },
-        {
-          "name": "shutterworth",
-          "status": "Running"
-        },
-        {
-          "name": "atvloadly",
-          "status": "Running"
-        },
         {
           "name": "wallos",
           "status": "Running"
@@ -151,6 +119,38 @@
         },
         {
           "name": "bds-database",
+          "status": "Running"
+        },
+        {
+          "name": "port-master",
+          "status": "Running"
+        },
+        {
+          "name": "home-assistant",
+          "status": "Running"
+        },
+        {
+          "name": "joolztv",
+          "status": "Running"
+        },
+        {
+          "name": "joolzapp",
+          "status": "Running"
+        },
+        {
+          "name": "webcheck",
+          "status": "Running"
+        },
+        {
+          "name": "cctv",
+          "status": "Running"
+        },
+        {
+          "name": "shutterworth",
+          "status": "Running"
+        },
+        {
+          "name": "atvloadly",
           "status": "Running"
         }
       ]
@@ -777,7 +777,7 @@
       {
         "id": "joolay-bds-database",
         "name": "BDS Database",
-        "version": "0.11.33",
+        "version": "0.11.34",
         "joolzapp": true,
         "portal": "locked",
         "port": 3931,
@@ -791,8 +791,8 @@
             "url": "http://host.docker.internal:3931/",
             "state": "up",
             "ignored": false,
-            "status": 200,
-            "error": "",
+            "status": 0,
+            "error": "connection refused (nothing listening)",
             "since": 1796325288308
           },
           {
@@ -800,8 +800,8 @@
             "url": "http://umbrel.local:3931/",
             "state": "up",
             "ignored": false,
-            "status": 200,
-            "error": "",
+            "status": 0,
+            "error": "connection refused (nothing listening)",
             "since": 1796325288314
           },
           {
@@ -809,8 +809,8 @@
             "url": "http://100.118.10.62:3931/",
             "state": "up",
             "ignored": false,
-            "status": 200,
-            "error": "",
+            "status": 0,
+            "error": "connection refused (nothing listening)",
             "since": 1796325288313
           },
           {
@@ -818,8 +818,8 @@
             "url": "https://bds-database.macaw-chroma.ts.net/",
             "state": "up",
             "ignored": false,
-            "status": 200,
-            "error": "",
+            "status": 502,
+            "error": "the app behind it is not answering (502)",
             "since": 1796325288360
           }
         ]
@@ -1275,7 +1275,7 @@
       {
         "id": "joolay-neighbourhood-watch",
         "name": "Neighbourhood Watch",
-        "version": "1.3.1",
+        "version": "1.3.2",
         "joolzapp": true,
         "portal": "auto",
         "port": 3935,
