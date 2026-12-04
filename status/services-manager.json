@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-12-04T00:59:43.798Z",
-  "changedAt": "2026-12-04T00:59:43.798Z",
-  "rev": 15495,
-  "sig": "5e81ffadd06fe40c30e68f4c60acda17887a905c3e7d887305512da704714559",
+  "at": "2026-12-04T01:00:43.792Z",
+  "changedAt": "2026-12-04T01:00:43.792Z",
+  "rev": 15496,
+  "sig": "c380eefd10a5824968c9b45319615cbe68915bc834a130f909dedff369416529",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1796345970912,
+      "at": 1796346030914,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,81 +37,6 @@
         "created": ""
       },
       "proxies": [
-        {
-          "name": "adguard-home",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "diner-bell",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "project-tracker",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "services-manager",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "jolly-grocer",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "tv-remote",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "neighbourhood-watch",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "gatekeeper",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "ollama",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "tailscale",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "gym-guru",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "kokoro",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "paperclip",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "pocketbase",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "jab",
-          "status": "Running",
-          "paused": false
-        },
         {
           "name": "yuvomi",
           "status": "Running",
@@ -204,6 +129,81 @@
         },
         {
           "name": "open-webui",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "adguard-home",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "diner-bell",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "project-tracker",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "services-manager",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "jolly-grocer",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "tv-remote",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "neighbourhood-watch",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "gatekeeper",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "ollama",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "tailscale",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "gym-guru",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "kokoro",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "paperclip",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "pocketbase",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "jab",
           "status": "Running",
           "paused": false
         }
@@ -362,7 +362,7 @@
             "name": "joolay-bds-database_web_1",
             "image": "ghcr.io/joolay/bds-database:0.11.33",
             "state": "running",
-            "status": "Up 4 hours (healthy)",
+            "status": "Up 5 hours (healthy)",
             "policy": "on-failure",
             "self": false
           }
@@ -967,11 +967,11 @@
         "protected": false,
         "containers": [
           {
-            "id": "07705d67f510",
+            "id": "ab8e26bca491",
             "name": "tailscale_web_1",
-            "image": "tailscale/tailscale:v1.104.7@sha256:[hidden]",
+            "image": "tailscale/tailscale:v1.106.3@sha256:[hidden]",
             "state": "running",
-            "status": "Up 8 hours",
+            "status": "Up 26 seconds",
             "policy": "on-failure",
             "self": false
           }
@@ -1100,6 +1100,21 @@
     ],
     "containers": [
       {
+        "id": "ab8e26bca491",
+        "name": "tailscale_web_1",
+        "image": "tailscale/tailscale:v1.106.3@sha256:[hidden]",
+        "state": "running",
+        "status": "Up 26 seconds",
+        "restartPolicy": "on-failure",
+        "restarts": 0,
+        "exitCode": 0,
+        "oomKilled": false,
+        "startedAt": "2026-12-04T01:00:16.914536544Z",
+        "finishedAt": "0001-01-01T00:00:00Z",
+        "error": "",
+        "problem": false
+      },
+      {
         "id": "b24751fe28ef",
         "name": "joolay-neighbourhood-watch_web_1",
         "image": "ghcr.io/joolay/neighbourhood-watch:1.2.0",
@@ -1119,7 +1134,7 @@
         "name": "joolay-bds-database_web_1",
         "image": "ghcr.io/joolay/bds-database:0.11.33",
         "state": "running",
-        "status": "Up 4 hours (healthy)",
+        "status": "Up 5 hours (healthy)",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
@@ -1465,21 +1480,6 @@
         "exitCode": 0,
         "oomKilled": false,
         "startedAt": "2026-12-03T17:09:39.037258235Z",
-        "finishedAt": "0001-01-01T00:00:00Z",
-        "error": "",
-        "problem": false
-      },
-      {
-        "id": "07705d67f510",
-        "name": "tailscale_web_1",
-        "image": "tailscale/tailscale:v1.104.7@sha256:[hidden]",
-        "state": "running",
-        "status": "Up 8 hours",
-        "restartPolicy": "on-failure",
-        "restarts": 0,
-        "exitCode": 0,
-        "oomKilled": false,
-        "startedAt": "2026-12-03T17:09:44.266852702Z",
         "finishedAt": "0001-01-01T00:00:00Z",
         "error": "",
         "problem": false
