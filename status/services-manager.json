@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-12-04T05:40:44.478Z",
-  "changedAt": "2026-12-04T05:40:44.478Z",
-  "rev": 15769,
-  "sig": "ccdf3da6d938b5c6c7bc08c56bdf4d5ac734dd7c7add5dc49f9fe17c49ee7a0f",
+  "at": "2026-12-04T05:41:44.464Z",
+  "changedAt": "2026-12-04T05:41:44.464Z",
+  "rev": 15770,
+  "sig": "0ebb5f61610c13d63452ec99e8d6aaf65105f4da3b78ee0177b14817cdeb39cc",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1796362833257,
+      "at": 1796362893259,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,6 +37,46 @@
         "created": ""
       },
       "proxies": [
+        {
+          "name": "yuvomi",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "kiosk-manager",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "bds-database",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "port-master",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "home-assistant",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "joolztv",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "joolzapp",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "webcheck",
+          "status": "Running",
+          "paused": false
+        },
         {
           "name": "cctv",
           "status": "Running",
@@ -164,46 +204,6 @@
         },
         {
           "name": "jab",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "yuvomi",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "kiosk-manager",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "bds-database",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "port-master",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "home-assistant",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "joolztv",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "joolzapp",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "webcheck",
           "status": "Running",
           "paused": false
         }
@@ -607,11 +607,11 @@
         "protected": false,
         "containers": [
           {
-            "id": "5f300a12dd26",
+            "id": "a778329c65a5",
             "name": "joolay-neighbourhood-watch_web_1",
-            "image": "ghcr.io/joolay/neighbourhood-watch:1.3.0",
+            "image": "ghcr.io/joolay/neighbourhood-watch:1.3.1",
             "state": "running",
-            "status": "Up 35 minutes",
+            "status": "Up 27 seconds",
             "policy": "on-failure",
             "self": false
           }
@@ -899,7 +899,7 @@
             "name": "openclaw_gateway_1",
             "image": "ghcr.io/getumbrel/openclaw-umbrel:2026.12.2@sha256:[hidden]",
             "state": "running",
-            "status": "Up 57 minutes",
+            "status": "Up 58 minutes",
             "policy": "on-failure",
             "self": false
           }
@@ -1100,16 +1100,16 @@
     ],
     "containers": [
       {
-        "id": "5f300a12dd26",
+        "id": "a778329c65a5",
         "name": "joolay-neighbourhood-watch_web_1",
-        "image": "ghcr.io/joolay/neighbourhood-watch:1.3.0",
+        "image": "ghcr.io/joolay/neighbourhood-watch:1.3.1",
         "state": "running",
-        "status": "Up 35 minutes",
+        "status": "Up 27 seconds",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
         "oomKilled": false,
-        "startedAt": "2026-12-04T05:05:39.720996753Z",
+        "startedAt": "2026-12-04T05:41:16.656103457Z",
         "finishedAt": "0001-01-01T00:00:00Z",
         "error": "",
         "problem": false
@@ -1119,7 +1119,7 @@
         "name": "openclaw_gateway_1",
         "image": "ghcr.io/getumbrel/openclaw-umbrel:2026.12.2@sha256:[hidden]",
         "state": "running",
-        "status": "Up 57 minutes",
+        "status": "Up 58 minutes",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
