@@ -1,9 +1,9 @@
 {
   "app": "app-updater",
-  "at": "2026-12-04T14:55:52.466Z",
-  "changedAt": "2026-12-04T14:55:51.625Z",
-  "rev": 10782,
-  "sig": "8b5971856c897e491c5161499960209fc0ebc123ae2da015dffac9e0778f2fc5",
+  "at": "2026-12-04T15:08:52.516Z",
+  "changedAt": "2026-12-04T15:08:52.516Z",
+  "rev": 10783,
+  "sig": "8447230c0a47c8edf4c0f630f58c9bf1baa2491d01a552f67c2d28aa15a7cc5f",
   "seenClaude": 0,
   "data": {
     "version": "1.11.0",
@@ -720,27 +720,41 @@
       "waiting": {},
       "last": [],
       "error": null,
-      "at": 1796396147453
+      "at": 1796396911663
     },
     "check": {
-      "at": 1796396147638,
+      "at": 1796396911819,
       "error": null,
       "registryProc": "appStore.registry",
       "registryCount": 429
     },
     "repo": {
-      "at": 1796396041508,
+      "at": 1796396911630,
       "error": null,
-      "pending": []
+      "pending": [
+        {
+          "id": "joolay-neighbourhood-watch",
+          "name": "Neighbourly",
+          "repo": "1.4.0",
+          "umbrel": "1.3.6",
+          "kind": "update"
+        }
+      ]
     },
     "storeRefresh": {
-      "ask": false,
+      "ask": true,
       "phase": "idle",
       "running": false,
       "result": null,
       "removed": false
     },
     "log": [
+      {
+        "t": 1796396911631,
+        "level": "warn",
+        "appId": "joolay-neighbourhood-watch",
+        "message": "New version on the repo, umbrelOS has not seen it yet: Neighbourly 1.4.0 (umbrelOS lists 1.3.6)"
+      },
       {
         "t": 1796396116618,
         "level": "info",
@@ -1094,12 +1108,6 @@
         "level": "info",
         "appId": "joolay-neighbourhood-watch",
         "message": "Update available: Neighbourhood Watch 1.1.0 → 1.2.0"
-      },
-      {
-        "t": 1796330374100,
-        "level": "ok",
-        "appId": "joolay-neighbourhood-watch",
-        "message": "umbrelOS now sees Neighbourhood Watch 1.2.0"
       }
     ],
     "diagnose": [
