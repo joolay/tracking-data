@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-12-04T02:59:44.039Z",
-  "changedAt": "2026-12-04T02:59:44.039Z",
-  "rev": 15612,
-  "sig": "714af3c8f0de1d82e0c67e9c8fb4c3bba78c76c3ed310b77f354990924a5a37d",
+  "at": "2026-12-04T03:00:44.012Z",
+  "changedAt": "2026-12-04T03:00:44.012Z",
+  "rev": 15613,
+  "sig": "97c8ea42b3a1c6cfda0987771e727a1b80b2d0c4072c01a72f5181fad50754a7",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1796353171998,
+      "at": 1796353232007,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,6 +37,16 @@
         "created": ""
       },
       "proxies": [
+        {
+          "name": "services-manager",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "jolly-grocer",
+          "status": "Running",
+          "paused": false
+        },
         {
           "name": "tv-remote",
           "status": "Running",
@@ -196,16 +206,6 @@
           "name": "project-tracker",
           "status": "Running",
           "paused": false
-        },
-        {
-          "name": "services-manager",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "jolly-grocer",
-          "status": "Running",
-          "paused": false
         }
       ],
       "wanted": [],
@@ -362,7 +362,7 @@
             "name": "joolay-bds-database_web_1",
             "image": "ghcr.io/joolay/bds-database:0.11.33",
             "state": "running",
-            "status": "Up 6 hours (healthy)",
+            "status": "Up 7 hours (healthy)",
             "policy": "on-failure",
             "self": false
           }
@@ -1134,7 +1134,7 @@
         "name": "joolay-bds-database_web_1",
         "image": "ghcr.io/joolay/bds-database:0.11.33",
         "state": "running",
-        "status": "Up 6 hours (healthy)",
+        "status": "Up 7 hours (healthy)",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
