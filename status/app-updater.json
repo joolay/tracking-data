@@ -1,9 +1,9 @@
 {
   "app": "app-updater",
-  "at": "2026-12-04T11:41:40.481Z",
-  "changedAt": "2026-12-04T11:41:40.481Z",
-  "rev": 10774,
-  "sig": "92c9bd09905afb8df8077ba80ade4284a1938b4b0289c6a9a3561230c008ffb8",
+  "at": "2026-12-04T11:55:51.066Z",
+  "changedAt": "2026-12-04T11:55:51.066Z",
+  "rev": 10775,
+  "sig": "5cd2b84a344ef1d8efc2c7cc0c2dc72f5886a1128db575022287a5c501b9858a",
   "seenClaude": 0,
   "data": {
     "version": "1.11.0",
@@ -46,6 +46,35 @@
       "retryAt": null
     },
     "apps": [
+      {
+        "id": "joolay-neighbourhood-watch",
+        "name": "Neighbourly",
+        "version": "1.3.4",
+        "latest": "1.3.5",
+        "update": true,
+        "state": "ready",
+        "store": {
+          "id": "joolzapp",
+          "name": "JoolzApp",
+          "raw": "joolay"
+        },
+        "mode": "immediate",
+        "hidden": false,
+        "busy": true,
+        "progress": {
+          "phase": "updating",
+          "since": 1796385319685,
+          "pct": 99
+        },
+        "detectedAt": 1796385319683,
+        "result": {
+          "ok": true,
+          "at": 1796384464381,
+          "from": "1.3.3",
+          "to": "1.3.4"
+        },
+        "waiting": false
+      },
       {
         "id": "adguard-home",
         "name": "AdGuard Home",
@@ -365,31 +394,6 @@
         "progress": null,
         "detectedAt": null,
         "result": null,
-        "waiting": false
-      },
-      {
-        "id": "joolay-neighbourhood-watch",
-        "name": "Neighbourly",
-        "version": "1.3.4",
-        "latest": "1.3.4",
-        "update": false,
-        "state": "ready",
-        "store": {
-          "id": "joolzapp",
-          "name": "JoolzApp",
-          "raw": "joolay"
-        },
-        "mode": "immediate",
-        "hidden": false,
-        "busy": false,
-        "progress": null,
-        "detectedAt": null,
-        "result": {
-          "ok": true,
-          "at": 1796384464381,
-          "from": "1.3.3",
-          "to": "1.3.4"
-        },
         "waiting": false
       },
       {
@@ -720,16 +724,16 @@
       "waiting": {},
       "last": [],
       "error": null,
-      "at": 1796384496163
+      "at": 1796385258492
     },
     "check": {
-      "at": 1796384496327,
+      "at": 1796385319685,
       "error": null,
       "registryProc": "appStore.registry",
       "registryCount": 429
     },
     "repo": {
-      "at": 1796384465469,
+      "at": 1796385319683,
       "error": null,
       "pending": []
     },
@@ -741,6 +745,18 @@
       "removed": false
     },
     "log": [
+      {
+        "t": 1796385319686,
+        "level": "info",
+        "appId": "joolay-neighbourhood-watch",
+        "message": "Updating Neighbourly (detected, updating straight away)…"
+      },
+      {
+        "t": 1796385319684,
+        "level": "info",
+        "appId": "joolay-neighbourhood-watch",
+        "message": "Update available: Neighbourly 1.3.4 → 1.3.5"
+      },
       {
         "t": 1796384465473,
         "level": "info",
@@ -1088,18 +1104,6 @@
         "level": "ok",
         "appId": "joolay-routing-reporter",
         "message": "Port Master updated to 1.10.4 (state: ready)"
-      },
-      {
-        "t": 1796325266945,
-        "level": "info",
-        "appId": "joolay-routing-reporter",
-        "message": "Updating Port Master (detected, updating straight away)…"
-      },
-      {
-        "t": 1796325266944,
-        "level": "info",
-        "appId": "joolay-routing-reporter",
-        "message": "Update available: Port Master 1.10.3 → 1.10.4"
       }
     ],
     "diagnose": [
