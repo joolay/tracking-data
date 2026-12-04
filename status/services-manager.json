@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-12-04T07:40:44.629Z",
-  "changedAt": "2026-12-04T07:40:44.629Z",
-  "rev": 15889,
-  "sig": "d3cbaba9ddd56c4f11223ca3277d43edad569ee72e004eeb774c4ea58c3362aa",
+  "at": "2026-12-04T07:41:44.613Z",
+  "changedAt": "2026-12-04T07:41:44.613Z",
+  "rev": 15890,
+  "sig": "7f3f29a427bbd69e535cf0e80ea6b3e6d184cb5481bdb7e7802066fe38ea272f",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1796370034092,
+      "at": 1796370094099,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,91 +37,6 @@
         "created": ""
       },
       "proxies": [
-        {
-          "name": "kiosk-manager",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "bds-database",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "port-master",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "home-assistant",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "joolztv",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "joolzapp",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "webcheck",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "cctv",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "shutterworth",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "atvloadly",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "wallos",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "anything-llm",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "openclaw",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "theme-editor",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "listify",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "app-updater",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "portaladmin",
-          "status": "Running",
-          "paused": false
-        },
         {
           "name": "open-webui",
           "status": "Running",
@@ -206,6 +121,91 @@
           "name": "yuvomi",
           "status": "Running",
           "paused": false
+        },
+        {
+          "name": "kiosk-manager",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "bds-database",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "port-master",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "home-assistant",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "joolztv",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "joolzapp",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "webcheck",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "cctv",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "shutterworth",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "atvloadly",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "wallos",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "anything-llm",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "openclaw",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "theme-editor",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "listify",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "app-updater",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "portaladmin",
+          "status": "Running",
+          "paused": false
         }
       ],
       "wanted": [],
@@ -219,8 +219,8 @@
       }
     },
     "summary": {
-      "containers": 36,
-      "running": 36,
+      "containers": 37,
+      "running": 37,
       "problems": []
     },
     "services": [
@@ -362,7 +362,7 @@
             "name": "joolay-bds-database_web_1",
             "image": "ghcr.io/joolay/bds-database:0.11.35",
             "state": "running",
-            "status": "Up 50 minutes (healthy)",
+            "status": "Up 51 minutes (healthy)",
             "policy": "on-failure",
             "self": false
           }
@@ -588,6 +588,30 @@
             "image": "ghcr.io/joolay/listify:1.2.0",
             "state": "running",
             "status": "Up 15 hours",
+            "policy": "on-failure",
+            "self": false
+          }
+        ]
+      },
+      {
+        "key": "docker:joolay-neighbourhood-watch",
+        "kind": "docker",
+        "id": "joolay-neighbourhood-watch",
+        "name": "joolay-neighbourhood-watch",
+        "state": "running",
+        "busy": false,
+        "on": true,
+        "autoStart": null,
+        "policy": "on-failure",
+        "pinned": null,
+        "protected": false,
+        "containers": [
+          {
+            "id": "05fdde9c738f",
+            "name": "joolay-neighbourhood-watch_web_1",
+            "image": "ghcr.io/joolay/neighbourhood-watch:1.3.3",
+            "state": "running",
+            "status": "Up 58 seconds",
             "policy": "on-failure",
             "self": false
           }
@@ -1076,11 +1100,26 @@
     ],
     "containers": [
       {
+        "id": "05fdde9c738f",
+        "name": "joolay-neighbourhood-watch_web_1",
+        "image": "ghcr.io/joolay/neighbourhood-watch:1.3.3",
+        "state": "running",
+        "status": "Up 58 seconds",
+        "restartPolicy": "on-failure",
+        "restarts": 0,
+        "exitCode": 0,
+        "oomKilled": false,
+        "startedAt": "2026-12-04T07:40:46.297175032Z",
+        "finishedAt": "0001-01-01T00:00:00Z",
+        "error": "",
+        "problem": false
+      },
+      {
         "id": "62f4220a6ccd",
         "name": "joolay-bds-database_web_1",
         "image": "ghcr.io/joolay/bds-database:0.11.35",
         "state": "running",
-        "status": "Up 50 minutes (healthy)",
+        "status": "Up 51 minutes (healthy)",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
