@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-12-04T17:19:46.186Z",
-  "changedAt": "2026-12-04T17:19:46.186Z",
-  "rev": 16460,
-  "sig": "f40a6a025492e95f485da91172375e5ab568fa3cdce6f73276ce1809ac806854",
+  "at": "2026-12-04T17:20:46.195Z",
+  "changedAt": "2026-12-04T17:20:46.195Z",
+  "rev": 16461,
+  "sig": "c8123cc4c34b3a34873144c44ca090d3b6a52193747b3070ddc750dba35d2bb5",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1796404778159,
+      "at": 1796404838165,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,6 +37,11 @@
         "created": ""
       },
       "proxies": [
+        {
+          "name": "webcheck",
+          "status": "Running",
+          "paused": false
+        },
         {
           "name": "cctv",
           "status": "Running",
@@ -199,11 +204,6 @@
         },
         {
           "name": "joolzapp",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "webcheck",
           "status": "Running",
           "paused": false
         }
@@ -611,7 +611,7 @@
             "name": "joolay-neighbourhood-watch_web_1",
             "image": "ghcr.io/joolay/neighbourhood-watch:1.4.2",
             "state": "running",
-            "status": "Up 14 minutes",
+            "status": "Up 15 minutes",
             "policy": "on-failure",
             "self": false
           }
@@ -1104,7 +1104,7 @@
         "name": "joolay-neighbourhood-watch_web_1",
         "image": "ghcr.io/joolay/neighbourhood-watch:1.4.2",
         "state": "running",
-        "status": "Up 14 minutes",
+        "status": "Up 15 minutes",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
