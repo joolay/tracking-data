@@ -1,9 +1,9 @@
 {
   "app": "app-updater",
-  "at": "2026-12-04T04:15:47.546Z",
-  "changedAt": "2026-12-04T02:15:47.023Z",
-  "rev": 10748,
-  "sig": "72178705f0850dfcdbf72ad6904ccd2b56b84406cda7d3e300bdd85e353f585c",
+  "at": "2026-12-04T04:41:48.036Z",
+  "changedAt": "2026-12-04T04:41:48.036Z",
+  "rev": 10749,
+  "sig": "2574dc2dec784a69ad3a13ee613743ebb8863cbb08822a0298e61229764e8254",
   "seenClaude": 0,
   "data": {
     "version": "1.11.0",
@@ -52,7 +52,7 @@
         "version": "1.2.0",
         "latest": "1.2.1",
         "update": true,
-        "state": "ready",
+        "state": "updating",
         "store": {
           "id": "joolzapp",
           "name": "JoolzApp",
@@ -60,30 +60,15 @@
         },
         "mode": "off",
         "hidden": false,
-        "busy": false,
-        "progress": null,
+        "busy": true,
+        "progress": {
+          "phase": "updating",
+          "since": 1796359308031,
+          "pct": null
+        },
         "detectedAt": 1796333718254,
         "result": null,
         "waiting": false
-      },
-      {
-        "id": "openclaw",
-        "name": "OpenClaw",
-        "version": "2026.11.13",
-        "latest": "2026.12.2",
-        "update": true,
-        "state": "ready",
-        "store": {
-          "id": "umbrel",
-          "name": "Umbrel"
-        },
-        "mode": "nightly",
-        "hidden": false,
-        "busy": false,
-        "progress": null,
-        "detectedAt": 1796350518621,
-        "result": null,
-        "waiting": true
       },
       {
         "id": "adguard-home",
@@ -445,6 +430,29 @@
         "waiting": false
       },
       {
+        "id": "openclaw",
+        "name": "OpenClaw",
+        "version": "2026.12.2",
+        "latest": "2026.12.2",
+        "update": false,
+        "state": "updating",
+        "store": {
+          "id": "umbrel",
+          "name": "Umbrel"
+        },
+        "mode": "nightly",
+        "hidden": false,
+        "busy": true,
+        "progress": {
+          "phase": "updating",
+          "since": 1796359308031,
+          "pct": null
+        },
+        "detectedAt": null,
+        "result": null,
+        "waiting": false
+      },
+      {
         "id": "paperclip",
         "name": "Paperclip",
         "version": "2026.1106.0",
@@ -715,16 +723,16 @@
       "waiting": {},
       "last": [],
       "error": null,
-      "at": 1796357694181
+      "at": 1796359275046
     },
     "check": {
-      "at": 1796357694330,
+      "at": 1796359275244,
       "error": null,
       "registryProc": "appStore.registry",
       "registryCount": 425
     },
     "repo": {
-      "at": 1796357633756,
+      "at": 1796359213542,
       "error": null,
       "pending": []
     },
