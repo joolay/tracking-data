@@ -1,9 +1,9 @@
 {
   "app": "app-updater",
-  "at": "2026-12-04T14:54:52.469Z",
-  "changedAt": "2026-12-04T14:54:52.469Z",
-  "rev": 10781,
-  "sig": "e871effae9c713f960b7f34d327f98f51f3519dcfa813769c70cd69903d1c238",
+  "at": "2026-12-04T14:55:51.625Z",
+  "changedAt": "2026-12-04T14:55:51.625Z",
+  "rev": 10782,
+  "sig": "8b5971856c897e491c5161499960209fc0ebc123ae2da015dffac9e0778f2fc5",
   "seenClaude": 0,
   "data": {
     "version": "1.11.0",
@@ -107,8 +107,8 @@
       {
         "id": "joolay-bds-database",
         "name": "BDS Database",
-        "version": "0.11.35",
-        "latest": "0.11.35",
+        "version": "0.11.36",
+        "latest": "0.11.36",
         "update": false,
         "state": "ready",
         "store": {
@@ -123,9 +123,9 @@
         "detectedAt": null,
         "result": {
           "ok": true,
-          "at": 1796366997758,
-          "from": "0.11.34",
-          "to": "0.11.35"
+          "at": 1796396116397,
+          "from": "0.11.35",
+          "to": "0.11.36"
         },
         "waiting": false
       },
@@ -720,10 +720,10 @@
       "waiting": {},
       "last": [],
       "error": null,
-      "at": 1796396041520
+      "at": 1796396147453
     },
     "check": {
-      "at": 1796396041674,
+      "at": 1796396147638,
       "error": null,
       "registryProc": "appStore.registry",
       "registryCount": 429
@@ -731,24 +731,46 @@
     "repo": {
       "at": 1796396041508,
       "error": null,
-      "pending": [
-        {
-          "id": "joolay-bds-database",
-          "name": "BDS Database",
-          "repo": "0.11.36",
-          "umbrel": "0.11.35",
-          "kind": "update"
-        }
-      ]
+      "pending": []
     },
     "storeRefresh": {
-      "ask": true,
+      "ask": false,
       "phase": "idle",
       "running": false,
       "result": null,
       "removed": false
     },
     "log": [
+      {
+        "t": 1796396116618,
+        "level": "info",
+        "appId": null,
+        "message": "Status feed sent after updating BDS Database (0 s)"
+      },
+      {
+        "t": 1796396116397,
+        "level": "ok",
+        "appId": "joolay-bds-database",
+        "message": "BDS Database updated to 0.11.36 (state: ready)"
+      },
+      {
+        "t": 1796396102399,
+        "level": "info",
+        "appId": "joolay-bds-database",
+        "message": "Updating BDS Database (detected, updating straight away)…"
+      },
+      {
+        "t": 1796396102388,
+        "level": "info",
+        "appId": "joolay-bds-database",
+        "message": "Update available: BDS Database 0.11.35 → 0.11.36"
+      },
+      {
+        "t": 1796396102387,
+        "level": "ok",
+        "appId": "joolay-bds-database",
+        "message": "umbrelOS now sees BDS Database 0.11.36"
+      },
       {
         "t": 1796396041508,
         "level": "warn",
@@ -1078,36 +1100,6 @@
         "level": "ok",
         "appId": "joolay-neighbourhood-watch",
         "message": "umbrelOS now sees Neighbourhood Watch 1.2.0"
-      },
-      {
-        "t": 1796330252473,
-        "level": "warn",
-        "appId": "joolay-neighbourhood-watch",
-        "message": "New version on the repo, umbrelOS has not seen it yet: Neighbourhood Watch 1.2.0 (umbrelOS lists 1.1.0)"
-      },
-      {
-        "t": 1796329825731,
-        "level": "info",
-        "appId": null,
-        "message": "Status feed sent after updating BDS Database (2 s)"
-      },
-      {
-        "t": 1796329823009,
-        "level": "ok",
-        "appId": "joolay-bds-database",
-        "message": "BDS Database updated to 0.11.33 (state: ready)"
-      },
-      {
-        "t": 1796329805828,
-        "level": "info",
-        "appId": "joolay-bds-database",
-        "message": "Updating BDS Database (detected, updating straight away)…"
-      },
-      {
-        "t": 1796329805827,
-        "level": "info",
-        "appId": "joolay-bds-database",
-        "message": "Update available: BDS Database 0.11.32 → 0.11.33"
       }
     ],
     "diagnose": [
