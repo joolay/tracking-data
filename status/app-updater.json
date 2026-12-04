@@ -1,9 +1,9 @@
 {
   "app": "app-updater",
-  "at": "2026-12-04T14:19:52.158Z",
-  "changedAt": "2026-12-04T14:19:52.158Z",
-  "rev": 10778,
-  "sig": "3b82fe73e576779097e1b1d2207ac5b0beedb28ddcf33387d581a198cd3cecd3",
+  "at": "2026-12-04T14:20:31.178Z",
+  "changedAt": "2026-12-04T14:20:31.178Z",
+  "rev": 10779,
+  "sig": "ba878b56be033768ba0d7e4da243ae0091461d5dc9be02f6c042b422d9e80c5e",
   "seenClaude": 0,
   "data": {
     "version": "1.11.0",
@@ -46,35 +46,6 @@
       "retryAt": null
     },
     "apps": [
-      {
-        "id": "joolay-neighbourhood-watch",
-        "name": "Neighbourly",
-        "version": "1.3.5",
-        "latest": "1.3.6",
-        "update": true,
-        "state": "ready",
-        "store": {
-          "id": "joolzapp",
-          "name": "JoolzApp",
-          "raw": "joolay"
-        },
-        "mode": "immediate",
-        "hidden": false,
-        "busy": true,
-        "progress": {
-          "phase": "updating",
-          "since": 1796393963550,
-          "pct": 99
-        },
-        "detectedAt": 1796393963548,
-        "result": {
-          "ok": true,
-          "at": 1796385386975,
-          "from": "1.3.4",
-          "to": "1.3.5"
-        },
-        "waiting": false
-      },
       {
         "id": "adguard-home",
         "name": "AdGuard Home",
@@ -394,6 +365,35 @@
         "progress": null,
         "detectedAt": null,
         "result": null,
+        "waiting": false
+      },
+      {
+        "id": "joolay-neighbourhood-watch",
+        "name": "Neighbourly",
+        "version": "1.3.6",
+        "latest": "1.3.6",
+        "update": false,
+        "state": "ready",
+        "store": {
+          "id": "joolzapp",
+          "name": "JoolzApp",
+          "raw": "joolay"
+        },
+        "mode": "immediate",
+        "hidden": false,
+        "busy": true,
+        "progress": {
+          "phase": "finishing",
+          "since": 1796393963550,
+          "pct": 99
+        },
+        "detectedAt": null,
+        "result": {
+          "ok": true,
+          "at": 1796394030912,
+          "from": "1.3.5",
+          "to": "1.3.6"
+        },
         "waiting": false
       },
       {
@@ -727,7 +727,7 @@
       "at": 1796393902396
     },
     "check": {
-      "at": 1796393963549,
+      "at": 1796394031175,
       "error": null,
       "registryProc": "appStore.registry",
       "registryCount": 429
@@ -745,6 +745,12 @@
       "removed": false
     },
     "log": [
+      {
+        "t": 1796394030912,
+        "level": "ok",
+        "appId": "joolay-neighbourhood-watch",
+        "message": "Neighbourly updated to 1.3.6 (state: ready)"
+      },
       {
         "t": 1796393963550,
         "level": "info",
@@ -1098,12 +1104,6 @@
         "level": "info",
         "appId": null,
         "message": "Status feed sent after updating BDS Database (2 s)"
-      },
-      {
-        "t": 1796326214211,
-        "level": "ok",
-        "appId": "joolay-bds-database",
-        "message": "BDS Database updated to 0.11.32 (state: ready)"
       }
     ],
     "diagnose": [
