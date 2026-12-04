@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-12-04T04:41:44.468Z",
-  "changedAt": "2026-12-04T04:41:44.468Z",
-  "rev": 15710,
-  "sig": "8b6b8b911768a2fbe0f8e97163199c94de64764a656ba71a78d3e5ad5f7fe858",
+  "at": "2026-12-04T04:42:44.270Z",
+  "changedAt": "2026-12-04T04:42:44.270Z",
+  "rev": 15711,
+  "sig": "a9d864d457ef44f92f8e85ef2d86f4390d58e22debb3a570c10d855b09b5bf5a",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1796359292891,
+      "at": 1796359352899,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,6 +37,31 @@
         "created": ""
       },
       "proxies": [
+        {
+          "name": "pocketbase",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "jab",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "yuvomi",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "kiosk-manager",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "bds-database",
+          "status": "Running",
+          "paused": false
+        },
         {
           "name": "port-master",
           "status": "Running",
@@ -181,31 +206,6 @@
           "name": "paperclip",
           "status": "Running",
           "paused": false
-        },
-        {
-          "name": "pocketbase",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "jab",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "yuvomi",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "kiosk-manager",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "bds-database",
-          "status": "Running",
-          "paused": false
         }
       ],
       "wanted": [],
@@ -219,8 +219,8 @@
       }
     },
     "summary": {
-      "containers": 35,
-      "running": 35,
+      "containers": 36,
+      "running": 36,
       "problems": []
     },
     "services": [
@@ -588,6 +588,30 @@
             "image": "ghcr.io/joolay/listify:1.2.0",
             "state": "running",
             "status": "Up 12 hours",
+            "policy": "on-failure",
+            "self": false
+          }
+        ]
+      },
+      {
+        "key": "docker:joolay-neighbourhood-watch",
+        "kind": "docker",
+        "id": "joolay-neighbourhood-watch",
+        "name": "joolay-neighbourhood-watch",
+        "state": "running",
+        "busy": false,
+        "on": true,
+        "autoStart": null,
+        "policy": "on-failure",
+        "pinned": null,
+        "protected": false,
+        "containers": [
+          {
+            "id": "6e5d5855b7bd",
+            "name": "joolay-neighbourhood-watch_web_1",
+            "image": "ghcr.io/joolay/neighbourhood-watch:1.2.1",
+            "state": "running",
+            "status": "Up 34 seconds",
             "policy": "on-failure",
             "self": false
           }
@@ -1051,6 +1075,21 @@
       }
     ],
     "containers": [
+      {
+        "id": "6e5d5855b7bd",
+        "name": "joolay-neighbourhood-watch_web_1",
+        "image": "ghcr.io/joolay/neighbourhood-watch:1.2.1",
+        "state": "running",
+        "status": "Up 34 seconds",
+        "restartPolicy": "on-failure",
+        "restarts": 0,
+        "exitCode": 0,
+        "oomKilled": false,
+        "startedAt": "2026-12-04T04:42:09.624168698Z",
+        "finishedAt": "0001-01-01T00:00:00Z",
+        "error": "",
+        "problem": false
+      },
       {
         "id": "ab8e26bca491",
         "name": "tailscale_web_1",
