@@ -1,9 +1,9 @@
 {
   "app": "app-updater",
-  "at": "2026-12-04T15:45:52.973Z",
-  "changedAt": "2026-12-04T15:45:52.973Z",
-  "rev": 10787,
-  "sig": "7c16021963b4c8c7bc2dfcb3f64e6019ca2e9d08d4f89f59e476a94dbc99ecac",
+  "at": "2026-12-04T15:46:52.967Z",
+  "changedAt": "2026-12-04T15:46:52.967Z",
+  "rev": 10788,
+  "sig": "60c0761bb7575e0eaa13dc6c59d52c6a29da9ec6c342cb641a47c70798c9cb7e",
   "seenClaude": 0,
   "data": {
     "version": "1.11.0",
@@ -46,35 +46,6 @@
       "retryAt": null
     },
     "apps": [
-      {
-        "id": "joolay-neighbourhood-watch",
-        "name": "Neighbourly",
-        "version": "1.4.0",
-        "latest": "1.4.1",
-        "update": true,
-        "state": "ready",
-        "store": {
-          "id": "joolzapp",
-          "name": "JoolzApp",
-          "raw": "joolay"
-        },
-        "mode": "immediate",
-        "hidden": false,
-        "busy": true,
-        "progress": {
-          "phase": "updating",
-          "since": 1796399114382,
-          "pct": 99
-        },
-        "detectedAt": 1796399114380,
-        "result": {
-          "ok": true,
-          "at": 1796397039627,
-          "from": "1.3.6",
-          "to": "1.4.0"
-        },
-        "waiting": false
-      },
       {
         "id": "adguard-home",
         "name": "AdGuard Home",
@@ -394,6 +365,31 @@
         "progress": null,
         "detectedAt": null,
         "result": null,
+        "waiting": false
+      },
+      {
+        "id": "joolay-neighbourhood-watch",
+        "name": "Neighbourly",
+        "version": "1.4.1",
+        "latest": "1.4.1",
+        "update": false,
+        "state": "ready",
+        "store": {
+          "id": "joolzapp",
+          "name": "JoolzApp",
+          "raw": "joolay"
+        },
+        "mode": "immediate",
+        "hidden": false,
+        "busy": false,
+        "progress": null,
+        "detectedAt": null,
+        "result": {
+          "ok": true,
+          "at": 1796399182115,
+          "from": "1.4.0",
+          "to": "1.4.1"
+        },
         "waiting": false
       },
       {
@@ -724,10 +720,10 @@
       "waiting": {},
       "last": [],
       "error": null,
-      "at": 1796399053109
+      "at": 1796399198176
     },
     "check": {
-      "at": 1796399114381,
+      "at": 1796399198306,
       "error": null,
       "registryProc": "appStore.registry",
       "registryCount": 429
@@ -745,6 +741,18 @@
       "removed": false
     },
     "log": [
+      {
+        "t": 1796399182418,
+        "level": "info",
+        "appId": null,
+        "message": "Status feed sent after updating Neighbourly (0 s)"
+      },
+      {
+        "t": 1796399182115,
+        "level": "ok",
+        "appId": "joolay-neighbourhood-watch",
+        "message": "Neighbourly updated to 1.4.1 (state: ready)"
+      },
       {
         "t": 1796399114382,
         "level": "info",
@@ -1092,18 +1100,6 @@
         "level": "info",
         "appId": "joolay-neighbourhood-watch",
         "message": "Update available: Neighbourhood Watch 1.2.1 → 1.3.0"
-      },
-      {
-        "t": 1796350518621,
-        "level": "info",
-        "appId": "openclaw",
-        "message": "Update available: OpenClaw 2026.11.13 → 2026.12.2"
-      },
-      {
-        "t": 1796346020403,
-        "level": "info",
-        "appId": null,
-        "message": "Status feed sent after updating Tailscale (2 s)"
       }
     ],
     "diagnose": [
