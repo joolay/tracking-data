@@ -1,9 +1,9 @@
 {
   "app": "app-updater",
-  "at": "2026-12-04T02:01:46.939Z",
-  "changedAt": "2026-12-04T01:00:55.411Z",
-  "rev": 10747,
-  "sig": "910610a4d36c6f10e9210001fa03bf2307354696f2fb4a5703e3206c3a84be0a",
+  "at": "2026-12-04T02:15:47.023Z",
+  "changedAt": "2026-12-04T02:15:47.023Z",
+  "rev": 10748,
+  "sig": "72178705f0850dfcdbf72ad6904ccd2b56b84406cda7d3e300bdd85e353f585c",
   "seenClaude": 0,
   "data": {
     "version": "1.11.0",
@@ -65,6 +65,25 @@
         "detectedAt": 1796333718254,
         "result": null,
         "waiting": false
+      },
+      {
+        "id": "openclaw",
+        "name": "OpenClaw",
+        "version": "2026.11.13",
+        "latest": "2026.12.2",
+        "update": true,
+        "state": "ready",
+        "store": {
+          "id": "umbrel",
+          "name": "Umbrel"
+        },
+        "mode": "nightly",
+        "hidden": false,
+        "busy": false,
+        "progress": null,
+        "detectedAt": 1796350518621,
+        "result": null,
+        "waiting": true
       },
       {
         "id": "adguard-home",
@@ -426,25 +445,6 @@
         "waiting": false
       },
       {
-        "id": "openclaw",
-        "name": "OpenClaw",
-        "version": "2026.11.13",
-        "latest": "2026.11.13",
-        "update": false,
-        "state": "ready",
-        "store": {
-          "id": "umbrel",
-          "name": "Umbrel"
-        },
-        "mode": "nightly",
-        "hidden": false,
-        "busy": false,
-        "progress": null,
-        "detectedAt": null,
-        "result": null,
-        "waiting": false
-      },
-      {
         "id": "paperclip",
         "name": "Paperclip",
         "version": "2026.1106.0",
@@ -715,16 +715,16 @@
       "waiting": {},
       "last": [],
       "error": null,
-      "at": 1796349667728
+      "at": 1796350534106
     },
     "check": {
-      "at": 1796349667862,
+      "at": 1796350534252,
       "error": null,
       "registryProc": "appStore.registry",
       "registryCount": 425
     },
     "repo": {
-      "at": 1796349607381,
+      "at": 1796350458222,
       "error": null,
       "pending": []
     },
@@ -736,6 +736,12 @@
       "removed": false
     },
     "log": [
+      {
+        "t": 1796350518621,
+        "level": "info",
+        "appId": "openclaw",
+        "message": "Update available: OpenClaw 2026.11.13 → 2026.12.2"
+      },
       {
         "t": 1796346020403,
         "level": "info",
@@ -1089,12 +1095,6 @@
         "level": "ok",
         "appId": "joolay-tv-remote",
         "message": "umbrelOS now sees TV Remote 0.3.1"
-      },
-      {
-        "t": 1796288522223,
-        "level": "ok",
-        "appId": "joolay-theme-editor",
-        "message": "umbrelOS now sees Theme Editor 1.1.1"
       }
     ],
     "diagnose": [
