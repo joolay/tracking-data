@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-12-05T10:41:47.866Z",
-  "changedAt": "2026-12-05T10:41:47.866Z",
-  "rev": 17459,
-  "sig": "c26401bda0e991bd48a28f5268379e6fa79c8f68093d4eaf0acd691f57ca18ac",
+  "at": "2026-12-05T10:42:47.886Z",
+  "changedAt": "2026-12-05T10:42:47.886Z",
+  "rev": 17460,
+  "sig": "5f487a940ef0cb51db866253ce7f1c787c19e4f45dd3b6332fa2f4cf74826653",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1796467292904,
+      "at": 1796467352915,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,6 +37,16 @@
         "created": ""
       },
       "proxies": [
+        {
+          "name": "pocketbase",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "jab",
+          "status": "Running",
+          "paused": false
+        },
         {
           "name": "yuvomi",
           "status": "Running",
@@ -196,16 +206,6 @@
           "name": "paperclip",
           "status": "Running",
           "paused": false
-        },
-        {
-          "name": "pocketbase",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "jab",
-          "status": "Running",
-          "paused": false
         }
       ],
       "wanted": [],
@@ -362,7 +362,7 @@
             "name": "joolay-bds-database_web_1",
             "image": "ghcr.io/joolay/bds-database:0.11.38",
             "state": "running",
-            "status": "Up 51 minutes (healthy)",
+            "status": "Up 52 minutes (healthy)",
             "policy": "on-failure",
             "self": false
           }
@@ -1104,7 +1104,7 @@
         "name": "joolay-bds-database_web_1",
         "image": "ghcr.io/joolay/bds-database:0.11.38",
         "state": "running",
-        "status": "Up 51 minutes (healthy)",
+        "status": "Up 52 minutes (healthy)",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
