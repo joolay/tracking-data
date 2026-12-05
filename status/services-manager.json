@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-12-05T08:20:47.765Z",
-  "changedAt": "2026-12-05T08:20:47.765Z",
-  "rev": 17318,
-  "sig": "82342135419adaffe4f6951f1a7cf5c1aacbd6e349471895cf9de4a65a5a527b",
+  "at": "2026-12-05T08:21:47.753Z",
+  "changedAt": "2026-12-05T08:21:47.753Z",
+  "rev": 17319,
+  "sig": "1d01cca1f7c34e433f1d8c60d0088ad82caead182182c9eeedd19c202faa71b9",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1796458847079,
+      "at": 1796458907091,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,6 +37,61 @@
         "created": ""
       },
       "proxies": [
+        {
+          "name": "gatekeeper",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "ollama",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "tailscale",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "gym-guru",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "kokoro",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "paperclip",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "pocketbase",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "jab",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "yuvomi",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "kiosk-manager",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "bds-database",
+          "status": "Running",
+          "paused": false
+        },
         {
           "name": "port-master",
           "status": "Running",
@@ -149,61 +204,6 @@
         },
         {
           "name": "neighbourhood-watch",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "gatekeeper",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "ollama",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "tailscale",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "gym-guru",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "kokoro",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "paperclip",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "pocketbase",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "jab",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "yuvomi",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "kiosk-manager",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "bds-database",
           "status": "Running",
           "paused": false
         }
@@ -607,11 +607,11 @@
         "protected": false,
         "containers": [
           {
-            "id": "2ef1efefa477",
+            "id": "436fd8732bdd",
             "name": "joolay-neighbourhood-watch_web_1",
-            "image": "ghcr.io/joolay/neighbourhood-watch:1.4.3",
+            "image": "ghcr.io/joolay/neighbourhood-watch:1.5.0",
             "state": "running",
-            "status": "Up 12 hours",
+            "status": "Up 22 seconds",
             "policy": "on-failure",
             "self": false
           }
@@ -1100,6 +1100,21 @@
     ],
     "containers": [
       {
+        "id": "436fd8732bdd",
+        "name": "joolay-neighbourhood-watch_web_1",
+        "image": "ghcr.io/joolay/neighbourhood-watch:1.5.0",
+        "state": "running",
+        "status": "Up 22 seconds",
+        "restartPolicy": "on-failure",
+        "restarts": 0,
+        "exitCode": 0,
+        "oomKilled": false,
+        "startedAt": "2026-12-05T08:21:24.772611418Z",
+        "finishedAt": "0001-01-01T00:00:00Z",
+        "error": "",
+        "problem": false
+      },
+      {
         "id": "181ed4de063d",
         "name": "joolay-bds-database_web_1",
         "image": "ghcr.io/joolay/bds-database:0.11.37",
@@ -1111,21 +1126,6 @@
         "oomKilled": false,
         "health": "healthy",
         "startedAt": "2026-12-05T06:00:26.754166834Z",
-        "finishedAt": "0001-01-01T00:00:00Z",
-        "error": "",
-        "problem": false
-      },
-      {
-        "id": "2ef1efefa477",
-        "name": "joolay-neighbourhood-watch_web_1",
-        "image": "ghcr.io/joolay/neighbourhood-watch:1.4.3",
-        "state": "running",
-        "status": "Up 12 hours",
-        "restartPolicy": "on-failure",
-        "restarts": 0,
-        "exitCode": 0,
-        "oomKilled": false,
-        "startedAt": "2026-12-04T19:56:13.862305383Z",
         "finishedAt": "0001-01-01T00:00:00Z",
         "error": "",
         "problem": false
