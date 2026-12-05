@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-12-05T13:06:48.298Z",
-  "changedAt": "2026-12-05T13:06:48.298Z",
-  "rev": 17600,
-  "sig": "e8fc64ec1d3ffd1c9de4cf0cfa4e17a0915ae052a24ed1e60092e5f6597bfdf5",
+  "at": "2026-12-05T13:07:48.352Z",
+  "changedAt": "2026-12-05T13:07:48.352Z",
+  "rev": 17601,
+  "sig": "d0a77ffcbd0b8ef47393939ea62d0072424afe25cf083af024651b5ba247b7fc",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1796475994098,
+      "at": 1796476054103,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,6 +37,11 @@
         "created": ""
       },
       "proxies": [
+        {
+          "name": "bds-database",
+          "status": "Running",
+          "paused": false
+        },
         {
           "name": "port-master",
           "status": "Running",
@@ -199,11 +204,6 @@
         },
         {
           "name": "kiosk-manager",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "bds-database",
           "status": "Running",
           "paused": false
         }
@@ -611,7 +611,7 @@
             "name": "joolay-neighbourhood-watch_web_1",
             "image": "ghcr.io/joolay/neighbourhood-watch:1.5.1",
             "state": "running",
-            "status": "Up 10 minutes",
+            "status": "Up 11 minutes",
             "policy": "on-failure",
             "self": false
           }
@@ -1104,7 +1104,7 @@
         "name": "joolay-neighbourhood-watch_web_1",
         "image": "ghcr.io/joolay/neighbourhood-watch:1.5.1",
         "state": "running",
-        "status": "Up 10 minutes",
+        "status": "Up 11 minutes",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
