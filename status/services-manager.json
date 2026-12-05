@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-12-05T07:43:47.727Z",
-  "changedAt": "2026-12-05T07:43:47.727Z",
-  "rev": 17281,
-  "sig": "485b6e263531f56bd51556f020359ab8fedc82b16e2b9e9a60c32cf74da26e11",
+  "at": "2026-12-05T07:44:47.728Z",
+  "changedAt": "2026-12-05T07:44:47.728Z",
+  "rev": 17282,
+  "sig": "1acb7c150fd80ae97db7bc215bc95862f5aa02c64a44ade5f8b05659b89b4e27",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1796456626639,
+      "at": 1796456686652,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,6 +37,11 @@
         "created": ""
       },
       "proxies": [
+        {
+          "name": "port-master",
+          "status": "Running",
+          "paused": false
+        },
         {
           "name": "home-assistant",
           "status": "Running",
@@ -199,11 +204,6 @@
         },
         {
           "name": "bds-database",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "port-master",
           "status": "Running",
           "paused": false
         }
@@ -707,7 +707,7 @@
             "name": "joolay-routing-reporter_web_1",
             "image": "ghcr.io/joolay/routing-reporter:1.10.4",
             "state": "running",
-            "status": "Up 36 hours (healthy)",
+            "status": "Up 37 hours (healthy)",
             "policy": "on-failure",
             "self": false
           }
@@ -1165,7 +1165,7 @@
         "name": "joolay-routing-reporter_web_1",
         "image": "ghcr.io/joolay/routing-reporter:1.10.4",
         "state": "running",
-        "status": "Up 36 hours (healthy)",
+        "status": "Up 37 hours (healthy)",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
