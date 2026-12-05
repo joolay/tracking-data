@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-12-05T05:59:47.607Z",
-  "changedAt": "2026-12-05T05:59:47.607Z",
-  "rev": 17183,
-  "sig": "8cc98c4bf7ceefd425776485017447f81d0ffbbbd360e49807cbf9285a7d2583",
+  "at": "2026-12-05T06:00:47.608Z",
+  "changedAt": "2026-12-05T06:00:47.608Z",
+  "rev": 17184,
+  "sig": "5231651057e10ea3fac87c5cce35bd25b0139abbe282651e025d12258732bc08",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1796450385443,
+      "at": 1796450445460,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -358,11 +358,11 @@
         "protected": false,
         "containers": [
           {
-            "id": "7adfa566ef3f",
+            "id": "181ed4de063d",
             "name": "joolay-bds-database_web_1",
-            "image": "ghcr.io/joolay/bds-database:0.11.36",
+            "image": "ghcr.io/joolay/bds-database:0.11.37",
             "state": "running",
-            "status": "Up 15 hours (healthy)",
+            "status": "Up 20 seconds (healthy)",
             "policy": "on-failure",
             "self": false
           }
@@ -1100,6 +1100,22 @@
     ],
     "containers": [
       {
+        "id": "181ed4de063d",
+        "name": "joolay-bds-database_web_1",
+        "image": "ghcr.io/joolay/bds-database:0.11.37",
+        "state": "running",
+        "status": "Up 20 seconds (healthy)",
+        "restartPolicy": "on-failure",
+        "restarts": 0,
+        "exitCode": 0,
+        "oomKilled": false,
+        "health": "healthy",
+        "startedAt": "2026-12-05T06:00:26.754166834Z",
+        "finishedAt": "0001-01-01T00:00:00Z",
+        "error": "",
+        "problem": false
+      },
+      {
         "id": "2ef1efefa477",
         "name": "joolay-neighbourhood-watch_web_1",
         "image": "ghcr.io/joolay/neighbourhood-watch:1.4.3",
@@ -1110,22 +1126,6 @@
         "exitCode": 0,
         "oomKilled": false,
         "startedAt": "2026-12-04T19:56:13.862305383Z",
-        "finishedAt": "0001-01-01T00:00:00Z",
-        "error": "",
-        "problem": false
-      },
-      {
-        "id": "7adfa566ef3f",
-        "name": "joolay-bds-database_web_1",
-        "image": "ghcr.io/joolay/bds-database:0.11.36",
-        "state": "running",
-        "status": "Up 15 hours (healthy)",
-        "restartPolicy": "on-failure",
-        "restarts": 0,
-        "exitCode": 0,
-        "oomKilled": false,
-        "health": "healthy",
-        "startedAt": "2026-12-04T14:55:14.249632419Z",
         "finishedAt": "0001-01-01T00:00:00Z",
         "error": "",
         "problem": false
