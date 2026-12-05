@@ -1,9 +1,9 @@
 {
   "app": "app-updater",
-  "at": "2026-12-05T08:17:59.678Z",
-  "changedAt": "2026-12-05T08:17:59.678Z",
-  "rev": 10796,
-  "sig": "e8f8053040e5b973642c20584c6ac3b0484b6693358c105a883ad79ce0574b84",
+  "at": "2026-12-05T08:20:59.948Z",
+  "changedAt": "2026-12-05T08:20:59.948Z",
+  "rev": 10797,
+  "sig": "7ad86cb59c060c48c2b7c3f7c4cabd04f9b8f1741f21db5ae0a0b8bfe8fc9998",
   "seenClaude": 0,
   "data": {
     "version": "1.11.0",
@@ -46,6 +46,35 @@
       "retryAt": null
     },
     "apps": [
+      {
+        "id": "joolay-neighbourhood-watch",
+        "name": "Neighbourly",
+        "version": "1.4.3",
+        "latest": "1.5.0",
+        "update": true,
+        "state": "ready",
+        "store": {
+          "id": "joolzapp",
+          "name": "JoolzApp",
+          "raw": "joolay"
+        },
+        "mode": "immediate",
+        "hidden": false,
+        "busy": true,
+        "progress": {
+          "phase": "updating",
+          "since": 1796458818547,
+          "pct": 99
+        },
+        "detectedAt": 1796458818546,
+        "result": {
+          "ok": true,
+          "at": 1796414175375,
+          "from": "1.4.2",
+          "to": "1.4.3"
+        },
+        "waiting": false
+      },
       {
         "id": "adguard-home",
         "name": "AdGuard Home",
@@ -365,31 +394,6 @@
         "progress": null,
         "detectedAt": null,
         "result": null,
-        "waiting": false
-      },
-      {
-        "id": "joolay-neighbourhood-watch",
-        "name": "Neighbourly",
-        "version": "1.4.3",
-        "latest": "1.4.3",
-        "update": false,
-        "state": "ready",
-        "store": {
-          "id": "joolzapp",
-          "name": "JoolzApp",
-          "raw": "joolay"
-        },
-        "mode": "immediate",
-        "hidden": false,
-        "busy": false,
-        "progress": null,
-        "detectedAt": null,
-        "result": {
-          "ok": true,
-          "at": 1796414175375,
-          "from": "1.4.2",
-          "to": "1.4.3"
-        },
         "waiting": false
       },
       {
@@ -720,35 +724,45 @@
       "waiting": {},
       "last": [],
       "error": null,
-      "at": 1796458636618
+      "at": 1796458758218
     },
     "check": {
-      "at": 1796458636831,
+      "at": 1796458818547,
       "error": null,
       "registryProc": "appStore.registry",
       "registryCount": 429
     },
     "repo": {
-      "at": 1796458636604,
+      "at": 1796458758211,
       "error": null,
-      "pending": [
-        {
-          "id": "joolay-neighbourhood-watch",
-          "name": "Neighbourly",
-          "repo": "1.5.0",
-          "umbrel": "1.4.3",
-          "kind": "update"
-        }
-      ]
+      "pending": []
     },
     "storeRefresh": {
-      "ask": true,
+      "ask": false,
       "phase": "idle",
       "running": false,
       "result": null,
       "removed": false
     },
     "log": [
+      {
+        "t": 1796458818547,
+        "level": "info",
+        "appId": "joolay-neighbourhood-watch",
+        "message": "Updating Neighbourly (detected, updating straight away)…"
+      },
+      {
+        "t": 1796458818546,
+        "level": "info",
+        "appId": "joolay-neighbourhood-watch",
+        "message": "Update available: Neighbourly 1.4.3 → 1.5.0"
+      },
+      {
+        "t": 1796458818546,
+        "level": "ok",
+        "appId": "joolay-neighbourhood-watch",
+        "message": "umbrelOS now sees Neighbourly 1.5.0"
+      },
       {
         "t": 1796458636604,
         "level": "warn",
@@ -1090,24 +1104,6 @@
         "level": "ok",
         "appId": "joolay-bds-database",
         "message": "BDS Database updated to 0.11.34 (state: ready)"
-      },
-      {
-        "t": 1796365506277,
-        "level": "info",
-        "appId": "joolay-bds-database",
-        "message": "Updating BDS Database (detected, updating straight away)…"
-      },
-      {
-        "t": 1796365506276,
-        "level": "info",
-        "appId": "joolay-bds-database",
-        "message": "Update available: BDS Database 0.11.33 → 0.11.34"
-      },
-      {
-        "t": 1796365506275,
-        "level": "ok",
-        "appId": "joolay-bds-database",
-        "message": "umbrelOS now sees BDS Database 0.11.34"
       }
     ],
     "diagnose": [
