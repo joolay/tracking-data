@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-12-05T10:08:47.824Z",
-  "changedAt": "2026-12-05T10:08:47.824Z",
-  "rev": 17426,
-  "sig": "5de143a504b81cfc28bd1229d0aad4e57373bcb08ecc666b0dfa75db534eefaf",
+  "at": "2026-12-05T10:09:47.828Z",
+  "changedAt": "2026-12-05T10:09:47.828Z",
+  "rev": 17427,
+  "sig": "e9bfc3068967f3bf2d091d66b3dfea7f5b9e9e9163d43aa7ec702774de3cf2ea",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1796465312828,
+      "at": 1796465372832,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,6 +37,16 @@
         "created": ""
       },
       "proxies": [
+        {
+          "name": "cctv",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "shutterworth",
+          "status": "Running",
+          "paused": false
+        },
         {
           "name": "atvloadly",
           "status": "Running",
@@ -196,16 +206,6 @@
           "name": "webcheck",
           "status": "Running",
           "paused": false
-        },
-        {
-          "name": "cctv",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "shutterworth",
-          "status": "Running",
-          "paused": false
         }
       ],
       "wanted": [],
@@ -362,7 +362,7 @@
             "name": "joolay-bds-database_web_1",
             "image": "ghcr.io/joolay/bds-database:0.11.38",
             "state": "running",
-            "status": "Up 18 minutes (healthy)",
+            "status": "Up 19 minutes (healthy)",
             "policy": "on-failure",
             "self": false
           }
@@ -1104,7 +1104,7 @@
         "name": "joolay-bds-database_web_1",
         "image": "ghcr.io/joolay/bds-database:0.11.38",
         "state": "running",
-        "status": "Up 18 minutes (healthy)",
+        "status": "Up 19 minutes (healthy)",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
