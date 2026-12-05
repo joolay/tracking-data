@@ -1,9 +1,9 @@
 {
   "app": "app-updater",
-  "at": "2026-12-05T05:56:58.589Z",
-  "changedAt": "2026-12-04T19:56:50.629Z",
-  "rev": 10793,
-  "sig": "b4cdafc094bf968ed916b3f08dabd3eac506c7d670cf4644c1a4b9708168387b",
+  "at": "2026-12-05T05:59:58.739Z",
+  "changedAt": "2026-12-05T05:59:58.739Z",
+  "rev": 10794,
+  "sig": "74c213777153edc4f9fe53d817fd6984e570a680e89f7ad94a02135c25b2871d",
   "seenClaude": 0,
   "data": {
     "version": "1.11.0",
@@ -720,27 +720,41 @@
       "waiting": {},
       "last": [],
       "error": null,
-      "at": 1796450164171
+      "at": 1796450346947
     },
     "check": {
-      "at": 1796450164343,
+      "at": 1796450347157,
       "error": null,
       "registryProc": "appStore.registry",
       "registryCount": 429
     },
     "repo": {
-      "at": 1796450103767,
+      "at": 1796450346934,
       "error": null,
-      "pending": []
+      "pending": [
+        {
+          "id": "joolay-bds-database",
+          "name": "BDS Database",
+          "repo": "0.11.37",
+          "umbrel": "0.11.36",
+          "kind": "update"
+        }
+      ]
     },
     "storeRefresh": {
-      "ask": false,
+      "ask": true,
       "phase": "idle",
       "running": false,
       "result": null,
       "removed": false
     },
     "log": [
+      {
+        "t": 1796450346935,
+        "level": "warn",
+        "appId": "joolay-bds-database",
+        "message": "New version on the repo, umbrelOS has not seen it yet: BDS Database 0.11.37 (umbrelOS lists 0.11.36)"
+      },
       {
         "t": 1796414175620,
         "level": "info",
@@ -1094,12 +1108,6 @@
         "level": "ok",
         "appId": "joolay-neighbourhood-watch",
         "message": "umbrelOS now sees Neighbourhood Watch 1.3.2"
-      },
-      {
-        "t": 1796365070091,
-        "level": "warn",
-        "appId": "joolay-neighbourhood-watch",
-        "message": "New version on the repo, umbrelOS has not seen it yet: Neighbourhood Watch 1.3.2 (umbrelOS lists 1.3.1)"
       }
     ],
     "diagnose": [
