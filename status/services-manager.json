@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-12-06T09:25:51.086Z",
-  "changedAt": "2026-12-06T09:25:51.086Z",
-  "rev": 18759,
-  "sig": "8bab058b33ff415bf059813feb2f31502e56debc6c8fdbbae2f61f3810f3e7f5",
+  "at": "2026-12-06T09:26:51.087Z",
+  "changedAt": "2026-12-06T09:26:51.087Z",
+  "rev": 18760,
+  "sig": "b8cd8264d0515ee2aa093decf7bc6f9b30f551ec3ce7a481762692a070d43a67",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1796549139635,
+      "at": 1796549199639,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,6 +37,11 @@
         "created": ""
       },
       "proxies": [
+        {
+          "name": "services-manager",
+          "status": "Running",
+          "paused": false
+        },
         {
           "name": "jolly-grocer",
           "status": "Running",
@@ -199,11 +204,6 @@
         },
         {
           "name": "project-tracker",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "services-manager",
           "status": "Running",
           "paused": false
         }
@@ -611,7 +611,7 @@
             "name": "joolay-neighbourhood-watch_web_1",
             "image": "ghcr.io/joolay/neighbourhood-watch:1.5.1",
             "state": "running",
-            "status": "Up 20 hours",
+            "status": "Up 21 hours",
             "policy": "on-failure",
             "self": false
           }
@@ -1104,7 +1104,7 @@
         "name": "joolay-neighbourhood-watch_web_1",
         "image": "ghcr.io/joolay/neighbourhood-watch:1.5.1",
         "state": "running",
-        "status": "Up 20 hours",
+        "status": "Up 21 hours",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
