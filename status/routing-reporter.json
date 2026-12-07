@@ -1,9 +1,9 @@
 {
   "app": "routing-reporter",
-  "at": "2026-12-07T01:26:08.269Z",
-  "changedAt": "2026-12-07T01:26:08.269Z",
-  "rev": 18967,
-  "sig": "7ae0fa2d359e4affafb07281b88993e96e102102d7ddd941ed81878e34864b52",
+  "at": "2026-12-07T01:27:07.113Z",
+  "changedAt": "2026-12-07T01:27:07.113Z",
+  "rev": 18968,
+  "sig": "6a66ce74b0bb0ecea633bbf609174cf946695b67ce2c10c61506872ca8210329",
   "seenClaude": 0,
   "data": {
     "tsdproxy": {
@@ -17,30 +17,6 @@
       "pausedByPortMaster": [],
       "writeError": "",
       "proxies": [
-        {
-          "name": "port-master",
-          "status": "Running"
-        },
-        {
-          "name": "home-assistant",
-          "status": "Running"
-        },
-        {
-          "name": "joolztv",
-          "status": "Running"
-        },
-        {
-          "name": "joolzapp",
-          "status": "Running"
-        },
-        {
-          "name": "webcheck",
-          "status": "Running"
-        },
-        {
-          "name": "cctv",
-          "status": "Running"
-        },
         {
           "name": "shutterworth",
           "status": "Running"
@@ -152,6 +128,30 @@
         {
           "name": "bds-database",
           "status": "Running"
+        },
+        {
+          "name": "port-master",
+          "status": "Running"
+        },
+        {
+          "name": "home-assistant",
+          "status": "Running"
+        },
+        {
+          "name": "joolztv",
+          "status": "Running"
+        },
+        {
+          "name": "joolzapp",
+          "status": "Running"
+        },
+        {
+          "name": "webcheck",
+          "status": "Running"
+        },
+        {
+          "name": "cctv",
+          "status": "Running"
         }
       ]
     },
@@ -173,7 +173,36 @@
     },
     "reportedToPortalAdmin": true,
     "reportError": "",
-    "routesDown": [],
+    "routesDown": [
+      {
+        "app": "ollama",
+        "route": "lan",
+        "url": "http://host.docker.internal:11434/",
+        "error": "connection refused (nothing listening)",
+        "since": 1796606819158
+      },
+      {
+        "app": "ollama",
+        "route": "local",
+        "url": "http://umbrel.local:11434/",
+        "error": "connection refused (nothing listening)",
+        "since": 1796606819169
+      },
+      {
+        "app": "ollama",
+        "route": "tailscale",
+        "url": "http://100.118.10.62:11434/",
+        "error": "connection refused (nothing listening)",
+        "since": 1796606819171
+      },
+      {
+        "app": "ollama",
+        "route": "name",
+        "url": "https://ollama.macaw-chroma.ts.net/",
+        "error": "the app behind it is not answering (502)",
+        "since": 1796606819399
+      }
+    ],
     "portConflicts": [],
     "portClashes": [],
     "officialPorts": {
@@ -523,7 +552,7 @@
         "app": "ollama",
         "name": "Ollama",
         "kind": "app",
-        "state": "up"
+        "state": "down"
       },
       {
         "port": 18789,
@@ -1780,38 +1809,38 @@
           {
             "key": "lan",
             "url": "http://host.docker.internal:11434/",
-            "state": "up",
+            "state": "down",
             "ignored": false,
             "status": 0,
             "error": "connection refused (nothing listening)",
-            "since": 1796325290181
+            "since": 1796606819158
           },
           {
             "key": "local",
             "url": "http://umbrel.local:11434/",
-            "state": "up",
+            "state": "down",
             "ignored": false,
             "status": 0,
             "error": "connection refused (nothing listening)",
-            "since": 1796325290195
+            "since": 1796606819169
           },
           {
             "key": "tailscale",
             "url": "http://100.118.10.62:11434/",
-            "state": "up",
+            "state": "down",
             "ignored": false,
             "status": 0,
             "error": "connection refused (nothing listening)",
-            "since": 1796325290199
+            "since": 1796606819171
           },
           {
             "key": "name",
             "url": "https://ollama.macaw-chroma.ts.net/",
-            "state": "up",
+            "state": "down",
             "ignored": false,
             "status": 502,
             "error": "the app behind it is not answering (502)",
-            "since": 1796325290226
+            "since": 1796606819399
           }
         ]
       },
