@@ -1,9 +1,9 @@
 {
   "app": "app-updater",
-  "at": "2026-12-07T20:01:27.123Z",
-  "changedAt": "2026-12-07T19:31:27.090Z",
-  "rev": 10828,
-  "sig": "94c552ed018426d19dde1555834710e28f6aceca5cba315e1421627a5496c315",
+  "at": "2026-12-07T20:12:27.039Z",
+  "changedAt": "2026-12-07T20:12:27.039Z",
+  "rev": 10829,
+  "sig": "72e324e346475f0dac9cfca5fc80570e2cdc761610117d9962e07c6e3d7dc541",
   "seenClaude": 0,
   "data": {
     "version": "1.11.0",
@@ -735,27 +735,41 @@
       "waiting": {},
       "last": [],
       "error": null,
-      "at": 1796673682058
+      "at": 1796674289999
     },
     "check": {
-      "at": 1796673682227,
+      "at": 1796674290202,
       "error": null,
       "registryProc": "appStore.registry",
       "registryCount": 433
     },
     "repo": {
-      "at": 1796673682046,
+      "at": 1796674289987,
       "error": null,
-      "pending": []
+      "pending": [
+        {
+          "id": "joolay-bds-payroll",
+          "name": "Payroll & Leave",
+          "repo": "1.1.0",
+          "umbrel": "1.0.0",
+          "kind": "update"
+        }
+      ]
     },
     "storeRefresh": {
-      "ask": false,
+      "ask": true,
       "phase": "idle",
       "running": false,
       "result": null,
       "removed": false
     },
     "log": [
+      {
+        "t": 1796674289988,
+        "level": "warn",
+        "appId": "joolay-bds-payroll",
+        "message": "New version on the repo, umbrelOS has not seen it yet: Payroll & Leave 1.1.0 (umbrelOS lists 1.0.0)"
+      },
       {
         "t": 1796671493115,
         "level": "ok",
@@ -1109,12 +1123,6 @@
         "level": "info",
         "appId": null,
         "message": "Status feed sent after updating Neighbourly (0 s)"
-      },
-      {
-        "t": 1796399182115,
-        "level": "ok",
-        "appId": "joolay-neighbourhood-watch",
-        "message": "Neighbourly updated to 1.4.1 (state: ready)"
       }
     ],
     "diagnose": [
