@@ -1,9 +1,9 @@
 {
   "app": "routing-reporter",
-  "at": "2026-12-07T01:31:07.110Z",
-  "changedAt": "2026-12-07T01:31:07.110Z",
-  "rev": 18972,
-  "sig": "3a71d2bd7994db05a5452e98c3ce686f77b221f0388bf6be7b82167134054464",
+  "at": "2026-12-07T01:32:07.115Z",
+  "changedAt": "2026-12-07T01:32:07.115Z",
+  "rev": 18973,
+  "sig": "a4c4855725a24b3fa34fae704aff3d8000a384b38298ecb3d7d86a078aafc122",
   "seenClaude": 0,
   "data": {
     "tsdproxy": {
@@ -17,6 +17,54 @@
       "pausedByPortMaster": [],
       "writeError": "",
       "proxies": [
+        {
+          "name": "services-manager",
+          "status": "Running"
+        },
+        {
+          "name": "jolly-grocer",
+          "status": "Running"
+        },
+        {
+          "name": "tv-remote",
+          "status": "Running"
+        },
+        {
+          "name": "neighbourhood-watch",
+          "status": "Running"
+        },
+        {
+          "name": "gatekeeper",
+          "status": "Running"
+        },
+        {
+          "name": "ollama",
+          "status": "Running"
+        },
+        {
+          "name": "tailscale",
+          "status": "Running"
+        },
+        {
+          "name": "gym-guru",
+          "status": "Running"
+        },
+        {
+          "name": "kokoro",
+          "status": "Running"
+        },
+        {
+          "name": "paperclip",
+          "status": "Running"
+        },
+        {
+          "name": "pocketbase",
+          "status": "Running"
+        },
+        {
+          "name": "jab",
+          "status": "Running"
+        },
         {
           "name": "yuvomi",
           "status": "Running"
@@ -104,54 +152,6 @@
         {
           "name": "project-tracker",
           "status": "Running"
-        },
-        {
-          "name": "services-manager",
-          "status": "Running"
-        },
-        {
-          "name": "jolly-grocer",
-          "status": "Running"
-        },
-        {
-          "name": "tv-remote",
-          "status": "Running"
-        },
-        {
-          "name": "neighbourhood-watch",
-          "status": "Running"
-        },
-        {
-          "name": "gatekeeper",
-          "status": "Running"
-        },
-        {
-          "name": "ollama",
-          "status": "Running"
-        },
-        {
-          "name": "tailscale",
-          "status": "Running"
-        },
-        {
-          "name": "gym-guru",
-          "status": "Running"
-        },
-        {
-          "name": "kokoro",
-          "status": "Running"
-        },
-        {
-          "name": "paperclip",
-          "status": "Running"
-        },
-        {
-          "name": "pocketbase",
-          "status": "Running"
-        },
-        {
-          "name": "jab",
-          "status": "Running"
         }
       ]
     },
@@ -173,36 +173,7 @@
     },
     "reportedToPortalAdmin": true,
     "reportError": "",
-    "routesDown": [
-      {
-        "app": "ollama",
-        "route": "lan",
-        "url": "http://host.docker.internal:11434/",
-        "error": "connection refused (nothing listening)",
-        "since": 1796606819158
-      },
-      {
-        "app": "ollama",
-        "route": "local",
-        "url": "http://umbrel.local:11434/",
-        "error": "connection refused (nothing listening)",
-        "since": 1796606819169
-      },
-      {
-        "app": "ollama",
-        "route": "tailscale",
-        "url": "http://100.118.10.62:11434/",
-        "error": "connection refused (nothing listening)",
-        "since": 1796606819171
-      },
-      {
-        "app": "ollama",
-        "route": "name",
-        "url": "https://ollama.macaw-chroma.ts.net/",
-        "error": "the app behind it is not answering (502)",
-        "since": 1796606819399
-      }
-    ],
+    "routesDown": [],
     "portConflicts": [],
     "portClashes": [],
     "officialPorts": {
@@ -552,7 +523,7 @@
         "app": "ollama",
         "name": "Ollama",
         "kind": "app",
-        "state": "down"
+        "state": "up"
       },
       {
         "port": 18789,
@@ -1809,38 +1780,38 @@
           {
             "key": "lan",
             "url": "http://host.docker.internal:11434/",
-            "state": "down",
+            "state": "up",
             "ignored": false,
-            "status": 0,
-            "error": "connection refused (nothing listening)",
-            "since": 1796606819158
+            "status": 200,
+            "error": "",
+            "since": 1796607123523
           },
           {
             "key": "local",
             "url": "http://umbrel.local:11434/",
-            "state": "down",
+            "state": "up",
             "ignored": false,
-            "status": 0,
-            "error": "connection refused (nothing listening)",
-            "since": 1796606819169
+            "status": 200,
+            "error": "",
+            "since": 1796607123530
           },
           {
             "key": "tailscale",
             "url": "http://100.118.10.62:11434/",
-            "state": "down",
+            "state": "up",
             "ignored": false,
-            "status": 0,
-            "error": "connection refused (nothing listening)",
-            "since": 1796606819171
+            "status": 200,
+            "error": "",
+            "since": 1796607123534
           },
           {
             "key": "name",
             "url": "https://ollama.macaw-chroma.ts.net/",
-            "state": "down",
+            "state": "up",
             "ignored": false,
-            "status": 502,
-            "error": "the app behind it is not answering (502)",
-            "since": 1796606819399
+            "status": 200,
+            "error": "",
+            "since": 1796607123753
           }
         ]
       },
@@ -2039,7 +2010,7 @@
       {
         "id": "tailscale",
         "name": "Tailscale",
-        "version": "v1.106.3",
+        "version": "v1.106.4",
         "joolzapp": false,
         "portal": "off",
         "port": 8240,
@@ -2087,7 +2058,7 @@
       {
         "id": "wallos",
         "name": "Wallos",
-        "version": "5.13.0",
+        "version": "5.13.1",
         "joolzapp": false,
         "portal": "off",
         "port": 8282,
