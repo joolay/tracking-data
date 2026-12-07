@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-12-07T08:24:53.716Z",
-  "changedAt": "2026-12-07T08:24:53.716Z",
-  "rev": 20077,
-  "sig": "557fbc6569fbb26e9a8f4457c8ca6af243581d92139ef5276e3dfbc98f276eaa",
+  "at": "2026-12-07T08:25:53.715Z",
+  "changedAt": "2026-12-07T08:25:53.715Z",
+  "rev": 20078,
+  "sig": "14b1deb8ad1191a1a79e89c8447fa0150ed21348833dd85b0736b8d368b21c81",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1796631879042,
+      "at": 1796631939047,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,6 +37,76 @@
         "created": ""
       },
       "proxies": [
+        {
+          "name": "atvloadly",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "wallos",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "anything-llm",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "openclaw",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "theme-editor",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "listify",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "app-updater",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "portaladmin",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "open-webui",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "adguard-home",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "diner-bell",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "project-tracker",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "services-manager",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "jolly-grocer",
+          "status": "Running",
+          "paused": false
+        },
         {
           "name": "tv-remote",
           "status": "Running",
@@ -134,76 +204,6 @@
         },
         {
           "name": "shutterworth",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "atvloadly",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "wallos",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "anything-llm",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "openclaw",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "theme-editor",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "listify",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "app-updater",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "portaladmin",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "open-webui",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "adguard-home",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "diner-bell",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "project-tracker",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "services-manager",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "jolly-grocer",
           "status": "Running",
           "paused": false
         }
@@ -358,11 +358,11 @@
         "protected": false,
         "containers": [
           {
-            "id": "99f23b458827",
+            "id": "71e05117b49f",
             "name": "joolay-bds-database_web_1",
-            "image": "ghcr.io/joolay/bds-database:0.11.38",
+            "image": "ghcr.io/joolay/bds-database:0.12.0",
             "state": "running",
-            "status": "Up 47 hours (healthy)",
+            "status": "Up 24 seconds (healthy)",
             "policy": "on-failure",
             "self": false
           }
@@ -1100,6 +1100,22 @@
     ],
     "containers": [
       {
+        "id": "71e05117b49f",
+        "name": "joolay-bds-database_web_1",
+        "image": "ghcr.io/joolay/bds-database:0.12.0",
+        "state": "running",
+        "status": "Up 24 seconds (healthy)",
+        "restartPolicy": "on-failure",
+        "restarts": 0,
+        "exitCode": 0,
+        "oomKilled": false,
+        "health": "healthy",
+        "startedAt": "2026-12-07T08:25:28.7272231Z",
+        "finishedAt": "0001-01-01T00:00:00Z",
+        "error": "",
+        "problem": false
+      },
+      {
         "id": "47bdf42da819",
         "name": "wallos_server_1",
         "image": "bellamy/wallos:5.13.1@sha256:[hidden]",
@@ -1156,22 +1172,6 @@
         "exitCode": 0,
         "oomKilled": false,
         "startedAt": "2026-12-05T12:56:21.864045427Z",
-        "finishedAt": "0001-01-01T00:00:00Z",
-        "error": "",
-        "problem": false
-      },
-      {
-        "id": "99f23b458827",
-        "name": "joolay-bds-database_web_1",
-        "image": "ghcr.io/joolay/bds-database:0.11.38",
-        "state": "running",
-        "status": "Up 47 hours (healthy)",
-        "restartPolicy": "on-failure",
-        "restarts": 0,
-        "exitCode": 0,
-        "oomKilled": false,
-        "health": "healthy",
-        "startedAt": "2026-12-05T09:49:48.05000531Z",
         "finishedAt": "0001-01-01T00:00:00Z",
         "error": "",
         "problem": false
