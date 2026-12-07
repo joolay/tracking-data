@@ -1,9 +1,9 @@
 {
   "app": "routing-reporter",
-  "at": "2026-12-07T20:44:07.712Z",
-  "changedAt": "2026-12-07T20:44:07.712Z",
-  "rev": 20068,
-  "sig": "d06431f5d6ceecb8afdc07b6772c8f9f6db7c7e7546f562791a8477df59e0708",
+  "at": "2026-12-07T20:45:07.709Z",
+  "changedAt": "2026-12-07T20:45:07.709Z",
+  "rev": 20069,
+  "sig": "590812a6a4a7d57e2d349d8031f2932fe6a4fa006d96b948d18b445fbc3e660c",
   "seenClaude": 0,
   "data": {
     "tsdproxy": {
@@ -17,6 +17,22 @@
       "pausedByPortMaster": [],
       "writeError": "",
       "proxies": [
+        {
+          "name": "port-master",
+          "status": "Running"
+        },
+        {
+          "name": "home-assistant",
+          "status": "Running"
+        },
+        {
+          "name": "joolztv",
+          "status": "Running"
+        },
+        {
+          "name": "joolzapp",
+          "status": "Running"
+        },
         {
           "name": "webcheck",
           "status": "Running"
@@ -139,22 +155,6 @@
         },
         {
           "name": "bds-payroll",
-          "status": "Running"
-        },
-        {
-          "name": "port-master",
-          "status": "Running"
-        },
-        {
-          "name": "home-assistant",
-          "status": "Running"
-        },
-        {
-          "name": "joolztv",
-          "status": "Running"
-        },
-        {
-          "name": "joolzapp",
           "status": "Running"
         }
       ]
@@ -464,14 +464,14 @@
         "app": "joolay-bds-payroll",
         "name": "Payroll & Leave",
         "kind": "app",
-        "state": "checking"
+        "state": "up"
       },
       {
         "port": 3938,
         "app": "joolay-bds-payroll",
         "name": "Payroll & Leave",
         "kind": "published",
-        "state": "checking"
+        "state": "up"
       },
       {
         "port": 5400,
@@ -884,11 +884,11 @@
           {
             "key": "name",
             "url": "https://bds-payroll.macaw-chroma.ts.net/",
-            "state": "checking",
+            "state": "up",
             "ignored": false,
-            "status": 0,
-            "error": "name not found (DNS)",
-            "since": 1796675968742
+            "status": 200,
+            "error": "",
+            "since": 1796676273591
           }
         ]
       },
