@@ -1,9 +1,9 @@
 {
   "app": "app-updater",
-  "at": "2026-12-07T00:57:18.716Z",
-  "changedAt": "2026-12-05T12:56:58.724Z",
-  "rev": 10802,
-  "sig": "af68c66ae3312dbd778510d95595b369b368965a7077f13f8b44a3931f421f79",
+  "at": "2026-12-07T01:20:18.784Z",
+  "changedAt": "2026-12-07T01:20:18.784Z",
+  "rev": 10803,
+  "sig": "d737cdb0a3848d073c0c82d4ccb377ac9a1f3094d0ac2fd9e508aed78b4820e7",
   "seenClaude": 0,
   "data": {
     "version": "1.11.0",
@@ -46,6 +46,72 @@
       "retryAt": null
     },
     "apps": [
+      {
+        "id": "ollama",
+        "name": "Ollama",
+        "version": "0.40.19",
+        "latest": "0.40.21",
+        "update": true,
+        "state": "ready",
+        "store": {
+          "id": "umbrel",
+          "name": "Umbrel"
+        },
+        "mode": "nightly",
+        "hidden": false,
+        "busy": true,
+        "progress": {
+          "phase": "updating",
+          "since": 1796606414739,
+          "pct": 99
+        },
+        "detectedAt": 1796606414728,
+        "result": null,
+        "waiting": false
+      },
+      {
+        "id": "tailscale",
+        "name": "Tailscale",
+        "version": "v1.106.3",
+        "latest": "v1.106.4",
+        "update": true,
+        "state": "ready",
+        "store": {
+          "id": "umbrel",
+          "name": "Umbrel"
+        },
+        "mode": "nightly",
+        "hidden": false,
+        "busy": false,
+        "progress": null,
+        "detectedAt": 1796606414730,
+        "result": {
+          "ok": true,
+          "at": 1796346017746,
+          "from": "v1.104.7",
+          "to": "v1.106.3"
+        },
+        "waiting": false
+      },
+      {
+        "id": "wallos",
+        "name": "Wallos",
+        "version": "5.13.0",
+        "latest": "5.13.1",
+        "update": true,
+        "state": "ready",
+        "store": {
+          "id": "umbrel",
+          "name": "Umbrel"
+        },
+        "mode": "nightly",
+        "hidden": false,
+        "busy": false,
+        "progress": null,
+        "detectedAt": 1796606414731,
+        "result": null,
+        "waiting": false
+      },
       {
         "id": "adguard-home",
         "name": "AdGuard Home",
@@ -393,25 +459,6 @@
         "waiting": false
       },
       {
-        "id": "ollama",
-        "name": "Ollama",
-        "version": "0.40.19",
-        "latest": "0.40.19",
-        "update": false,
-        "state": "ready",
-        "store": {
-          "id": "umbrel",
-          "name": "Umbrel"
-        },
-        "mode": "nightly",
-        "hidden": false,
-        "busy": false,
-        "progress": null,
-        "detectedAt": null,
-        "result": null,
-        "waiting": false
-      },
-      {
         "id": "open-webui",
         "name": "Open WebUI",
         "version": "0.13.5",
@@ -593,30 +640,6 @@
         "waiting": false
       },
       {
-        "id": "tailscale",
-        "name": "Tailscale",
-        "version": "v1.106.3",
-        "latest": "v1.106.3",
-        "update": false,
-        "state": "ready",
-        "store": {
-          "id": "umbrel",
-          "name": "Umbrel"
-        },
-        "mode": "nightly",
-        "hidden": false,
-        "busy": false,
-        "progress": null,
-        "detectedAt": null,
-        "result": {
-          "ok": true,
-          "at": 1796346017746,
-          "from": "v1.104.7",
-          "to": "v1.106.3"
-        },
-        "waiting": false
-      },
-      {
         "id": "joolay-theme-editor",
         "name": "Theme Editor",
         "version": "1.1.1",
@@ -649,25 +672,6 @@
           "raw": "joolay"
         },
         "mode": "immediate",
-        "hidden": false,
-        "busy": false,
-        "progress": null,
-        "detectedAt": null,
-        "result": null,
-        "waiting": false
-      },
-      {
-        "id": "wallos",
-        "name": "Wallos",
-        "version": "5.13.0",
-        "latest": "5.13.0",
-        "update": false,
-        "state": "ready",
-        "store": {
-          "id": "umbrel",
-          "name": "Umbrel"
-        },
-        "mode": "nightly",
         "hidden": false,
         "busy": false,
         "progress": null,
@@ -720,16 +724,16 @@
       "waiting": {},
       "last": [],
       "error": null,
-      "at": 1796605016477
+      "at": 1796606353555
     },
     "check": {
-      "at": 1796605016634,
+      "at": 1796606414733,
       "error": null,
       "registryProc": "appStore.registry",
       "registryCount": 429
     },
     "repo": {
-      "at": 1796604956056,
+      "at": 1796606414728,
       "error": null,
       "pending": []
     },
@@ -741,6 +745,30 @@
       "removed": false
     },
     "log": [
+      {
+        "t": 1796606414739,
+        "level": "info",
+        "appId": "ollama",
+        "message": "Updating Ollama (nightly window)…"
+      },
+      {
+        "t": 1796606414731,
+        "level": "info",
+        "appId": "wallos",
+        "message": "Update available: Wallos 5.13.0 → 5.13.1"
+      },
+      {
+        "t": 1796606414730,
+        "level": "info",
+        "appId": "tailscale",
+        "message": "Update available: Tailscale v1.106.3 → v1.106.4"
+      },
+      {
+        "t": 1796606414729,
+        "level": "info",
+        "appId": "ollama",
+        "message": "Update available: Ollama 0.40.19 → 0.40.21"
+      },
       {
         "t": 1796475383716,
         "level": "info",
@@ -1076,30 +1104,6 @@
         "level": "info",
         "appId": "joolay-neighbourhood-watch",
         "message": "Update available: Neighbourhood Watch 1.3.3 → 1.3.4"
-      },
-      {
-        "t": 1796370050660,
-        "level": "info",
-        "appId": null,
-        "message": "Status feed sent after updating Neighbourhood Watch (3 s)"
-      },
-      {
-        "t": 1796370047247,
-        "level": "ok",
-        "appId": "joolay-neighbourhood-watch",
-        "message": "Neighbourhood Watch updated to 1.3.3 (state: ready)"
-      },
-      {
-        "t": 1796369980246,
-        "level": "info",
-        "appId": "joolay-neighbourhood-watch",
-        "message": "Updating Neighbourhood Watch (detected, updating straight away)…"
-      },
-      {
-        "t": 1796369980244,
-        "level": "info",
-        "appId": "joolay-neighbourhood-watch",
-        "message": "Update available: Neighbourhood Watch 1.3.2 → 1.3.3"
       }
     ],
     "diagnose": [
