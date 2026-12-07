@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-12-07T20:38:55.207Z",
-  "changedAt": "2026-12-07T20:38:55.207Z",
-  "rev": 20790,
-  "sig": "8b002127c1fa52d82792c26c5ff6f4972a23d34d642e2d6d65f9a7b7afdd644d",
+  "at": "2026-12-07T20:39:55.223Z",
+  "changedAt": "2026-12-07T20:39:55.223Z",
+  "rev": 20791,
+  "sig": "a628585db63d18793ec2d7cdfbdb5c6e301ef5620193e09508d5266d91c5df72",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1796675923835,
+      "at": 1796675983843,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,6 +37,16 @@
         "created": ""
       },
       "proxies": [
+        {
+          "name": "home-assistant",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "joolztv",
+          "status": "Running",
+          "paused": false
+        },
         {
           "name": "joolzapp",
           "status": "Running",
@@ -193,17 +203,12 @@
           "paused": false
         },
         {
+          "name": "bds-payroll",
+          "status": "Running",
+          "paused": false
+        },
+        {
           "name": "port-master",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "home-assistant",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "joolztv",
           "status": "Running",
           "paused": false
         }
@@ -219,8 +224,8 @@
       }
     },
     "summary": {
-      "containers": 37,
-      "running": 37,
+      "containers": 38,
+      "running": 38,
       "problems": []
     },
     "services": [
@@ -363,6 +368,30 @@
             "image": "ghcr.io/joolay/bds-database:0.12.2",
             "state": "running",
             "status": "Up 10 hours (healthy)",
+            "policy": "on-failure",
+            "self": false
+          }
+        ]
+      },
+      {
+        "key": "docker:joolay-bds-payroll",
+        "kind": "docker",
+        "id": "joolay-bds-payroll",
+        "name": "joolay-bds-payroll",
+        "state": "running",
+        "busy": false,
+        "on": true,
+        "autoStart": null,
+        "policy": "on-failure",
+        "pinned": null,
+        "protected": false,
+        "containers": [
+          {
+            "id": "d2a74a4fe29c",
+            "name": "joolay-bds-payroll_web_1",
+            "image": "ghcr.io/joolay/bds-payroll:1.1.0",
+            "state": "running",
+            "status": "Up 41 seconds (healthy)",
             "policy": "on-failure",
             "self": false
           }
@@ -1099,6 +1128,22 @@
       }
     ],
     "containers": [
+      {
+        "id": "d2a74a4fe29c",
+        "name": "joolay-bds-payroll_web_1",
+        "image": "ghcr.io/joolay/bds-payroll:1.1.0",
+        "state": "running",
+        "status": "Up 41 seconds (healthy)",
+        "restartPolicy": "on-failure",
+        "restarts": 0,
+        "exitCode": 0,
+        "oomKilled": false,
+        "health": "healthy",
+        "startedAt": "2026-12-07T20:39:13.24582586Z",
+        "finishedAt": "0001-01-01T00:00:00Z",
+        "error": "",
+        "problem": false
+      },
       {
         "id": "3f8e18ec34e7",
         "name": "joolay-jab_web_1",
