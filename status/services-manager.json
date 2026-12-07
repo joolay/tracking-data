@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-12-07T08:44:53.730Z",
-  "changedAt": "2026-12-07T08:44:53.730Z",
-  "rev": 20097,
-  "sig": "47a6fc3475bb3d4ab1cda3876f0009ec6e7da48d98c6d7c7f5452797a9408e18",
+  "at": "2026-12-07T08:45:53.718Z",
+  "changedAt": "2026-12-07T08:45:53.718Z",
+  "rev": 20098,
+  "sig": "f83c357e0cd435fd661bb51d9dabfdb5a9923c459050385a838c33efa2ff5b07",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1796633079171,
+      "at": 1796633139175,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,6 +37,21 @@
         "created": ""
       },
       "proxies": [
+        {
+          "name": "app-updater",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "portaladmin",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "open-webui",
+          "status": "Running",
+          "paused": false
+        },
         {
           "name": "adguard-home",
           "status": "Running",
@@ -191,21 +206,6 @@
           "name": "listify",
           "status": "Running",
           "paused": false
-        },
-        {
-          "name": "app-updater",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "portaladmin",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "open-webui",
-          "status": "Running",
-          "paused": false
         }
       ],
       "wanted": [],
@@ -219,8 +219,8 @@
       }
     },
     "summary": {
-      "containers": 36,
-      "running": 36,
+      "containers": 37,
+      "running": 37,
       "problems": []
     },
     "services": [
@@ -339,6 +339,30 @@
             "image": "bitxeno/atvloadly:v0.3.7",
             "state": "running",
             "status": "Up 3 days",
+            "policy": "on-failure",
+            "self": false
+          }
+        ]
+      },
+      {
+        "key": "docker:joolay-bds-database",
+        "kind": "docker",
+        "id": "joolay-bds-database",
+        "name": "joolay-bds-database",
+        "state": "running",
+        "busy": false,
+        "on": true,
+        "autoStart": null,
+        "policy": "on-failure",
+        "pinned": null,
+        "protected": false,
+        "containers": [
+          {
+            "id": "6a61040527e3",
+            "name": "joolay-bds-database_web_1",
+            "image": "ghcr.io/joolay/bds-database:0.12.1",
+            "state": "running",
+            "status": "Up 47 seconds (healthy)",
             "policy": "on-failure",
             "self": false
           }
@@ -1075,6 +1099,22 @@
       }
     ],
     "containers": [
+      {
+        "id": "6a61040527e3",
+        "name": "joolay-bds-database_web_1",
+        "image": "ghcr.io/joolay/bds-database:0.12.1",
+        "state": "running",
+        "status": "Up 47 seconds (healthy)",
+        "restartPolicy": "on-failure",
+        "restarts": 0,
+        "exitCode": 0,
+        "oomKilled": false,
+        "health": "healthy",
+        "startedAt": "2026-12-07T08:45:05.964930023Z",
+        "finishedAt": "0001-01-01T00:00:00Z",
+        "error": "",
+        "problem": false
+      },
       {
         "id": "47bdf42da819",
         "name": "wallos_server_1",
