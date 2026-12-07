@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-12-07T01:19:53.312Z",
-  "changedAt": "2026-12-07T01:19:53.312Z",
-  "rev": 19666,
-  "sig": "df7aadeb96b30bd72884c413ea718c4ecaec59be0ffc3d9ce018a75d16feaf67",
+  "at": "2026-12-07T01:20:53.332Z",
+  "changedAt": "2026-12-07T01:20:53.332Z",
+  "rev": 19667,
+  "sig": "4e0715a5025520b90b1249849720224335f66619a5fe009471c03f3331a3dfa4",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1796606385219,
+      "at": 1796606445223,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,61 +37,6 @@
         "created": ""
       },
       "proxies": [
-        {
-          "name": "gatekeeper",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "ollama",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "tailscale",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "gym-guru",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "kokoro",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "paperclip",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "pocketbase",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "jab",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "yuvomi",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "kiosk-manager",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "bds-database",
-          "status": "Running",
-          "paused": false
-        },
         {
           "name": "port-master",
           "status": "Running",
@@ -206,6 +151,61 @@
           "name": "neighbourhood-watch",
           "status": "Running",
           "paused": false
+        },
+        {
+          "name": "gatekeeper",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "ollama",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "tailscale",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "gym-guru",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "kokoro",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "paperclip",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "pocketbase",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "jab",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "yuvomi",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "kiosk-manager",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "bds-database",
+          "status": "Running",
+          "paused": false
         }
       ],
       "wanted": [],
@@ -219,8 +219,8 @@
       }
     },
     "summary": {
-      "containers": 37,
-      "running": 37,
+      "containers": 36,
+      "running": 36,
       "problems": []
     },
     "services": [
@@ -834,30 +834,6 @@
         ]
       },
       {
-        "key": "docker:ollama",
-        "kind": "docker",
-        "id": "ollama",
-        "name": "ollama",
-        "state": "running",
-        "busy": false,
-        "on": true,
-        "autoStart": null,
-        "policy": "on-failure",
-        "pinned": null,
-        "protected": false,
-        "containers": [
-          {
-            "id": "0e7b907a37ca",
-            "name": "ollama_ollama_1",
-            "image": "ollama/ollama:0.40.19@sha256:[hidden]",
-            "state": "running",
-            "status": "Up 3 days",
-            "policy": "on-failure",
-            "self": false
-          }
-        ]
-      },
-      {
         "key": "docker:open-webui",
         "kind": "docker",
         "id": "open-webui",
@@ -1266,21 +1242,6 @@
         "exitCode": 0,
         "oomKilled": false,
         "startedAt": "2026-12-03T17:09:43.831378162Z",
-        "finishedAt": "0001-01-01T00:00:00Z",
-        "error": "",
-        "problem": false
-      },
-      {
-        "id": "0e7b907a37ca",
-        "name": "ollama_ollama_1",
-        "image": "ollama/ollama:0.40.19@sha256:[hidden]",
-        "state": "running",
-        "status": "Up 3 days",
-        "restartPolicy": "on-failure",
-        "restarts": 0,
-        "exitCode": 0,
-        "oomKilled": false,
-        "startedAt": "2026-12-03T17:09:42.688029673Z",
         "finishedAt": "0001-01-01T00:00:00Z",
         "error": "",
         "problem": false
