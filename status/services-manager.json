@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-12-07T09:26:53.736Z",
-  "changedAt": "2026-12-07T09:26:53.736Z",
-  "rev": 20139,
-  "sig": "9c91151baf74eb503ab514649e05286d16e4bcbd631238e72840961b5e5698f1",
+  "at": "2026-12-07T09:27:53.727Z",
+  "changedAt": "2026-12-07T09:27:53.727Z",
+  "rev": 20140,
+  "sig": "808fab129db00ef1985cdff085936efb0b44a918fa034e02d4b0a6e4ab7d7228",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1796635599388,
+      "at": 1796635659395,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,6 +37,11 @@
         "created": ""
       },
       "proxies": [
+        {
+          "name": "project-tracker",
+          "status": "Running",
+          "paused": false
+        },
         {
           "name": "services-manager",
           "status": "Running",
@@ -201,11 +206,6 @@
           "name": "diner-bell",
           "status": "Running",
           "paused": false
-        },
-        {
-          "name": "project-tracker",
-          "status": "Running",
-          "paused": false
         }
       ],
       "wanted": [],
@@ -362,7 +362,7 @@
             "name": "joolay-bds-database_web_1",
             "image": "ghcr.io/joolay/bds-database:0.12.1",
             "state": "running",
-            "status": "Up 41 minutes (healthy)",
+            "status": "Up 42 minutes (healthy)",
             "policy": "on-failure",
             "self": false
           }
@@ -1104,7 +1104,7 @@
         "name": "joolay-bds-database_web_1",
         "image": "ghcr.io/joolay/bds-database:0.12.1",
         "state": "running",
-        "status": "Up 41 minutes (healthy)",
+        "status": "Up 42 minutes (healthy)",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
