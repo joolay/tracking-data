@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-12-08T18:01:57.876Z",
-  "changedAt": "2026-12-08T18:01:57.876Z",
-  "rev": 22037,
-  "sig": "bbb647fc8fa261d339b21a5cbf314b2880e5a2c6c7546152eb8a99c6b0567a43",
+  "at": "2026-12-08T18:02:57.890Z",
+  "changedAt": "2026-12-08T18:02:57.890Z",
+  "rev": 22038,
+  "sig": "bbbbec649d7129f554bd96a41bd16b86ac606a91bb87387b2d7cb0fe9860089f",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1796752913811,
+      "at": 1796752973819,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,11 +37,6 @@
         "created": ""
       },
       "proxies": [
-        {
-          "name": "app-updater",
-          "status": "Running",
-          "paused": false
-        },
         {
           "name": "portaladmin",
           "status": "Running",
@@ -214,6 +209,11 @@
         },
         {
           "name": "spotify-sync",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "app-updater",
           "status": "Running",
           "paused": false
         }
@@ -809,11 +809,11 @@
         "protected": false,
         "containers": [
           {
-            "id": "4ff867f254cd",
+            "id": "0a042d9a5f3a",
             "name": "joolay-spotify-sync_web_1",
-            "image": "ghcr.io/joolay/spotify-sync:1.0.0",
+            "image": "ghcr.io/joolay/spotify-sync:1.1.0",
             "state": "running",
-            "status": "Up About an hour",
+            "status": "Up 47 seconds",
             "policy": "on-failure",
             "self": false
           }
@@ -1158,16 +1158,16 @@
     ],
     "containers": [
       {
-        "id": "4ff867f254cd",
+        "id": "0a042d9a5f3a",
         "name": "joolay-spotify-sync_web_1",
-        "image": "ghcr.io/joolay/spotify-sync:1.0.0",
+        "image": "ghcr.io/joolay/spotify-sync:1.1.0",
         "state": "running",
-        "status": "Up About an hour",
+        "status": "Up 47 seconds",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
         "oomKilled": false,
-        "startedAt": "2026-12-08T16:36:36.746148285Z",
+        "startedAt": "2026-12-08T18:02:10.216861147Z",
         "finishedAt": "0001-01-01T00:00:00Z",
         "error": "",
         "problem": false
