@@ -1,9 +1,9 @@
 {
   "app": "app-updater",
-  "at": "2026-12-08T20:09:36.853Z",
-  "changedAt": "2026-12-08T20:09:36.853Z",
-  "rev": 10898,
-  "sig": "88759015bffea80def16268fefbe98a6933645a263aeba924888da93ee4a2a0b",
+  "at": "2026-12-08T20:39:36.909Z",
+  "changedAt": "2026-12-08T20:39:36.909Z",
+  "rev": 10899,
+  "sig": "6e7bde0f1d9605e0ddc1232689ac5ecdd625cfc1afcbd2f3dd8524bb63cc27f9",
   "seenClaude": 0,
   "data": {
     "version": "1.11.0",
@@ -801,13 +801,15 @@
     ],
     "install": {
       "enabled": true,
-      "queue": [
-        "joolay-jab-admin"
-      ],
-      "waiting": {
-        "joolay-jab-admin": 1796675930978
-      },
+      "queue": [],
+      "waiting": {},
       "last": [
+        {
+          "id": "joolay-jab-admin",
+          "ok": false,
+          "note": "Not listed in the app store after 24 hours",
+          "at": 1796762355898
+        },
         {
           "id": "joolay-bds-payroll",
           "ok": true,
@@ -822,16 +824,16 @@
         }
       ],
       "error": null,
-      "at": 1796760530144
+      "at": 1796762371246
     },
     "check": {
-      "at": 1796760530378,
+      "at": 1796762371407,
       "error": null,
       "registryProc": "appStore.registry",
       "registryCount": 438
     },
     "repo": {
-      "at": 1796760530121,
+      "at": 1796762355818,
       "error": null,
       "pending": []
     },
@@ -847,6 +849,12 @@
       "removed": false
     },
     "log": [
+      {
+        "t": 1796762355898,
+        "level": "error",
+        "appId": "joolay-jab-admin",
+        "message": "joolay-jab-admin: Not listed in the app store after 24 hours"
+      },
       {
         "t": 1796760282821,
         "level": "info",
@@ -1200,12 +1208,6 @@
         "level": "warn",
         "appId": "joolay-cctv",
         "message": "New app on the repo, umbrelOS has not seen it yet: JoolzCCTV 1.0.4"
-      },
-      {
-        "t": 1796736538426,
-        "level": "warn",
-        "appId": "joolay-portal",
-        "message": "New app on the repo, umbrelOS has not seen it yet: JoolzApp Dashboard 0.43.9"
       }
     ],
     "diagnose": [
