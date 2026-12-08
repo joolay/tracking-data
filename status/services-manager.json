@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-12-08T13:59:57.520Z",
-  "changedAt": "2026-12-08T13:59:57.520Z",
-  "rev": 21798,
-  "sig": "ced2dec1690e38c0bd2f7859ece23b18ed308d287fbe3243a4570512c4b78b86",
+  "at": "2026-12-08T14:00:57.513Z",
+  "changedAt": "2026-12-08T14:00:57.513Z",
+  "rev": 21799,
+  "sig": "c63e820b9f9072c782537f1e07deac6befa972ec35de95d7dac989bc456bac9e",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1796738391088,
+      "at": 1796738451100,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,6 +37,36 @@
         "created": ""
       },
       "proxies": [
+        {
+          "name": "gatekeeper",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "ollama",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "tailscale",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "gym-guru",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "kokoro",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "paperclip",
+          "status": "Running",
+          "paused": false
+        },
         {
           "name": "pocketbase",
           "status": "Running",
@@ -181,36 +211,6 @@
           "name": "neighbourhood-watch",
           "status": "Running",
           "paused": false
-        },
-        {
-          "name": "gatekeeper",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "ollama",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "tailscale",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "gym-guru",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "kokoro",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "paperclip",
-          "status": "Running",
-          "paused": false
         }
       ],
       "wanted": [],
@@ -224,8 +224,8 @@
       }
     },
     "summary": {
-      "containers": 37,
-      "running": 37,
+      "containers": 38,
+      "running": 38,
       "problems": []
     },
     "services": [
@@ -344,6 +344,30 @@
             "image": "bitxeno/atvloadly:v0.3.7",
             "state": "running",
             "status": "Up 4 days",
+            "policy": "on-failure",
+            "self": false
+          }
+        ]
+      },
+      {
+        "key": "docker:joolay-bds-database",
+        "kind": "docker",
+        "id": "joolay-bds-database",
+        "name": "joolay-bds-database",
+        "state": "running",
+        "busy": false,
+        "on": true,
+        "autoStart": null,
+        "policy": "on-failure",
+        "pinned": null,
+        "protected": false,
+        "containers": [
+          {
+            "id": "d45041b7a4ad",
+            "name": "joolay-bds-database_web_1",
+            "image": "ghcr.io/joolay/bds-database:0.13.1",
+            "state": "running",
+            "status": "Up 51 seconds (healthy)",
             "policy": "on-failure",
             "self": false
           }
@@ -880,7 +904,7 @@
             "name": "open-webui_web_1",
             "image": "ghcr.io/open-webui/open-webui:v0.14.0@sha256:[hidden]",
             "state": "running",
-            "status": "Up 40 minutes (healthy)",
+            "status": "Up 41 minutes (healthy)",
             "policy": "on-failure",
             "self": false
           }
@@ -1105,11 +1129,27 @@
     ],
     "containers": [
       {
+        "id": "d45041b7a4ad",
+        "name": "joolay-bds-database_web_1",
+        "image": "ghcr.io/joolay/bds-database:0.13.1",
+        "state": "running",
+        "status": "Up 51 seconds (healthy)",
+        "restartPolicy": "on-failure",
+        "restarts": 0,
+        "exitCode": 0,
+        "oomKilled": false,
+        "health": "healthy",
+        "startedAt": "2026-12-08T14:00:05.742223103Z",
+        "finishedAt": "0001-01-01T00:00:00Z",
+        "error": "",
+        "problem": false
+      },
+      {
         "id": "1d6cf5ffefcb",
         "name": "open-webui_web_1",
         "image": "ghcr.io/open-webui/open-webui:v0.14.0@sha256:[hidden]",
         "state": "running",
-        "status": "Up 40 minutes (healthy)",
+        "status": "Up 41 minutes (healthy)",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
