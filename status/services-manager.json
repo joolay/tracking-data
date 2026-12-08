@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-12-08T16:35:57.698Z",
-  "changedAt": "2026-12-08T16:35:57.698Z",
-  "rev": 21951,
-  "sig": "2fb2063928fd5fd6aa0da14360dfa5be42505d2c5862f2ca5c9c436a43917fb3",
+  "at": "2026-12-08T16:36:57.694Z",
+  "changedAt": "2026-12-08T16:36:57.694Z",
+  "rev": 21952,
+  "sig": "3990a4aaf42569b2040850b09543a60aa0fa5b443e2624ecf36703857ad89ea2",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1796747752827,
+      "at": 1796747812840,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,6 +37,76 @@
         "created": ""
       },
       "proxies": [
+        {
+          "name": "open-webui",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "adguard-home",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "diner-bell",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "project-tracker",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "services-manager",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "jolly-grocer",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "tv-remote",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "neighbourhood-watch",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "gatekeeper",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "ollama",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "tailscale",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "gym-guru",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "kokoro",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "paperclip",
+          "status": "Running",
+          "paused": false
+        },
         {
           "name": "pocketbase",
           "status": "Running",
@@ -141,76 +211,6 @@
           "name": "portaladmin",
           "status": "Running",
           "paused": false
-        },
-        {
-          "name": "open-webui",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "adguard-home",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "diner-bell",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "project-tracker",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "services-manager",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "jolly-grocer",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "tv-remote",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "neighbourhood-watch",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "gatekeeper",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "ollama",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "tailscale",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "gym-guru",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "kokoro",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "paperclip",
-          "status": "Running",
-          "paused": false
         }
       ],
       "wanted": [],
@@ -224,8 +224,8 @@
       }
     },
     "summary": {
-      "containers": 38,
-      "running": 38,
+      "containers": 39,
+      "running": 39,
       "problems": []
     },
     "services": [
@@ -791,6 +791,30 @@
         ]
       },
       {
+        "key": "docker:joolay-spotify-sync",
+        "kind": "docker",
+        "id": "joolay-spotify-sync",
+        "name": "joolay-spotify-sync",
+        "state": "running",
+        "busy": false,
+        "on": true,
+        "autoStart": null,
+        "policy": "on-failure",
+        "pinned": null,
+        "protected": false,
+        "containers": [
+          {
+            "id": "4ff867f254cd",
+            "name": "joolay-spotify-sync_web_1",
+            "image": "ghcr.io/joolay/spotify-sync:1.0.0",
+            "state": "running",
+            "status": "Up 20 seconds",
+            "policy": "on-failure",
+            "self": false
+          }
+        ]
+      },
+      {
         "key": "docker:joolay-theme-editor",
         "kind": "docker",
         "id": "joolay-theme-editor",
@@ -1128,6 +1152,21 @@
       }
     ],
     "containers": [
+      {
+        "id": "4ff867f254cd",
+        "name": "joolay-spotify-sync_web_1",
+        "image": "ghcr.io/joolay/spotify-sync:1.0.0",
+        "state": "running",
+        "status": "Up 20 seconds",
+        "restartPolicy": "on-failure",
+        "restarts": 0,
+        "exitCode": 0,
+        "oomKilled": false,
+        "startedAt": "2026-12-08T16:36:36.746148285Z",
+        "finishedAt": "0001-01-01T00:00:00Z",
+        "error": "",
+        "problem": false
+      },
       {
         "id": "d45041b7a4ad",
         "name": "joolay-bds-database_web_1",
