@@ -1,9 +1,9 @@
 {
   "app": "app-updater",
-  "at": "2026-12-08T17:58:36.637Z",
-  "changedAt": "2026-12-08T17:58:36.637Z",
-  "rev": 10875,
-  "sig": "983fbc4ab0bdbc5cec69a17b48f61a52c0ad3f95fbe3ce73ca6aa17687f9d3e0",
+  "at": "2026-12-08T17:59:36.630Z",
+  "changedAt": "2026-12-08T17:59:36.630Z",
+  "rev": 10876,
+  "sig": "eaba7ed978155691d8e9297a4846ae9e1b72f9203afec0ab4a277b6b1d37a1a7",
   "seenClaude": 0,
   "data": {
     "version": "1.11.0",
@@ -46,6 +46,26 @@
       "retryAt": null
     },
     "apps": [
+      {
+        "id": "joolay-spotify-sync",
+        "name": "Spotify Sync",
+        "version": "1.0.0",
+        "latest": "1.1.0",
+        "update": true,
+        "state": "ready",
+        "store": {
+          "id": "joolzapp",
+          "name": "JoolzApp",
+          "raw": "joolay"
+        },
+        "mode": "off",
+        "hidden": false,
+        "busy": false,
+        "progress": null,
+        "detectedAt": 1796752776157,
+        "result": null,
+        "waiting": false
+      },
       {
         "id": "adguard-home",
         "name": "AdGuard Home",
@@ -648,26 +668,6 @@
         "waiting": false
       },
       {
-        "id": "joolay-spotify-sync",
-        "name": "Spotify Sync",
-        "version": "1.0.0",
-        "latest": "1.0.0",
-        "update": false,
-        "state": "ready",
-        "store": {
-          "id": "joolzapp",
-          "name": "JoolzApp",
-          "raw": "joolay"
-        },
-        "mode": "off",
-        "hidden": false,
-        "busy": false,
-        "progress": null,
-        "detectedAt": null,
-        "result": null,
-        "waiting": false
-      },
-      {
         "id": "tailscale",
         "name": "Tailscale",
         "version": "v1.106.4",
@@ -822,10 +822,10 @@
         }
       ],
       "error": null,
-      "at": 1796752715792
+      "at": 1796752776167
     },
     "check": {
-      "at": 1796752715984,
+      "at": 1796752776383,
       "error": null,
       "registryProc": "appStore.registry",
       "registryCount": 438
@@ -833,18 +833,10 @@
     "repo": {
       "at": 1796752715783,
       "error": null,
-      "pending": [
-        {
-          "id": "joolay-spotify-sync",
-          "name": "Spotify Sync",
-          "repo": "1.1.0",
-          "umbrel": "1.0.0",
-          "kind": "update"
-        }
-      ]
+      "pending": []
     },
     "storeRefresh": {
-      "ask": true,
+      "ask": false,
       "phase": "idle",
       "running": false,
       "result": {
@@ -855,6 +847,18 @@
       "removed": false
     },
     "log": [
+      {
+        "t": 1796752776157,
+        "level": "info",
+        "appId": "joolay-spotify-sync",
+        "message": "Update available: Spotify Sync 1.0.0 → 1.1.0"
+      },
+      {
+        "t": 1796752776155,
+        "level": "ok",
+        "appId": "joolay-spotify-sync",
+        "message": "umbrelOS now sees Spotify Sync 1.1.0"
+      },
       {
         "t": 1796752715784,
         "level": "warn",
