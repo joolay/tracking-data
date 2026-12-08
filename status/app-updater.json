@@ -1,9 +1,9 @@
 {
   "app": "app-updater",
-  "at": "2026-12-08T13:11:34.931Z",
-  "changedAt": "2026-12-08T11:11:34.178Z",
-  "rev": 10860,
-  "sig": "8b91a254fd4fd96be6f20d7c559f3b0677cba026c02e06a1994ca817a24b1721",
+  "at": "2026-12-08T13:17:34.762Z",
+  "changedAt": "2026-12-08T13:17:34.762Z",
+  "rev": 10861,
+  "sig": "8ca3e6b9f924f4ce07261319c84138f3f91ced3aa5009d22fb7d7ff8084ec5c3",
   "seenClaude": 0,
   "data": {
     "version": "1.11.0",
@@ -26,7 +26,7 @@
       "pollSeconds": 60,
       "groupOpen": {
         "other": true,
-        "umbrel": true,
+        "umbrel": false,
         "joolzapp": true
       },
       "ticker": {
@@ -46,25 +46,6 @@
       "retryAt": null
     },
     "apps": [
-      {
-        "id": "open-webui",
-        "name": "Open WebUI",
-        "version": "0.13.5",
-        "latest": "0.14.0",
-        "update": true,
-        "state": "ready",
-        "store": {
-          "id": "umbrel",
-          "name": "Umbrel"
-        },
-        "mode": "nightly",
-        "hidden": false,
-        "busy": false,
-        "progress": null,
-        "detectedAt": 1796705112329,
-        "result": null,
-        "waiting": true
-      },
       {
         "id": "adguard-home",
         "name": "AdGuard Home",
@@ -450,6 +431,29 @@
         "waiting": false
       },
       {
+        "id": "open-webui",
+        "name": "Open WebUI",
+        "version": "0.14.0",
+        "latest": "0.14.0",
+        "update": false,
+        "state": "updating",
+        "store": {
+          "id": "umbrel",
+          "name": "Umbrel"
+        },
+        "mode": "immediate",
+        "hidden": false,
+        "busy": true,
+        "progress": {
+          "phase": "updating",
+          "since": 1796735801466,
+          "pct": 66
+        },
+        "detectedAt": null,
+        "result": null,
+        "waiting": false
+      },
+      {
         "id": "openclaw",
         "name": "OpenClaw",
         "version": "2026.12.4",
@@ -796,16 +800,16 @@
         }
       ],
       "error": null,
-      "at": 1796735442688
+      "at": 1796735746376
     },
     "check": {
-      "at": 1796735442896,
+      "at": 1796735847671,
       "error": null,
       "registryProc": "appStore.registry",
       "registryCount": 436
     },
     "repo": {
-      "at": 1796735442675,
+      "at": 1796735847671,
       "error": null,
       "pending": [
         {
@@ -825,6 +829,12 @@
       "removed": false
     },
     "log": [
+      {
+        "t": 1796735801466,
+        "level": "info",
+        "appId": "open-webui",
+        "message": "Updating Open WebUI (detected, updating straight away)…"
+      },
       {
         "t": 1796727779279,
         "level": "warn",
@@ -1178,12 +1188,6 @@
         "level": "info",
         "appId": "ollama",
         "message": "Updating Ollama (nightly window)…"
-      },
-      {
-        "t": 1796606414731,
-        "level": "info",
-        "appId": "wallos",
-        "message": "Update available: Wallos 5.13.0 → 5.13.1"
       }
     ],
     "diagnose": [
