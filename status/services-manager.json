@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-12-08T05:09:56.371Z",
-  "changedAt": "2026-12-08T05:09:56.371Z",
-  "rev": 21281,
-  "sig": "076588a9786472eae2ac03bbaab02a533d4c005b7092467d5df1eab33865c127",
+  "at": "2026-12-08T05:10:56.381Z",
+  "changedAt": "2026-12-08T05:10:56.381Z",
+  "rev": 21282,
+  "sig": "ecacb4b3b977b569bb4272912927010321d2b85491c8c8d5a9175beecf647bed",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1796706587203,
+      "at": 1796706647205,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,6 +37,11 @@
         "created": ""
       },
       "proxies": [
+        {
+          "name": "port-master",
+          "status": "Running",
+          "paused": false
+        },
         {
           "name": "home-assistant",
           "status": "Running",
@@ -204,11 +209,6 @@
         },
         {
           "name": "bds-payroll",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "port-master",
           "status": "Running",
           "paused": false
         }
@@ -391,7 +391,7 @@
             "name": "joolay-bds-payroll_web_1",
             "image": "ghcr.io/joolay/bds-payroll:1.2.0",
             "state": "running",
-            "status": "Up 14 minutes (healthy)",
+            "status": "Up 15 minutes (healthy)",
             "policy": "on-failure",
             "self": false
           }
@@ -1133,7 +1133,7 @@
         "name": "joolay-bds-payroll_web_1",
         "image": "ghcr.io/joolay/bds-payroll:1.2.0",
         "state": "running",
-        "status": "Up 14 minutes (healthy)",
+        "status": "Up 15 minutes (healthy)",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
