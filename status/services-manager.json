@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-12-08T01:31:55.883Z",
-  "changedAt": "2026-12-08T01:31:55.883Z",
-  "rev": 21074,
-  "sig": "09a2d6d78d43efa28cae81d690d6b4bbc84853caabcd5e7288b7337b1cab15b0",
+  "at": "2026-12-08T01:32:55.886Z",
+  "changedAt": "2026-12-08T01:32:55.886Z",
+  "rev": 21075,
+  "sig": "72b1f7b735459759d36e7df3c8e8f0f381b5cae58996d89450ed2a83aab81f46",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1796693505979,
+      "at": 1796693565987,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,6 +37,31 @@
         "created": ""
       },
       "proxies": [
+        {
+          "name": "yuvomi",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "kiosk-manager",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "bds-database",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "bds-payroll",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "port-master",
+          "status": "Running",
+          "paused": false
+        },
         {
           "name": "home-assistant",
           "status": "Running",
@@ -186,31 +211,6 @@
           "name": "jab",
           "status": "Running",
           "paused": false
-        },
-        {
-          "name": "yuvomi",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "kiosk-manager",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "bds-database",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "bds-payroll",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "port-master",
-          "status": "Running",
-          "paused": false
         }
       ],
       "wanted": [],
@@ -224,8 +224,8 @@
       }
     },
     "summary": {
-      "containers": 38,
-      "running": 38,
+      "containers": 37,
+      "running": 37,
       "problems": []
     },
     "services": [
@@ -247,7 +247,7 @@
             "name": "adguard-home_server_1",
             "image": "adguard/adguardhome:v1.0.2@sha256:[hidden]",
             "state": "running",
-            "status": "Up 2 minutes",
+            "status": "Up 3 minutes",
             "policy": "on-failure",
             "self": false
           }
@@ -295,7 +295,7 @@
             "name": "home-assistant_server_1",
             "image": "homeassistant/home-assistant:2026.12.1@sha256:[hidden]",
             "state": "running",
-            "status": "Up 18 seconds",
+            "status": "Up About a minute",
             "policy": "no",
             "self": false
           }
@@ -911,30 +911,6 @@
         ]
       },
       {
-        "key": "docker:openclaw",
-        "kind": "docker",
-        "id": "openclaw",
-        "name": "openclaw",
-        "state": "running",
-        "busy": false,
-        "on": true,
-        "autoStart": null,
-        "policy": "on-failure",
-        "pinned": null,
-        "protected": false,
-        "containers": [
-          {
-            "id": "240426c1566a",
-            "name": "openclaw_gateway_1",
-            "image": "ghcr.io/getumbrel/openclaw-umbrel:2026.12.2@sha256:[hidden]",
-            "state": "running",
-            "status": "Up 3 days",
-            "policy": "on-failure",
-            "self": false
-          }
-        ]
-      },
-      {
         "key": "docker:paperclip",
         "kind": "docker",
         "id": "paperclip",
@@ -1133,7 +1109,7 @@
         "name": "home-assistant_server_1",
         "image": "homeassistant/home-assistant:2026.12.1@sha256:[hidden]",
         "state": "running",
-        "status": "Up 18 seconds",
+        "status": "Up About a minute",
         "restartPolicy": "no",
         "restarts": 0,
         "exitCode": 0,
@@ -1148,7 +1124,7 @@
         "name": "adguard-home_server_1",
         "image": "adguard/adguardhome:v1.0.2@sha256:[hidden]",
         "state": "running",
-        "status": "Up 2 minutes",
+        "status": "Up 3 minutes",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
@@ -1263,21 +1239,6 @@
         "exitCode": 0,
         "oomKilled": false,
         "startedAt": "2026-12-05T12:56:21.864045427Z",
-        "finishedAt": "0001-01-01T00:00:00Z",
-        "error": "",
-        "problem": false
-      },
-      {
-        "id": "240426c1566a",
-        "name": "openclaw_gateway_1",
-        "image": "ghcr.io/getumbrel/openclaw-umbrel:2026.12.2@sha256:[hidden]",
-        "state": "running",
-        "status": "Up 3 days",
-        "restartPolicy": "on-failure",
-        "restarts": 0,
-        "exitCode": 0,
-        "oomKilled": false,
-        "startedAt": "2026-12-04T04:43:08.717839635Z",
         "finishedAt": "0001-01-01T00:00:00Z",
         "error": "",
         "problem": false
