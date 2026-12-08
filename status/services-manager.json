@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-12-08T18:43:57.952Z",
-  "changedAt": "2026-12-08T18:43:57.952Z",
-  "rev": 22079,
-  "sig": "eeaa4e6fe59ae3a56a82d5fb50b718dce27edc88a0884b571845fceba9bca69f",
+  "at": "2026-12-08T18:44:58.034Z",
+  "changedAt": "2026-12-08T18:44:58.034Z",
+  "rev": 22080,
+  "sig": "c3a018eba07b4f2a3d18704883a7c291c98d4a8cc539208b3547e9e3e8834cb0",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1796755434135,
+      "at": 1796755494139,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,21 +37,6 @@
         "created": ""
       },
       "proxies": [
-        {
-          "name": "tailscale",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "gym-guru",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "kokoro",
-          "status": "Running",
-          "paused": false
-        },
         {
           "name": "paperclip",
           "status": "Running",
@@ -214,6 +199,21 @@
         },
         {
           "name": "ollama",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "tailscale",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "gym-guru",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "kokoro",
           "status": "Running",
           "paused": false
         }
@@ -743,7 +743,7 @@
             "name": "joolay-routing-reporter_web_1",
             "image": "ghcr.io/joolay/routing-reporter:1.10.4",
             "state": "running",
-            "status": "Up 4 days (healthy)",
+            "status": "Up 5 days (healthy)",
             "policy": "on-failure",
             "self": false
           }
@@ -815,7 +815,7 @@
             "name": "joolay-spotify-sync_web_1",
             "image": "ghcr.io/joolay/spotify-sync:1.2.0",
             "state": "restarting",
-            "status": "Restarting (1) 5 seconds ago",
+            "status": "Restarting (1) 38 seconds ago",
             "policy": "on-failure",
             "self": false
           }
@@ -1164,13 +1164,13 @@
         "name": "joolay-spotify-sync_web_1",
         "image": "ghcr.io/joolay/spotify-sync:1.2.0",
         "state": "restarting",
-        "status": "Restarting (1) 5 seconds ago",
+        "status": "Restarting (1) 38 seconds ago",
         "restartPolicy": "on-failure",
-        "restarts": 9,
+        "restarts": 10,
         "exitCode": 1,
         "oomKilled": false,
-        "startedAt": "2026-12-08T18:43:52.03966032Z",
-        "finishedAt": "2026-12-08T18:43:52.76487841Z",
+        "startedAt": "2026-12-08T18:44:18.203073751Z",
+        "finishedAt": "2026-12-08T18:44:18.940157199Z",
         "error": "",
         "problem": true,
         "logTail": [
@@ -1388,7 +1388,7 @@
         "name": "joolay-routing-reporter_web_1",
         "image": "ghcr.io/joolay/routing-reporter:1.10.4",
         "state": "running",
-        "status": "Up 4 days (healthy)",
+        "status": "Up 5 days (healthy)",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
