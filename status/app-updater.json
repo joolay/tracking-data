@@ -1,9 +1,9 @@
 {
   "app": "app-updater",
-  "at": "2026-12-08T18:37:36.725Z",
-  "changedAt": "2026-12-08T18:37:36.725Z",
-  "rev": 10881,
-  "sig": "1503a962e1eedabac8fd2d9290c46e7bfeacf18ef8c7901e9f53bf57beab5fc7",
+  "at": "2026-12-08T18:40:36.722Z",
+  "changedAt": "2026-12-08T18:40:36.722Z",
+  "rev": 10882,
+  "sig": "5467d19218e687f87b4502f31da0ba712b5878061629f1601367a43b1bcb58c0",
   "seenClaude": 0,
   "data": {
     "version": "1.11.0",
@@ -46,6 +46,26 @@
       "retryAt": null
     },
     "apps": [
+      {
+        "id": "joolay-spotify-sync",
+        "name": "Spotify Sync",
+        "version": "1.1.0",
+        "latest": "1.2.0",
+        "update": true,
+        "state": "ready",
+        "store": {
+          "id": "joolzapp",
+          "name": "JoolzApp",
+          "raw": "joolay"
+        },
+        "mode": "off",
+        "hidden": false,
+        "busy": false,
+        "progress": null,
+        "detectedAt": 1796755216499,
+        "result": null,
+        "waiting": false
+      },
       {
         "id": "adguard-home",
         "name": "AdGuard Home",
@@ -648,26 +668,6 @@
         "waiting": false
       },
       {
-        "id": "joolay-spotify-sync",
-        "name": "Spotify Sync",
-        "version": "1.1.0",
-        "latest": "1.1.0",
-        "update": false,
-        "state": "ready",
-        "store": {
-          "id": "joolzapp",
-          "name": "JoolzApp",
-          "raw": "joolay"
-        },
-        "mode": "off",
-        "hidden": false,
-        "busy": false,
-        "progress": null,
-        "detectedAt": null,
-        "result": null,
-        "waiting": false
-      },
-      {
         "id": "tailscale",
         "name": "Tailscale",
         "version": "v1.106.4",
@@ -822,29 +822,21 @@
         }
       ],
       "error": null,
-      "at": 1796755034295
+      "at": 1796755231894
     },
     "check": {
-      "at": 1796755034499,
+      "at": 1796755232101,
       "error": null,
       "registryProc": "appStore.registry",
       "registryCount": 438
     },
     "repo": {
-      "at": 1796755034275,
+      "at": 1796755156052,
       "error": null,
-      "pending": [
-        {
-          "id": "joolay-spotify-sync",
-          "name": "Spotify Sync",
-          "repo": "1.2.0",
-          "umbrel": "1.1.0",
-          "kind": "update"
-        }
-      ]
+      "pending": []
     },
     "storeRefresh": {
-      "ask": true,
+      "ask": false,
       "phase": "idle",
       "running": false,
       "result": {
@@ -855,6 +847,18 @@
       "removed": false
     },
     "log": [
+      {
+        "t": 1796755216499,
+        "level": "info",
+        "appId": "joolay-spotify-sync",
+        "message": "Update available: Spotify Sync 1.1.0 → 1.2.0"
+      },
+      {
+        "t": 1796755216498,
+        "level": "ok",
+        "appId": "joolay-spotify-sync",
+        "message": "umbrelOS now sees Spotify Sync 1.2.0"
+      },
       {
         "t": 1796754912490,
         "level": "warn",
@@ -1202,18 +1206,6 @@
         "level": "warn",
         "appId": "joolay-diner-bell",
         "message": "New app on the repo, umbrelOS has not seen it yet: Diner Bell 2.2.0"
-      },
-      {
-        "t": 1796736538425,
-        "level": "warn",
-        "appId": "joolay-atvloadly",
-        "message": "New app on the repo, umbrelOS has not seen it yet: atvloadly 0.3.7"
-      },
-      {
-        "t": 1796736538425,
-        "level": "warn",
-        "appId": "joolay-app-updater",
-        "message": "New app on the repo, umbrelOS has not seen it yet: App Updater 1.11.0"
       }
     ],
     "diagnose": [
