@@ -1,9 +1,9 @@
 {
   "app": "app-updater",
-  "at": "2026-12-08T01:11:29.872Z",
-  "changedAt": "2026-12-07T20:41:27.559Z",
-  "rev": 10833,
-  "sig": "b19428cb7ba3cf25b58d9d6326c05ff33dc8b437807dce0c849ee53d6f9a88f8",
+  "at": "2026-12-08T01:29:29.750Z",
+  "changedAt": "2026-12-08T01:29:29.750Z",
+  "rev": 10834,
+  "sig": "1ef3c6e8e926ffe1435e9573171da155434a07488269da48652365a590066e70",
   "seenClaude": 0,
   "data": {
     "version": "1.11.0",
@@ -50,8 +50,31 @@
         "id": "adguard-home",
         "name": "AdGuard Home",
         "version": "1.0.1",
-        "latest": "1.0.1",
-        "update": false,
+        "latest": "1.0.2",
+        "update": true,
+        "state": "ready",
+        "store": {
+          "id": "umbrel",
+          "name": "Umbrel"
+        },
+        "mode": "nightly",
+        "hidden": false,
+        "busy": true,
+        "progress": {
+          "phase": "starting",
+          "since": 1796693369553,
+          "pct": null
+        },
+        "detectedAt": 1796693369549,
+        "result": null,
+        "waiting": false
+      },
+      {
+        "id": "home-assistant",
+        "name": "Home Assistant",
+        "version": "2026.12.0",
+        "latest": "2026.12.1",
+        "update": true,
         "state": "ready",
         "store": {
           "id": "umbrel",
@@ -61,7 +84,26 @@
         "hidden": false,
         "busy": false,
         "progress": null,
-        "detectedAt": null,
+        "detectedAt": 1796693369550,
+        "result": null,
+        "waiting": false
+      },
+      {
+        "id": "openclaw",
+        "name": "OpenClaw",
+        "version": "2026.12.2",
+        "latest": "2026.12.4",
+        "update": true,
+        "state": "ready",
+        "store": {
+          "id": "umbrel",
+          "name": "Umbrel"
+        },
+        "mode": "nightly",
+        "hidden": false,
+        "busy": false,
+        "progress": null,
+        "detectedAt": 1796693369551,
         "result": null,
         "waiting": false
       },
@@ -182,25 +224,6 @@
           "raw": "joolay"
         },
         "mode": "immediate",
-        "hidden": false,
-        "busy": false,
-        "progress": null,
-        "detectedAt": null,
-        "result": null,
-        "waiting": false
-      },
-      {
-        "id": "home-assistant",
-        "name": "Home Assistant",
-        "version": "2026.12.0",
-        "latest": "2026.12.0",
-        "update": false,
-        "state": "ready",
-        "store": {
-          "id": "umbrel",
-          "name": "Umbrel"
-        },
-        "mode": "nightly",
         "hidden": false,
         "busy": false,
         "progress": null,
@@ -426,25 +449,6 @@
         "name": "Open WebUI",
         "version": "0.13.5",
         "latest": "0.13.5",
-        "update": false,
-        "state": "ready",
-        "store": {
-          "id": "umbrel",
-          "name": "Umbrel"
-        },
-        "mode": "nightly",
-        "hidden": false,
-        "busy": false,
-        "progress": null,
-        "detectedAt": null,
-        "result": null,
-        "waiting": false
-      },
-      {
-        "id": "openclaw",
-        "name": "OpenClaw",
-        "version": "2026.12.2",
-        "latest": "2026.12.2",
         "update": false,
         "state": "ready",
         "store": {
@@ -772,16 +776,16 @@
         }
       ],
       "error": null,
-      "at": 1796692274591
+      "at": 1796693309096
     },
     "check": {
-      "at": 1796692274780,
+      "at": 1796693369552,
       "error": null,
       "registryProc": "appStore.registry",
       "registryCount": 433
     },
     "repo": {
-      "at": 1796692214144,
+      "at": 1796693309083,
       "error": null,
       "pending": []
     },
@@ -793,6 +797,30 @@
       "removed": false
     },
     "log": [
+      {
+        "t": 1796693369553,
+        "level": "info",
+        "appId": "adguard-home",
+        "message": "Updating AdGuard Home (nightly window)…"
+      },
+      {
+        "t": 1796693369551,
+        "level": "info",
+        "appId": "openclaw",
+        "message": "Update available: OpenClaw 2026.12.2 → 2026.12.4"
+      },
+      {
+        "t": 1796693369550,
+        "level": "info",
+        "appId": "home-assistant",
+        "message": "Update available: Home Assistant 2026.12.0 → 2026.12.1"
+      },
+      {
+        "t": 1796693369549,
+        "level": "info",
+        "appId": "adguard-home",
+        "message": "Update available: AdGuard Home 1.0.1 → 1.0.2"
+      },
       {
         "t": 1796675961860,
         "level": "info",
@@ -1128,30 +1156,6 @@
         "level": "warn",
         "appId": "joolay-bds-database",
         "message": "New version on the repo, umbrelOS has not seen it yet: BDS Database 0.11.37 (umbrelOS lists 0.11.36)"
-      },
-      {
-        "t": 1796414175620,
-        "level": "info",
-        "appId": null,
-        "message": "Status feed sent after updating Neighbourly (0 s)"
-      },
-      {
-        "t": 1796414175375,
-        "level": "ok",
-        "appId": "joolay-neighbourhood-watch",
-        "message": "Neighbourly updated to 1.4.3 (state: ready)"
-      },
-      {
-        "t": 1796414107259,
-        "level": "info",
-        "appId": "joolay-neighbourhood-watch",
-        "message": "Updating Neighbourly (detected, updating straight away)…"
-      },
-      {
-        "t": 1796414107255,
-        "level": "info",
-        "appId": "joolay-neighbourhood-watch",
-        "message": "Update available: Neighbourly 1.4.2 → 1.4.3"
       }
     ],
     "diagnose": [
