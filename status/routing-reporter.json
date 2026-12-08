@@ -1,9 +1,9 @@
 {
   "app": "routing-reporter",
-  "at": "2026-12-08T01:33:07.983Z",
-  "changedAt": "2026-12-08T01:33:07.983Z",
-  "rev": 20345,
-  "sig": "590812a6a4a7d57e2d349d8031f2932fe6a4fa006d96b948d18b445fbc3e660c",
+  "at": "2026-12-08T01:34:07.979Z",
+  "changedAt": "2026-12-08T01:34:07.979Z",
+  "rev": 20346,
+  "sig": "1efaaf02981335cbd255fa3e7de1e8af2f331fad0d6f33cbf47198905508a110",
   "seenClaude": 0,
   "data": {
     "tsdproxy": {
@@ -17,6 +17,30 @@
       "pausedByPortMaster": [],
       "writeError": "",
       "proxies": [
+        {
+          "name": "pocketbase",
+          "status": "Running"
+        },
+        {
+          "name": "jab",
+          "status": "Running"
+        },
+        {
+          "name": "yuvomi",
+          "status": "Running"
+        },
+        {
+          "name": "kiosk-manager",
+          "status": "Running"
+        },
+        {
+          "name": "bds-database",
+          "status": "Running"
+        },
+        {
+          "name": "bds-payroll",
+          "status": "Running"
+        },
         {
           "name": "port-master",
           "status": "Running"
@@ -131,30 +155,6 @@
         },
         {
           "name": "paperclip",
-          "status": "Running"
-        },
-        {
-          "name": "pocketbase",
-          "status": "Running"
-        },
-        {
-          "name": "jab",
-          "status": "Running"
-        },
-        {
-          "name": "yuvomi",
-          "status": "Running"
-        },
-        {
-          "name": "kiosk-manager",
-          "status": "Running"
-        },
-        {
-          "name": "bds-database",
-          "status": "Running"
-        },
-        {
-          "name": "bds-payroll",
           "status": "Running"
         }
       ]
@@ -555,7 +555,7 @@
       {
         "id": "adguard-home",
         "name": "AdGuard Home",
-        "version": "1.0.1",
+        "version": "1.0.2",
         "joolzapp": false,
         "portal": "off",
         "port": 8095,
@@ -651,7 +651,7 @@
       {
         "id": "home-assistant",
         "name": "Home Assistant",
-        "version": "2026.12.0",
+        "version": "2026.12.1",
         "joolzapp": false,
         "portal": "off",
         "port": 8123,
@@ -1934,7 +1934,7 @@
       {
         "id": "openclaw",
         "name": "OpenClaw",
-        "version": "2026.12.2",
+        "version": "2026.12.4",
         "joolzapp": false,
         "portal": "off",
         "port": 18789,
@@ -1946,8 +1946,8 @@
             "url": "http://host.docker.internal:18789/",
             "state": "up",
             "ignored": false,
-            "status": 302,
-            "error": "",
+            "status": 0,
+            "error": "connection refused (nothing listening)",
             "since": 1796325290245
           },
           {
@@ -1955,8 +1955,8 @@
             "url": "http://umbrel.local:18789/",
             "state": "up",
             "ignored": false,
-            "status": 302,
-            "error": "",
+            "status": 0,
+            "error": "connection refused (nothing listening)",
             "since": 1796325290253
           },
           {
@@ -1964,8 +1964,8 @@
             "url": "http://100.118.10.62:18789/",
             "state": "up",
             "ignored": false,
-            "status": 302,
-            "error": "",
+            "status": 0,
+            "error": "connection refused (nothing listening)",
             "since": 1796325290248
           },
           {
@@ -1973,8 +1973,8 @@
             "url": "https://openclaw.macaw-chroma.ts.net/",
             "state": "up",
             "ignored": false,
-            "status": 200,
-            "error": "",
+            "status": 502,
+            "error": "the app behind it is not answering (502)",
             "since": 1796325290288
           }
         ]
