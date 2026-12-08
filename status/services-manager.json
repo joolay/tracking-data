@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-12-08T05:58:56.528Z",
-  "changedAt": "2026-12-08T05:58:56.528Z",
-  "rev": 21330,
-  "sig": "65169b3a87b570d28e0097bf14270c1d4b182c4911f39823fb30d8c3e5a565a0",
+  "at": "2026-12-08T05:59:56.533Z",
+  "changedAt": "2026-12-08T05:59:56.533Z",
+  "rev": 21331,
+  "sig": "8bb6807b9caeeeaebcef2a737786b9a8375bf533729f71a1f868cfe0d6f91405",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1796709527342,
+      "at": 1796709587348,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,6 +37,11 @@
         "created": ""
       },
       "proxies": [
+        {
+          "name": "pocketbase",
+          "status": "Running",
+          "paused": false
+        },
         {
           "name": "jab",
           "status": "Running",
@@ -206,11 +211,6 @@
           "name": "paperclip",
           "status": "Running",
           "paused": false
-        },
-        {
-          "name": "pocketbase",
-          "status": "Running",
-          "paused": false
         }
       ],
       "wanted": [],
@@ -247,7 +247,7 @@
             "name": "adguard-home_server_1",
             "image": "adguard/adguardhome:v1.0.2@sha256:[hidden]",
             "state": "running",
-            "status": "Up 4 hours",
+            "status": "Up 5 hours",
             "policy": "on-failure",
             "self": false
           }
@@ -367,7 +367,7 @@
             "name": "joolay-bds-database_web_1",
             "image": "ghcr.io/joolay/bds-database:0.12.3",
             "state": "running",
-            "status": "Up 14 minutes (healthy)",
+            "status": "Up 15 minutes (healthy)",
             "policy": "on-failure",
             "self": false
           }
@@ -1133,7 +1133,7 @@
         "name": "joolay-bds-database_web_1",
         "image": "ghcr.io/joolay/bds-database:0.12.3",
         "state": "running",
-        "status": "Up 14 minutes (healthy)",
+        "status": "Up 15 minutes (healthy)",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
@@ -1210,7 +1210,7 @@
         "name": "adguard-home_server_1",
         "image": "adguard/adguardhome:v1.0.2@sha256:[hidden]",
         "state": "running",
-        "status": "Up 4 hours",
+        "status": "Up 5 hours",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
