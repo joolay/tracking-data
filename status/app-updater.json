@@ -1,9 +1,9 @@
 {
   "app": "app-updater",
-  "at": "2026-12-08T05:26:31.217Z",
-  "changedAt": "2026-12-08T04:56:17.447Z",
-  "rev": 10855,
-  "sig": "6d6d2cebb8e953787a52218d40103e44669a750515f2d35ecd8f01a62c4ccdbe",
+  "at": "2026-12-08T05:44:31.280Z",
+  "changedAt": "2026-12-08T05:44:31.280Z",
+  "rev": 10856,
+  "sig": "6e631dbe9bd4940f65a99f3b98a5cddd3f1f06fa1316ec2cdd6974132088dfaa",
   "seenClaude": 0,
   "data": {
     "version": "1.11.0",
@@ -46,6 +46,35 @@
       "retryAt": null
     },
     "apps": [
+      {
+        "id": "joolay-bds-database",
+        "name": "BDS Database",
+        "version": "0.12.2",
+        "latest": "0.12.3",
+        "update": true,
+        "state": "ready",
+        "store": {
+          "id": "joolzapp",
+          "name": "JoolzApp",
+          "raw": "joolay"
+        },
+        "mode": "immediate",
+        "hidden": false,
+        "busy": true,
+        "progress": {
+          "phase": "updating",
+          "since": 1796708665280,
+          "pct": 99
+        },
+        "detectedAt": 1796708665277,
+        "result": {
+          "ok": true,
+          "at": 1796639383742,
+          "from": "0.12.1",
+          "to": "0.12.2"
+        },
+        "waiting": false
+      },
       {
         "id": "open-webui",
         "name": "Open WebUI",
@@ -126,31 +155,6 @@
         "progress": null,
         "detectedAt": null,
         "result": null,
-        "waiting": false
-      },
-      {
-        "id": "joolay-bds-database",
-        "name": "BDS Database",
-        "version": "0.12.2",
-        "latest": "0.12.2",
-        "update": false,
-        "state": "ready",
-        "store": {
-          "id": "joolzapp",
-          "name": "JoolzApp",
-          "raw": "joolay"
-        },
-        "mode": "immediate",
-        "hidden": false,
-        "busy": false,
-        "progress": null,
-        "detectedAt": null,
-        "result": {
-          "ok": true,
-          "at": 1796639383742,
-          "from": "0.12.1",
-          "to": "0.12.2"
-        },
         "waiting": false
       },
       {
@@ -797,16 +801,16 @@
         }
       ],
       "error": null,
-      "at": 1796707570272
+      "at": 1796708604124
     },
     "check": {
-      "at": 1796707570476,
+      "at": 1796708665278,
       "error": null,
       "registryProc": "appStore.registry",
       "registryCount": 437
     },
     "repo": {
-      "at": 1796707570263,
+      "at": 1796708665276,
       "error": null,
       "pending": []
     },
@@ -818,6 +822,18 @@
       "removed": false
     },
     "log": [
+      {
+        "t": 1796708665280,
+        "level": "info",
+        "appId": "joolay-bds-database",
+        "message": "Updating BDS Database (detected, updating straight away)…"
+      },
+      {
+        "t": 1796708665277,
+        "level": "info",
+        "appId": "joolay-bds-database",
+        "message": "Update available: BDS Database 0.12.2 → 0.12.3"
+      },
       {
         "t": 1796705742438,
         "level": "info",
@@ -1165,18 +1181,6 @@
         "level": "info",
         "appId": null,
         "message": "Status feed sent after updating Neighbourly (0 s)"
-      },
-      {
-        "t": 1796475383460,
-        "level": "ok",
-        "appId": "joolay-neighbourhood-watch",
-        "message": "Neighbourly updated to 1.5.1 (state: ready)"
-      },
-      {
-        "t": 1796475314732,
-        "level": "info",
-        "appId": "joolay-neighbourhood-watch",
-        "message": "Updating Neighbourly (detected, updating straight away)…"
       }
     ],
     "diagnose": [
