@@ -1,9 +1,9 @@
 {
   "app": "app-updater",
-  "at": "2026-12-08T18:43:36.729Z",
-  "changedAt": "2026-12-08T18:43:36.729Z",
-  "rev": 10885,
-  "sig": "9da6d55cc4fdc69ed741af379c7d4cfe677cb40f5ed81df9aa4160b7d147cc0f",
+  "at": "2026-12-08T18:53:36.755Z",
+  "changedAt": "2026-12-08T18:53:36.755Z",
+  "rev": 10886,
+  "sig": "237863240fa002570a675742b27b03bda0bbf54d9615a150412ef3083b555f23",
   "seenClaude": 0,
   "data": {
     "version": "1.11.0",
@@ -822,21 +822,29 @@
         }
       ],
       "error": null,
-      "at": 1796755403488
+      "at": 1796756012306
     },
     "check": {
-      "at": 1796755403758,
+      "at": 1796756012541,
       "error": null,
       "registryProc": "appStore.registry",
       "registryCount": 438
     },
     "repo": {
-      "at": 1796755403482,
+      "at": 1796756012293,
       "error": null,
-      "pending": []
+      "pending": [
+        {
+          "id": "joolay-spotify-sync",
+          "name": "Spotify Sync",
+          "repo": "1.3.0",
+          "umbrel": "1.2.0",
+          "kind": "update"
+        }
+      ]
     },
     "storeRefresh": {
-      "ask": false,
+      "ask": true,
       "phase": "idle",
       "running": false,
       "result": {
@@ -847,6 +855,12 @@
       "removed": false
     },
     "log": [
+      {
+        "t": 1796756012294,
+        "level": "warn",
+        "appId": "joolay-spotify-sync",
+        "message": "New version on the repo, umbrelOS has not seen it yet: Spotify Sync 1.3.0 (umbrelOS lists 1.2.0)"
+      },
       {
         "t": 1796755216499,
         "level": "info",
@@ -1200,12 +1214,6 @@
         "level": "warn",
         "appId": "joolay-gatekeeper",
         "message": "New app on the repo, umbrelOS has not seen it yet: Gatekeeper 1.0.2"
-      },
-      {
-        "t": 1796736538425,
-        "level": "warn",
-        "appId": "joolay-diner-bell",
-        "message": "New app on the repo, umbrelOS has not seen it yet: Diner Bell 2.2.0"
       }
     ],
     "diagnose": [
