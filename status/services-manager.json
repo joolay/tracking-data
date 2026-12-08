@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-12-08T18:41:57.927Z",
-  "changedAt": "2026-12-08T18:41:57.927Z",
-  "rev": 22077,
-  "sig": "7d9206df071d84fbe28342308003b0be89d3d7314592ba780fbb02a1f7d7b77a",
+  "at": "2026-12-08T18:42:57.927Z",
+  "changedAt": "2026-12-08T18:42:57.927Z",
+  "rev": 22078,
+  "sig": "295f80601a6c4f52fecf130e8d029423ccf65afe79b83649323bb5d8104e5df9",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1796755314125,
+      "at": 1796755374131,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,6 +37,41 @@
         "created": ""
       },
       "proxies": [
+        {
+          "name": "kiosk-manager",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "bds-database",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "bds-payroll",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "port-master",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "home-assistant",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "joolztv",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "joolzapp",
+          "status": "Running",
+          "paused": false
+        },
         {
           "name": "webcheck",
           "status": "Running",
@@ -181,41 +216,6 @@
           "name": "yuvomi",
           "status": "Running",
           "paused": false
-        },
-        {
-          "name": "kiosk-manager",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "bds-database",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "bds-payroll",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "port-master",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "home-assistant",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "joolztv",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "joolzapp",
-          "status": "Running",
-          "paused": false
         }
       ],
       "wanted": [],
@@ -229,8 +229,8 @@
       }
     },
     "summary": {
-      "containers": 39,
-      "running": 39,
+      "containers": 38,
+      "running": 38,
       "problems": []
     },
     "services": [
@@ -796,30 +796,6 @@
         ]
       },
       {
-        "key": "docker:joolay-spotify-sync",
-        "kind": "docker",
-        "id": "joolay-spotify-sync",
-        "name": "joolay-spotify-sync",
-        "state": "running",
-        "busy": false,
-        "on": true,
-        "autoStart": null,
-        "policy": "on-failure",
-        "pinned": null,
-        "protected": false,
-        "containers": [
-          {
-            "id": "c471c3c6b689",
-            "name": "joolay-spotify-sync_web_1",
-            "image": "ghcr.io/joolay/spotify-sync:1.1.0",
-            "state": "running",
-            "status": "Up 5 minutes",
-            "policy": "on-failure",
-            "self": false
-          }
-        ]
-      },
-      {
         "key": "docker:joolay-theme-editor",
         "kind": "docker",
         "id": "joolay-theme-editor",
@@ -1157,21 +1133,6 @@
       }
     ],
     "containers": [
-      {
-        "id": "c471c3c6b689",
-        "name": "joolay-spotify-sync_web_1",
-        "image": "ghcr.io/joolay/spotify-sync:1.1.0",
-        "state": "running",
-        "status": "Up 5 minutes",
-        "restartPolicy": "on-failure",
-        "restarts": 0,
-        "exitCode": 0,
-        "oomKilled": false,
-        "startedAt": "2026-12-08T18:36:21.600500864Z",
-        "finishedAt": "0001-01-01T00:00:00Z",
-        "error": "",
-        "problem": false
-      },
       {
         "id": "d45041b7a4ad",
         "name": "joolay-bds-database_web_1",
