@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-12-08T18:42:57.927Z",
-  "changedAt": "2026-12-08T18:42:57.927Z",
-  "rev": 22078,
-  "sig": "295f80601a6c4f52fecf130e8d029423ccf65afe79b83649323bb5d8104e5df9",
+  "at": "2026-12-08T18:43:57.952Z",
+  "changedAt": "2026-12-08T18:43:57.952Z",
+  "rev": 22079,
+  "sig": "eeaa4e6fe59ae3a56a82d5fb50b718dce27edc88a0884b571845fceba9bca69f",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1796755374131,
+      "at": 1796755434135,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,6 +37,41 @@
         "created": ""
       },
       "proxies": [
+        {
+          "name": "tailscale",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "gym-guru",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "kokoro",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "paperclip",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "pocketbase",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "jab",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "yuvomi",
+          "status": "Running",
+          "paused": false
+        },
         {
           "name": "kiosk-manager",
           "status": "Running",
@@ -181,41 +216,6 @@
           "name": "ollama",
           "status": "Running",
           "paused": false
-        },
-        {
-          "name": "tailscale",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "gym-guru",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "kokoro",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "paperclip",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "pocketbase",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "jab",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "yuvomi",
-          "status": "Running",
-          "paused": false
         }
       ],
       "wanted": [],
@@ -229,9 +229,11 @@
       }
     },
     "summary": {
-      "containers": 38,
+      "containers": 39,
       "running": 38,
-      "problems": []
+      "problems": [
+        "joolay-spotify-sync_web_1"
+      ]
     },
     "services": [
       {
@@ -796,6 +798,30 @@
         ]
       },
       {
+        "key": "docker:joolay-spotify-sync",
+        "kind": "docker",
+        "id": "joolay-spotify-sync",
+        "name": "joolay-spotify-sync",
+        "state": "restarting",
+        "busy": true,
+        "on": true,
+        "autoStart": null,
+        "policy": "on-failure",
+        "pinned": null,
+        "protected": false,
+        "containers": [
+          {
+            "id": "5b7b38b0b7d6",
+            "name": "joolay-spotify-sync_web_1",
+            "image": "ghcr.io/joolay/spotify-sync:1.2.0",
+            "state": "restarting",
+            "status": "Restarting (1) 5 seconds ago",
+            "policy": "on-failure",
+            "self": false
+          }
+        ]
+      },
+      {
         "key": "docker:joolay-theme-editor",
         "kind": "docker",
         "id": "joolay-theme-editor",
@@ -1133,6 +1159,45 @@
       }
     ],
     "containers": [
+      {
+        "id": "5b7b38b0b7d6",
+        "name": "joolay-spotify-sync_web_1",
+        "image": "ghcr.io/joolay/spotify-sync:1.2.0",
+        "state": "restarting",
+        "status": "Restarting (1) 5 seconds ago",
+        "restartPolicy": "on-failure",
+        "restarts": 9,
+        "exitCode": 1,
+        "oomKilled": false,
+        "startedAt": "2026-12-08T18:43:52.03966032Z",
+        "finishedAt": "2026-12-08T18:43:52.76487841Z",
+        "error": "",
+        "problem": true,
+        "logTail": [
+          "    at Module._compile (node:internal/modules/cjs/loader:1781:14)",
+          "    at Object..js (node:internal/modules/cjs/loader:1913:10)",
+          "    at Module.load (node:internal/modules/cjs/loader:1505:32)",
+          "    at Function._load (node:internal/modules/cjs/loader:1309:12)",
+          "    at wrapModuleLoad (node:internal/modules/cjs/loader:254:19)",
+          "    at Function.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:171:5)",
+          "    at node:internal/main/run_main_module:36:49",
+          "Node.js v22.23.5",
+          "/app/library.js:16",
+          "module.exports = function makeLibrary({ dataDir, libraryDir, fetchImpl = fetch, saveAudio = defaultSaveAudio, zipFiles = defaultZipFiles }) {",
+          "                                                                                            ^",
+          "ReferenceError: defaultSaveAudio is not defined",
+          "    at makeLibrary (/app/library.js:16:93)",
+          "    at Object.<anonymous> (/app/server.js:14:33)",
+          "    at Module._compile (node:internal/modules/cjs/loader:1781:14)",
+          "    at Object..js (node:internal/modules/cjs/loader:1913:10)",
+          "    at Module.load (node:internal/modules/cjs/loader:1505:32)",
+          "    at Function._load (node:internal/modules/cjs/loader:1309:12)",
+          "    at wrapModuleLoad (node:internal/modules/cjs/loader:254:19)",
+          "    at Function.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:171:5)",
+          "    at node:internal/main/run_main_module:36:49",
+          "Node.js v22.23.5"
+        ]
+      },
       {
         "id": "d45041b7a4ad",
         "name": "joolay-bds-database_web_1",
