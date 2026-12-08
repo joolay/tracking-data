@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-12-08T01:35:55.909Z",
-  "changedAt": "2026-12-08T01:35:55.909Z",
-  "rev": 21078,
-  "sig": "b91769f4618d347d38e1b6d4d28d62f2f38e500f6192c2a302d9a5d1a64abab0",
+  "at": "2026-12-08T01:36:55.904Z",
+  "changedAt": "2026-12-08T01:36:55.904Z",
+  "rev": 21079,
+  "sig": "e77a32d0f5674cccff5b04ca13844a1326a52b3b5450be93de441326805b2bcc",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1796693746007,
+      "at": 1796693806015,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,21 +37,6 @@
         "created": ""
       },
       "proxies": [
-        {
-          "name": "webcheck",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "cctv",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "shutterworth",
-          "status": "Running",
-          "paused": false
-        },
         {
           "name": "atvloadly",
           "status": "Running",
@@ -211,6 +196,21 @@
           "name": "joolzapp",
           "status": "Running",
           "paused": false
+        },
+        {
+          "name": "webcheck",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "cctv",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "shutterworth",
+          "status": "Running",
+          "paused": false
         }
       ],
       "wanted": [],
@@ -224,8 +224,8 @@
       }
     },
     "summary": {
-      "containers": 37,
-      "running": 37,
+      "containers": 38,
+      "running": 38,
       "problems": []
     },
     "services": [
@@ -247,7 +247,7 @@
             "name": "adguard-home_server_1",
             "image": "adguard/adguardhome:v1.0.2@sha256:[hidden]",
             "state": "running",
-            "status": "Up 6 minutes",
+            "status": "Up 7 minutes",
             "policy": "on-failure",
             "self": false
           }
@@ -295,7 +295,7 @@
             "name": "home-assistant_server_1",
             "image": "homeassistant/home-assistant:2026.12.1@sha256:[hidden]",
             "state": "running",
-            "status": "Up 4 minutes",
+            "status": "Up 5 minutes",
             "policy": "no",
             "self": false
           }
@@ -911,6 +911,30 @@
         ]
       },
       {
+        "key": "docker:openclaw",
+        "kind": "docker",
+        "id": "openclaw",
+        "name": "openclaw",
+        "state": "running",
+        "busy": false,
+        "on": true,
+        "autoStart": null,
+        "policy": "on-failure",
+        "pinned": null,
+        "protected": false,
+        "containers": [
+          {
+            "id": "11daa90c9392",
+            "name": "openclaw_gateway_1",
+            "image": "ghcr.io/getumbrel/openclaw-umbrel:2026.12.4@sha256:[hidden]",
+            "state": "running",
+            "status": "Up 56 seconds",
+            "policy": "on-failure",
+            "self": false
+          }
+        ]
+      },
+      {
         "key": "docker:paperclip",
         "kind": "docker",
         "id": "paperclip",
@@ -1105,11 +1129,26 @@
     ],
     "containers": [
       {
+        "id": "11daa90c9392",
+        "name": "openclaw_gateway_1",
+        "image": "ghcr.io/getumbrel/openclaw-umbrel:2026.12.4@sha256:[hidden]",
+        "state": "running",
+        "status": "Up 56 seconds",
+        "restartPolicy": "on-failure",
+        "restarts": 0,
+        "exitCode": 0,
+        "oomKilled": false,
+        "startedAt": "2026-12-08T01:35:59.293609232Z",
+        "finishedAt": "0001-01-01T00:00:00Z",
+        "error": "",
+        "problem": false
+      },
+      {
         "id": "57c233cc7f96",
         "name": "home-assistant_server_1",
         "image": "homeassistant/home-assistant:2026.12.1@sha256:[hidden]",
         "state": "running",
-        "status": "Up 4 minutes",
+        "status": "Up 5 minutes",
         "restartPolicy": "no",
         "restarts": 0,
         "exitCode": 0,
@@ -1124,7 +1163,7 @@
         "name": "adguard-home_server_1",
         "image": "adguard/adguardhome:v1.0.2@sha256:[hidden]",
         "state": "running",
-        "status": "Up 6 minutes",
+        "status": "Up 7 minutes",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
