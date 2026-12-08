@@ -1,9 +1,9 @@
 {
   "app": "routing-reporter",
-  "at": "2026-12-08T18:49:09.537Z",
-  "changedAt": "2026-12-08T18:49:09.537Z",
-  "rev": 21325,
-  "sig": "2bcb3ccb0f336d07118c3eb23f8798c0f9f9bbf2e272f3a86581a1f16b61f17a",
+  "at": "2026-12-08T18:50:09.538Z",
+  "changedAt": "2026-12-08T18:50:09.538Z",
+  "rev": 21326,
+  "sig": "95554733eabd86082627cd9b6d530f7410bfca1df2705650e19bc28b0115ab03",
   "seenClaude": 0,
   "data": {
     "tsdproxy": {
@@ -17,6 +17,34 @@
       "pausedByPortMaster": [],
       "writeError": "",
       "proxies": [
+        {
+          "name": "spotify-sync",
+          "status": "Running"
+        },
+        {
+          "name": "app-updater",
+          "status": "Running"
+        },
+        {
+          "name": "portaladmin",
+          "status": "Running"
+        },
+        {
+          "name": "open-webui",
+          "status": "Running"
+        },
+        {
+          "name": "adguard-home",
+          "status": "Running"
+        },
+        {
+          "name": "diner-bell",
+          "status": "Running"
+        },
+        {
+          "name": "project-tracker",
+          "status": "Running"
+        },
         {
           "name": "services-manager",
           "status": "Running"
@@ -132,34 +160,6 @@
         {
           "name": "listify",
           "status": "Running"
-        },
-        {
-          "name": "spotify-sync",
-          "status": "Running"
-        },
-        {
-          "name": "app-updater",
-          "status": "Running"
-        },
-        {
-          "name": "portaladmin",
-          "status": "Running"
-        },
-        {
-          "name": "open-webui",
-          "status": "Running"
-        },
-        {
-          "name": "adguard-home",
-          "status": "Running"
-        },
-        {
-          "name": "diner-bell",
-          "status": "Running"
-        },
-        {
-          "name": "project-tracker",
-          "status": "Running"
         }
       ]
     },
@@ -181,7 +181,36 @@
     },
     "reportedToPortalAdmin": true,
     "reportError": "",
-    "routesDown": [],
+    "routesDown": [
+      {
+        "app": "joolay-spotify-sync",
+        "route": "lan",
+        "url": "http://host.docker.internal:3939/",
+        "error": "connection refused (nothing listening)",
+        "since": 1796755803956
+      },
+      {
+        "app": "joolay-spotify-sync",
+        "route": "local",
+        "url": "http://umbrel.local:3939/",
+        "error": "connection refused (nothing listening)",
+        "since": 1796755803961
+      },
+      {
+        "app": "joolay-spotify-sync",
+        "route": "tailscale",
+        "url": "http://100.118.10.62:3939/",
+        "error": "connection refused (nothing listening)",
+        "since": 1796755803961
+      },
+      {
+        "app": "joolay-spotify-sync",
+        "route": "name",
+        "url": "https://spotify-sync.macaw-chroma.ts.net/",
+        "error": "the app behind it is not answering (502)",
+        "since": 1796755804154
+      }
+    ],
     "portConflicts": [],
     "portClashes": [],
     "officialPorts": {
@@ -482,14 +511,14 @@
         "app": "joolay-spotify-sync",
         "name": "Spotify Sync",
         "kind": "app",
-        "state": "up"
+        "state": "down"
       },
       {
         "port": 3940,
         "app": "joolay-spotify-sync",
         "name": "Spotify Sync",
         "kind": "published",
-        "state": "up"
+        "state": "down"
       },
       {
         "port": 5400,
@@ -1722,38 +1751,38 @@
           {
             "key": "lan",
             "url": "http://host.docker.internal:3939/",
-            "state": "up",
+            "state": "down",
             "ignored": false,
             "status": 0,
             "error": "connection refused (nothing listening)",
-            "since": 1796747859248
+            "since": 1796755803956
           },
           {
             "key": "local",
             "url": "http://umbrel.local:3939/",
-            "state": "up",
+            "state": "down",
             "ignored": false,
             "status": 0,
             "error": "connection refused (nothing listening)",
-            "since": 1796747859257
+            "since": 1796755803961
           },
           {
             "key": "tailscale",
             "url": "http://100.118.10.62:3939/",
-            "state": "up",
+            "state": "down",
             "ignored": false,
             "status": 0,
             "error": "connection refused (nothing listening)",
-            "since": 1796747859254
+            "since": 1796755803961
           },
           {
             "key": "name",
             "url": "https://spotify-sync.macaw-chroma.ts.net/",
-            "state": "up",
+            "state": "down",
             "ignored": false,
             "status": 502,
             "error": "the app behind it is not answering (502)",
-            "since": 1796748187590
+            "since": 1796755804154
           }
         ]
       },
