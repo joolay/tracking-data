@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-12-08T07:24:56.812Z",
-  "changedAt": "2026-12-08T07:24:56.812Z",
-  "rev": 21413,
-  "sig": "4e3b4b5e99f49c1b99978d899989198c057a9a201345315f0b42c4c77a8e329e",
+  "at": "2026-12-08T07:25:56.810Z",
+  "changedAt": "2026-12-08T07:25:56.810Z",
+  "rev": 21414,
+  "sig": "4bc10a1ca0ee4d39ad658a3e101f82c55cbc933c76cc6a48f94d6e55ebd715b7",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1796714688020,
+      "at": 1796714748023,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,6 +37,36 @@
         "created": ""
       },
       "proxies": [
+        {
+          "name": "gatekeeper",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "ollama",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "tailscale",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "gym-guru",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "kokoro",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "paperclip",
+          "status": "Running",
+          "paused": false
+        },
         {
           "name": "pocketbase",
           "status": "Running",
@@ -179,36 +209,6 @@
         },
         {
           "name": "neighbourhood-watch",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "gatekeeper",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "ollama",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "tailscale",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "gym-guru",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "kokoro",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "paperclip",
           "status": "Running",
           "paused": false
         }
@@ -391,7 +391,7 @@
             "name": "joolay-bds-payroll_web_1",
             "image": "ghcr.io/joolay/bds-payroll:1.2.0",
             "state": "running",
-            "status": "Up 2 hours (healthy)",
+            "status": "Up 3 hours (healthy)",
             "policy": "on-failure",
             "self": false
           }
@@ -1149,7 +1149,7 @@
         "name": "joolay-bds-payroll_web_1",
         "image": "ghcr.io/joolay/bds-payroll:1.2.0",
         "state": "running",
-        "status": "Up 2 hours (healthy)",
+        "status": "Up 3 hours (healthy)",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
