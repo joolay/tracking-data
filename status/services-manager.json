@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-12-08T20:00:58.052Z",
-  "changedAt": "2026-12-08T20:00:58.052Z",
-  "rev": 22156,
-  "sig": "b800ac9b1a59627dc131525c40ef810c972c3fb8e5300450aebd10801cc9debc",
+  "at": "2026-12-08T20:01:58.045Z",
+  "changedAt": "2026-12-08T20:01:58.045Z",
+  "rev": 22157,
+  "sig": "3d431d07049a17e938196ff75f7f68fc9b14f59cc1ef9377dc2101ba1b9cb623",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1796760054552,
+      "at": 1796760114554,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,6 +37,11 @@
         "created": ""
       },
       "proxies": [
+        {
+          "name": "neighbourhood-watch",
+          "status": "Running",
+          "paused": false
+        },
         {
           "name": "gatekeeper",
           "status": "Running",
@@ -211,11 +216,6 @@
           "name": "tv-remote",
           "status": "Running",
           "paused": false
-        },
-        {
-          "name": "neighbourhood-watch",
-          "status": "Running",
-          "paused": false
         }
       ],
       "wanted": [],
@@ -300,7 +300,7 @@
             "name": "home-assistant_server_1",
             "image": "homeassistant/home-assistant:2026.12.1@sha256:[hidden]",
             "state": "running",
-            "status": "Up 18 hours",
+            "status": "Up 19 hours",
             "policy": "no",
             "self": false
           }
@@ -813,7 +813,7 @@
             "name": "joolay-spotify-sync_web_1",
             "image": "ghcr.io/joolay/spotify-sync:1.4.0",
             "state": "running",
-            "status": "Up 7 minutes",
+            "status": "Up 8 minutes",
             "policy": "on-failure",
             "self": false
           }
@@ -1162,7 +1162,7 @@
         "name": "joolay-spotify-sync_web_1",
         "image": "ghcr.io/joolay/spotify-sync:1.4.0",
         "state": "running",
-        "status": "Up 7 minutes",
+        "status": "Up 8 minutes",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
@@ -1255,7 +1255,7 @@
         "name": "home-assistant_server_1",
         "image": "homeassistant/home-assistant:2026.12.1@sha256:[hidden]",
         "state": "running",
-        "status": "Up 18 hours",
+        "status": "Up 19 hours",
         "restartPolicy": "no",
         "restarts": 0,
         "exitCode": 0,
