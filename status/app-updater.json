@@ -1,9 +1,9 @@
 {
   "app": "app-updater",
-  "at": "2026-12-08T04:41:31.042Z",
-  "changedAt": "2026-12-08T02:41:30.285Z",
-  "rev": 10852,
-  "sig": "d70b6eb19ea82c4f27d63f08352c5eb085c806319f5f1d0f5251ca4d2e6c0b80",
+  "at": "2026-12-08T04:45:30.886Z",
+  "changedAt": "2026-12-08T04:45:30.886Z",
+  "rev": 10853,
+  "sig": "90c6dbd22d30df347df1d77fe4d8f3d437ce205ea473379f0cb697bfd3ee9eb9",
   "seenClaude": 0,
   "data": {
     "version": "1.11.0",
@@ -46,6 +46,25 @@
       "retryAt": null
     },
     "apps": [
+      {
+        "id": "open-webui",
+        "name": "Open WebUI",
+        "version": "0.13.5",
+        "latest": "0.14.0",
+        "update": true,
+        "state": "ready",
+        "store": {
+          "id": "umbrel",
+          "name": "Umbrel"
+        },
+        "mode": "nightly",
+        "hidden": false,
+        "busy": false,
+        "progress": null,
+        "detectedAt": 1796705112329,
+        "result": null,
+        "waiting": true
+      },
       {
         "id": "adguard-home",
         "name": "AdGuard Home",
@@ -432,25 +451,6 @@
         "waiting": false
       },
       {
-        "id": "open-webui",
-        "name": "Open WebUI",
-        "version": "0.13.5",
-        "latest": "0.13.5",
-        "update": false,
-        "state": "ready",
-        "store": {
-          "id": "umbrel",
-          "name": "Umbrel"
-        },
-        "mode": "nightly",
-        "hidden": false,
-        "busy": false,
-        "progress": null,
-        "detectedAt": null,
-        "result": null,
-        "waiting": false
-      },
-      {
         "id": "openclaw",
         "name": "OpenClaw",
         "version": "2026.12.4",
@@ -792,16 +792,16 @@
         }
       ],
       "error": null,
-      "at": 1796704869135
+      "at": 1796705127729
     },
     "check": {
-      "at": 1796704869335,
+      "at": 1796705127907,
       "error": null,
       "registryProc": "appStore.registry",
       "registryCount": 437
     },
     "repo": {
-      "at": 1796704869126,
+      "at": 1796705112329,
       "error": null,
       "pending": []
     },
@@ -813,6 +813,12 @@
       "removed": false
     },
     "log": [
+      {
+        "t": 1796705112330,
+        "level": "info",
+        "appId": "open-webui",
+        "message": "Update available: Open WebUI 0.13.5 → 0.14.0"
+      },
       {
         "t": 1796693858318,
         "level": "info",
@@ -1166,12 +1172,6 @@
         "level": "info",
         "appId": "joolay-bds-database",
         "message": "Updating BDS Database (detected, updating straight away)…"
-      },
-      {
-        "t": 1796464176827,
-        "level": "info",
-        "appId": "joolay-bds-database",
-        "message": "Update available: BDS Database 0.11.37 → 0.11.38"
       }
     ],
     "diagnose": [
