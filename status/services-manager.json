@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-12-08T14:22:57.540Z",
-  "changedAt": "2026-12-08T14:22:57.540Z",
-  "rev": 21821,
-  "sig": "6ff479d564e93f395b06bcbb65922c2419e60dce8aca17e7a7a6fe8c350b7e07",
+  "at": "2026-12-08T14:23:57.542Z",
+  "changedAt": "2026-12-08T14:23:57.542Z",
+  "rev": 21822,
+  "sig": "b0c05af80a5929ed65438d749f107aaa249e0a32c30b8f6b38ad442070ccd2eb",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1796739771348,
+      "at": 1796739831364,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,6 +37,16 @@
         "created": ""
       },
       "proxies": [
+        {
+          "name": "pocketbase",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "jab",
+          "status": "Running",
+          "paused": false
+        },
         {
           "name": "yuvomi",
           "status": "Running",
@@ -201,16 +211,6 @@
           "name": "paperclip",
           "status": "Running",
           "paused": false
-        },
-        {
-          "name": "pocketbase",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "jab",
-          "status": "Running",
-          "paused": false
         }
       ],
       "wanted": [],
@@ -367,7 +367,7 @@
             "name": "joolay-bds-database_web_1",
             "image": "ghcr.io/joolay/bds-database:0.13.1",
             "state": "running",
-            "status": "Up 22 minutes (healthy)",
+            "status": "Up 23 minutes (healthy)",
             "policy": "on-failure",
             "self": false
           }
@@ -1133,7 +1133,7 @@
         "name": "joolay-bds-database_web_1",
         "image": "ghcr.io/joolay/bds-database:0.13.1",
         "state": "running",
-        "status": "Up 22 minutes (healthy)",
+        "status": "Up 23 minutes (healthy)",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
