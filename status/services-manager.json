@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-12-08T19:41:58.000Z",
-  "changedAt": "2026-12-08T19:41:58.000Z",
-  "rev": 22137,
-  "sig": "e657c04fe2fc3a2611effdf82b0c23756e009edb1d60ace2cac16d6131e9f028",
+  "at": "2026-12-08T19:42:57.993Z",
+  "changedAt": "2026-12-08T19:42:57.993Z",
+  "rev": 22138,
+  "sig": "34bc1806260ae62cc0bc93c17f657c9099f2bddae9aa7c66cf5f49a5a90ff110",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1796758914487,
+      "at": 1796758974490,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,6 +37,91 @@
         "created": ""
       },
       "proxies": [
+        {
+          "name": "tv-remote",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "neighbourhood-watch",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "gatekeeper",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "ollama",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "tailscale",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "gym-guru",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "kokoro",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "paperclip",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "pocketbase",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "jab",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "yuvomi",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "kiosk-manager",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "bds-database",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "bds-payroll",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "port-master",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "home-assistant",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "joolztv",
+          "status": "Running",
+          "paused": false
+        },
         {
           "name": "joolzapp",
           "status": "Running",
@@ -131,91 +216,6 @@
           "name": "jolly-grocer",
           "status": "Running",
           "paused": false
-        },
-        {
-          "name": "tv-remote",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "neighbourhood-watch",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "gatekeeper",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "ollama",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "tailscale",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "gym-guru",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "kokoro",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "paperclip",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "pocketbase",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "jab",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "yuvomi",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "kiosk-manager",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "bds-database",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "bds-payroll",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "port-master",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "home-assistant",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "joolztv",
-          "status": "Running",
-          "paused": false
         }
       ],
       "wanted": [],
@@ -229,8 +229,8 @@
       }
     },
     "summary": {
-      "containers": 38,
-      "running": 38,
+      "containers": 39,
+      "running": 39,
       "problems": []
     },
     "services": [
@@ -796,6 +796,30 @@
         ]
       },
       {
+        "key": "docker:joolay-spotify-sync",
+        "kind": "docker",
+        "id": "joolay-spotify-sync",
+        "name": "joolay-spotify-sync",
+        "state": "running",
+        "busy": false,
+        "on": true,
+        "autoStart": null,
+        "policy": "on-failure",
+        "pinned": null,
+        "protected": false,
+        "containers": [
+          {
+            "id": "e9e4e73ed554",
+            "name": "joolay-spotify-sync_web_1",
+            "image": "ghcr.io/joolay/spotify-sync:1.4.0",
+            "state": "running",
+            "status": "Up 25 seconds",
+            "policy": "on-failure",
+            "self": false
+          }
+        ]
+      },
+      {
         "key": "docker:joolay-theme-editor",
         "kind": "docker",
         "id": "joolay-theme-editor",
@@ -1133,6 +1157,21 @@
       }
     ],
     "containers": [
+      {
+        "id": "e9e4e73ed554",
+        "name": "joolay-spotify-sync_web_1",
+        "image": "ghcr.io/joolay/spotify-sync:1.4.0",
+        "state": "running",
+        "status": "Up 25 seconds",
+        "restartPolicy": "on-failure",
+        "restarts": 0,
+        "exitCode": 0,
+        "oomKilled": false,
+        "startedAt": "2026-12-08T19:42:32.259159156Z",
+        "finishedAt": "0001-01-01T00:00:00Z",
+        "error": "",
+        "problem": false
+      },
       {
         "id": "d45041b7a4ad",
         "name": "joolay-bds-database_web_1",
