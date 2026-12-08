@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-12-08T02:19:56.038Z",
-  "changedAt": "2026-12-08T02:19:56.038Z",
-  "rev": 21122,
-  "sig": "7959dd7f5dfc84c022f6892863893959aca55ef2c17015c716404af197d1025a",
+  "at": "2026-12-08T02:20:56.038Z",
+  "changedAt": "2026-12-08T02:20:56.038Z",
+  "rev": 21123,
+  "sig": "dba4ad3248b2c0673ad1c519850f5afd216a511abfd0f762655e35b13598bf47",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1796696386296,
+      "at": 1796696446303,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,6 +37,26 @@
         "created": ""
       },
       "proxies": [
+        {
+          "name": "yuvomi",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "kiosk-manager",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "bds-database",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "bds-payroll",
+          "status": "Running",
+          "paused": false
+        },
         {
           "name": "port-master",
           "status": "Running",
@@ -191,26 +211,6 @@
           "name": "jab",
           "status": "Running",
           "paused": false
-        },
-        {
-          "name": "yuvomi",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "kiosk-manager",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "bds-database",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "bds-payroll",
-          "status": "Running",
-          "paused": false
         }
       ],
       "wanted": [],
@@ -247,7 +247,7 @@
             "name": "adguard-home_server_1",
             "image": "adguard/adguardhome:v1.0.2@sha256:[hidden]",
             "state": "running",
-            "status": "Up 50 minutes",
+            "status": "Up 51 minutes",
             "policy": "on-failure",
             "self": false
           }
@@ -295,7 +295,7 @@
             "name": "home-assistant_server_1",
             "image": "homeassistant/home-assistant:2026.12.1@sha256:[hidden]",
             "state": "running",
-            "status": "Up 48 minutes",
+            "status": "Up 49 minutes",
             "policy": "no",
             "self": false
           }
@@ -928,7 +928,7 @@
             "name": "openclaw_gateway_1",
             "image": "ghcr.io/getumbrel/openclaw-umbrel:2026.12.4@sha256:[hidden]",
             "state": "running",
-            "status": "Up 43 minutes",
+            "status": "Up 44 minutes",
             "policy": "on-failure",
             "self": false
           }
@@ -1120,7 +1120,7 @@
             "name": "yuvomi_web_1",
             "image": "ghcr.io/ulsklyc/yuvomi:2.99.0@sha256:[hidden]",
             "state": "running",
-            "status": "Up 42 minutes",
+            "status": "Up 43 minutes",
             "policy": "on-failure",
             "self": false
           }
@@ -1133,7 +1133,7 @@
         "name": "yuvomi_web_1",
         "image": "ghcr.io/ulsklyc/yuvomi:2.99.0@sha256:[hidden]",
         "state": "running",
-        "status": "Up 42 minutes",
+        "status": "Up 43 minutes",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
@@ -1148,7 +1148,7 @@
         "name": "openclaw_gateway_1",
         "image": "ghcr.io/getumbrel/openclaw-umbrel:2026.12.4@sha256:[hidden]",
         "state": "running",
-        "status": "Up 43 minutes",
+        "status": "Up 44 minutes",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
@@ -1163,7 +1163,7 @@
         "name": "home-assistant_server_1",
         "image": "homeassistant/home-assistant:2026.12.1@sha256:[hidden]",
         "state": "running",
-        "status": "Up 48 minutes",
+        "status": "Up 49 minutes",
         "restartPolicy": "no",
         "restarts": 0,
         "exitCode": 0,
@@ -1178,7 +1178,7 @@
         "name": "adguard-home_server_1",
         "image": "adguard/adguardhome:v1.0.2@sha256:[hidden]",
         "state": "running",
-        "status": "Up 50 minutes",
+        "status": "Up 51 minutes",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
