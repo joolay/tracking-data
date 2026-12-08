@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-12-08T01:29:55.860Z",
-  "changedAt": "2026-12-08T01:29:55.860Z",
-  "rev": 21072,
-  "sig": "baad4ce8b86b7e227082a643e6b73e19154f7920daad713de10d7f47af070bb3",
+  "at": "2026-12-08T01:30:55.990Z",
+  "changedAt": "2026-12-08T01:30:55.990Z",
+  "rev": 21073,
+  "sig": "334b99e0e35c15811185b6281da7ecdc73d157fd1c412f3069708d9240f2f2e0",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1796693385967,
+      "at": 1796693445975,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,61 +37,6 @@
         "created": ""
       },
       "proxies": [
-        {
-          "name": "wallos",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "anything-llm",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "openclaw",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "theme-editor",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "listify",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "app-updater",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "portaladmin",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "open-webui",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "adguard-home",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "diner-bell",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "project-tracker",
-          "status": "Running",
-          "paused": false
-        },
         {
           "name": "services-manager",
           "status": "Running",
@@ -211,6 +156,61 @@
           "name": "atvloadly",
           "status": "Running",
           "paused": false
+        },
+        {
+          "name": "wallos",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "anything-llm",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "openclaw",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "theme-editor",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "listify",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "app-updater",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "portaladmin",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "open-webui",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "adguard-home",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "diner-bell",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "project-tracker",
+          "status": "Running",
+          "paused": false
         }
       ],
       "wanted": [],
@@ -224,8 +224,8 @@
       }
     },
     "summary": {
-      "containers": 38,
-      "running": 38,
+      "containers": 37,
+      "running": 37,
       "problems": []
     },
     "services": [
@@ -247,7 +247,7 @@
             "name": "adguard-home_server_1",
             "image": "adguard/adguardhome:v1.0.2@sha256:[hidden]",
             "state": "running",
-            "status": "Up 15 seconds",
+            "status": "Up About a minute",
             "policy": "on-failure",
             "self": false
           }
@@ -273,30 +273,6 @@
             "state": "running",
             "status": "Up 4 days (healthy)",
             "policy": "on-failure",
-            "self": false
-          }
-        ]
-      },
-      {
-        "key": "docker:home-assistant",
-        "kind": "docker",
-        "id": "home-assistant",
-        "name": "home-assistant",
-        "state": "running",
-        "busy": false,
-        "on": true,
-        "autoStart": null,
-        "policy": "no",
-        "pinned": null,
-        "protected": false,
-        "containers": [
-          {
-            "id": "044a472d9cb3",
-            "name": "home-assistant_server_1",
-            "image": "homeassistant/home-assistant:2026.12.0@sha256:[hidden]",
-            "state": "running",
-            "status": "Up 4 days",
-            "policy": "no",
             "self": false
           }
         ]
@@ -1133,7 +1109,7 @@
         "name": "adguard-home_server_1",
         "image": "adguard/adguardhome:v1.0.2@sha256:[hidden]",
         "state": "running",
-        "status": "Up 15 seconds",
+        "status": "Up About a minute",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
@@ -1665,21 +1641,6 @@
         "exitCode": 0,
         "oomKilled": false,
         "startedAt": "2026-12-03T17:09:28.911936726Z",
-        "finishedAt": "0001-01-01T00:00:00Z",
-        "error": "",
-        "problem": false
-      },
-      {
-        "id": "044a472d9cb3",
-        "name": "home-assistant_server_1",
-        "image": "homeassistant/home-assistant:2026.12.0@sha256:[hidden]",
-        "state": "running",
-        "status": "Up 4 days",
-        "restartPolicy": "no",
-        "restarts": 0,
-        "exitCode": 0,
-        "oomKilled": false,
-        "startedAt": "2026-12-03T17:09:44.568313755Z",
         "finishedAt": "0001-01-01T00:00:00Z",
         "error": "",
         "problem": false
