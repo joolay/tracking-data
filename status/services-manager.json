@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-12-08T02:01:56.003Z",
-  "changedAt": "2026-12-08T02:01:56.003Z",
-  "rev": 21104,
-  "sig": "6b22acbf65478dbe174dfe4da5bd1d236730c6665e48fcd862599dcaed6fe994",
+  "at": "2026-12-08T02:02:55.987Z",
+  "changedAt": "2026-12-08T02:02:55.987Z",
+  "rev": 21105,
+  "sig": "bd6f4c6d343da54b30fea34979087f67b732fb7ae6fe4bae542b7b0578270f37",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1796695306180,
+      "at": 1796695366187,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,6 +37,41 @@
         "created": ""
       },
       "proxies": [
+        {
+          "name": "paperclip",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "pocketbase",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "jab",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "yuvomi",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "kiosk-manager",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "bds-database",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "bds-payroll",
+          "status": "Running",
+          "paused": false
+        },
         {
           "name": "port-master",
           "status": "Running",
@@ -176,41 +211,6 @@
           "name": "kokoro",
           "status": "Running",
           "paused": false
-        },
-        {
-          "name": "paperclip",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "pocketbase",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "jab",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "yuvomi",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "kiosk-manager",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "bds-database",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "bds-payroll",
-          "status": "Running",
-          "paused": false
         }
       ],
       "wanted": [],
@@ -247,7 +247,7 @@
             "name": "adguard-home_server_1",
             "image": "adguard/adguardhome:v1.0.2@sha256:[hidden]",
             "state": "running",
-            "status": "Up 32 minutes",
+            "status": "Up 33 minutes",
             "policy": "on-failure",
             "self": false
           }
@@ -295,7 +295,7 @@
             "name": "home-assistant_server_1",
             "image": "homeassistant/home-assistant:2026.12.1@sha256:[hidden]",
             "state": "running",
-            "status": "Up 30 minutes",
+            "status": "Up 31 minutes",
             "policy": "no",
             "self": false
           }
@@ -928,7 +928,7 @@
             "name": "openclaw_gateway_1",
             "image": "ghcr.io/getumbrel/openclaw-umbrel:2026.12.4@sha256:[hidden]",
             "state": "running",
-            "status": "Up 25 minutes",
+            "status": "Up 26 minutes",
             "policy": "on-failure",
             "self": false
           }
@@ -1120,7 +1120,7 @@
             "name": "yuvomi_web_1",
             "image": "ghcr.io/ulsklyc/yuvomi:2.99.0@sha256:[hidden]",
             "state": "running",
-            "status": "Up 24 minutes",
+            "status": "Up 25 minutes",
             "policy": "on-failure",
             "self": false
           }
@@ -1133,7 +1133,7 @@
         "name": "yuvomi_web_1",
         "image": "ghcr.io/ulsklyc/yuvomi:2.99.0@sha256:[hidden]",
         "state": "running",
-        "status": "Up 24 minutes",
+        "status": "Up 25 minutes",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
@@ -1148,7 +1148,7 @@
         "name": "openclaw_gateway_1",
         "image": "ghcr.io/getumbrel/openclaw-umbrel:2026.12.4@sha256:[hidden]",
         "state": "running",
-        "status": "Up 25 minutes",
+        "status": "Up 26 minutes",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
@@ -1163,7 +1163,7 @@
         "name": "home-assistant_server_1",
         "image": "homeassistant/home-assistant:2026.12.1@sha256:[hidden]",
         "state": "running",
-        "status": "Up 30 minutes",
+        "status": "Up 31 minutes",
         "restartPolicy": "no",
         "restarts": 0,
         "exitCode": 0,
@@ -1178,7 +1178,7 @@
         "name": "adguard-home_server_1",
         "image": "adguard/adguardhome:v1.0.2@sha256:[hidden]",
         "state": "running",
-        "status": "Up 32 minutes",
+        "status": "Up 33 minutes",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
