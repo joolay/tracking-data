@@ -1,9 +1,9 @@
 {
   "app": "app-updater",
-  "at": "2026-12-08T13:19:34.755Z",
-  "changedAt": "2026-12-08T13:19:34.755Z",
-  "rev": 10863,
-  "sig": "60a54c9ee463fdcc545608c0b0fe35f68ac0d2702125588822fc093832214e85",
+  "at": "2026-12-08T13:20:17.483Z",
+  "changedAt": "2026-12-08T13:20:17.483Z",
+  "rev": 10864,
+  "sig": "033b81d99b585f92df9a2c6821a1b71bf351362e05896e376873764c27a854b2",
   "seenClaude": 0,
   "data": {
     "version": "1.11.0",
@@ -436,21 +436,22 @@
         "version": "0.14.0",
         "latest": "0.14.0",
         "update": false,
-        "state": "updating",
+        "state": "ready",
         "store": {
           "id": "umbrel",
           "name": "Umbrel"
         },
         "mode": "immediate",
         "hidden": false,
-        "busy": true,
-        "progress": {
-          "phase": "updating",
-          "since": 1796735801466,
-          "pct": 99
-        },
+        "busy": false,
+        "progress": null,
         "detectedAt": null,
-        "result": null,
+        "result": {
+          "ok": true,
+          "at": 1796735981299,
+          "from": "0.13.5",
+          "to": "0.14.0"
+        },
         "waiting": false
       },
       {
@@ -800,16 +801,16 @@
         }
       ],
       "error": null,
-      "at": 1796735746376
+      "at": 1796736002250
     },
     "check": {
-      "at": 1796735874327,
+      "at": 1796736002456,
       "error": null,
       "registryProc": "appStore.registry",
       "registryCount": 436
     },
     "repo": {
-      "at": 1796735847671,
+      "at": 1796735982469,
       "error": null,
       "pending": [
         {
@@ -829,6 +830,18 @@
       "removed": false
     },
     "log": [
+      {
+        "t": 1796735982478,
+        "level": "info",
+        "appId": null,
+        "message": "Status feed sent after updating Open WebUI (0 s)"
+      },
+      {
+        "t": 1796735981299,
+        "level": "ok",
+        "appId": "open-webui",
+        "message": "Open WebUI updated to 0.14.0 (state: ready)"
+      },
       {
         "t": 1796735801466,
         "level": "info",
@@ -1176,18 +1189,6 @@
         "level": "info",
         "appId": "tailscale",
         "message": "Updating Tailscale (nightly window)…"
-      },
-      {
-        "t": 1796606856650,
-        "level": "ok",
-        "appId": "ollama",
-        "message": "Ollama updated to 0.40.21 (state: ready)"
-      },
-      {
-        "t": 1796606414739,
-        "level": "info",
-        "appId": "ollama",
-        "message": "Updating Ollama (nightly window)…"
       }
     ],
     "diagnose": [
