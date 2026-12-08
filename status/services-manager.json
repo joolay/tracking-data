@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-12-08T04:54:56.364Z",
-  "changedAt": "2026-12-08T04:54:56.364Z",
-  "rev": 21266,
-  "sig": "8c1f5cfccd14ee1b171974236608e04fd0d100bff85512484a5a80c7723aacd3",
+  "at": "2026-12-08T04:55:56.384Z",
+  "changedAt": "2026-12-08T04:55:56.384Z",
+  "rev": 21267,
+  "sig": "9fd59aefbbd6e765971de933a90c06a2ef19e4a9aff616bf9d0a3c4db50be32b",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1796705687144,
+      "at": 1796705747147,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,51 +37,6 @@
         "created": ""
       },
       "proxies": [
-        {
-          "name": "webcheck",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "cctv",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "shutterworth",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "atvloadly",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "wallos",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "anything-llm",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "openclaw",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "theme-editor",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "listify",
-          "status": "Running",
-          "paused": false
-        },
         {
           "name": "app-updater",
           "status": "Running",
@@ -209,6 +164,51 @@
         },
         {
           "name": "joolzapp",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "webcheck",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "cctv",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "shutterworth",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "atvloadly",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "wallos",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "anything-llm",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "openclaw",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "theme-editor",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "listify",
           "status": "Running",
           "paused": false
         }
@@ -387,11 +387,11 @@
         "protected": false,
         "containers": [
           {
-            "id": "d2a74a4fe29c",
+            "id": "3cbc276a50dc",
             "name": "joolay-bds-payroll_web_1",
-            "image": "ghcr.io/joolay/bds-payroll:1.1.0",
+            "image": "ghcr.io/joolay/bds-payroll:1.2.0",
             "state": "running",
-            "status": "Up 8 hours (healthy)",
+            "status": "Up 15 seconds (health: starting)",
             "policy": "on-failure",
             "self": false
           }
@@ -1129,6 +1129,22 @@
     ],
     "containers": [
       {
+        "id": "3cbc276a50dc",
+        "name": "joolay-bds-payroll_web_1",
+        "image": "ghcr.io/joolay/bds-payroll:1.2.0",
+        "state": "running",
+        "status": "Up 15 seconds (health: starting)",
+        "restartPolicy": "on-failure",
+        "restarts": 0,
+        "exitCode": 0,
+        "oomKilled": false,
+        "health": "starting",
+        "startedAt": "2026-12-08T04:55:41.008829643Z",
+        "finishedAt": "0001-01-01T00:00:00Z",
+        "error": "",
+        "problem": false
+      },
+      {
         "id": "33690f26178f",
         "name": "yuvomi_web_1",
         "image": "ghcr.io/ulsklyc/yuvomi:2.99.0@sha256:[hidden]",
@@ -1184,22 +1200,6 @@
         "exitCode": 0,
         "oomKilled": false,
         "startedAt": "2026-12-08T01:29:40.372384815Z",
-        "finishedAt": "0001-01-01T00:00:00Z",
-        "error": "",
-        "problem": false
-      },
-      {
-        "id": "d2a74a4fe29c",
-        "name": "joolay-bds-payroll_web_1",
-        "image": "ghcr.io/joolay/bds-payroll:1.1.0",
-        "state": "running",
-        "status": "Up 8 hours (healthy)",
-        "restartPolicy": "on-failure",
-        "restarts": 0,
-        "exitCode": 0,
-        "oomKilled": false,
-        "health": "healthy",
-        "startedAt": "2026-12-07T20:39:13.24582586Z",
         "finishedAt": "0001-01-01T00:00:00Z",
         "error": "",
         "problem": false
