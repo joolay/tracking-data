@@ -1,9 +1,9 @@
 {
   "app": "app-updater",
-  "at": "2026-12-08T01:36:01.864Z",
-  "changedAt": "2026-12-08T01:36:01.864Z",
-  "rev": 10841,
-  "sig": "93316689a0b6cc1fe61eb4f1ff3d6e9c8bbae4434026505339037ede384c180b",
+  "at": "2026-12-08T01:36:40.404Z",
+  "changedAt": "2026-12-08T01:36:40.404Z",
+  "rev": 10842,
+  "sig": "9cf8d2a17e529adda250ebd4db93c035116a59d292e2f8b7e0fe964e672df4e4",
   "seenClaude": 0,
   "data": {
     "version": "1.11.0",
@@ -59,8 +59,12 @@
         },
         "mode": "nightly",
         "hidden": false,
-        "busy": false,
-        "progress": null,
+        "busy": true,
+        "progress": {
+          "phase": "starting",
+          "since": 1796693777405,
+          "pct": null
+        },
         "detectedAt": 1796693761857,
         "result": null,
         "waiting": false
@@ -482,12 +486,8 @@
         },
         "mode": "nightly",
         "hidden": false,
-        "busy": true,
-        "progress": {
-          "phase": "finishing",
-          "since": 1796693500837,
-          "pct": 99
-        },
+        "busy": false,
+        "progress": null,
         "detectedAt": null,
         "result": {
           "ok": true,
@@ -791,10 +791,10 @@
         }
       ],
       "error": null,
-      "at": 1796693309096
+      "at": 1796693761919
     },
     "check": {
-      "at": 1796693761858,
+      "at": 1796693777405,
       "error": null,
       "registryProc": "appStore.registry",
       "registryCount": 433
@@ -812,6 +812,18 @@
       "removed": false
     },
     "log": [
+      {
+        "t": 1796693777405,
+        "level": "info",
+        "appId": "yuvomi",
+        "message": "Updating Yuvomi (nightly window)…"
+      },
+      {
+        "t": 1796693765396,
+        "level": "info",
+        "appId": null,
+        "message": "Status feed sent after updating OpenClaw (4 s)"
+      },
       {
         "t": 1796693761857,
         "level": "info",
@@ -1159,18 +1171,6 @@
         "level": "ok",
         "appId": "joolay-neighbourhood-watch",
         "message": "Neighbourly updated to 1.5.0 (state: ready)"
-      },
-      {
-        "t": 1796458818547,
-        "level": "info",
-        "appId": "joolay-neighbourhood-watch",
-        "message": "Updating Neighbourly (detected, updating straight away)…"
-      },
-      {
-        "t": 1796458818546,
-        "level": "info",
-        "appId": "joolay-neighbourhood-watch",
-        "message": "Update available: Neighbourly 1.4.3 → 1.5.0"
       }
     ],
     "diagnose": [
