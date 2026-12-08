@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-12-08T20:05:58.069Z",
-  "changedAt": "2026-12-08T20:05:58.069Z",
-  "rev": 22161,
-  "sig": "c179c19f5900fa1be93a3f55a3909777453c945fdd16fb1e04f69cb6044888f8",
+  "at": "2026-12-08T20:06:58.093Z",
+  "changedAt": "2026-12-08T20:06:58.093Z",
+  "rev": 22162,
+  "sig": "67693cdf4297d945989bafdd0ad1a8834b651c340140ebbe3bb591f79ed9a9b4",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1796760354566,
+      "at": 1796760414567,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,6 +37,26 @@
         "created": ""
       },
       "proxies": [
+        {
+          "name": "gatekeeper",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "ollama",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "tailscale",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "gym-guru",
+          "status": "Running",
+          "paused": false
+        },
         {
           "name": "kokoro",
           "status": "Running",
@@ -194,26 +214,6 @@
         },
         {
           "name": "neighbourhood-watch",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "gatekeeper",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "ollama",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "tailscale",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "gym-guru",
           "status": "Running",
           "paused": false
         }
@@ -813,7 +813,7 @@
             "name": "joolay-spotify-sync_web_1",
             "image": "ghcr.io/joolay/spotify-sync:1.4.0",
             "state": "running",
-            "status": "Up 12 minutes",
+            "status": "Up 13 minutes",
             "policy": "on-failure",
             "self": false
           }
@@ -957,7 +957,7 @@
             "name": "openclaw_gateway_1",
             "image": "ghcr.io/getumbrel/openclaw-umbrel:2026.12.4@sha256:[hidden]",
             "state": "running",
-            "status": "Up 18 hours",
+            "status": "Up 19 hours",
             "policy": "on-failure",
             "self": false
           }
@@ -1162,7 +1162,7 @@
         "name": "joolay-spotify-sync_web_1",
         "image": "ghcr.io/joolay/spotify-sync:1.4.0",
         "state": "running",
-        "status": "Up 12 minutes",
+        "status": "Up 13 minutes",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
@@ -1240,7 +1240,7 @@
         "name": "openclaw_gateway_1",
         "image": "ghcr.io/getumbrel/openclaw-umbrel:2026.12.4@sha256:[hidden]",
         "state": "running",
-        "status": "Up 18 hours",
+        "status": "Up 19 hours",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
