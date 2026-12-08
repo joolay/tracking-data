@@ -1,9 +1,9 @@
 {
   "app": "app-updater",
-  "at": "2026-12-08T04:45:30.886Z",
-  "changedAt": "2026-12-08T04:45:30.886Z",
-  "rev": 10853,
-  "sig": "90c6dbd22d30df347df1d77fe4d8f3d437ce205ea473379f0cb697bfd3ee9eb9",
+  "at": "2026-12-08T04:55:30.927Z",
+  "changedAt": "2026-12-08T04:55:30.927Z",
+  "rev": 10854,
+  "sig": "5f2f46f0697746c831f25c8a5227338d42f3c87e61a9632fc5623f1f358f58a7",
   "seenClaude": 0,
   "data": {
     "version": "1.11.0",
@@ -64,6 +64,30 @@
         "detectedAt": 1796705112329,
         "result": null,
         "waiting": true
+      },
+      {
+        "id": "joolay-bds-payroll",
+        "name": "Payroll & Leave",
+        "version": "1.1.0",
+        "latest": "1.2.0",
+        "update": true,
+        "state": "ready",
+        "store": {
+          "id": "joolzapp",
+          "name": "JoolzApp",
+          "raw": "joolay"
+        },
+        "mode": "immediate",
+        "hidden": false,
+        "busy": true,
+        "progress": {
+          "phase": "updating",
+          "since": 1796705724172,
+          "pct": 99
+        },
+        "detectedAt": 1796705724169,
+        "result": null,
+        "waiting": false
       },
       {
         "id": "adguard-home",
@@ -494,26 +518,6 @@
         "waiting": false
       },
       {
-        "id": "joolay-bds-payroll",
-        "name": "Payroll & Leave",
-        "version": "1.1.0",
-        "latest": "1.1.0",
-        "update": false,
-        "state": "ready",
-        "store": {
-          "id": "joolzapp",
-          "name": "JoolzApp",
-          "raw": "joolay"
-        },
-        "mode": "immediate",
-        "hidden": false,
-        "busy": false,
-        "progress": null,
-        "detectedAt": null,
-        "result": null,
-        "waiting": false
-      },
-      {
         "id": "pocketbase",
         "name": "PocketBase",
         "version": "0.40.6",
@@ -792,16 +796,16 @@
         }
       ],
       "error": null,
-      "at": 1796705127729
+      "at": 1796705662931
     },
     "check": {
-      "at": 1796705127907,
+      "at": 1796705724170,
       "error": null,
       "registryProc": "appStore.registry",
       "registryCount": 437
     },
     "repo": {
-      "at": 1796705112329,
+      "at": 1796705724169,
       "error": null,
       "pending": []
     },
@@ -813,6 +817,18 @@
       "removed": false
     },
     "log": [
+      {
+        "t": 1796705724172,
+        "level": "info",
+        "appId": "joolay-bds-payroll",
+        "message": "Updating Payroll & Leave (detected, updating straight away)…"
+      },
+      {
+        "t": 1796705724170,
+        "level": "info",
+        "appId": "joolay-bds-payroll",
+        "message": "Update available: Payroll & Leave 1.1.0 → 1.2.0"
+      },
       {
         "t": 1796705112330,
         "level": "info",
@@ -1160,18 +1176,6 @@
         "level": "info",
         "appId": null,
         "message": "Status feed sent after updating BDS Database (3 s)"
-      },
-      {
-        "t": 1796464189741,
-        "level": "ok",
-        "appId": "joolay-bds-database",
-        "message": "BDS Database updated to 0.11.38 (state: ready)"
-      },
-      {
-        "t": 1796464176828,
-        "level": "info",
-        "appId": "joolay-bds-database",
-        "message": "Updating BDS Database (detected, updating straight away)…"
       }
     ],
     "diagnose": [
