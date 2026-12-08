@@ -1,9 +1,9 @@
 {
   "app": "routing-reporter",
-  "at": "2026-12-08T16:36:09.298Z",
-  "changedAt": "2026-12-08T16:36:09.298Z",
-  "rev": 21205,
-  "sig": "d6ac1806bd244bf5da878667648ced8964055caf2a2edb6b18b22c89917952f8",
+  "at": "2026-12-08T16:38:09.295Z",
+  "changedAt": "2026-12-08T16:38:09.295Z",
+  "rev": 21206,
+  "sig": "b120f435f35ce4e5d0f8dee9602cd7872bfc8877267174993632d17bd4956aed",
   "seenClaude": 0,
   "data": {
     "tsdproxy": {
@@ -17,50 +17,6 @@
       "pausedByPortMaster": [],
       "writeError": "",
       "proxies": [
-        {
-          "name": "yuvomi",
-          "status": "Running"
-        },
-        {
-          "name": "kiosk-manager",
-          "status": "Running"
-        },
-        {
-          "name": "bds-database",
-          "status": "Running"
-        },
-        {
-          "name": "bds-payroll",
-          "status": "Running"
-        },
-        {
-          "name": "port-master",
-          "status": "Running"
-        },
-        {
-          "name": "home-assistant",
-          "status": "Running"
-        },
-        {
-          "name": "joolztv",
-          "status": "Running"
-        },
-        {
-          "name": "joolzapp",
-          "status": "Running"
-        },
-        {
-          "name": "webcheck",
-          "status": "Running"
-        },
-        {
-          "name": "cctv",
-          "status": "Running"
-        },
-        {
-          "name": "shutterworth",
-          "status": "Running"
-        },
         {
           "name": "atvloadly",
           "status": "Running"
@@ -83,6 +39,10 @@
         },
         {
           "name": "listify",
+          "status": "Running"
+        },
+        {
+          "name": "spotify-sync",
           "status": "Running"
         },
         {
@@ -156,12 +116,56 @@
         {
           "name": "jab",
           "status": "Running"
+        },
+        {
+          "name": "yuvomi",
+          "status": "Running"
+        },
+        {
+          "name": "kiosk-manager",
+          "status": "Running"
+        },
+        {
+          "name": "bds-database",
+          "status": "Running"
+        },
+        {
+          "name": "bds-payroll",
+          "status": "Running"
+        },
+        {
+          "name": "port-master",
+          "status": "Running"
+        },
+        {
+          "name": "home-assistant",
+          "status": "Running"
+        },
+        {
+          "name": "joolztv",
+          "status": "Running"
+        },
+        {
+          "name": "joolzapp",
+          "status": "Running"
+        },
+        {
+          "name": "webcheck",
+          "status": "Running"
+        },
+        {
+          "name": "cctv",
+          "status": "Running"
+        },
+        {
+          "name": "shutterworth",
+          "status": "Running"
         }
       ]
     },
     "names": {
       "auto": true,
-      "keptByPortMaster": 34,
+      "keptByPortMaster": 35,
       "withoutName": 0,
       "problems": [],
       "lastError": "",
@@ -472,6 +476,20 @@
         "name": "Payroll & Leave",
         "kind": "published",
         "state": "up"
+      },
+      {
+        "port": 3939,
+        "app": "joolay-spotify-sync",
+        "name": "Spotify Sync",
+        "kind": "app",
+        "state": "checking"
+      },
+      {
+        "port": 3940,
+        "app": "joolay-spotify-sync",
+        "name": "Spotify Sync",
+        "kind": "published",
+        "state": "checking"
       },
       {
         "port": 5400,
@@ -1686,6 +1704,56 @@
             "status": 200,
             "error": "",
             "since": 1796325291448
+          }
+        ]
+      },
+      {
+        "id": "joolay-spotify-sync",
+        "name": "Spotify Sync",
+        "version": "1.0.0",
+        "joolzapp": true,
+        "portal": "locked",
+        "port": 3939,
+        "hostPorts": [
+          3940
+        ],
+        "published": "tailnet",
+        "routes": [
+          {
+            "key": "lan",
+            "url": "http://host.docker.internal:3939/",
+            "state": "up",
+            "ignored": false,
+            "status": 200,
+            "error": "",
+            "since": 1796747859248
+          },
+          {
+            "key": "local",
+            "url": "http://umbrel.local:3939/",
+            "state": "up",
+            "ignored": false,
+            "status": 200,
+            "error": "",
+            "since": 1796747859257
+          },
+          {
+            "key": "tailscale",
+            "url": "http://100.118.10.62:3939/",
+            "state": "up",
+            "ignored": false,
+            "status": 200,
+            "error": "",
+            "since": 1796747859254
+          },
+          {
+            "key": "name",
+            "url": "https://spotify-sync.macaw-chroma.ts.net/",
+            "state": "checking",
+            "ignored": false,
+            "status": 0,
+            "error": "timed out",
+            "since": 1796747884187
           }
         ]
       },
