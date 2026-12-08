@@ -1,9 +1,9 @@
 {
   "app": "app-updater",
-  "at": "2026-12-08T01:35:29.758Z",
-  "changedAt": "2026-12-08T01:35:29.758Z",
-  "rev": 10840,
-  "sig": "a67563691e262e32301f2865c9acaa435e180423f89c850c164f93d5e503af55",
+  "at": "2026-12-08T01:36:01.864Z",
+  "changedAt": "2026-12-08T01:36:01.864Z",
+  "rev": 10841,
+  "sig": "93316689a0b6cc1fe61eb4f1ff3d6e9c8bbae4434026505339037ede384c180b",
   "seenClaude": 0,
   "data": {
     "version": "1.11.0",
@@ -47,10 +47,10 @@
     },
     "apps": [
       {
-        "id": "openclaw",
-        "name": "OpenClaw",
-        "version": "2026.12.2",
-        "latest": "2026.12.4",
+        "id": "yuvomi",
+        "name": "Yuvomi",
+        "version": "2.98.0",
+        "latest": "2.99.0",
         "update": true,
         "state": "ready",
         "store": {
@@ -59,13 +59,9 @@
         },
         "mode": "nightly",
         "hidden": false,
-        "busy": true,
-        "progress": {
-          "phase": "updating",
-          "since": 1796693500837,
-          "pct": 99
-        },
-        "detectedAt": 1796693369551,
+        "busy": false,
+        "progress": null,
+        "detectedAt": 1796693761857,
         "result": null,
         "waiting": false
       },
@@ -474,6 +470,34 @@
         "waiting": false
       },
       {
+        "id": "openclaw",
+        "name": "OpenClaw",
+        "version": "2026.12.4",
+        "latest": "2026.12.4",
+        "update": false,
+        "state": "ready",
+        "store": {
+          "id": "umbrel",
+          "name": "Umbrel"
+        },
+        "mode": "nightly",
+        "hidden": false,
+        "busy": true,
+        "progress": {
+          "phase": "finishing",
+          "since": 1796693500837,
+          "pct": 99
+        },
+        "detectedAt": null,
+        "result": {
+          "ok": true,
+          "at": 1796693760530,
+          "from": "2026.12.2",
+          "to": "2026.12.4"
+        },
+        "waiting": false
+      },
+      {
         "id": "paperclip",
         "name": "Paperclip",
         "version": "2026.1106.0",
@@ -742,25 +766,6 @@
         "detectedAt": null,
         "result": null,
         "waiting": false
-      },
-      {
-        "id": "yuvomi",
-        "name": "Yuvomi",
-        "version": "2.98.0",
-        "latest": "2.98.0",
-        "update": false,
-        "state": "ready",
-        "store": {
-          "id": "umbrel",
-          "name": "Umbrel"
-        },
-        "mode": "nightly",
-        "hidden": false,
-        "busy": false,
-        "progress": null,
-        "detectedAt": null,
-        "result": null,
-        "waiting": false
       }
     ],
     "install": {
@@ -789,13 +794,13 @@
       "at": 1796693309096
     },
     "check": {
-      "at": 1796693500836,
+      "at": 1796693761858,
       "error": null,
       "registryProc": "appStore.registry",
       "registryCount": 433
     },
     "repo": {
-      "at": 1796693500836,
+      "at": 1796693761857,
       "error": null,
       "pending": []
     },
@@ -807,6 +812,18 @@
       "removed": false
     },
     "log": [
+      {
+        "t": 1796693761857,
+        "level": "info",
+        "appId": "yuvomi",
+        "message": "Update available: Yuvomi 2.98.0 → 2.99.0"
+      },
+      {
+        "t": 1796693760530,
+        "level": "ok",
+        "appId": "openclaw",
+        "message": "OpenClaw updated to 2026.12.4 (state: ready)"
+      },
       {
         "t": 1796693500843,
         "level": "info",
@@ -1154,18 +1171,6 @@
         "level": "info",
         "appId": "joolay-neighbourhood-watch",
         "message": "Update available: Neighbourly 1.4.3 → 1.5.0"
-      },
-      {
-        "t": 1796458818546,
-        "level": "ok",
-        "appId": "joolay-neighbourhood-watch",
-        "message": "umbrelOS now sees Neighbourly 1.5.0"
-      },
-      {
-        "t": 1796458636604,
-        "level": "warn",
-        "appId": "joolay-neighbourhood-watch",
-        "message": "New version on the repo, umbrelOS has not seen it yet: Neighbourly 1.5.0 (umbrelOS lists 1.4.3)"
       }
     ],
     "diagnose": [
