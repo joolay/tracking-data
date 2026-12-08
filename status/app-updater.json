@@ -1,9 +1,9 @@
 {
   "app": "app-updater",
-  "at": "2026-12-08T01:37:29.758Z",
-  "changedAt": "2026-12-08T01:37:29.758Z",
-  "rev": 10843,
-  "sig": "6e14e0ec24d3718374efb3aae51963c1889d2bf0d045214e1d2b4324518ae369",
+  "at": "2026-12-08T01:38:13.334Z",
+  "changedAt": "2026-12-08T01:38:13.334Z",
+  "rev": 10844,
+  "sig": "aa3839c65105506bc27dae10f37787a06743e6a5e4aa487a4618e13dfc95061d",
   "seenClaude": 0,
   "data": {
     "version": "1.11.0",
@@ -46,29 +46,6 @@
       "retryAt": null
     },
     "apps": [
-      {
-        "id": "yuvomi",
-        "name": "Yuvomi",
-        "version": "2.98.0",
-        "latest": "2.99.0",
-        "update": true,
-        "state": "ready",
-        "store": {
-          "id": "umbrel",
-          "name": "Umbrel"
-        },
-        "mode": "nightly",
-        "hidden": false,
-        "busy": true,
-        "progress": {
-          "phase": "updating",
-          "since": 1796693777405,
-          "pct": 90
-        },
-        "detectedAt": 1796693761857,
-        "result": null,
-        "waiting": false
-      },
       {
         "id": "adguard-home",
         "name": "AdGuard Home",
@@ -766,6 +743,30 @@
         "detectedAt": null,
         "result": null,
         "waiting": false
+      },
+      {
+        "id": "yuvomi",
+        "name": "Yuvomi",
+        "version": "2.99.0",
+        "latest": "2.99.0",
+        "update": false,
+        "state": "ready",
+        "store": {
+          "id": "umbrel",
+          "name": "Umbrel"
+        },
+        "mode": "nightly",
+        "hidden": false,
+        "busy": false,
+        "progress": null,
+        "detectedAt": null,
+        "result": {
+          "ok": true,
+          "at": 1796693858035,
+          "from": "2.98.0",
+          "to": "2.99.0"
+        },
+        "waiting": false
       }
     ],
     "install": {
@@ -791,16 +792,16 @@
         }
       ],
       "error": null,
-      "at": 1796693761919
+      "at": 1796693889989
     },
     "check": {
-      "at": 1796693777405,
+      "at": 1796693890182,
       "error": null,
       "registryProc": "appStore.registry",
       "registryCount": 433
     },
     "repo": {
-      "at": 1796693761857,
+      "at": 1796693889975,
       "error": null,
       "pending": []
     },
@@ -812,6 +813,18 @@
       "removed": false
     },
     "log": [
+      {
+        "t": 1796693858318,
+        "level": "info",
+        "appId": null,
+        "message": "Status feed sent after updating Yuvomi (0 s)"
+      },
+      {
+        "t": 1796693858035,
+        "level": "ok",
+        "appId": "yuvomi",
+        "message": "Yuvomi updated to 2.99.0 (state: ready)"
+      },
       {
         "t": 1796693777405,
         "level": "info",
@@ -1159,18 +1172,6 @@
         "level": "info",
         "appId": "joolay-bds-database",
         "message": "Update available: BDS Database 0.11.37 → 0.11.38"
-      },
-      {
-        "t": 1796458886869,
-        "level": "info",
-        "appId": null,
-        "message": "Status feed sent after updating Neighbourly (0 s)"
-      },
-      {
-        "t": 1796458885879,
-        "level": "ok",
-        "appId": "joolay-neighbourhood-watch",
-        "message": "Neighbourly updated to 1.5.0 (state: ready)"
       }
     ],
     "diagnose": [
