@@ -1,9 +1,9 @@
 {
   "app": "app-updater",
-  "at": "2026-12-08T04:55:30.927Z",
-  "changedAt": "2026-12-08T04:55:30.927Z",
-  "rev": 10854,
-  "sig": "5f2f46f0697746c831f25c8a5227338d42f3c87e61a9632fc5623f1f358f58a7",
+  "at": "2026-12-08T04:56:17.447Z",
+  "changedAt": "2026-12-08T04:56:17.447Z",
+  "rev": 10855,
+  "sig": "6d6d2cebb8e953787a52218d40103e44669a750515f2d35ecd8f01a62c4ccdbe",
   "seenClaude": 0,
   "data": {
     "version": "1.11.0",
@@ -64,30 +64,6 @@
         "detectedAt": 1796705112329,
         "result": null,
         "waiting": true
-      },
-      {
-        "id": "joolay-bds-payroll",
-        "name": "Payroll & Leave",
-        "version": "1.1.0",
-        "latest": "1.2.0",
-        "update": true,
-        "state": "ready",
-        "store": {
-          "id": "joolzapp",
-          "name": "JoolzApp",
-          "raw": "joolay"
-        },
-        "mode": "immediate",
-        "hidden": false,
-        "busy": true,
-        "progress": {
-          "phase": "updating",
-          "since": 1796705724172,
-          "pct": 99
-        },
-        "detectedAt": 1796705724169,
-        "result": null,
-        "waiting": false
       },
       {
         "id": "adguard-home",
@@ -518,6 +494,31 @@
         "waiting": false
       },
       {
+        "id": "joolay-bds-payroll",
+        "name": "Payroll & Leave",
+        "version": "1.2.0",
+        "latest": "1.2.0",
+        "update": false,
+        "state": "ready",
+        "store": {
+          "id": "joolzapp",
+          "name": "JoolzApp",
+          "raw": "joolay"
+        },
+        "mode": "immediate",
+        "hidden": false,
+        "busy": false,
+        "progress": null,
+        "detectedAt": null,
+        "result": {
+          "ok": true,
+          "at": 1796705742119,
+          "from": "1.1.0",
+          "to": "1.2.0"
+        },
+        "waiting": false
+      },
+      {
         "id": "pocketbase",
         "name": "PocketBase",
         "version": "0.40.6",
@@ -796,10 +797,10 @@
         }
       ],
       "error": null,
-      "at": 1796705662931
+      "at": 1796705773694
     },
     "check": {
-      "at": 1796705724170,
+      "at": 1796705773871,
       "error": null,
       "registryProc": "appStore.registry",
       "registryCount": 437
@@ -817,6 +818,18 @@
       "removed": false
     },
     "log": [
+      {
+        "t": 1796705742438,
+        "level": "info",
+        "appId": null,
+        "message": "Status feed sent after updating Payroll & Leave (0 s)"
+      },
+      {
+        "t": 1796705742119,
+        "level": "ok",
+        "appId": "joolay-bds-payroll",
+        "message": "Payroll & Leave updated to 1.2.0 (state: ready)"
+      },
       {
         "t": 1796705724172,
         "level": "info",
@@ -1164,18 +1177,6 @@
         "level": "info",
         "appId": "joolay-neighbourhood-watch",
         "message": "Updating Neighbourly (detected, updating straight away)…"
-      },
-      {
-        "t": 1796475314731,
-        "level": "info",
-        "appId": "joolay-neighbourhood-watch",
-        "message": "Update available: Neighbourly 1.5.0 → 1.5.1"
-      },
-      {
-        "t": 1796464192799,
-        "level": "info",
-        "appId": null,
-        "message": "Status feed sent after updating BDS Database (3 s)"
       }
     ],
     "diagnose": [
