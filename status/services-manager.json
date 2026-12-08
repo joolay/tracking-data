@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-12-08T05:46:56.504Z",
-  "changedAt": "2026-12-08T05:46:56.504Z",
-  "rev": 21318,
-  "sig": "a5cd67a94156dc5c4e416d271784a6285b65b4fcdf01af0491faf46fe596e884",
+  "at": "2026-12-08T05:47:56.487Z",
+  "changedAt": "2026-12-08T05:47:56.487Z",
+  "rev": 21319,
+  "sig": "5e934c09bfcab6450429b3ec218a1f7ca7b4e0284abd7f61dd32e88ffe65e2c0",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1796708807287,
+      "at": 1796708867289,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,6 +37,11 @@
         "created": ""
       },
       "proxies": [
+        {
+          "name": "gatekeeper",
+          "status": "Running",
+          "paused": false
+        },
         {
           "name": "ollama",
           "status": "Running",
@@ -206,11 +211,6 @@
           "name": "neighbourhood-watch",
           "status": "Running",
           "paused": false
-        },
-        {
-          "name": "gatekeeper",
-          "status": "Running",
-          "paused": false
         }
       ],
       "wanted": [],
@@ -367,7 +367,7 @@
             "name": "joolay-bds-database_web_1",
             "image": "ghcr.io/joolay/bds-database:0.12.3",
             "state": "running",
-            "status": "Up 2 minutes (healthy)",
+            "status": "Up 3 minutes (healthy)",
             "policy": "on-failure",
             "self": false
           }
@@ -391,7 +391,7 @@
             "name": "joolay-bds-payroll_web_1",
             "image": "ghcr.io/joolay/bds-payroll:1.2.0",
             "state": "running",
-            "status": "Up 51 minutes (healthy)",
+            "status": "Up 52 minutes (healthy)",
             "policy": "on-failure",
             "self": false
           }
@@ -1133,7 +1133,7 @@
         "name": "joolay-bds-database_web_1",
         "image": "ghcr.io/joolay/bds-database:0.12.3",
         "state": "running",
-        "status": "Up 2 minutes (healthy)",
+        "status": "Up 3 minutes (healthy)",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
@@ -1149,7 +1149,7 @@
         "name": "joolay-bds-payroll_web_1",
         "image": "ghcr.io/joolay/bds-payroll:1.2.0",
         "state": "running",
-        "status": "Up 51 minutes (healthy)",
+        "status": "Up 52 minutes (healthy)",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
