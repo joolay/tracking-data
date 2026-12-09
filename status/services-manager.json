@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-12-09T01:05:58.567Z",
-  "changedAt": "2026-12-09T01:05:58.567Z",
-  "rev": 22447,
-  "sig": "0118a2ecc96b42407bcaa725cc68337a733443a2296911a7a38c178726ed88d0",
+  "at": "2026-12-09T01:06:58.563Z",
+  "changedAt": "2026-12-09T01:06:58.563Z",
+  "rev": 22448,
+  "sig": "824d8aa11fa94eef865882c8fd14405f189a3c2391ce14e69062f7056f667511",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1796778357987,
+      "at": 1796778418000,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,6 +37,21 @@
         "created": ""
       },
       "proxies": [
+        {
+          "name": "gatekeeper",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "ollama",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "tailscale",
+          "status": "Running",
+          "paused": false
+        },
         {
           "name": "gym-guru",
           "status": "Running",
@@ -199,21 +214,6 @@
         },
         {
           "name": "neighbourhood-watch",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "gatekeeper",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "ollama",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "tailscale",
           "status": "Running",
           "paused": false
         }
@@ -957,7 +957,7 @@
             "name": "openclaw_gateway_1",
             "image": "ghcr.io/getumbrel/openclaw-umbrel:2026.12.4@sha256:[hidden]",
             "state": "running",
-            "status": "Up 23 hours",
+            "status": "Up 24 hours",
             "policy": "on-failure",
             "self": false
           }
@@ -1240,7 +1240,7 @@
         "name": "openclaw_gateway_1",
         "image": "ghcr.io/getumbrel/openclaw-umbrel:2026.12.4@sha256:[hidden]",
         "state": "running",
-        "status": "Up 23 hours",
+        "status": "Up 24 hours",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
