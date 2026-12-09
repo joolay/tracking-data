@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-12-09T19:45:01.083Z",
-  "changedAt": "2026-12-09T19:45:01.083Z",
-  "rev": 23538,
-  "sig": "d23998011282c6f454f32f88b4f979e17d90741a37cf9115b89860fcb84442a9",
+  "at": "2026-12-09T19:46:01.095Z",
+  "changedAt": "2026-12-09T19:46:01.095Z",
+  "rev": 23539,
+  "sig": "14b209cb4e29621e6d3af0d7954ae110424336adc71d4a017a09762708ce00fb",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1796845488294,
+      "at": 1796845548297,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,56 +37,6 @@
         "created": ""
       },
       "proxies": [
-        {
-          "name": "bds-database",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "bds-payroll",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "port-master",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "home-assistant",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "joolztv",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "joolzapp",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "webcheck",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "cctv",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "shutterworth",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "atvloadly",
-          "status": "Running",
-          "paused": false
-        },
         {
           "name": "wallos",
           "status": "Running",
@@ -226,6 +176,56 @@
           "name": "kiosk-manager",
           "status": "Running",
           "paused": false
+        },
+        {
+          "name": "bds-database",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "bds-payroll",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "port-master",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "home-assistant",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "joolztv",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "joolzapp",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "webcheck",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "cctv",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "shutterworth",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "atvloadly",
+          "status": "Running",
+          "paused": false
         }
       ],
       "wanted": [],
@@ -239,8 +239,8 @@
       }
     },
     "summary": {
-      "containers": 41,
-      "running": 41,
+      "containers": 40,
+      "running": 40,
       "problems": []
     },
     "services": [
@@ -679,7 +679,7 @@
             "name": "joolay-newsroom_web_1",
             "image": "ghcr.io/joolay/newsroom:1.0.2",
             "state": "running",
-            "status": "Up 5 minutes",
+            "status": "Up 6 minutes",
             "policy": "on-failure",
             "self": false
           }
@@ -830,30 +830,6 @@
         ]
       },
       {
-        "key": "docker:joolay-spotify-sync",
-        "kind": "docker",
-        "id": "joolay-spotify-sync",
-        "name": "joolay-spotify-sync",
-        "state": "running",
-        "busy": false,
-        "on": true,
-        "autoStart": null,
-        "policy": "on-failure",
-        "pinned": null,
-        "protected": false,
-        "containers": [
-          {
-            "id": "accf7be22106",
-            "name": "joolay-spotify-sync_web_1",
-            "image": "ghcr.io/joolay/spotify-sync:1.5.0",
-            "state": "running",
-            "status": "Up 44 minutes",
-            "policy": "on-failure",
-            "self": false
-          }
-        ]
-      },
-      {
         "key": "docker:joolay-theme-editor",
         "kind": "docker",
         "id": "joolay-theme-editor",
@@ -919,7 +895,7 @@
             "name": "joolay-whatsapp-triage_web_1",
             "image": "ghcr.io/joolay/whatsapp-triage:0.1.0",
             "state": "running",
-            "status": "Up 12 minutes",
+            "status": "Up 13 minutes",
             "policy": "on-failure",
             "self": false
           }
@@ -1159,7 +1135,7 @@
             "name": "wallos_server_1",
             "image": "bellamy/wallos:6.0.1@sha256:[hidden]",
             "state": "running",
-            "status": "Up 54 minutes (healthy)",
+            "status": "Up 55 minutes (healthy)",
             "policy": "on-failure",
             "self": false
           }
@@ -1220,7 +1196,7 @@
         "name": "joolay-newsroom_web_1",
         "image": "ghcr.io/joolay/newsroom:1.0.2",
         "state": "running",
-        "status": "Up 5 minutes",
+        "status": "Up 6 minutes",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
@@ -1235,7 +1211,7 @@
         "name": "joolay-whatsapp-triage_web_1",
         "image": "ghcr.io/joolay/whatsapp-triage:0.1.0",
         "state": "running",
-        "status": "Up 12 minutes",
+        "status": "Up 13 minutes",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
@@ -1246,26 +1222,11 @@
         "problem": false
       },
       {
-        "id": "accf7be22106",
-        "name": "joolay-spotify-sync_web_1",
-        "image": "ghcr.io/joolay/spotify-sync:1.5.0",
-        "state": "running",
-        "status": "Up 44 minutes",
-        "restartPolicy": "on-failure",
-        "restarts": 0,
-        "exitCode": 0,
-        "oomKilled": false,
-        "startedAt": "2026-12-09T19:00:02.933257753Z",
-        "finishedAt": "0001-01-01T00:00:00Z",
-        "error": "",
-        "problem": false
-      },
-      {
         "id": "064a3cc61ce4",
         "name": "wallos_server_1",
         "image": "bellamy/wallos:6.0.1@sha256:[hidden]",
         "state": "running",
-        "status": "Up 54 minutes (healthy)",
+        "status": "Up 55 minutes (healthy)",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
