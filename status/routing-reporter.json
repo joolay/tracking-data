@@ -1,9 +1,9 @@
 {
   "app": "routing-reporter",
-  "at": "2026-12-09T20:49:13.519Z",
-  "changedAt": "2026-12-09T20:49:13.519Z",
-  "rev": 22808,
-  "sig": "4d8843d5e5767655dc1dee81f90b93c79fa5a3aaad350b00bac34d3da8d624a4",
+  "at": "2026-12-09T20:50:13.494Z",
+  "changedAt": "2026-12-09T20:50:13.494Z",
+  "rev": 22809,
+  "sig": "c436767416331867b920088c273887174e046e2b571e891fc13c5b5157d16ab2",
   "seenClaude": 0,
   "data": {
     "tsdproxy": {
@@ -17,58 +17,6 @@
       "pausedByPortMaster": [],
       "writeError": "",
       "proxies": [
-        {
-          "name": "services-manager",
-          "status": "Running"
-        },
-        {
-          "name": "jolly-grocer",
-          "status": "Running"
-        },
-        {
-          "name": "tv-remote",
-          "status": "Running"
-        },
-        {
-          "name": "neighbourhood-watch",
-          "status": "Running"
-        },
-        {
-          "name": "gatekeeper",
-          "status": "Running"
-        },
-        {
-          "name": "ollama",
-          "status": "Running"
-        },
-        {
-          "name": "tailscale",
-          "status": "Running"
-        },
-        {
-          "name": "gym-guru",
-          "status": "Running"
-        },
-        {
-          "name": "kokoro",
-          "status": "Running"
-        },
-        {
-          "name": "paperclip",
-          "status": "Running"
-        },
-        {
-          "name": "pocketbase",
-          "status": "Running"
-        },
-        {
-          "name": "jab",
-          "status": "Running"
-        },
-        {
-          "name": "whatsapp-triage",
-          "status": "Running"
-        },
         {
           "name": "yuvomi",
           "status": "Running"
@@ -168,6 +116,58 @@
         {
           "name": "project-tracker",
           "status": "Running"
+        },
+        {
+          "name": "services-manager",
+          "status": "Running"
+        },
+        {
+          "name": "jolly-grocer",
+          "status": "Running"
+        },
+        {
+          "name": "tv-remote",
+          "status": "Running"
+        },
+        {
+          "name": "neighbourhood-watch",
+          "status": "Running"
+        },
+        {
+          "name": "gatekeeper",
+          "status": "Running"
+        },
+        {
+          "name": "ollama",
+          "status": "Running"
+        },
+        {
+          "name": "tailscale",
+          "status": "Running"
+        },
+        {
+          "name": "gym-guru",
+          "status": "Running"
+        },
+        {
+          "name": "kokoro",
+          "status": "Running"
+        },
+        {
+          "name": "paperclip",
+          "status": "Running"
+        },
+        {
+          "name": "pocketbase",
+          "status": "Running"
+        },
+        {
+          "name": "jab",
+          "status": "Running"
+        },
+        {
+          "name": "whatsapp-triage",
+          "status": "Running"
         }
       ]
     },
@@ -189,36 +189,7 @@
     },
     "reportedToPortalAdmin": true,
     "reportError": "",
-    "routesDown": [
-      {
-        "app": "joolay-spotify-sync",
-        "route": "lan",
-        "url": "http://host.docker.internal:3939/",
-        "error": "connection refused (nothing listening)",
-        "since": 1796849081838
-      },
-      {
-        "app": "joolay-spotify-sync",
-        "route": "local",
-        "url": "http://umbrel.local:3939/",
-        "error": "connection refused (nothing listening)",
-        "since": 1796849081842
-      },
-      {
-        "app": "joolay-spotify-sync",
-        "route": "tailscale",
-        "url": "http://100.118.10.62:3939/",
-        "error": "connection refused (nothing listening)",
-        "since": 1796849081843
-      },
-      {
-        "app": "joolay-spotify-sync",
-        "route": "name",
-        "url": "https://spotify-sync.macaw-chroma.ts.net/",
-        "error": "the app behind it is not answering (502)",
-        "since": 1796849083876
-      }
-    ],
+    "routesDown": [],
     "portConflicts": [],
     "portClashes": [
       {
@@ -538,14 +509,14 @@
         "app": "joolay-spotify-sync",
         "name": "Spotify Sync",
         "kind": "app",
-        "state": "down"
+        "state": "up"
       },
       {
         "port": 3940,
         "app": "joolay-spotify-sync",
         "name": "Spotify Sync",
         "kind": "published",
-        "state": "down"
+        "state": "up"
       },
       {
         "port": 3941,
@@ -1288,8 +1259,8 @@
             "url": "https://jolly-grocer.macaw-chroma.ts.net/",
             "state": "up",
             "ignored": false,
-            "status": 0,
-            "error": "connection reset",
+            "status": 200,
+            "error": "",
             "since": 1796325289911
           }
         ]
@@ -1856,38 +1827,38 @@
           {
             "key": "lan",
             "url": "http://host.docker.internal:3939/",
-            "state": "down",
+            "state": "up",
             "ignored": false,
-            "status": 0,
-            "error": "connection refused (nothing listening)",
-            "since": 1796849081838
+            "status": 200,
+            "error": "",
+            "since": 1796849389696
           },
           {
             "key": "local",
             "url": "http://umbrel.local:3939/",
-            "state": "down",
+            "state": "up",
             "ignored": false,
-            "status": 0,
-            "error": "connection refused (nothing listening)",
-            "since": 1796849081842
+            "status": 200,
+            "error": "",
+            "since": 1796849389699
           },
           {
             "key": "tailscale",
             "url": "http://100.118.10.62:3939/",
-            "state": "down",
+            "state": "up",
             "ignored": false,
-            "status": 0,
-            "error": "connection refused (nothing listening)",
-            "since": 1796849081843
+            "status": 200,
+            "error": "",
+            "since": 1796849389711
           },
           {
             "key": "name",
             "url": "https://spotify-sync.macaw-chroma.ts.net/",
-            "state": "down",
+            "state": "up",
             "ignored": false,
-            "status": 502,
-            "error": "the app behind it is not answering (502)",
-            "since": 1796849083876
+            "status": 200,
+            "error": "",
+            "since": 1796849389913
           }
         ]
       },
