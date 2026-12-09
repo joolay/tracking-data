@@ -1,9 +1,9 @@
 {
   "app": "app-updater",
-  "at": "2026-12-09T11:12:38.661Z",
-  "changedAt": "2026-12-09T06:42:37.905Z",
-  "rev": 10900,
-  "sig": "185ec841276323995532f532fbb2923ce67f975ef8c4038ee077c15971c41efa",
+  "at": "2026-12-09T11:19:38.671Z",
+  "changedAt": "2026-12-09T11:19:38.671Z",
+  "rev": 10901,
+  "sig": "985f9d6b47b5b6cf2971a186b0d34c3e67c7d38e6e21625bd293193998900515",
   "seenClaude": 0,
   "data": {
     "version": "1.11.0",
@@ -46,6 +46,30 @@
       "retryAt": null
     },
     "apps": [
+      {
+        "id": "wallos",
+        "name": "Wallos",
+        "version": "5.13.1",
+        "latest": "6.0.1",
+        "update": true,
+        "state": "ready",
+        "store": {
+          "id": "umbrel",
+          "name": "Umbrel"
+        },
+        "mode": "nightly",
+        "hidden": false,
+        "busy": false,
+        "progress": null,
+        "detectedAt": 1796815176144,
+        "result": {
+          "ok": true,
+          "at": 1796606904063,
+          "from": "5.13.0",
+          "to": "5.13.1"
+        },
+        "waiting": true
+      },
       {
         "id": "adguard-home",
         "name": "AdGuard Home",
@@ -732,30 +756,6 @@
         "waiting": false
       },
       {
-        "id": "wallos",
-        "name": "Wallos",
-        "version": "5.13.1",
-        "latest": "5.13.1",
-        "update": false,
-        "state": "ready",
-        "store": {
-          "id": "umbrel",
-          "name": "Umbrel"
-        },
-        "mode": "nightly",
-        "hidden": false,
-        "busy": false,
-        "progress": null,
-        "detectedAt": null,
-        "result": {
-          "ok": true,
-          "at": 1796606904063,
-          "from": "5.13.0",
-          "to": "5.13.1"
-        },
-        "waiting": false
-      },
-      {
         "id": "webcheck",
         "name": "WebCheck",
         "version": "2.4.0",
@@ -824,16 +824,16 @@
         }
       ],
       "error": null,
-      "at": 1796814751066
+      "at": 1796815176155
     },
     "check": {
-      "at": 1796814751253,
+      "at": 1796815176301,
       "error": null,
       "registryProc": "appStore.registry",
       "registryCount": 438
     },
     "repo": {
-      "at": 1796814751055,
+      "at": 1796815115751,
       "error": null,
       "pending": []
     },
@@ -849,6 +849,12 @@
       "removed": false
     },
     "log": [
+      {
+        "t": 1796815176145,
+        "level": "info",
+        "appId": "wallos",
+        "message": "Update available: Wallos 5.13.1 → 6.0.1"
+      },
       {
         "t": 1796762355898,
         "level": "error",
@@ -1202,12 +1208,6 @@
         "level": "warn",
         "appId": "joolay-joolztv",
         "message": "New app on the repo, umbrelOS has not seen it yet: JoolzTV 1.18.7"
-      },
-      {
-        "t": 1796736538426,
-        "level": "warn",
-        "appId": "joolay-cctv",
-        "message": "New app on the repo, umbrelOS has not seen it yet: JoolzCCTV 1.0.4"
       }
     ],
     "diagnose": [
