@@ -1,9 +1,9 @@
 {
   "app": "routing-reporter",
-  "at": "2026-12-09T18:52:13.341Z",
-  "changedAt": "2026-12-09T18:52:13.341Z",
-  "rev": 22694,
-  "sig": "1fefbb23c518feb928958025f19e0e8b1215a40b2340310a418e73b8b3e354a1",
+  "at": "2026-12-09T18:53:13.342Z",
+  "changedAt": "2026-12-09T18:53:13.342Z",
+  "rev": 22695,
+  "sig": "d3b2939a6341147f8c77e5ac54353c8b13060317cb43346a5c12eda8e7990d26",
   "seenClaude": 0,
   "data": {
     "tsdproxy": {
@@ -17,6 +17,50 @@
       "pausedByPortMaster": [],
       "writeError": "",
       "proxies": [
+        {
+          "name": "tailscale",
+          "status": "Running"
+        },
+        {
+          "name": "gym-guru",
+          "status": "Running"
+        },
+        {
+          "name": "kokoro",
+          "status": "Running"
+        },
+        {
+          "name": "paperclip",
+          "status": "Running"
+        },
+        {
+          "name": "pocketbase",
+          "status": "Running"
+        },
+        {
+          "name": "jab",
+          "status": "Running"
+        },
+        {
+          "name": "yuvomi",
+          "status": "Running"
+        },
+        {
+          "name": "kiosk-manager",
+          "status": "Running"
+        },
+        {
+          "name": "bds-database",
+          "status": "Running"
+        },
+        {
+          "name": "bds-payroll",
+          "status": "Running"
+        },
+        {
+          "name": "port-master",
+          "status": "Running"
+        },
         {
           "name": "home-assistant",
           "status": "Running"
@@ -119,50 +163,6 @@
         },
         {
           "name": "ollama",
-          "status": "Running"
-        },
-        {
-          "name": "tailscale",
-          "status": "Running"
-        },
-        {
-          "name": "gym-guru",
-          "status": "Running"
-        },
-        {
-          "name": "kokoro",
-          "status": "Running"
-        },
-        {
-          "name": "paperclip",
-          "status": "Running"
-        },
-        {
-          "name": "pocketbase",
-          "status": "Running"
-        },
-        {
-          "name": "jab",
-          "status": "Running"
-        },
-        {
-          "name": "yuvomi",
-          "status": "Running"
-        },
-        {
-          "name": "kiosk-manager",
-          "status": "Running"
-        },
-        {
-          "name": "bds-database",
-          "status": "Running"
-        },
-        {
-          "name": "bds-payroll",
-          "status": "Running"
-        },
-        {
-          "name": "port-master",
           "status": "Running"
         }
       ]
@@ -2262,7 +2262,7 @@
       {
         "id": "wallos",
         "name": "Wallos",
-        "version": "5.13.1",
+        "version": "6.0.1",
         "joolzapp": false,
         "portal": "off",
         "port": 8282,
@@ -2274,8 +2274,8 @@
             "url": "http://host.docker.internal:8282/",
             "state": "up",
             "ignored": false,
-            "status": 302,
-            "error": "",
+            "status": 0,
+            "error": "connection refused (nothing listening)",
             "since": 1796325290421
           },
           {
@@ -2283,8 +2283,8 @@
             "url": "http://umbrel.local:8282/",
             "state": "up",
             "ignored": false,
-            "status": 302,
-            "error": "",
+            "status": 0,
+            "error": "connection refused (nothing listening)",
             "since": 1796325290435
           },
           {
@@ -2292,8 +2292,8 @@
             "url": "http://100.118.10.62:8282/",
             "state": "up",
             "ignored": false,
-            "status": 302,
-            "error": "",
+            "status": 0,
+            "error": "connection refused (nothing listening)",
             "since": 1796325290438
           },
           {
@@ -2301,8 +2301,8 @@
             "url": "https://wallos.macaw-chroma.ts.net/",
             "state": "up",
             "ignored": false,
-            "status": 302,
-            "error": "",
+            "status": 502,
+            "error": "the app behind it is not answering (502)",
             "since": 1796325290465
           }
         ]
