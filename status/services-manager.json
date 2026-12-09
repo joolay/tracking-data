@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-12-09T19:05:01.011Z",
-  "changedAt": "2026-12-09T19:05:01.011Z",
-  "rev": 23498,
-  "sig": "8bbf33e1f37997a397168e50b68bb89d0f761d48f4bf5d82054bc624b40a1a24",
+  "at": "2026-12-09T19:06:01.018Z",
+  "changedAt": "2026-12-09T19:06:01.018Z",
+  "rev": 23499,
+  "sig": "4eb139af959cdf18d1fae03d9752e1ee8c2d8eb1fba245385e59647ea717f38d",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1796843088163,
+      "at": 1796843148162,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,86 +37,6 @@
         "created": ""
       },
       "proxies": [
-        {
-          "name": "gatekeeper",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "ollama",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "tailscale",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "gym-guru",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "kokoro",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "paperclip",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "pocketbase",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "jab",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "yuvomi",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "kiosk-manager",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "bds-database",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "bds-payroll",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "port-master",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "home-assistant",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "joolztv",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "joolzapp",
-          "status": "Running",
-          "paused": false
-        },
         {
           "name": "webcheck",
           "status": "Running",
@@ -221,6 +141,86 @@
           "name": "neighbourhood-watch",
           "status": "Running",
           "paused": false
+        },
+        {
+          "name": "gatekeeper",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "ollama",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "tailscale",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "gym-guru",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "kokoro",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "paperclip",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "pocketbase",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "jab",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "yuvomi",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "kiosk-manager",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "bds-database",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "bds-payroll",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "port-master",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "home-assistant",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "joolztv",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "joolzapp",
+          "status": "Running",
+          "paused": false
         }
       ],
       "wanted": [],
@@ -234,8 +234,8 @@
       }
     },
     "summary": {
-      "containers": 40,
-      "running": 40,
+      "containers": 39,
+      "running": 39,
       "problems": []
     },
     "services": [
@@ -657,30 +657,6 @@
         ]
       },
       {
-        "key": "docker:joolay-newsroom",
-        "kind": "docker",
-        "id": "joolay-newsroom",
-        "name": "joolay-newsroom",
-        "state": "running",
-        "busy": false,
-        "on": true,
-        "autoStart": null,
-        "policy": "on-failure",
-        "pinned": null,
-        "protected": false,
-        "containers": [
-          {
-            "id": "ecce0b671588",
-            "name": "joolay-newsroom_web_1",
-            "image": "ghcr.io/joolay/newsroom:1.0.0",
-            "state": "running",
-            "status": "Up 23 minutes",
-            "policy": "on-failure",
-            "self": false
-          }
-        ]
-      },
-      {
         "key": "docker:joolay-portal",
         "kind": "docker",
         "id": "joolay-portal",
@@ -842,7 +818,7 @@
             "name": "joolay-spotify-sync_web_1",
             "image": "ghcr.io/joolay/spotify-sync:1.5.0",
             "state": "running",
-            "status": "Up 4 minutes",
+            "status": "Up 5 minutes",
             "policy": "on-failure",
             "self": false
           }
@@ -986,7 +962,7 @@
             "name": "openclaw_gateway_1",
             "image": "ghcr.io/getumbrel/openclaw-umbrel:2026.12.4@sha256:[hidden]",
             "state": "running",
-            "status": "Up 41 hours",
+            "status": "Up 42 hours",
             "policy": "on-failure",
             "self": false
           }
@@ -1130,7 +1106,7 @@
             "name": "wallos_server_1",
             "image": "bellamy/wallos:6.0.1@sha256:[hidden]",
             "state": "running",
-            "status": "Up 14 minutes (healthy)",
+            "status": "Up 15 minutes (healthy)",
             "policy": "on-failure",
             "self": false
           }
@@ -1191,7 +1167,7 @@
         "name": "joolay-spotify-sync_web_1",
         "image": "ghcr.io/joolay/spotify-sync:1.5.0",
         "state": "running",
-        "status": "Up 4 minutes",
+        "status": "Up 5 minutes",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
@@ -1206,28 +1182,13 @@
         "name": "wallos_server_1",
         "image": "bellamy/wallos:6.0.1@sha256:[hidden]",
         "state": "running",
-        "status": "Up 14 minutes (healthy)",
+        "status": "Up 15 minutes (healthy)",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
         "oomKilled": false,
         "health": "healthy",
         "startedAt": "2026-12-09T18:50:37.475368374Z",
-        "finishedAt": "0001-01-01T00:00:00Z",
-        "error": "",
-        "problem": false
-      },
-      {
-        "id": "ecce0b671588",
-        "name": "joolay-newsroom_web_1",
-        "image": "ghcr.io/joolay/newsroom:1.0.0",
-        "state": "running",
-        "status": "Up 23 minutes",
-        "restartPolicy": "on-failure",
-        "restarts": 0,
-        "exitCode": 0,
-        "oomKilled": false,
-        "startedAt": "2026-12-09T18:41:29.532727805Z",
         "finishedAt": "0001-01-01T00:00:00Z",
         "error": "",
         "problem": false
@@ -1300,7 +1261,7 @@
         "name": "openclaw_gateway_1",
         "image": "ghcr.io/getumbrel/openclaw-umbrel:2026.12.4@sha256:[hidden]",
         "state": "running",
-        "status": "Up 41 hours",
+        "status": "Up 42 hours",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
