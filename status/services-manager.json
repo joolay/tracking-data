@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-12-09T23:25:01.500Z",
-  "changedAt": "2026-12-09T23:25:01.500Z",
-  "rev": 23758,
-  "sig": "aa20c434eb48accf2d78959ad65916988d37539675c3be259f322c5bec9515b2",
+  "at": "2026-12-09T23:26:01.496Z",
+  "changedAt": "2026-12-09T23:26:01.496Z",
+  "rev": 23759,
+  "sig": "cbcae620602d31442f45aa2f23ab6bf1105e87c6d9b92e66ac358b8001148845",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1796858689303,
+      "at": 1796858749308,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,6 +37,26 @@
         "created": ""
       },
       "proxies": [
+        {
+          "name": "yuvomi",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "kiosk-manager",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "bds-database",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "bds-payroll",
+          "status": "Running",
+          "paused": false
+        },
         {
           "name": "port-master",
           "status": "Running",
@@ -209,26 +229,6 @@
         },
         {
           "name": "whatsapp-triage",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "yuvomi",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "kiosk-manager",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "bds-database",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "bds-payroll",
           "status": "Running",
           "paused": false
         }
@@ -411,7 +411,7 @@
             "name": "joolay-bds-payroll_web_1",
             "image": "ghcr.io/joolay/bds-payroll:1.2.0",
             "state": "running",
-            "status": "Up 42 hours (healthy)",
+            "status": "Up 43 hours (healthy)",
             "policy": "on-failure",
             "self": false
           }
@@ -1357,7 +1357,7 @@
         "name": "joolay-bds-payroll_web_1",
         "image": "ghcr.io/joolay/bds-payroll:1.2.0",
         "state": "running",
-        "status": "Up 42 hours (healthy)",
+        "status": "Up 43 hours (healthy)",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
