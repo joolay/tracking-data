@@ -1,9 +1,9 @@
 {
   "app": "app-updater",
-  "at": "2026-12-09T19:41:40.362Z",
-  "changedAt": "2026-12-09T19:41:40.362Z",
-  "rev": 10928,
-  "sig": "05d221de386b273577f9f488c4c294b4d6bb70a4ec98ce2e166c6e304bf8506b",
+  "at": "2026-12-09T19:43:40.166Z",
+  "changedAt": "2026-12-09T19:43:40.166Z",
+  "rev": 10929,
+  "sig": "14d75038d457dee276bc5376e169a0081802353e29ab84062c61a09913e0edd1",
   "seenClaude": 0,
   "data": {
     "version": "1.11.0",
@@ -869,21 +869,29 @@
         }
       ],
       "error": null,
-      "at": 1796845289020
+      "at": 1796845413023
     },
     "check": {
-      "at": 1796845289183,
+      "at": 1796845413186,
       "error": null,
       "registryProc": "appStore.registry",
       "registryCount": 440
     },
     "repo": {
-      "at": 1796845289012,
+      "at": 1796845412863,
       "error": null,
-      "pending": []
+      "pending": [
+        {
+          "id": "joolay-spotify-sync",
+          "name": "Spotify Sync",
+          "repo": "1.5.1",
+          "umbrel": "1.5.0",
+          "kind": "update"
+        }
+      ]
     },
     "storeRefresh": {
-      "ask": false,
+      "ask": true,
       "phase": "idle",
       "running": false,
       "result": {
@@ -894,6 +902,12 @@
       "removed": false
     },
     "log": [
+      {
+        "t": 1796845412863,
+        "level": "warn",
+        "appId": "joolay-spotify-sync",
+        "message": "New version on the repo, umbrelOS has not seen it yet: Spotify Sync 1.5.1 (umbrelOS lists 1.5.0)"
+      },
       {
         "t": 1796845164392,
         "level": "info",
@@ -1247,12 +1261,6 @@
         "level": "ok",
         "appId": "joolay-atvloadly",
         "message": "umbrelOS now sees atvloadly 0.3.7"
-      },
-      {
-        "t": 1796736553777,
-        "level": "ok",
-        "appId": "joolay-app-updater",
-        "message": "umbrelOS now sees App Updater 1.11.0"
       }
     ],
     "diagnose": [
