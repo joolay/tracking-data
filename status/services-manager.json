@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-12-09T20:06:01.118Z",
-  "changedAt": "2026-12-09T20:06:01.118Z",
-  "rev": 23559,
-  "sig": "a8eec48a84f4bf36e539ba1733482de0cbff80d83759a9dc92fd409f01670867",
+  "at": "2026-12-09T20:07:01.120Z",
+  "changedAt": "2026-12-09T20:07:01.120Z",
+  "rev": 23560,
+  "sig": "e0af4d3234c392abfa97debe7be1ac64e3ac4a838fdc8a37e4fce034e041a75d",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1796846748424,
+      "at": 1796846808427,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,6 +37,41 @@
         "created": ""
       },
       "proxies": [
+        {
+          "name": "port-master",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "home-assistant",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "joolztv",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "joolzapp",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "webcheck",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "cctv",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "shutterworth",
+          "status": "Running",
+          "paused": false
+        },
         {
           "name": "atvloadly",
           "status": "Running",
@@ -189,41 +224,6 @@
         },
         {
           "name": "bds-payroll",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "port-master",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "home-assistant",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "joolztv",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "joolzapp",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "webcheck",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "cctv",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "shutterworth",
           "status": "Running",
           "paused": false
         }
@@ -679,7 +679,7 @@
             "name": "joolay-newsroom_web_1",
             "image": "ghcr.io/joolay/newsroom:1.0.2",
             "state": "running",
-            "status": "Up 26 minutes",
+            "status": "Up 27 minutes",
             "policy": "on-failure",
             "self": false
           }
@@ -843,11 +843,11 @@
         "protected": false,
         "containers": [
           {
-            "id": "f7ac5d6a99dd",
+            "id": "a9d38ddeb788",
             "name": "joolay-spotify-sync_web_1",
             "image": "ghcr.io/joolay/spotify-sync:1.5.1",
             "state": "running",
-            "status": "Up 19 minutes",
+            "status": "Up 53 seconds",
             "policy": "on-failure",
             "self": false
           }
@@ -919,7 +919,7 @@
             "name": "joolay-whatsapp-triage_web_1",
             "image": "ghcr.io/joolay/whatsapp-triage:0.1.0",
             "state": "running",
-            "status": "Up 33 minutes",
+            "status": "Up 34 minutes",
             "policy": "on-failure",
             "self": false
           }
@@ -1216,16 +1216,16 @@
     ],
     "containers": [
       {
-        "id": "f7ac5d6a99dd",
+        "id": "a9d38ddeb788",
         "name": "joolay-spotify-sync_web_1",
         "image": "ghcr.io/joolay/spotify-sync:1.5.1",
         "state": "running",
-        "status": "Up 19 minutes",
+        "status": "Up 53 seconds",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
         "oomKilled": false,
-        "startedAt": "2026-12-09T19:46:13.637804145Z",
+        "startedAt": "2026-12-09T20:06:07.985911398Z",
         "finishedAt": "0001-01-01T00:00:00Z",
         "error": "",
         "problem": false
@@ -1235,7 +1235,7 @@
         "name": "joolay-newsroom_web_1",
         "image": "ghcr.io/joolay/newsroom:1.0.2",
         "state": "running",
-        "status": "Up 26 minutes",
+        "status": "Up 27 minutes",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
@@ -1250,7 +1250,7 @@
         "name": "joolay-whatsapp-triage_web_1",
         "image": "ghcr.io/joolay/whatsapp-triage:0.1.0",
         "state": "running",
-        "status": "Up 33 minutes",
+        "status": "Up 34 minutes",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
