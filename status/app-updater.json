@@ -1,9 +1,9 @@
 {
   "app": "app-updater",
-  "at": "2026-12-09T18:17:39.930Z",
-  "changedAt": "2026-12-09T17:16:53.369Z",
-  "rev": 10911,
-  "sig": "b9b52b7fd662fc32b9654ef9ec7d44774e7d84d9aa038f1101066097f21487e2",
+  "at": "2026-12-09T18:38:39.991Z",
+  "changedAt": "2026-12-09T18:38:39.991Z",
+  "rev": 10912,
+  "sig": "2562fc891ab9ccd819564af96bb0962d16b21c086b5cc5432ce5bb09717d4750",
   "seenClaude": 0,
   "data": {
     "version": "1.11.0",
@@ -829,21 +829,29 @@
         }
       ],
       "error": null,
-      "at": 1796840226669
+      "at": 1796841504840
     },
     "check": {
-      "at": 1796840226823,
+      "at": 1796841504998,
       "error": null,
       "registryProc": "appStore.registry",
       "registryCount": 438
     },
     "repo": {
-      "at": 1796840166236,
+      "at": 1796841504827,
       "error": null,
-      "pending": []
+      "pending": [
+        {
+          "id": "joolay-newsroom",
+          "name": "Newsroom",
+          "repo": "1.0.0",
+          "umbrel": null,
+          "kind": "new"
+        }
+      ]
     },
     "storeRefresh": {
-      "ask": false,
+      "ask": true,
       "phase": "idle",
       "running": false,
       "result": {
@@ -854,6 +862,12 @@
       "removed": false
     },
     "log": [
+      {
+        "t": 1796841504827,
+        "level": "warn",
+        "appId": "joolay-newsroom",
+        "message": "New app on the repo, umbrelOS has not seen it yet: Newsroom 1.0.0"
+      },
       {
         "t": 1796836578362,
         "level": "info",
@@ -1207,12 +1221,6 @@
         "level": "warn",
         "appId": "joolay-shutterworth",
         "message": "New app on the repo, umbrelOS has not seen it yet: ShutterWorth 1.9.0"
-      },
-      {
-        "t": 1796736538426,
-        "level": "warn",
-        "appId": "joolay-services-manager",
-        "message": "New app on the repo, umbrelOS has not seen it yet: Services Manager 1.4.3"
       }
     ],
     "diagnose": [
