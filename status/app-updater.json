@@ -1,9 +1,9 @@
 {
   "app": "app-updater",
-  "at": "2026-12-09T19:43:40.166Z",
-  "changedAt": "2026-12-09T19:43:40.166Z",
-  "rev": 10929,
-  "sig": "14d75038d457dee276bc5376e169a0081802353e29ab84062c61a09913e0edd1",
+  "at": "2026-12-09T19:44:40.165Z",
+  "changedAt": "2026-12-09T19:44:40.165Z",
+  "rev": 10930,
+  "sig": "578773ffa5d0d5f0a1de78d46cab75506296166ccb4a2847a7b4147eefbdfe0b",
   "seenClaude": 0,
   "data": {
     "version": "1.11.0",
@@ -46,6 +46,35 @@
       "retryAt": null
     },
     "apps": [
+      {
+        "id": "joolay-spotify-sync",
+        "name": "Spotify Sync",
+        "version": "1.5.0",
+        "latest": "1.5.1",
+        "update": true,
+        "state": "ready",
+        "store": {
+          "id": "joolzapp",
+          "name": "JoolzApp",
+          "raw": "joolay"
+        },
+        "mode": "immediate",
+        "hidden": false,
+        "busy": true,
+        "progress": {
+          "phase": "updating",
+          "since": 1796845473350,
+          "pct": 99
+        },
+        "detectedAt": 1796845473348,
+        "result": {
+          "ok": true,
+          "at": 1796836572907,
+          "from": "1.4.2",
+          "to": "1.5.0"
+        },
+        "waiting": false
+      },
       {
         "id": "adguard-home",
         "name": "AdGuard Home",
@@ -688,31 +717,6 @@
         "waiting": false
       },
       {
-        "id": "joolay-spotify-sync",
-        "name": "Spotify Sync",
-        "version": "1.5.0",
-        "latest": "1.5.0",
-        "update": false,
-        "state": "ready",
-        "store": {
-          "id": "joolzapp",
-          "name": "JoolzApp",
-          "raw": "joolay"
-        },
-        "mode": "immediate",
-        "hidden": false,
-        "busy": false,
-        "progress": null,
-        "detectedAt": null,
-        "result": {
-          "ok": true,
-          "at": 1796836572907,
-          "from": "1.4.2",
-          "to": "1.5.0"
-        },
-        "waiting": false
-      },
-      {
         "id": "tailscale",
         "name": "Tailscale",
         "version": "v1.106.4",
@@ -872,7 +876,7 @@
       "at": 1796845413023
     },
     "check": {
-      "at": 1796845413186,
+      "at": 1796845473348,
       "error": null,
       "registryProc": "appStore.registry",
       "registryCount": 440
@@ -880,18 +884,10 @@
     "repo": {
       "at": 1796845412863,
       "error": null,
-      "pending": [
-        {
-          "id": "joolay-spotify-sync",
-          "name": "Spotify Sync",
-          "repo": "1.5.1",
-          "umbrel": "1.5.0",
-          "kind": "update"
-        }
-      ]
+      "pending": []
     },
     "storeRefresh": {
-      "ask": true,
+      "ask": false,
       "phase": "idle",
       "running": false,
       "result": {
@@ -902,6 +898,24 @@
       "removed": false
     },
     "log": [
+      {
+        "t": 1796845473350,
+        "level": "info",
+        "appId": "joolay-spotify-sync",
+        "message": "Updating Spotify Sync (detected, updating straight away)…"
+      },
+      {
+        "t": 1796845473348,
+        "level": "info",
+        "appId": "joolay-spotify-sync",
+        "message": "Update available: Spotify Sync 1.5.0 → 1.5.1"
+      },
+      {
+        "t": 1796845473347,
+        "level": "ok",
+        "appId": "joolay-spotify-sync",
+        "message": "umbrelOS now sees Spotify Sync 1.5.1"
+      },
       {
         "t": 1796845412863,
         "level": "warn",
@@ -1243,24 +1257,6 @@
         "level": "ok",
         "appId": "joolay-gym-guru",
         "message": "umbrelOS now sees Gym Guru 1.0.0"
-      },
-      {
-        "t": 1796736553777,
-        "level": "ok",
-        "appId": "joolay-gatekeeper",
-        "message": "umbrelOS now sees Gatekeeper 1.0.2"
-      },
-      {
-        "t": 1796736553777,
-        "level": "ok",
-        "appId": "joolay-diner-bell",
-        "message": "umbrelOS now sees Diner Bell 2.2.0"
-      },
-      {
-        "t": 1796736553777,
-        "level": "ok",
-        "appId": "joolay-atvloadly",
-        "message": "umbrelOS now sees atvloadly 0.3.7"
       }
     ],
     "diagnose": [
