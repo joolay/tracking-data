@@ -1,9 +1,9 @@
 {
   "app": "app-updater",
-  "at": "2026-12-09T19:45:40.168Z",
-  "changedAt": "2026-12-09T19:45:40.168Z",
-  "rev": 10931,
-  "sig": "a01240867513a63cc6d021380017e42c4796ded9f7881b9aecb3946e30c5969c",
+  "at": "2026-12-09T19:46:16.082Z",
+  "changedAt": "2026-12-09T19:46:16.082Z",
+  "rev": 10932,
+  "sig": "3742ba88d84bb3e5880d1ffa4d0085a587e8aabf6a72d087a45184722667f719",
   "seenClaude": 0,
   "data": {
     "version": "1.11.0",
@@ -46,35 +46,6 @@
       "retryAt": null
     },
     "apps": [
-      {
-        "id": "joolay-spotify-sync",
-        "name": "Spotify Sync",
-        "version": "1.5.0",
-        "latest": "1.5.1",
-        "update": true,
-        "state": "ready",
-        "store": {
-          "id": "joolzapp",
-          "name": "JoolzApp",
-          "raw": "joolay"
-        },
-        "mode": "immediate",
-        "hidden": false,
-        "busy": true,
-        "progress": {
-          "phase": "updating",
-          "since": 1796845473350,
-          "pct": 57
-        },
-        "detectedAt": 1796845473348,
-        "result": {
-          "ok": true,
-          "at": 1796836572907,
-          "from": "1.4.2",
-          "to": "1.5.0"
-        },
-        "waiting": false
-      },
       {
         "id": "adguard-home",
         "name": "AdGuard Home",
@@ -717,6 +688,35 @@
         "waiting": false
       },
       {
+        "id": "joolay-spotify-sync",
+        "name": "Spotify Sync",
+        "version": "1.5.1",
+        "latest": "1.5.1",
+        "update": false,
+        "state": "ready",
+        "store": {
+          "id": "joolzapp",
+          "name": "JoolzApp",
+          "raw": "joolay"
+        },
+        "mode": "immediate",
+        "hidden": false,
+        "busy": true,
+        "progress": {
+          "phase": "finishing",
+          "since": 1796845473350,
+          "pct": 99
+        },
+        "detectedAt": null,
+        "result": {
+          "ok": true,
+          "at": 1796845574937,
+          "from": "1.5.0",
+          "to": "1.5.1"
+        },
+        "waiting": false
+      },
+      {
         "id": "tailscale",
         "name": "Tailscale",
         "version": "v1.106.4",
@@ -876,13 +876,13 @@
       "at": 1796845413023
     },
     "check": {
-      "at": 1796845473348,
+      "at": 1796845576079,
       "error": null,
       "registryProc": "appStore.registry",
       "registryCount": 440
     },
     "repo": {
-      "at": 1796845412863,
+      "at": 1796845576079,
       "error": null,
       "pending": []
     },
@@ -898,6 +898,12 @@
       "removed": false
     },
     "log": [
+      {
+        "t": 1796845574937,
+        "level": "ok",
+        "appId": "joolay-spotify-sync",
+        "message": "Spotify Sync updated to 1.5.1 (state: ready)"
+      },
       {
         "t": 1796845473350,
         "level": "info",
@@ -1251,12 +1257,6 @@
         "level": "ok",
         "appId": "joolay-jolly-grocer",
         "message": "umbrelOS now sees Jolly Grocer 1.6.0"
-      },
-      {
-        "t": 1796736553778,
-        "level": "ok",
-        "appId": "joolay-gym-guru",
-        "message": "umbrelOS now sees Gym Guru 1.0.0"
       }
     ],
     "diagnose": [
