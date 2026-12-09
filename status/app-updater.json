@@ -1,9 +1,9 @@
 {
   "app": "app-updater",
-  "at": "2026-12-09T19:01:40.262Z",
-  "changedAt": "2026-12-09T19:01:40.262Z",
-  "rev": 10919,
-  "sig": "7f941c4038414c9daf2e6efc75e51b7b1d406f247e899b088ca0a2d9bd6ba539",
+  "at": "2026-12-09T19:03:40.025Z",
+  "changedAt": "2026-12-09T19:03:40.025Z",
+  "rev": 10920,
+  "sig": "14beee47696e0ba9182b7a11c642f27fd0874961ae18d14f1f6cded826263f1d",
   "seenClaude": 0,
   "data": {
     "version": "1.11.0",
@@ -849,21 +849,29 @@
         }
       ],
       "error": null,
-      "at": 1796842843819
+      "at": 1796842965447
     },
     "check": {
-      "at": 1796842844027,
+      "at": 1796842965624,
       "error": null,
       "registryProc": "appStore.registry",
       "registryCount": 439
     },
     "repo": {
-      "at": 1796842843803,
+      "at": 1796842965435,
       "error": null,
-      "pending": []
+      "pending": [
+        {
+          "id": "joolay-newsroom",
+          "name": "Newsroom",
+          "repo": "1.0.1",
+          "umbrel": "1.0.0",
+          "kind": "update"
+        }
+      ]
     },
     "storeRefresh": {
-      "ask": false,
+      "ask": true,
       "phase": "idle",
       "running": false,
       "result": {
@@ -874,6 +882,12 @@
       "removed": false
     },
     "log": [
+      {
+        "t": 1796842965435,
+        "level": "warn",
+        "appId": "joolay-newsroom",
+        "message": "New version on the repo, umbrelOS has not seen it yet: Newsroom 1.0.1 (umbrelOS lists 1.0.0)"
+      },
       {
         "t": 1796841565195,
         "level": "ok",
@@ -1227,12 +1241,6 @@
         "level": "warn",
         "appId": "joolay-tv-remote",
         "message": "New app on the repo, umbrelOS has not seen it yet: TV Remote 0.3.1"
-      },
-      {
-        "t": 1796736538426,
-        "level": "warn",
-        "appId": "joolay-theme-editor",
-        "message": "New app on the repo, umbrelOS has not seen it yet: Theme Editor 1.1.1"
       }
     ],
     "diagnose": [
