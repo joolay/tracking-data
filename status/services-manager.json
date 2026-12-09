@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-12-09T15:56:00.593Z",
-  "changedAt": "2026-12-09T15:56:00.593Z",
-  "rev": 23312,
-  "sig": "b7c98215305a555295545ab5308fbafca6979944636118d8c9b6805b8536a3d1",
+  "at": "2026-12-09T15:57:00.581Z",
+  "changedAt": "2026-12-09T15:57:00.581Z",
+  "rev": 23313,
+  "sig": "ce4c747082f825aeeb3fbc4dac8ded0b7bfe9f0e0641087dc81b991867b9d957",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1796831747312,
+      "at": 1796831807319,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,6 +37,16 @@
         "created": ""
       },
       "proxies": [
+        {
+          "name": "pocketbase",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "jab",
+          "status": "Running",
+          "paused": false
+        },
         {
           "name": "yuvomi",
           "status": "Running",
@@ -206,16 +216,6 @@
           "name": "paperclip",
           "status": "Running",
           "paused": false
-        },
-        {
-          "name": "pocketbase",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "jab",
-          "status": "Running",
-          "paused": false
         }
       ],
       "wanted": [],
@@ -229,8 +229,8 @@
       }
     },
     "summary": {
-      "containers": 38,
-      "running": 38,
+      "containers": 39,
+      "running": 39,
       "problems": []
     },
     "services": [
@@ -796,6 +796,30 @@
         ]
       },
       {
+        "key": "docker:joolay-spotify-sync",
+        "kind": "docker",
+        "id": "joolay-spotify-sync",
+        "name": "joolay-spotify-sync",
+        "state": "running",
+        "busy": false,
+        "on": true,
+        "autoStart": null,
+        "policy": "on-failure",
+        "pinned": null,
+        "protected": false,
+        "containers": [
+          {
+            "id": "b4384c3c76f0",
+            "name": "joolay-spotify-sync_web_1",
+            "image": "ghcr.io/joolay/spotify-sync:1.4.2",
+            "state": "running",
+            "status": "Up 35 seconds",
+            "policy": "on-failure",
+            "self": false
+          }
+        ]
+      },
+      {
         "key": "docker:joolay-theme-editor",
         "kind": "docker",
         "id": "joolay-theme-editor",
@@ -1133,6 +1157,21 @@
       }
     ],
     "containers": [
+      {
+        "id": "b4384c3c76f0",
+        "name": "joolay-spotify-sync_web_1",
+        "image": "ghcr.io/joolay/spotify-sync:1.4.2",
+        "state": "running",
+        "status": "Up 35 seconds",
+        "restartPolicy": "on-failure",
+        "restarts": 0,
+        "exitCode": 0,
+        "oomKilled": false,
+        "startedAt": "2026-12-09T15:56:25.455860346Z",
+        "finishedAt": "0001-01-01T00:00:00Z",
+        "error": "",
+        "problem": false
+      },
       {
         "id": "d45041b7a4ad",
         "name": "joolay-bds-database_web_1",
