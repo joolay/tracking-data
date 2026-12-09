@@ -1,9 +1,9 @@
 {
   "app": "app-updater",
-  "at": "2026-12-09T15:51:39.647Z",
-  "changedAt": "2026-12-09T15:51:39.647Z",
-  "rev": 10902,
-  "sig": "00690f14650452a11e6a1e76d1bd0920af7f2690818bccccdfc4f39bb9220a22",
+  "at": "2026-12-09T15:55:39.495Z",
+  "changedAt": "2026-12-09T15:55:39.495Z",
+  "rev": 10903,
+  "sig": "9c78fc47d7ce3fe9e8a5b9fa6822ae42fe4895d217cc66678d1a245a14f7aaf9",
   "seenClaude": 0,
   "data": {
     "version": "1.11.0",
@@ -46,6 +46,30 @@
       "retryAt": null
     },
     "apps": [
+      {
+        "id": "joolay-spotify-sync",
+        "name": "Spotify Sync",
+        "version": "1.4.1",
+        "latest": "1.4.2",
+        "update": true,
+        "state": "ready",
+        "store": {
+          "id": "joolzapp",
+          "name": "JoolzApp",
+          "raw": "joolay"
+        },
+        "mode": "immediate",
+        "hidden": false,
+        "busy": true,
+        "progress": {
+          "phase": "updating",
+          "since": 1796831685682,
+          "pct": 99
+        },
+        "detectedAt": 1796831685679,
+        "result": null,
+        "waiting": false
+      },
       {
         "id": "wallos",
         "name": "Wallos",
@@ -672,26 +696,6 @@
         "waiting": false
       },
       {
-        "id": "joolay-spotify-sync",
-        "name": "Spotify Sync",
-        "version": "1.4.1",
-        "latest": "1.4.1",
-        "update": false,
-        "state": "ready",
-        "store": {
-          "id": "joolzapp",
-          "name": "JoolzApp",
-          "raw": "joolay"
-        },
-        "mode": "immediate",
-        "hidden": false,
-        "busy": false,
-        "progress": null,
-        "detectedAt": null,
-        "result": null,
-        "waiting": false
-      },
-      {
         "id": "tailscale",
         "name": "Tailscale",
         "version": "v1.106.4",
@@ -824,16 +828,16 @@
         }
       ],
       "error": null,
-      "at": 1796831441906
+      "at": 1796831624503
     },
     "check": {
-      "at": 1796831442087,
+      "at": 1796831685680,
       "error": null,
       "registryProc": "appStore.registry",
       "registryCount": 438
     },
     "repo": {
-      "at": 1796831441895,
+      "at": 1796831685678,
       "error": null,
       "pending": []
     },
@@ -849,6 +853,18 @@
       "removed": false
     },
     "log": [
+      {
+        "t": 1796831685682,
+        "level": "info",
+        "appId": "joolay-spotify-sync",
+        "message": "Updating Spotify Sync (detected, updating straight away)…"
+      },
+      {
+        "t": 1796831685679,
+        "level": "info",
+        "appId": "joolay-spotify-sync",
+        "message": "Update available: Spotify Sync 1.4.1 → 1.4.2"
+      },
       {
         "t": 1796815176145,
         "level": "info",
@@ -1196,18 +1212,6 @@
         "level": "warn",
         "appId": "joolay-listify",
         "message": "New app on the repo, umbrelOS has not seen it yet: Listify 1.2.0"
-      },
-      {
-        "t": 1796736538426,
-        "level": "warn",
-        "appId": "joolay-kiosk-manager",
-        "message": "New app on the repo, umbrelOS has not seen it yet: Kiosk Manager 1.2.1"
-      },
-      {
-        "t": 1796736538426,
-        "level": "warn",
-        "appId": "joolay-joolztv",
-        "message": "New app on the repo, umbrelOS has not seen it yet: JoolzTV 1.18.7"
       }
     ],
     "diagnose": [
