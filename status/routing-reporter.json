@@ -1,9 +1,9 @@
 {
   "app": "routing-reporter",
-  "at": "2026-12-09T19:33:13.389Z",
-  "changedAt": "2026-12-09T19:33:13.389Z",
-  "rev": 22735,
-  "sig": "77d8f400a5e235408dfa9b25e833a1a78626607796425c898f8bfca73ae53b17",
+  "at": "2026-12-09T19:34:13.394Z",
+  "changedAt": "2026-12-09T19:34:13.394Z",
+  "rev": 22736,
+  "sig": "6bb9be568847d3e73c0786703ebaa205c2e96ef696da6b4ba126cea3fb822a44",
   "seenClaude": 0,
   "data": {
     "tsdproxy": {
@@ -17,6 +17,54 @@
       "pausedByPortMaster": [],
       "writeError": "",
       "proxies": [
+        {
+          "name": "whatsapp-triage",
+          "status": "Running"
+        },
+        {
+          "name": "yuvomi",
+          "status": "Running"
+        },
+        {
+          "name": "kiosk-manager",
+          "status": "Running"
+        },
+        {
+          "name": "bds-database",
+          "status": "Running"
+        },
+        {
+          "name": "bds-payroll",
+          "status": "Running"
+        },
+        {
+          "name": "port-master",
+          "status": "Running"
+        },
+        {
+          "name": "home-assistant",
+          "status": "Running"
+        },
+        {
+          "name": "joolztv",
+          "status": "Running"
+        },
+        {
+          "name": "joolzapp",
+          "status": "Running"
+        },
+        {
+          "name": "webcheck",
+          "status": "Running"
+        },
+        {
+          "name": "cctv",
+          "status": "Running"
+        },
+        {
+          "name": "shutterworth",
+          "status": "Running"
+        },
         {
           "name": "atvloadly",
           "status": "Running"
@@ -120,57 +168,13 @@
         {
           "name": "jab",
           "status": "Running"
-        },
-        {
-          "name": "yuvomi",
-          "status": "Running"
-        },
-        {
-          "name": "kiosk-manager",
-          "status": "Running"
-        },
-        {
-          "name": "bds-database",
-          "status": "Running"
-        },
-        {
-          "name": "bds-payroll",
-          "status": "Running"
-        },
-        {
-          "name": "port-master",
-          "status": "Running"
-        },
-        {
-          "name": "home-assistant",
-          "status": "Running"
-        },
-        {
-          "name": "joolztv",
-          "status": "Running"
-        },
-        {
-          "name": "joolzapp",
-          "status": "Running"
-        },
-        {
-          "name": "webcheck",
-          "status": "Running"
-        },
-        {
-          "name": "cctv",
-          "status": "Running"
-        },
-        {
-          "name": "shutterworth",
-          "status": "Running"
         }
       ]
     },
     "names": {
       "auto": true,
       "keptByPortMaster": 37,
-      "withoutName": 1,
+      "withoutName": 0,
       "problems": [],
       "lastError": "",
       "note": "",
@@ -533,14 +537,14 @@
         "app": "joolay-whatsapp-triage",
         "name": "Comms Triage",
         "kind": "app",
-        "state": "up"
+        "state": "checking"
       },
       {
         "port": 3944,
         "app": "joolay-whatsapp-triage",
         "name": "Comms Triage",
         "kind": "published",
-        "state": "up"
+        "state": "checking"
       },
       {
         "port": 5400,
@@ -1966,7 +1970,7 @@
         "hostPorts": [
           3944
         ],
-        "published": "",
+        "published": "tailnet",
         "routes": [
           {
             "key": "lan",
@@ -1994,6 +1998,15 @@
             "status": 200,
             "error": "",
             "since": 1796844787632
+          },
+          {
+            "key": "name",
+            "url": "https://whatsapp-triage.macaw-chroma.ts.net/",
+            "state": "checking",
+            "ignored": false,
+            "status": 0,
+            "error": "timed out",
+            "since": 1796844812023
           }
         ]
       },
