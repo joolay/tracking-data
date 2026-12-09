@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-12-09T17:16:00.717Z",
-  "changedAt": "2026-12-09T17:16:00.717Z",
-  "rev": 23392,
-  "sig": "e74bddb492e3b17ca23ea5cbcda1e3a23cdbd60bb141ede08e547f75b84109ce",
+  "at": "2026-12-09T17:17:00.727Z",
+  "changedAt": "2026-12-09T17:17:00.727Z",
+  "rev": 23393,
+  "sig": "a8ea26b3421395f59b86f3f3c276dc5c037441b5e5c8f570f0796d0e6e3a66a9",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1796836547767,
+      "at": 1796836607768,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,21 +37,6 @@
         "created": ""
       },
       "proxies": [
-        {
-          "name": "atvloadly",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "wallos",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "anything-llm",
-          "status": "Running",
-          "paused": false
-        },
         {
           "name": "openclaw",
           "status": "Running",
@@ -216,6 +201,21 @@
           "name": "shutterworth",
           "status": "Running",
           "paused": false
+        },
+        {
+          "name": "atvloadly",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "wallos",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "anything-llm",
+          "status": "Running",
+          "paused": false
         }
       ],
       "wanted": [],
@@ -229,8 +229,8 @@
       }
     },
     "summary": {
-      "containers": 38,
-      "running": 38,
+      "containers": 39,
+      "running": 39,
       "problems": []
     },
     "services": [
@@ -796,6 +796,30 @@
         ]
       },
       {
+        "key": "docker:joolay-spotify-sync",
+        "kind": "docker",
+        "id": "joolay-spotify-sync",
+        "name": "joolay-spotify-sync",
+        "state": "running",
+        "busy": false,
+        "on": true,
+        "autoStart": null,
+        "policy": "on-failure",
+        "pinned": null,
+        "protected": false,
+        "containers": [
+          {
+            "id": "bad35db8cb5a",
+            "name": "joolay-spotify-sync_web_1",
+            "image": "ghcr.io/joolay/spotify-sync:1.5.0",
+            "state": "running",
+            "status": "Up 48 seconds",
+            "policy": "on-failure",
+            "self": false
+          }
+        ]
+      },
+      {
         "key": "docker:joolay-theme-editor",
         "kind": "docker",
         "id": "joolay-theme-editor",
@@ -1133,6 +1157,21 @@
       }
     ],
     "containers": [
+      {
+        "id": "bad35db8cb5a",
+        "name": "joolay-spotify-sync_web_1",
+        "image": "ghcr.io/joolay/spotify-sync:1.5.0",
+        "state": "running",
+        "status": "Up 48 seconds",
+        "restartPolicy": "on-failure",
+        "restarts": 0,
+        "exitCode": 0,
+        "oomKilled": false,
+        "startedAt": "2026-12-09T17:16:11.709977523Z",
+        "finishedAt": "0001-01-01T00:00:00Z",
+        "error": "",
+        "problem": false
+      },
       {
         "id": "d45041b7a4ad",
         "name": "joolay-bds-database_web_1",
