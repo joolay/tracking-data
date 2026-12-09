@@ -1,9 +1,9 @@
 {
   "app": "app-updater",
-  "at": "2026-12-09T22:04:41.163Z",
-  "changedAt": "2026-12-09T22:04:41.163Z",
-  "rev": 10955,
-  "sig": "a9571bd5fd76865a0c2202afca7fb96943c2b3c684a2a34a481630818009946a",
+  "at": "2026-12-09T22:05:21.163Z",
+  "changedAt": "2026-12-09T22:05:21.163Z",
+  "rev": 10956,
+  "sig": "be3d0621bbb30044b5928e51a5d38a456a643689cd3e7335b4ba778e05536353",
   "seenClaude": 0,
   "data": {
     "version": "1.11.0",
@@ -46,30 +46,6 @@
       "retryAt": null
     },
     "apps": [
-      {
-        "id": "joolay-newsroom",
-        "name": "Newsroom",
-        "version": "1.0.3",
-        "latest": "1.0.4",
-        "update": true,
-        "state": "ready",
-        "store": {
-          "id": "joolzapp",
-          "name": "JoolzApp",
-          "raw": "joolay"
-        },
-        "mode": "immediate",
-        "hidden": false,
-        "busy": true,
-        "progress": {
-          "phase": "updating",
-          "since": 1796853865093,
-          "pct": 37
-        },
-        "detectedAt": 1796853865092,
-        "result": null,
-        "waiting": false
-      },
       {
         "id": "adguard-home",
         "name": "AdGuard Home",
@@ -473,6 +449,31 @@
           "at": 1796475383460,
           "from": "1.5.0",
           "to": "1.5.1"
+        },
+        "waiting": false
+      },
+      {
+        "id": "joolay-newsroom",
+        "name": "Newsroom",
+        "version": "1.0.4",
+        "latest": "1.0.4",
+        "update": false,
+        "state": "ready",
+        "store": {
+          "id": "joolzapp",
+          "name": "JoolzApp",
+          "raw": "joolay"
+        },
+        "mode": "immediate",
+        "hidden": false,
+        "busy": false,
+        "progress": null,
+        "detectedAt": null,
+        "result": {
+          "ok": true,
+          "at": 1796853885899,
+          "from": "1.0.3",
+          "to": "1.0.4"
         },
         "waiting": false
       },
@@ -907,16 +908,16 @@
         }
       ],
       "error": null,
-      "at": 1796853849676
+      "at": 1796853917824
     },
     "check": {
-      "at": 1796853865093,
+      "at": 1796853918071,
       "error": null,
       "registryProc": "appStore.registry",
       "registryCount": 440
     },
     "repo": {
-      "at": 1796853787965,
+      "at": 1796853917813,
       "error": null,
       "pending": []
     },
@@ -932,6 +933,18 @@
       "removed": false
     },
     "log": [
+      {
+        "t": 1796853886157,
+        "level": "info",
+        "appId": null,
+        "message": "Status feed sent after updating Newsroom (0 s)"
+      },
+      {
+        "t": 1796853885899,
+        "level": "ok",
+        "appId": "joolay-newsroom",
+        "message": "Newsroom updated to 1.0.4 (state: ready)"
+      },
       {
         "t": 1796853865093,
         "level": "info",
@@ -1279,18 +1292,6 @@
         "level": "info",
         "appId": null,
         "message": "Status feed sent after updating BDS Database (3 s)"
-      },
-      {
-        "t": 1796736564461,
-        "level": "ok",
-        "appId": "joolay-bds-database",
-        "message": "BDS Database updated to 0.13.0 (state: ready)"
-      },
-      {
-        "t": 1796736553780,
-        "level": "info",
-        "appId": "joolay-bds-database",
-        "message": "Updating BDS Database (detected, updating straight away)…"
       }
     ],
     "diagnose": [
