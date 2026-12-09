@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-12-09T21:31:01.206Z",
-  "changedAt": "2026-12-09T21:31:01.206Z",
-  "rev": 23644,
-  "sig": "ea780dd95ad66d955d567ab6420d461fd9bef118dc9adbc37786d63d787107f1",
+  "at": "2026-12-09T21:32:02.071Z",
+  "changedAt": "2026-12-09T21:32:02.071Z",
+  "rev": 23645,
+  "sig": "5d72ac0bc99094e3673e1ec7656254c8984b7080685572b18eba10e4fa274ab4",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1796851848893,
+      "at": 1796851908897,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,6 +37,21 @@
         "created": ""
       },
       "proxies": [
+        {
+          "name": "webcheck",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "cctv",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "shutterworth",
+          "status": "Running",
+          "paused": false
+        },
         {
           "name": "atvloadly",
           "status": "Running",
@@ -216,21 +231,6 @@
           "name": "joolzapp",
           "status": "Running",
           "paused": false
-        },
-        {
-          "name": "webcheck",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "cctv",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "shutterworth",
-          "status": "Running",
-          "paused": false
         }
       ],
       "wanted": [],
@@ -244,8 +244,8 @@
       }
     },
     "summary": {
-      "containers": 42,
-      "running": 42,
+      "containers": 41,
+      "running": 41,
       "problems": []
     },
     "services": [
@@ -562,30 +562,6 @@
         ]
       },
       {
-        "key": "docker:joolay-joolzjamz",
-        "kind": "docker",
-        "id": "joolay-joolzjamz",
-        "name": "joolay-joolzjamz",
-        "state": "running",
-        "busy": false,
-        "on": true,
-        "autoStart": null,
-        "policy": "on-failure",
-        "pinned": null,
-        "protected": false,
-        "containers": [
-          {
-            "id": "b1ed21464dcd",
-            "name": "joolay-joolzjamz_web_1",
-            "image": "ghcr.io/joolay/joolzjamz:1.0.0",
-            "state": "running",
-            "status": "Up 24 minutes",
-            "policy": "on-failure",
-            "self": false
-          }
-        ]
-      },
-      {
         "key": "docker:joolay-joolztv",
         "kind": "docker",
         "id": "joolay-joolztv",
@@ -708,7 +684,7 @@
             "name": "joolay-newsroom_web_1",
             "image": "ghcr.io/joolay/newsroom:1.0.3",
             "state": "running",
-            "status": "Up 53 minutes",
+            "status": "Up 54 minutes",
             "policy": "on-failure",
             "self": false
           }
@@ -876,7 +852,7 @@
             "name": "joolay-spotify-sync_web_1",
             "image": "ghcr.io/joolay/spotify-sync:1.5.1",
             "state": "running",
-            "status": "Up 44 minutes",
+            "status": "Up 45 minutes",
             "policy": "on-failure",
             "self": false
           }
@@ -1245,26 +1221,11 @@
     ],
     "containers": [
       {
-        "id": "b1ed21464dcd",
-        "name": "joolay-joolzjamz_web_1",
-        "image": "ghcr.io/joolay/joolzjamz:1.0.0",
-        "state": "running",
-        "status": "Up 24 minutes",
-        "restartPolicy": "on-failure",
-        "restarts": 0,
-        "exitCode": 0,
-        "oomKilled": false,
-        "startedAt": "2026-12-09T21:06:29.627425103Z",
-        "finishedAt": "0001-01-01T00:00:00Z",
-        "error": "",
-        "problem": false
-      },
-      {
         "id": "144a83e6fe3b",
         "name": "joolay-spotify-sync_web_1",
         "image": "ghcr.io/joolay/spotify-sync:1.5.1",
         "state": "running",
-        "status": "Up 44 minutes",
+        "status": "Up 45 minutes",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
@@ -1279,7 +1240,7 @@
         "name": "joolay-newsroom_web_1",
         "image": "ghcr.io/joolay/newsroom:1.0.3",
         "state": "running",
-        "status": "Up 53 minutes",
+        "status": "Up 54 minutes",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
