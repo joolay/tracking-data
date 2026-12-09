@@ -1,9 +1,9 @@
 {
   "app": "routing-reporter",
-  "at": "2026-12-09T20:39:13.492Z",
-  "changedAt": "2026-12-09T20:39:13.492Z",
-  "rev": 22798,
-  "sig": "e1d1426464f136ee0a06d6561d0a414dfccbf873ccf6890bf234a3164bd573c2",
+  "at": "2026-12-09T20:40:13.491Z",
+  "changedAt": "2026-12-09T20:40:13.491Z",
+  "rev": 22799,
+  "sig": "8ceafbfd4406d8021854d7791505749aa0044e8e687a252b5ba8f025928dfce4",
   "seenClaude": 0,
   "data": {
     "tsdproxy": {
@@ -17,6 +17,14 @@
       "pausedByPortMaster": [],
       "writeError": "",
       "proxies": [
+        {
+          "name": "bds-database",
+          "status": "Running"
+        },
+        {
+          "name": "bds-payroll",
+          "status": "Running"
+        },
         {
           "name": "port-master",
           "status": "Running"
@@ -159,14 +167,6 @@
         },
         {
           "name": "kiosk-manager",
-          "status": "Running"
-        },
-        {
-          "name": "bds-database",
-          "status": "Running"
-        },
-        {
-          "name": "bds-payroll",
           "status": "Running"
         }
       ]
@@ -1466,7 +1466,7 @@
       {
         "id": "joolay-newsroom",
         "name": "Newsroom",
-        "version": "1.0.2",
+        "version": "1.0.3",
         "joolzapp": true,
         "portal": "auto",
         "port": 3941,
@@ -1829,8 +1829,8 @@
             "url": "http://host.docker.internal:3939/",
             "state": "up",
             "ignored": false,
-            "status": 200,
-            "error": "",
+            "status": 0,
+            "error": "connection refused (nothing listening)",
             "since": 1796756413169
           },
           {
@@ -1838,8 +1838,8 @@
             "url": "http://umbrel.local:3939/",
             "state": "up",
             "ignored": false,
-            "status": 200,
-            "error": "",
+            "status": 0,
+            "error": "connection refused (nothing listening)",
             "since": 1796756413174
           },
           {
@@ -1847,8 +1847,8 @@
             "url": "http://100.118.10.62:3939/",
             "state": "up",
             "ignored": false,
-            "status": 200,
-            "error": "",
+            "status": 0,
+            "error": "connection refused (nothing listening)",
             "since": 1796756413175
           },
           {
@@ -1856,8 +1856,8 @@
             "url": "https://spotify-sync.macaw-chroma.ts.net/",
             "state": "up",
             "ignored": false,
-            "status": 200,
-            "error": "",
+            "status": 502,
+            "error": "the app behind it is not answering (502)",
             "since": 1796756413383
           }
         ]
