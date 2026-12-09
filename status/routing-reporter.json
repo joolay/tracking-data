@@ -1,9 +1,9 @@
 {
   "app": "routing-reporter",
-  "at": "2026-12-09T18:41:13.315Z",
-  "changedAt": "2026-12-09T18:41:13.315Z",
-  "rev": 22683,
-  "sig": "6b09e1b2efb5ed91840d6ee24eefb429b8ad7a2858a89d62505cefc9a9661c5e",
+  "at": "2026-12-09T18:42:13.312Z",
+  "changedAt": "2026-12-09T18:42:13.312Z",
+  "rev": 22684,
+  "sig": "b4e7693c41bd0fd507c50bf2a27dbca082355010d2eeb3a2647fb31c0ec32c86",
   "seenClaude": 0,
   "data": {
     "tsdproxy": {
@@ -17,74 +17,6 @@
       "pausedByPortMaster": [],
       "writeError": "",
       "proxies": [
-        {
-          "name": "atvloadly",
-          "status": "Running"
-        },
-        {
-          "name": "wallos",
-          "status": "Running"
-        },
-        {
-          "name": "anything-llm",
-          "status": "Running"
-        },
-        {
-          "name": "openclaw",
-          "status": "Running"
-        },
-        {
-          "name": "theme-editor",
-          "status": "Running"
-        },
-        {
-          "name": "listify",
-          "status": "Running"
-        },
-        {
-          "name": "spotify-sync",
-          "status": "Running"
-        },
-        {
-          "name": "app-updater",
-          "status": "Running"
-        },
-        {
-          "name": "portaladmin",
-          "status": "Running"
-        },
-        {
-          "name": "open-webui",
-          "status": "Running"
-        },
-        {
-          "name": "adguard-home",
-          "status": "Running"
-        },
-        {
-          "name": "diner-bell",
-          "status": "Running"
-        },
-        {
-          "name": "project-tracker",
-          "status": "Running"
-        },
-        {
-          "name": "services-manager",
-          "status": "Running"
-        },
-        {
-          "name": "jolly-grocer",
-          "status": "Running"
-        },
-        {
-          "name": "tv-remote",
-          "status": "Running"
-        },
-        {
-          "name": "neighbourhood-watch",
-          "status": "Running"
-        },
         {
           "name": "gatekeeper",
           "status": "Running"
@@ -160,14 +92,88 @@
         {
           "name": "shutterworth",
           "status": "Running"
+        },
+        {
+          "name": "atvloadly",
+          "status": "Running"
+        },
+        {
+          "name": "wallos",
+          "status": "Running"
+        },
+        {
+          "name": "anything-llm",
+          "status": "Running"
+        },
+        {
+          "name": "openclaw",
+          "status": "Running"
+        },
+        {
+          "name": "theme-editor",
+          "status": "Running"
+        },
+        {
+          "name": "listify",
+          "status": "Running"
+        },
+        {
+          "name": "spotify-sync",
+          "status": "Running"
+        },
+        {
+          "name": "app-updater",
+          "status": "Running"
+        },
+        {
+          "name": "portaladmin",
+          "status": "Running"
+        },
+        {
+          "name": "open-webui",
+          "status": "Running"
+        },
+        {
+          "name": "adguard-home",
+          "status": "Running"
+        },
+        {
+          "name": "diner-bell",
+          "status": "Running"
+        },
+        {
+          "name": "project-tracker",
+          "status": "Running"
+        },
+        {
+          "name": "services-manager",
+          "status": "Running"
+        },
+        {
+          "name": "jolly-grocer",
+          "status": "Running"
+        },
+        {
+          "name": "tv-remote",
+          "status": "Running"
+        },
+        {
+          "name": "neighbourhood-watch",
+          "status": "Running"
         }
       ]
     },
     "names": {
       "auto": true,
-      "keptByPortMaster": 35,
+      "keptByPortMaster": 36,
       "withoutName": 0,
-      "problems": [],
+      "problems": [
+        {
+          "app": "joolay-newsroom",
+          "name": "newsroom",
+          "state": "unregistered"
+        }
+      ],
       "lastError": "",
       "note": "",
       "fixed": []
@@ -490,6 +496,20 @@
         "name": "Spotify Sync",
         "kind": "published",
         "state": "up"
+      },
+      {
+        "port": 3941,
+        "app": "joolay-newsroom",
+        "name": "Newsroom",
+        "kind": "app",
+        "state": "checking"
+      },
+      {
+        "port": 3942,
+        "app": "joolay-newsroom",
+        "name": "Newsroom",
+        "kind": "published",
+        "state": "checking"
       },
       {
         "port": 5400,
@@ -1405,6 +1425,56 @@
             "status": 200,
             "error": "",
             "since": 1796326811981
+          }
+        ]
+      },
+      {
+        "id": "joolay-newsroom",
+        "name": "Newsroom",
+        "version": "1.0.0",
+        "joolzapp": true,
+        "portal": "auto",
+        "port": 3941,
+        "hostPorts": [
+          3942
+        ],
+        "published": "tailnet",
+        "routes": [
+          {
+            "key": "lan",
+            "url": "http://host.docker.internal:3941/",
+            "state": "up",
+            "ignored": false,
+            "status": 200,
+            "error": "",
+            "since": 1796841721264
+          },
+          {
+            "key": "local",
+            "url": "http://umbrel.local:3941/",
+            "state": "up",
+            "ignored": false,
+            "status": 200,
+            "error": "",
+            "since": 1796841721272
+          },
+          {
+            "key": "tailscale",
+            "url": "http://100.118.10.62:3941/",
+            "state": "up",
+            "ignored": false,
+            "status": 200,
+            "error": "",
+            "since": 1796841721277
+          },
+          {
+            "key": "name",
+            "url": "https://newsroom.macaw-chroma.ts.net/",
+            "state": "checking",
+            "ignored": false,
+            "status": 0,
+            "error": "timed out",
+            "since": 1796841733193
           }
         ]
       },
