@@ -1,9 +1,9 @@
 {
   "app": "app-updater",
-  "at": "2026-12-09T19:33:40.150Z",
-  "changedAt": "2026-12-09T19:33:40.150Z",
-  "rev": 10925,
-  "sig": "b50ef9fc5f4f6003ef673b20916a160c13fa8dd60c64810438dd4625aedbf787",
+  "at": "2026-12-09T19:39:40.164Z",
+  "changedAt": "2026-12-09T19:39:40.164Z",
+  "rev": 10926,
+  "sig": "c55962f74078bfd3b258d971bbbc347cc5bc93ad806b717f2f2eb9325578b021",
   "seenClaude": 0,
   "data": {
     "version": "1.11.0",
@@ -430,10 +430,10 @@
       {
         "id": "joolay-newsroom",
         "name": "Newsroom",
-        "version": "1.0.1",
-        "latest": "1.0.1",
+        "version": "1.0.2",
+        "latest": "1.0.2",
         "update": false,
-        "state": "ready",
+        "state": "updating",
         "store": {
           "id": "joolzapp",
           "name": "JoolzApp",
@@ -441,8 +441,12 @@
         },
         "mode": "off",
         "hidden": false,
-        "busy": false,
-        "progress": null,
+        "busy": true,
+        "progress": {
+          "phase": "updating",
+          "since": 1796845180158,
+          "pct": null
+        },
         "detectedAt": null,
         "result": null,
         "waiting": false
@@ -869,16 +873,16 @@
         }
       ],
       "error": null,
-      "at": 1796844798877
+      "at": 1796845179741
     },
     "check": {
-      "at": 1796844799044,
+      "at": 1796845179905,
       "error": null,
       "registryProc": "appStore.registry",
       "registryCount": 440
     },
     "repo": {
-      "at": 1796844798860,
+      "at": 1796845164391,
       "error": null,
       "pending": []
     },
@@ -894,6 +898,12 @@
       "removed": false
     },
     "log": [
+      {
+        "t": 1796845164392,
+        "level": "info",
+        "appId": "joolay-newsroom",
+        "message": "Update available: Newsroom 1.0.1 → 1.0.2"
+      },
       {
         "t": 1796843087417,
         "level": "info",
@@ -1247,12 +1257,6 @@
         "level": "ok",
         "appId": "joolay-app-updater",
         "message": "umbrelOS now sees App Updater 1.11.0"
-      },
-      {
-        "t": 1796736553777,
-        "level": "ok",
-        "appId": "joolay-bds-database",
-        "message": "umbrelOS now sees BDS Database 0.13.0"
       }
     ],
     "diagnose": [
