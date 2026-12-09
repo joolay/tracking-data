@@ -1,9 +1,9 @@
 {
   "app": "app-updater",
-  "at": "2026-12-09T17:15:39.654Z",
-  "changedAt": "2026-12-09T17:15:39.654Z",
-  "rev": 10909,
-  "sig": "0b725c036fce9de9526451882ad3b5529da187b64d0f6ce667f02969f90e5472",
+  "at": "2026-12-09T17:16:13.247Z",
+  "changedAt": "2026-12-09T17:16:13.247Z",
+  "rev": 10910,
+  "sig": "9dfd3ab59d07e87c251d059ac05bad96896e710685b910d1817d22ce4c800b56",
   "seenClaude": 0,
   "data": {
     "version": "1.11.0",
@@ -46,35 +46,6 @@
       "retryAt": null
     },
     "apps": [
-      {
-        "id": "joolay-spotify-sync",
-        "name": "Spotify Sync",
-        "version": "1.4.2",
-        "latest": "1.5.0",
-        "update": true,
-        "state": "ready",
-        "store": {
-          "id": "joolzapp",
-          "name": "JoolzApp",
-          "raw": "joolay"
-        },
-        "mode": "immediate",
-        "hidden": false,
-        "busy": true,
-        "progress": {
-          "phase": "updating",
-          "since": 1796836476986,
-          "pct": 99
-        },
-        "detectedAt": 1796836476983,
-        "result": {
-          "ok": true,
-          "at": 1796831786803,
-          "from": "1.4.1",
-          "to": "1.4.2"
-        },
-        "waiting": false
-      },
       {
         "id": "wallos",
         "name": "Wallos",
@@ -701,6 +672,35 @@
         "waiting": false
       },
       {
+        "id": "joolay-spotify-sync",
+        "name": "Spotify Sync",
+        "version": "1.5.0",
+        "latest": "1.5.0",
+        "update": false,
+        "state": "ready",
+        "store": {
+          "id": "joolzapp",
+          "name": "JoolzApp",
+          "raw": "joolay"
+        },
+        "mode": "immediate",
+        "hidden": false,
+        "busy": true,
+        "progress": {
+          "phase": "finishing",
+          "since": 1796836476986,
+          "pct": 99
+        },
+        "detectedAt": null,
+        "result": {
+          "ok": true,
+          "at": 1796836572907,
+          "from": "1.4.2",
+          "to": "1.5.0"
+        },
+        "waiting": false
+      },
+      {
         "id": "tailscale",
         "name": "Tailscale",
         "version": "v1.106.4",
@@ -836,7 +836,7 @@
       "at": 1796836415822
     },
     "check": {
-      "at": 1796836476984,
+      "at": 1796836573210,
       "error": null,
       "registryProc": "appStore.registry",
       "registryCount": 438
@@ -858,6 +858,12 @@
       "removed": false
     },
     "log": [
+      {
+        "t": 1796836572907,
+        "level": "ok",
+        "appId": "joolay-spotify-sync",
+        "message": "Spotify Sync updated to 1.5.0 (state: ready)"
+      },
       {
         "t": 1796836476986,
         "level": "info",
@@ -1211,12 +1217,6 @@
         "level": "warn",
         "appId": "joolay-project-tracker",
         "message": "New app on the repo, umbrelOS has not seen it yet: Project Pilot 1.10.0"
-      },
-      {
-        "t": 1796736538426,
-        "level": "warn",
-        "appId": "joolay-portal-admin",
-        "message": "New app on the repo, umbrelOS has not seen it yet: Portal Admin 0.43.9"
       }
     ],
     "diagnose": [
