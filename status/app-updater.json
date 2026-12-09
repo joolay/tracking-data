@@ -1,9 +1,9 @@
 {
   "app": "app-updater",
-  "at": "2026-12-09T22:00:41.162Z",
-  "changedAt": "2026-12-09T22:00:41.162Z",
-  "rev": 10951,
-  "sig": "fd9884e8e9ad98c12ff95eae2754b1e013cca63303a6e9d8b06794e7b350e33f",
+  "at": "2026-12-09T22:01:41.334Z",
+  "changedAt": "2026-12-09T22:01:41.334Z",
+  "rev": 10952,
+  "sig": "17d5257532a6de1362ccad16710ee13db7ca3a9bc5fc66a92446d17c7b1a75f2",
   "seenClaude": 0,
   "data": {
     "version": "1.11.0",
@@ -60,15 +60,19 @@
         },
         "mode": "immediate",
         "hidden": false,
-        "busy": false,
-        "progress": null,
+        "busy": true,
+        "progress": {
+          "phase": "updating",
+          "since": 1796853658503,
+          "pct": 99
+        },
         "detectedAt": 1796853596056,
         "result": {
           "ok": false,
           "at": 1796851843679,
           "error": "[apps-settings-blocked] Cannot change settings for app 'joolay-joolzjamz' while it is updating"
         },
-        "waiting": true
+        "waiting": false
       },
       {
         "id": "adguard-home",
@@ -902,16 +906,16 @@
         }
       ],
       "error": null,
-      "at": 1796853626858
+      "at": 1796853642264
     },
     "check": {
-      "at": 1796853627095,
+      "at": 1796853658502,
       "error": null,
       "registryProc": "appStore.registry",
       "registryCount": 440
     },
     "repo": {
-      "at": 1796853535626,
+      "at": 1796853658502,
       "error": null,
       "pending": []
     },
@@ -927,6 +931,12 @@
       "removed": false
     },
     "log": [
+      {
+        "t": 1796853658503,
+        "level": "info",
+        "appId": "joolay-joolzjamz",
+        "message": "Updating JoolzJamz (detected, updating straight away)…"
+      },
       {
         "t": 1796853596056,
         "level": "info",
@@ -1280,12 +1290,6 @@
         "level": "ok",
         "appId": "joolay-shutterworth",
         "message": "umbrelOS now sees ShutterWorth 1.9.0"
-      },
-      {
-        "t": 1796736553779,
-        "level": "ok",
-        "appId": "joolay-services-manager",
-        "message": "umbrelOS now sees Services Manager 1.4.3"
       }
     ],
     "diagnose": [
@@ -1312,7 +1316,7 @@
       {
         "proc": "versions found in registry",
         "ok": true,
-        "shape": "441"
+        "shape": "440"
       }
     ]
   }
