@@ -1,9 +1,9 @@
 {
   "app": "app-updater",
-  "at": "2026-12-09T21:11:41.138Z",
-  "changedAt": "2026-12-09T21:11:41.138Z",
-  "rev": 10946,
-  "sig": "53028ba3e90f729b333c7035ca8691516b48168023edbc3006ea399cdb459837",
+  "at": "2026-12-09T21:30:41.123Z",
+  "changedAt": "2026-12-09T21:30:41.123Z",
+  "rev": 10947,
+  "sig": "808a518da97bc204d28b51336db227bc14fcb0cb6d1e850bdfa56cac2650d4e4",
   "seenClaude": 0,
   "data": {
     "version": "1.11.0",
@@ -46,6 +46,30 @@
       "retryAt": null
     },
     "apps": [
+      {
+        "id": "joolay-joolzjamz",
+        "name": "JoolzJamz",
+        "version": "1.0.0",
+        "latest": "1.0.1",
+        "update": true,
+        "state": "updating",
+        "store": {
+          "id": "joolzapp",
+          "name": "JoolzApp",
+          "raw": "joolay"
+        },
+        "mode": "off",
+        "hidden": false,
+        "busy": true,
+        "progress": {
+          "phase": "updating",
+          "since": 1796851840798,
+          "pct": null
+        },
+        "detectedAt": 1796851820204,
+        "result": null,
+        "waiting": false
+      },
       {
         "id": "adguard-home",
         "name": "AdGuard Home",
@@ -316,26 +340,6 @@
           "raw": "joolay"
         },
         "mode": "immediate",
-        "hidden": false,
-        "busy": false,
-        "progress": null,
-        "detectedAt": null,
-        "result": null,
-        "waiting": false
-      },
-      {
-        "id": "joolay-joolzjamz",
-        "name": "JoolzJamz",
-        "version": "1.0.0",
-        "latest": "1.0.0",
-        "update": false,
-        "state": "ready",
-        "store": {
-          "id": "joolzapp",
-          "name": "JoolzApp",
-          "raw": "joolay"
-        },
-        "mode": "off",
         "hidden": false,
         "busy": false,
         "progress": null,
@@ -899,16 +903,16 @@
         }
       ],
       "error": null,
-      "at": 1796850663133
+      "at": 1796851836954
     },
     "check": {
-      "at": 1796850663322,
+      "at": 1796851837305,
       "error": null,
       "registryProc": "appStore.registry",
       "registryCount": 441
     },
     "repo": {
-      "at": 1796850602556,
+      "at": 1796851820203,
       "error": null,
       "pending": []
     },
@@ -924,6 +928,12 @@
       "removed": false
     },
     "log": [
+      {
+        "t": 1796851820204,
+        "level": "info",
+        "appId": "joolay-joolzjamz",
+        "message": "Update available: JoolzJamz 1.0.0 → 1.0.1"
+      },
       {
         "t": 1796850272953,
         "level": "ok",
@@ -1277,12 +1287,6 @@
         "level": "ok",
         "appId": "joolay-neighbourhood-watch",
         "message": "umbrelOS now sees Neighbourly 1.5.1"
-      },
-      {
-        "t": 1796736553778,
-        "level": "ok",
-        "appId": "joolay-listify",
-        "message": "umbrelOS now sees Listify 1.2.0"
       }
     ],
     "diagnose": [
