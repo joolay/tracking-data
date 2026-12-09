@@ -1,9 +1,9 @@
 {
   "app": "app-updater",
-  "at": "2026-12-09T18:42:40.007Z",
-  "changedAt": "2026-12-09T18:42:40.007Z",
-  "rev": 10915,
-  "sig": "67256871f551595397ab02272e21170da82a957207079e2278b9895e1907a0e8",
+  "at": "2026-12-09T18:50:40.012Z",
+  "changedAt": "2026-12-09T18:50:40.012Z",
+  "rev": 10916,
+  "sig": "d01ef542dfe69a93c929df6dcdeff7387099a2c3af5a25d35bdfad686d2e4fa0",
   "seenClaude": 0,
   "data": {
     "version": "1.11.0",
@@ -46,30 +46,6 @@
       "retryAt": null
     },
     "apps": [
-      {
-        "id": "wallos",
-        "name": "Wallos",
-        "version": "5.13.1",
-        "latest": "6.0.1",
-        "update": true,
-        "state": "ready",
-        "store": {
-          "id": "umbrel",
-          "name": "Umbrel"
-        },
-        "mode": "nightly",
-        "hidden": false,
-        "busy": false,
-        "progress": null,
-        "detectedAt": 1796815176144,
-        "result": {
-          "ok": true,
-          "at": 1796606904063,
-          "from": "5.13.0",
-          "to": "5.13.1"
-        },
-        "waiting": true
-      },
       {
         "id": "adguard-home",
         "name": "AdGuard Home",
@@ -781,6 +757,34 @@
         "waiting": false
       },
       {
+        "id": "wallos",
+        "name": "Wallos",
+        "version": "6.0.1",
+        "latest": "6.0.1",
+        "update": false,
+        "state": "updating",
+        "store": {
+          "id": "umbrel",
+          "name": "Umbrel"
+        },
+        "mode": "nightly",
+        "hidden": false,
+        "busy": true,
+        "progress": {
+          "phase": "updating",
+          "since": 1796842240009,
+          "pct": null
+        },
+        "detectedAt": null,
+        "result": {
+          "ok": true,
+          "at": 1796606904063,
+          "from": "5.13.0",
+          "to": "5.13.1"
+        },
+        "waiting": false
+      },
+      {
         "id": "webcheck",
         "name": "WebCheck",
         "version": "2.4.0",
@@ -849,16 +853,16 @@
         }
       ],
       "error": null,
-      "at": 1796841748140
+      "at": 1796842235013
     },
     "check": {
-      "at": 1796841748308,
+      "at": 1796842235161,
       "error": null,
       "registryProc": "appStore.registry",
       "registryCount": 439
     },
     "repo": {
-      "at": 1796841748128,
+      "at": 1796842235007,
       "error": null,
       "pending": []
     },
