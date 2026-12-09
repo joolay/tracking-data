@@ -1,9 +1,9 @@
 {
   "app": "app-updater",
-  "at": "2026-12-09T22:03:28.852Z",
-  "changedAt": "2026-12-09T22:03:28.852Z",
-  "rev": 10954,
-  "sig": "1e9c5b081b9c64c63572eb39c93fc143140d24a102d23c5c29259d821882a224",
+  "at": "2026-12-09T22:04:41.163Z",
+  "changedAt": "2026-12-09T22:04:41.163Z",
+  "rev": 10955,
+  "sig": "a9571bd5fd76865a0c2202afca7fb96943c2b3c684a2a34a481630818009946a",
   "seenClaude": 0,
   "data": {
     "version": "1.11.0",
@@ -46,6 +46,30 @@
       "retryAt": null
     },
     "apps": [
+      {
+        "id": "joolay-newsroom",
+        "name": "Newsroom",
+        "version": "1.0.3",
+        "latest": "1.0.4",
+        "update": true,
+        "state": "ready",
+        "store": {
+          "id": "joolzapp",
+          "name": "JoolzApp",
+          "raw": "joolay"
+        },
+        "mode": "immediate",
+        "hidden": false,
+        "busy": true,
+        "progress": {
+          "phase": "updating",
+          "since": 1796853865093,
+          "pct": 37
+        },
+        "detectedAt": 1796853865092,
+        "result": null,
+        "waiting": false
+      },
       {
         "id": "adguard-home",
         "name": "AdGuard Home",
@@ -450,26 +474,6 @@
           "from": "1.5.0",
           "to": "1.5.1"
         },
-        "waiting": false
-      },
-      {
-        "id": "joolay-newsroom",
-        "name": "Newsroom",
-        "version": "1.0.3",
-        "latest": "1.0.3",
-        "update": false,
-        "state": "ready",
-        "store": {
-          "id": "joolzapp",
-          "name": "JoolzApp",
-          "raw": "joolay"
-        },
-        "mode": "immediate",
-        "hidden": false,
-        "busy": false,
-        "progress": null,
-        "detectedAt": null,
-        "result": null,
         "waiting": false
       },
       {
@@ -903,10 +907,10 @@
         }
       ],
       "error": null,
-      "at": 1796853803368
+      "at": 1796853849676
     },
     "check": {
-      "at": 1796853803599,
+      "at": 1796853865093,
       "error": null,
       "registryProc": "appStore.registry",
       "registryCount": 440
@@ -928,6 +932,18 @@
       "removed": false
     },
     "log": [
+      {
+        "t": 1796853865093,
+        "level": "info",
+        "appId": "joolay-newsroom",
+        "message": "Updating Newsroom (detected, updating straight away)…"
+      },
+      {
+        "t": 1796853865093,
+        "level": "info",
+        "appId": "joolay-newsroom",
+        "message": "Update available: Newsroom 1.0.3 → 1.0.4"
+      },
       {
         "t": 1796853773845,
         "level": "info",
@@ -1275,18 +1291,6 @@
         "level": "info",
         "appId": "joolay-bds-database",
         "message": "Updating BDS Database (detected, updating straight away)…"
-      },
-      {
-        "t": 1796736553779,
-        "level": "info",
-        "appId": "joolay-bds-database",
-        "message": "Update available: BDS Database 0.12.3 → 0.13.0"
-      },
-      {
-        "t": 1796736553779,
-        "level": "ok",
-        "appId": "joolay-tv-remote",
-        "message": "umbrelOS now sees TV Remote 0.3.1"
       }
     ],
     "diagnose": [
