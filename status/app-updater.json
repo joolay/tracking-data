@@ -1,9 +1,9 @@
 {
   "app": "app-updater",
-  "at": "2026-12-09T22:01:41.334Z",
-  "changedAt": "2026-12-09T22:01:41.334Z",
-  "rev": 10952,
-  "sig": "17d5257532a6de1362ccad16710ee13db7ca3a9bc5fc66a92446d17c7b1a75f2",
+  "at": "2026-12-09T22:02:51.646Z",
+  "changedAt": "2026-12-09T22:02:51.646Z",
+  "rev": 10953,
+  "sig": "7516983dbbd16a6a3d698a6ec7dd4f4de6feb675ce4709cb0fced6c3662d94c2",
   "seenClaude": 0,
   "data": {
     "version": "1.11.0",
@@ -46,34 +46,6 @@
       "retryAt": null
     },
     "apps": [
-      {
-        "id": "joolay-joolzjamz",
-        "name": "JoolzJamz",
-        "version": "1.0.1",
-        "latest": "1.0.2",
-        "update": true,
-        "state": "ready",
-        "store": {
-          "id": "joolzapp",
-          "name": "JoolzApp",
-          "raw": "joolay"
-        },
-        "mode": "immediate",
-        "hidden": false,
-        "busy": true,
-        "progress": {
-          "phase": "updating",
-          "since": 1796853658503,
-          "pct": 99
-        },
-        "detectedAt": 1796853596056,
-        "result": {
-          "ok": false,
-          "at": 1796851843679,
-          "error": "[apps-settings-blocked] Cannot change settings for app 'joolay-joolzjamz' while it is updating"
-        },
-        "waiting": false
-      },
       {
         "id": "adguard-home",
         "name": "AdGuard Home",
@@ -349,6 +321,35 @@
         "progress": null,
         "detectedAt": null,
         "result": null,
+        "waiting": false
+      },
+      {
+        "id": "joolay-joolzjamz",
+        "name": "JoolzJamz",
+        "version": "1.0.2",
+        "latest": "1.0.2",
+        "update": false,
+        "state": "ready",
+        "store": {
+          "id": "joolzapp",
+          "name": "JoolzApp",
+          "raw": "joolay"
+        },
+        "mode": "immediate",
+        "hidden": false,
+        "busy": true,
+        "progress": {
+          "phase": "finishing",
+          "since": 1796853658503,
+          "pct": 99
+        },
+        "detectedAt": null,
+        "result": {
+          "ok": true,
+          "at": 1796853770928,
+          "from": "1.0.1",
+          "to": "1.0.2"
+        },
         "waiting": false
       },
       {
@@ -909,7 +910,7 @@
       "at": 1796853642264
     },
     "check": {
-      "at": 1796853658502,
+      "at": 1796853771635,
       "error": null,
       "registryProc": "appStore.registry",
       "registryCount": 440
@@ -931,6 +932,12 @@
       "removed": false
     },
     "log": [
+      {
+        "t": 1796853770928,
+        "level": "ok",
+        "appId": "joolay-joolzjamz",
+        "message": "JoolzJamz updated to 1.0.2 (state: ready)"
+      },
       {
         "t": 1796853658503,
         "level": "info",
@@ -1284,12 +1291,6 @@
         "level": "ok",
         "appId": "joolay-theme-editor",
         "message": "umbrelOS now sees Theme Editor 1.1.1"
-      },
-      {
-        "t": 1796736553779,
-        "level": "ok",
-        "appId": "joolay-shutterworth",
-        "message": "umbrelOS now sees ShutterWorth 1.9.0"
       }
     ],
     "diagnose": [
