@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-12-09T16:09:00.607Z",
-  "changedAt": "2026-12-09T16:09:00.607Z",
-  "rev": 23325,
-  "sig": "b4a205414b107f3e9951c0fb5fa26c83414595fa5273537c48a5f79868f77128",
+  "at": "2026-12-09T16:10:00.607Z",
+  "changedAt": "2026-12-09T16:10:00.607Z",
+  "rev": 23326,
+  "sig": "672b54d70f975fc6734ae0053938999f536ab69b8e19b874940a0a96e4631c1b",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1796832527392,
+      "at": 1796832587395,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,6 +37,21 @@
         "created": ""
       },
       "proxies": [
+        {
+          "name": "gatekeeper",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "ollama",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "tailscale",
+          "status": "Running",
+          "paused": false
+        },
         {
           "name": "gym-guru",
           "status": "Running",
@@ -199,21 +214,6 @@
         },
         {
           "name": "neighbourhood-watch",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "gatekeeper",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "ollama",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "tailscale",
           "status": "Running",
           "paused": false
         }
@@ -813,7 +813,7 @@
             "name": "joolay-spotify-sync_web_1",
             "image": "ghcr.io/joolay/spotify-sync:1.4.2",
             "state": "running",
-            "status": "Up 10 minutes",
+            "status": "Up 11 minutes",
             "policy": "on-failure",
             "self": false
           }
@@ -1162,7 +1162,7 @@
         "name": "joolay-spotify-sync_web_1",
         "image": "ghcr.io/joolay/spotify-sync:1.4.2",
         "state": "running",
-        "status": "Up 10 minutes",
+        "status": "Up 11 minutes",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
