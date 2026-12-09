@@ -1,9 +1,9 @@
 {
   "app": "app-updater",
-  "at": "2026-12-09T21:30:41.123Z",
-  "changedAt": "2026-12-09T21:30:41.123Z",
-  "rev": 10947,
-  "sig": "808a518da97bc204d28b51336db227bc14fcb0cb6d1e850bdfa56cac2650d4e4",
+  "at": "2026-12-09T21:31:41.491Z",
+  "changedAt": "2026-12-09T21:31:41.491Z",
+  "rev": 10948,
+  "sig": "d6bbc0ee2b453515d0ed7a02a71b46ff905dfed2684f32a8e9e163fae5a3bdf0",
   "seenClaude": 0,
   "data": {
     "version": "1.11.0",
@@ -46,30 +46,6 @@
       "retryAt": null
     },
     "apps": [
-      {
-        "id": "joolay-joolzjamz",
-        "name": "JoolzJamz",
-        "version": "1.0.0",
-        "latest": "1.0.1",
-        "update": true,
-        "state": "updating",
-        "store": {
-          "id": "joolzapp",
-          "name": "JoolzApp",
-          "raw": "joolay"
-        },
-        "mode": "off",
-        "hidden": false,
-        "busy": true,
-        "progress": {
-          "phase": "updating",
-          "since": 1796851840798,
-          "pct": null
-        },
-        "detectedAt": 1796851820204,
-        "result": null,
-        "waiting": false
-      },
       {
         "id": "adguard-home",
         "name": "AdGuard Home",
@@ -345,6 +321,34 @@
         "progress": null,
         "detectedAt": null,
         "result": null,
+        "waiting": false
+      },
+      {
+        "id": "joolay-joolzjamz",
+        "name": "JoolzJamz",
+        "version": "1.0.1",
+        "latest": "1.0.1",
+        "update": false,
+        "state": "updating",
+        "store": {
+          "id": "joolzapp",
+          "name": "JoolzApp",
+          "raw": "joolay"
+        },
+        "mode": "immediate",
+        "hidden": false,
+        "busy": true,
+        "progress": {
+          "phase": "updating",
+          "since": 1796851840798,
+          "pct": null
+        },
+        "detectedAt": null,
+        "result": {
+          "ok": false,
+          "at": 1796851843679,
+          "error": "[apps-settings-blocked] Cannot change settings for app 'joolay-joolzjamz' while it is updating"
+        },
         "waiting": false
       },
       {
@@ -903,10 +907,10 @@
         }
       ],
       "error": null,
-      "at": 1796851836954
+      "at": 1796851899303
     },
     "check": {
-      "at": 1796851837305,
+      "at": 1796851899733,
       "error": null,
       "registryProc": "appStore.registry",
       "registryCount": 441
@@ -928,6 +932,18 @@
       "removed": false
     },
     "log": [
+      {
+        "t": 1796851843679,
+        "level": "error",
+        "appId": "joolay-joolzjamz",
+        "message": "JoolzJamz update failed: [apps-settings-blocked] Cannot change settings for app 'joolay-joolzjamz' while it is updating"
+      },
+      {
+        "t": 1796851843358,
+        "level": "info",
+        "appId": "joolay-joolzjamz",
+        "message": "Updating JoolzJamz (detected, updating straight away)…"
+      },
       {
         "t": 1796851820204,
         "level": "info",
@@ -1275,18 +1291,6 @@
         "level": "ok",
         "appId": "joolay-routing-reporter",
         "message": "umbrelOS now sees Port Master 1.10.4"
-      },
-      {
-        "t": 1796736553778,
-        "level": "ok",
-        "appId": "joolay-bds-payroll",
-        "message": "umbrelOS now sees Payroll & Leave 1.2.0"
-      },
-      {
-        "t": 1796736553778,
-        "level": "ok",
-        "appId": "joolay-neighbourhood-watch",
-        "message": "umbrelOS now sees Neighbourly 1.5.1"
       }
     ],
     "diagnose": [
