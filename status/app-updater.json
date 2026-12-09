@@ -1,9 +1,9 @@
 {
   "app": "app-updater",
-  "at": "2026-12-09T20:47:40.785Z",
-  "changedAt": "2026-12-09T20:47:40.785Z",
-  "rev": 10941,
-  "sig": "acbe2a65135dc71b3236bd87d6179f1963a3b7f9bb195cff030ad71013d458b5",
+  "at": "2026-12-09T21:02:40.854Z",
+  "changedAt": "2026-12-09T21:02:40.854Z",
+  "rev": 10942,
+  "sig": "0361dd74a07f2cad95bd18b62039ed9d7549b46df3331a29338681b8857e18af",
   "seenClaude": 0,
   "data": {
     "version": "1.11.0",
@@ -869,21 +869,29 @@
         }
       ],
       "error": null,
-      "at": 1796849249092
+      "at": 1796850102766
     },
     "check": {
-      "at": 1796849249277,
+      "at": 1796850103016,
       "error": null,
       "registryProc": "appStore.registry",
       "registryCount": 440
     },
     "repo": {
-      "at": 1796849249083,
+      "at": 1796850102743,
       "error": null,
-      "pending": []
+      "pending": [
+        {
+          "id": "joolay-joolzjamz",
+          "name": "JoolzJamz",
+          "repo": "1.0.0",
+          "umbrel": null,
+          "kind": "new"
+        }
+      ]
     },
     "storeRefresh": {
-      "ask": false,
+      "ask": true,
       "phase": "idle",
       "running": false,
       "result": {
@@ -894,6 +902,12 @@
       "removed": false
     },
     "log": [
+      {
+        "t": 1796850102743,
+        "level": "warn",
+        "appId": "joolay-joolzjamz",
+        "message": "New app on the repo, umbrelOS has not seen it yet: JoolzJamz 1.0.0"
+      },
       {
         "t": 1796848201485,
         "level": "info",
@@ -1247,12 +1261,6 @@
         "level": "ok",
         "appId": "joolay-cctv",
         "message": "umbrelOS now sees JoolzCCTV 1.0.4"
-      },
-      {
-        "t": 1796736553778,
-        "level": "ok",
-        "appId": "joolay-portal",
-        "message": "umbrelOS now sees JoolzApp Dashboard 0.43.9"
       }
     ],
     "diagnose": [
