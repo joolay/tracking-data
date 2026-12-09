@@ -1,9 +1,9 @@
 {
   "app": "routing-reporter",
-  "at": "2026-12-09T21:09:13.517Z",
-  "changedAt": "2026-12-09T21:09:13.517Z",
-  "rev": 22828,
-  "sig": "d05d267e022db6a444c95723c7e78ee63cfaab10ef24cdc5283c8f41cb0bc9e8",
+  "at": "2026-12-09T21:10:13.526Z",
+  "changedAt": "2026-12-09T21:10:13.526Z",
+  "rev": 22829,
+  "sig": "04556ee471e40303394bd2543bdfc618e057d765eda8cae3135d37fea4d81966",
   "seenClaude": 0,
   "data": {
     "tsdproxy": {
@@ -17,74 +17,6 @@
       "pausedByPortMaster": [],
       "writeError": "",
       "proxies": [
-        {
-          "name": "wallos",
-          "status": "Running"
-        },
-        {
-          "name": "anything-llm",
-          "status": "Running"
-        },
-        {
-          "name": "openclaw",
-          "status": "Running"
-        },
-        {
-          "name": "theme-editor",
-          "status": "Running"
-        },
-        {
-          "name": "listify",
-          "status": "Running"
-        },
-        {
-          "name": "spotify-sync",
-          "status": "Running"
-        },
-        {
-          "name": "newsroom",
-          "status": "Running"
-        },
-        {
-          "name": "app-updater",
-          "status": "Running"
-        },
-        {
-          "name": "portaladmin",
-          "status": "Running"
-        },
-        {
-          "name": "open-webui",
-          "status": "Running"
-        },
-        {
-          "name": "adguard-home",
-          "status": "Running"
-        },
-        {
-          "name": "diner-bell",
-          "status": "Running"
-        },
-        {
-          "name": "project-tracker",
-          "status": "Running"
-        },
-        {
-          "name": "services-manager",
-          "status": "Running"
-        },
-        {
-          "name": "jolly-grocer",
-          "status": "Running"
-        },
-        {
-          "name": "tv-remote",
-          "status": "Running"
-        },
-        {
-          "name": "neighbourhood-watch",
-          "status": "Running"
-        },
         {
           "name": "gatekeeper",
           "status": "Running"
@@ -168,14 +100,88 @@
         {
           "name": "atvloadly",
           "status": "Running"
+        },
+        {
+          "name": "wallos",
+          "status": "Running"
+        },
+        {
+          "name": "anything-llm",
+          "status": "Running"
+        },
+        {
+          "name": "openclaw",
+          "status": "Running"
+        },
+        {
+          "name": "theme-editor",
+          "status": "Running"
+        },
+        {
+          "name": "listify",
+          "status": "Running"
+        },
+        {
+          "name": "spotify-sync",
+          "status": "Running"
+        },
+        {
+          "name": "newsroom",
+          "status": "Running"
+        },
+        {
+          "name": "app-updater",
+          "status": "Running"
+        },
+        {
+          "name": "portaladmin",
+          "status": "Running"
+        },
+        {
+          "name": "open-webui",
+          "status": "Running"
+        },
+        {
+          "name": "adguard-home",
+          "status": "Running"
+        },
+        {
+          "name": "diner-bell",
+          "status": "Running"
+        },
+        {
+          "name": "project-tracker",
+          "status": "Running"
+        },
+        {
+          "name": "services-manager",
+          "status": "Running"
+        },
+        {
+          "name": "jolly-grocer",
+          "status": "Running"
+        },
+        {
+          "name": "tv-remote",
+          "status": "Running"
+        },
+        {
+          "name": "neighbourhood-watch",
+          "status": "Running"
         }
       ]
     },
     "names": {
       "auto": true,
-      "keptByPortMaster": 37,
+      "keptByPortMaster": 38,
       "withoutName": 0,
-      "problems": [],
+      "problems": [
+        {
+          "app": "joolay-joolzjamz",
+          "name": "joolzjamz",
+          "state": "unregistered"
+        }
+      ],
       "lastError": "",
       "note": "",
       "fixed": []
@@ -206,7 +212,7 @@
             "id": "joolay-whatsapp-triage",
             "source": "joolzapp",
             "kind": "published",
-            "suggestedPort": 3945
+            "suggestedPort": 3948
           }
         ]
       }
@@ -545,6 +551,20 @@
         "name": "Comms Triage",
         "kind": "published",
         "state": "up"
+      },
+      {
+        "port": 3945,
+        "app": "joolay-joolzjamz",
+        "name": "JoolzJamz",
+        "kind": "app",
+        "state": "checking"
+      },
+      {
+        "port": 3946,
+        "app": "joolay-joolzjamz",
+        "name": "JoolzJamz",
+        "kind": "published",
+        "state": "checking"
       },
       {
         "port": 5400,
@@ -1262,6 +1282,56 @@
             "status": 200,
             "error": "",
             "since": 1796325289911
+          }
+        ]
+      },
+      {
+        "id": "joolay-joolzjamz",
+        "name": "JoolzJamz",
+        "version": "1.0.0",
+        "joolzapp": true,
+        "portal": "locked",
+        "port": 3945,
+        "hostPorts": [
+          3946
+        ],
+        "published": "tailnet",
+        "routes": [
+          {
+            "key": "lan",
+            "url": "http://host.docker.internal:3945/",
+            "state": "up",
+            "ignored": false,
+            "status": 200,
+            "error": "",
+            "since": 1796850606460
+          },
+          {
+            "key": "local",
+            "url": "http://umbrel.local:3945/",
+            "state": "up",
+            "ignored": false,
+            "status": 200,
+            "error": "",
+            "since": 1796850606465
+          },
+          {
+            "key": "tailscale",
+            "url": "http://100.118.10.62:3945/",
+            "state": "up",
+            "ignored": false,
+            "status": 200,
+            "error": "",
+            "since": 1796850606467
+          },
+          {
+            "key": "name",
+            "url": "https://joolzjamz.macaw-chroma.ts.net/",
+            "state": "checking",
+            "ignored": false,
+            "status": 0,
+            "error": "name not found (DNS)",
+            "since": 1796850610436
           }
         ]
       },
