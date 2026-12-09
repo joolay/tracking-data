@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-12-09T18:54:00.981Z",
-  "changedAt": "2026-12-09T18:54:00.981Z",
-  "rev": 23487,
-  "sig": "79c3012dfefb48064e7f4a0472300767b3a1fcfc857334a77f11c3fba8ea780b",
+  "at": "2026-12-09T18:55:00.983Z",
+  "changedAt": "2026-12-09T18:55:00.983Z",
+  "rev": 23488,
+  "sig": "7faf1491edccb9e80d57381fe847d440ca07a5c395d5dd6d7b2a1f4e55a4b64e",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1796842428154,
+      "at": 1796842488154,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,36 +37,6 @@
         "created": ""
       },
       "proxies": [
-        {
-          "name": "tailscale",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "gym-guru",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "kokoro",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "paperclip",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "pocketbase",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "jab",
-          "status": "Running",
-          "paused": false
-        },
         {
           "name": "yuvomi",
           "status": "Running",
@@ -219,6 +189,36 @@
         },
         {
           "name": "ollama",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "tailscale",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "gym-guru",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "kokoro",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "paperclip",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "pocketbase",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "jab",
           "status": "Running",
           "paused": false
         }
@@ -674,7 +674,7 @@
             "name": "joolay-newsroom_web_1",
             "image": "ghcr.io/joolay/newsroom:1.0.0",
             "state": "running",
-            "status": "Up 12 minutes",
+            "status": "Up 13 minutes",
             "policy": "on-failure",
             "self": false
           }
@@ -1130,7 +1130,7 @@
             "name": "wallos_server_1",
             "image": "bellamy/wallos:6.0.1@sha256:[hidden]",
             "state": "running",
-            "status": "Up 3 minutes (health: starting)",
+            "status": "Up 4 minutes (healthy)",
             "policy": "on-failure",
             "self": false
           }
@@ -1191,12 +1191,12 @@
         "name": "wallos_server_1",
         "image": "bellamy/wallos:6.0.1@sha256:[hidden]",
         "state": "running",
-        "status": "Up 3 minutes (health: starting)",
+        "status": "Up 4 minutes (healthy)",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
         "oomKilled": false,
-        "health": "starting",
+        "health": "healthy",
         "startedAt": "2026-12-09T18:50:37.475368374Z",
         "finishedAt": "0001-01-01T00:00:00Z",
         "error": "",
@@ -1207,7 +1207,7 @@
         "name": "joolay-newsroom_web_1",
         "image": "ghcr.io/joolay/newsroom:1.0.0",
         "state": "running",
-        "status": "Up 12 minutes",
+        "status": "Up 13 minutes",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
