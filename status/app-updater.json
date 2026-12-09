@@ -1,9 +1,9 @@
 {
   "app": "app-updater",
-  "at": "2026-12-09T22:05:21.163Z",
-  "changedAt": "2026-12-09T22:05:21.163Z",
-  "rev": 10956,
-  "sig": "be3d0621bbb30044b5928e51a5d38a456a643689cd3e7335b4ba778e05536353",
+  "at": "2026-12-09T22:24:41.237Z",
+  "changedAt": "2026-12-09T22:24:41.237Z",
+  "rev": 10957,
+  "sig": "188a3fd4fb89a2595ac9667095d943ecf58b42dd496885d7c4479b44cb850422",
   "seenClaude": 0,
   "data": {
     "version": "1.11.0",
@@ -908,21 +908,29 @@
         }
       ],
       "error": null,
-      "at": 1796853917824
+      "at": 1796855046543
     },
     "check": {
-      "at": 1796853918071,
+      "at": 1796855046764,
       "error": null,
       "registryProc": "appStore.registry",
       "registryCount": 440
     },
     "repo": {
-      "at": 1796853917813,
+      "at": 1796855046532,
       "error": null,
-      "pending": []
+      "pending": [
+        {
+          "id": "joolay-spotify-sync",
+          "name": "Spotify Sync",
+          "repo": "1.5.1",
+          "umbrel": null,
+          "kind": "new"
+        }
+      ]
     },
     "storeRefresh": {
-      "ask": false,
+      "ask": true,
       "phase": "idle",
       "running": false,
       "result": {
@@ -933,6 +941,12 @@
       "removed": false
     },
     "log": [
+      {
+        "t": 1796855046533,
+        "level": "warn",
+        "appId": "joolay-spotify-sync",
+        "message": "New app on the repo, umbrelOS has not seen it yet: Spotify Sync 1.5.1"
+      },
       {
         "t": 1796853886157,
         "level": "info",
@@ -1286,12 +1300,6 @@
         "level": "warn",
         "appId": "joolay-bds-database",
         "message": "New version on the repo, umbrelOS has not seen it yet: BDS Database 0.13.1 (umbrelOS lists 0.13.0)"
-      },
-      {
-        "t": 1796736567624,
-        "level": "info",
-        "appId": null,
-        "message": "Status feed sent after updating BDS Database (3 s)"
       }
     ],
     "diagnose": [
