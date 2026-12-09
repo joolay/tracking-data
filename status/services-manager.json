@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-12-09T19:00:01.027Z",
-  "changedAt": "2026-12-09T19:00:01.027Z",
-  "rev": 23493,
-  "sig": "2e09753bdc12c951ebf9e79ccaf66ccdba22f39b8c76fb916aa8b7e97e3ee271",
+  "at": "2026-12-09T19:01:01.000Z",
+  "changedAt": "2026-12-09T19:01:01.000Z",
+  "rev": 23494,
+  "sig": "3c8e1b3cda4bcb30b48c04f21f34f2e8a32b6912932d4a219cfa08f11df6e59c",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1796842788159,
+      "at": 1796842848161,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -234,8 +234,8 @@
       }
     },
     "summary": {
-      "containers": 39,
-      "running": 39,
+      "containers": 40,
+      "running": 40,
       "problems": []
     },
     "services": [
@@ -674,7 +674,7 @@
             "name": "joolay-newsroom_web_1",
             "image": "ghcr.io/joolay/newsroom:1.0.0",
             "state": "running",
-            "status": "Up 18 minutes",
+            "status": "Up 19 minutes",
             "policy": "on-failure",
             "self": false
           }
@@ -819,6 +819,30 @@
             "image": "ghcr.io/joolay/shutterworth:1.9.0",
             "state": "running",
             "status": "Up 6 days",
+            "policy": "on-failure",
+            "self": false
+          }
+        ]
+      },
+      {
+        "key": "docker:joolay-spotify-sync",
+        "kind": "docker",
+        "id": "joolay-spotify-sync",
+        "name": "joolay-spotify-sync",
+        "state": "running",
+        "busy": false,
+        "on": true,
+        "autoStart": null,
+        "policy": "on-failure",
+        "pinned": null,
+        "protected": false,
+        "containers": [
+          {
+            "id": "accf7be22106",
+            "name": "joolay-spotify-sync_web_1",
+            "image": "ghcr.io/joolay/spotify-sync:1.5.0",
+            "state": "running",
+            "status": "Up 58 seconds",
             "policy": "on-failure",
             "self": false
           }
@@ -1106,7 +1130,7 @@
             "name": "wallos_server_1",
             "image": "bellamy/wallos:6.0.1@sha256:[hidden]",
             "state": "running",
-            "status": "Up 9 minutes (healthy)",
+            "status": "Up 10 minutes (healthy)",
             "policy": "on-failure",
             "self": false
           }
@@ -1163,11 +1187,26 @@
     ],
     "containers": [
       {
+        "id": "accf7be22106",
+        "name": "joolay-spotify-sync_web_1",
+        "image": "ghcr.io/joolay/spotify-sync:1.5.0",
+        "state": "running",
+        "status": "Up 58 seconds",
+        "restartPolicy": "on-failure",
+        "restarts": 0,
+        "exitCode": 0,
+        "oomKilled": false,
+        "startedAt": "2026-12-09T19:00:02.933257753Z",
+        "finishedAt": "0001-01-01T00:00:00Z",
+        "error": "",
+        "problem": false
+      },
+      {
         "id": "064a3cc61ce4",
         "name": "wallos_server_1",
         "image": "bellamy/wallos:6.0.1@sha256:[hidden]",
         "state": "running",
-        "status": "Up 9 minutes (healthy)",
+        "status": "Up 10 minutes (healthy)",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
@@ -1183,7 +1222,7 @@
         "name": "joolay-newsroom_web_1",
         "image": "ghcr.io/joolay/newsroom:1.0.0",
         "state": "running",
-        "status": "Up 18 minutes",
+        "status": "Up 19 minutes",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
