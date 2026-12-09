@@ -1,9 +1,9 @@
 {
   "app": "app-updater",
-  "at": "2026-12-09T21:32:41.131Z",
-  "changedAt": "2026-12-09T21:32:41.131Z",
-  "rev": 10949,
-  "sig": "b3b18387bab9bd7b8b5736f1c2f7f3d49cefc5ea34f7101b381d721735e4823e",
+  "at": "2026-12-09T21:57:41.163Z",
+  "changedAt": "2026-12-09T21:57:41.163Z",
+  "rev": 10950,
+  "sig": "4f92c0feea47d450ccdc1a9036e6a0223c2abc2c464cf64848a597967cc27ca7",
   "seenClaude": 0,
   "data": {
     "version": "1.11.0",
@@ -903,21 +903,29 @@
         }
       ],
       "error": null,
-      "at": 1796851949514
+      "at": 1796853414053
     },
     "check": {
-      "at": 1796851949828,
+      "at": 1796853414289,
       "error": null,
       "registryProc": "appStore.registry",
       "registryCount": 441
     },
     "repo": {
-      "at": 1796851949505,
+      "at": 1796853414017,
       "error": null,
-      "pending": []
+      "pending": [
+        {
+          "id": "joolay-joolzjamz",
+          "name": "JoolzJamz",
+          "repo": "1.0.2",
+          "umbrel": "1.0.1",
+          "kind": "update"
+        }
+      ]
     },
     "storeRefresh": {
-      "ask": false,
+      "ask": true,
       "phase": "idle",
       "running": false,
       "result": {
@@ -928,6 +936,12 @@
       "removed": false
     },
     "log": [
+      {
+        "t": 1796853414017,
+        "level": "warn",
+        "appId": "joolay-joolzjamz",
+        "message": "New version on the repo, umbrelOS has not seen it yet: JoolzJamz 1.0.2 (umbrelOS lists 1.0.1)"
+      },
       {
         "t": 1796851843679,
         "level": "error",
@@ -1281,12 +1295,6 @@
         "level": "ok",
         "appId": "joolay-portal-admin",
         "message": "umbrelOS now sees Portal Admin 0.43.9"
-      },
-      {
-        "t": 1796736553778,
-        "level": "ok",
-        "appId": "joolay-routing-reporter",
-        "message": "umbrelOS now sees Port Master 1.10.4"
       }
     ],
     "diagnose": [
