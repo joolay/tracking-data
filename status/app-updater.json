@@ -1,9 +1,9 @@
 {
   "app": "app-updater",
-  "at": "2026-12-09T20:08:40.298Z",
-  "changedAt": "2026-12-09T20:08:40.298Z",
-  "rev": 10936,
-  "sig": "cf162c16773a8e5cd26de279f9443a8babac14b440cc7a71e2229abba3692332",
+  "at": "2026-12-09T20:30:40.681Z",
+  "changedAt": "2026-12-09T20:30:40.681Z",
+  "rev": 10937,
+  "sig": "6df3f8885c3d727798abe83c3a3b8a102a5113969d0e593643de6ea9eb79dd78",
   "seenClaude": 0,
   "data": {
     "version": "1.11.0",
@@ -46,6 +46,26 @@
       "retryAt": null
     },
     "apps": [
+      {
+        "id": "joolay-newsroom",
+        "name": "Newsroom",
+        "version": "1.0.2",
+        "latest": "1.0.3",
+        "update": true,
+        "state": "ready",
+        "store": {
+          "id": "joolzapp",
+          "name": "JoolzApp",
+          "raw": "joolay"
+        },
+        "mode": "off",
+        "hidden": false,
+        "busy": false,
+        "progress": null,
+        "detectedAt": 1796848201484,
+        "result": null,
+        "waiting": false
+      },
       {
         "id": "adguard-home",
         "name": "AdGuard Home",
@@ -425,26 +445,6 @@
           "from": "1.5.0",
           "to": "1.5.1"
         },
-        "waiting": false
-      },
-      {
-        "id": "joolay-newsroom",
-        "name": "Newsroom",
-        "version": "1.0.2",
-        "latest": "1.0.2",
-        "update": false,
-        "state": "ready",
-        "store": {
-          "id": "joolzapp",
-          "name": "JoolzApp",
-          "raw": "joolay"
-        },
-        "mode": "off",
-        "hidden": false,
-        "busy": false,
-        "progress": null,
-        "detectedAt": null,
-        "result": null,
         "waiting": false
       },
       {
@@ -869,16 +869,16 @@
         }
       ],
       "error": null,
-      "at": 1796846862825
+      "at": 1796848232215
     },
     "check": {
-      "at": 1796846862976,
+      "at": 1796848232398,
       "error": null,
       "registryProc": "appStore.registry",
       "registryCount": 440
     },
     "repo": {
-      "at": 1796846802501,
+      "at": 1796848141117,
       "error": null,
       "pending": []
     },
@@ -894,6 +894,12 @@
       "removed": false
     },
     "log": [
+      {
+        "t": 1796848201485,
+        "level": "info",
+        "appId": "joolay-newsroom",
+        "message": "Update available: Newsroom 1.0.2 → 1.0.3"
+      },
       {
         "t": 1796845579071,
         "level": "info",
@@ -1247,12 +1253,6 @@
         "level": "ok",
         "appId": "joolay-portal",
         "message": "umbrelOS now sees JoolzApp Dashboard 0.43.9"
-      },
-      {
-        "t": 1796736553778,
-        "level": "ok",
-        "appId": "joolay-jab",
-        "message": "umbrelOS now sees JoolzApp Biz 1.3.1"
       }
     ],
     "diagnose": [
