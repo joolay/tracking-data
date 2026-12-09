@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-12-09T22:04:01.304Z",
-  "changedAt": "2026-12-09T22:04:01.304Z",
-  "rev": 23677,
-  "sig": "330094cc722c52fb594cfaee2ced4d6af77d83d27d4d834778696c533d417f3e",
+  "at": "2026-12-09T22:05:01.299Z",
+  "changedAt": "2026-12-09T22:05:01.299Z",
+  "rev": 23678,
+  "sig": "13ab5597e18c72d89edebcc1e71e0a0b90f4c86e93bed1b5de2a74debc23fab1",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1796853829025,
+      "at": 1796853889027,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,26 +37,6 @@
         "created": ""
       },
       "proxies": [
-        {
-          "name": "joolzapp",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "webcheck",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "cctv",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "shutterworth",
-          "status": "Running",
-          "paused": false
-        },
         {
           "name": "atvloadly",
           "status": "Running",
@@ -229,6 +209,26 @@
         },
         {
           "name": "joolztv",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "joolzapp",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "webcheck",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "cctv",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "shutterworth",
           "status": "Running",
           "paused": false
         }
@@ -579,7 +579,7 @@
             "name": "joolay-joolzjamz_web_1",
             "image": "ghcr.io/joolay/joolzjamz:1.0.2",
             "state": "running",
-            "status": "Up About a minute",
+            "status": "Up 2 minutes",
             "policy": "on-failure",
             "self": false
           }
@@ -704,11 +704,11 @@
         "protected": false,
         "containers": [
           {
-            "id": "45b5c2e592a3",
+            "id": "5e0310dc550e",
             "name": "joolay-newsroom_web_1",
-            "image": "ghcr.io/joolay/newsroom:1.0.3",
+            "image": "ghcr.io/joolay/newsroom:1.0.4",
             "state": "running",
-            "status": "Up About an hour",
+            "status": "Up 17 seconds",
             "policy": "on-failure",
             "self": false
           }
@@ -1245,11 +1245,26 @@
     ],
     "containers": [
       {
+        "id": "5e0310dc550e",
+        "name": "joolay-newsroom_web_1",
+        "image": "ghcr.io/joolay/newsroom:1.0.4",
+        "state": "running",
+        "status": "Up 17 seconds",
+        "restartPolicy": "on-failure",
+        "restarts": 0,
+        "exitCode": 0,
+        "oomKilled": false,
+        "startedAt": "2026-12-09T22:04:43.598684171Z",
+        "finishedAt": "0001-01-01T00:00:00Z",
+        "error": "",
+        "problem": false
+      },
+      {
         "id": "7feb74ce5a69",
         "name": "joolay-joolzjamz_web_1",
         "image": "ghcr.io/joolay/joolzjamz:1.0.2",
         "state": "running",
-        "status": "Up About a minute",
+        "status": "Up 2 minutes",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
@@ -1270,21 +1285,6 @@
         "exitCode": 0,
         "oomKilled": false,
         "startedAt": "2026-12-09T20:46:48.115491341Z",
-        "finishedAt": "0001-01-01T00:00:00Z",
-        "error": "",
-        "problem": false
-      },
-      {
-        "id": "45b5c2e592a3",
-        "name": "joolay-newsroom_web_1",
-        "image": "ghcr.io/joolay/newsroom:1.0.3",
-        "state": "running",
-        "status": "Up About an hour",
-        "restartPolicy": "on-failure",
-        "restarts": 0,
-        "exitCode": 0,
-        "oomKilled": false,
-        "startedAt": "2026-12-09T20:37:46.542362168Z",
         "finishedAt": "0001-01-01T00:00:00Z",
         "error": "",
         "problem": false
