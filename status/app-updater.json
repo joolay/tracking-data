@@ -1,9 +1,9 @@
 {
   "app": "app-updater",
-  "at": "2026-12-09T16:58:39.618Z",
-  "changedAt": "2026-12-09T15:58:39.488Z",
-  "rev": 10907,
-  "sig": "6c2f26004d617e6a279d49a5a91a3245b83df68e2383f53f885ab697899d6987",
+  "at": "2026-12-09T17:14:39.653Z",
+  "changedAt": "2026-12-09T17:14:39.653Z",
+  "rev": 10908,
+  "sig": "16a8b9bcc64cac11b9b2d4bee27171ade99f84fa31534fe4c934e48cc9f372a6",
   "seenClaude": 0,
   "data": {
     "version": "1.11.0",
@@ -46,6 +46,35 @@
       "retryAt": null
     },
     "apps": [
+      {
+        "id": "joolay-spotify-sync",
+        "name": "Spotify Sync",
+        "version": "1.4.2",
+        "latest": "1.5.0",
+        "update": true,
+        "state": "ready",
+        "store": {
+          "id": "joolzapp",
+          "name": "JoolzApp",
+          "raw": "joolay"
+        },
+        "mode": "immediate",
+        "hidden": false,
+        "busy": true,
+        "progress": {
+          "phase": "starting",
+          "since": 1796836476986,
+          "pct": null
+        },
+        "detectedAt": 1796836476983,
+        "result": {
+          "ok": true,
+          "at": 1796831786803,
+          "from": "1.4.1",
+          "to": "1.4.2"
+        },
+        "waiting": false
+      },
       {
         "id": "wallos",
         "name": "Wallos",
@@ -672,31 +701,6 @@
         "waiting": false
       },
       {
-        "id": "joolay-spotify-sync",
-        "name": "Spotify Sync",
-        "version": "1.4.2",
-        "latest": "1.4.2",
-        "update": false,
-        "state": "ready",
-        "store": {
-          "id": "joolzapp",
-          "name": "JoolzApp",
-          "raw": "joolay"
-        },
-        "mode": "immediate",
-        "hidden": false,
-        "busy": false,
-        "progress": null,
-        "detectedAt": null,
-        "result": {
-          "ok": true,
-          "at": 1796831786803,
-          "from": "1.4.1",
-          "to": "1.4.2"
-        },
-        "waiting": false
-      },
-      {
         "id": "tailscale",
         "name": "Tailscale",
         "version": "v1.106.4",
@@ -829,16 +833,16 @@
         }
       ],
       "error": null,
-      "at": 1796835504005
+      "at": 1796836415822
     },
     "check": {
-      "at": 1796835504167,
+      "at": 1796836476984,
       "error": null,
       "registryProc": "appStore.registry",
       "registryCount": 438
     },
     "repo": {
-      "at": 1796835503992,
+      "at": 1796836476983,
       "error": null,
       "pending": []
     },
@@ -854,6 +858,18 @@
       "removed": false
     },
     "log": [
+      {
+        "t": 1796836476986,
+        "level": "info",
+        "appId": "joolay-spotify-sync",
+        "message": "Updating Spotify Sync (detected, updating straight away)…"
+      },
+      {
+        "t": 1796836476984,
+        "level": "info",
+        "appId": "joolay-spotify-sync",
+        "message": "Update available: Spotify Sync 1.4.2 → 1.5.0"
+      },
       {
         "t": 1796831789807,
         "level": "info",
@@ -1201,18 +1217,6 @@
         "level": "warn",
         "appId": "joolay-portal-admin",
         "message": "New app on the repo, umbrelOS has not seen it yet: Portal Admin 0.43.9"
-      },
-      {
-        "t": 1796736538426,
-        "level": "warn",
-        "appId": "joolay-routing-reporter",
-        "message": "New app on the repo, umbrelOS has not seen it yet: Port Master 1.10.4"
-      },
-      {
-        "t": 1796736538426,
-        "level": "warn",
-        "appId": "joolay-bds-payroll",
-        "message": "New app on the repo, umbrelOS has not seen it yet: Payroll & Leave 1.2.0"
       }
     ],
     "diagnose": [
