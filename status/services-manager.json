@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-12-09T17:15:00.712Z",
-  "changedAt": "2026-12-09T17:15:00.712Z",
-  "rev": 23391,
-  "sig": "13dd152520b4b59b3121f1bbde54633aefcb4aa0d96af7d704acf78ba0fa73e9",
+  "at": "2026-12-09T17:16:00.717Z",
+  "changedAt": "2026-12-09T17:16:00.717Z",
+  "rev": 23392,
+  "sig": "e74bddb492e3b17ca23ea5cbcda1e3a23cdbd60bb141ede08e547f75b84109ce",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1796836487763,
+      "at": 1796836547767,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,6 +37,46 @@
         "created": ""
       },
       "proxies": [
+        {
+          "name": "atvloadly",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "wallos",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "anything-llm",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "openclaw",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "theme-editor",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "listify",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "spotify-sync",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "app-updater",
+          "status": "Running",
+          "paused": false
+        },
         {
           "name": "portaladmin",
           "status": "Running",
@@ -176,46 +216,6 @@
           "name": "shutterworth",
           "status": "Running",
           "paused": false
-        },
-        {
-          "name": "atvloadly",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "wallos",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "anything-llm",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "openclaw",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "theme-editor",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "listify",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "spotify-sync",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "app-updater",
-          "status": "Running",
-          "paused": false
         }
       ],
       "wanted": [],
@@ -229,8 +229,8 @@
       }
     },
     "summary": {
-      "containers": 39,
-      "running": 39,
+      "containers": 38,
+      "running": 38,
       "problems": []
     },
     "services": [
@@ -796,30 +796,6 @@
         ]
       },
       {
-        "key": "docker:joolay-spotify-sync",
-        "kind": "docker",
-        "id": "joolay-spotify-sync",
-        "name": "joolay-spotify-sync",
-        "state": "running",
-        "busy": false,
-        "on": true,
-        "autoStart": null,
-        "policy": "on-failure",
-        "pinned": null,
-        "protected": false,
-        "containers": [
-          {
-            "id": "b9c2e4cec5af",
-            "name": "joolay-spotify-sync_web_1",
-            "image": "ghcr.io/joolay/spotify-sync:1.4.2",
-            "state": "running",
-            "status": "Up About an hour",
-            "policy": "on-failure",
-            "self": false
-          }
-        ]
-      },
-      {
         "key": "docker:joolay-theme-editor",
         "kind": "docker",
         "id": "joolay-theme-editor",
@@ -1157,21 +1133,6 @@
       }
     ],
     "containers": [
-      {
-        "id": "b9c2e4cec5af",
-        "name": "joolay-spotify-sync_web_1",
-        "image": "ghcr.io/joolay/spotify-sync:1.4.2",
-        "state": "running",
-        "status": "Up About an hour",
-        "restartPolicy": "on-failure",
-        "restarts": 0,
-        "exitCode": 0,
-        "oomKilled": false,
-        "startedAt": "2026-12-09T15:58:29.61073363Z",
-        "finishedAt": "0001-01-01T00:00:00Z",
-        "error": "",
-        "problem": false
-      },
       {
         "id": "d45041b7a4ad",
         "name": "joolay-bds-database_web_1",
