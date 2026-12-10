@@ -1,9 +1,9 @@
 {
   "app": "app-updater",
-  "at": "2026-12-10T10:17:01.589Z",
-  "changedAt": "2026-12-10T10:17:01.589Z",
-  "rev": 10984,
-  "sig": "2815aee17b86eb78e0c1f790096f2ffa8e439e634654fb45e3ab2e4a2b4f8a11",
+  "at": "2026-12-10T10:19:42.936Z",
+  "changedAt": "2026-12-10T10:19:42.936Z",
+  "rev": 10985,
+  "sig": "7014906140484911cf294b1e9805f80590bfc562abeb04f998a8be9c538053fb",
   "seenClaude": 0,
   "data": {
     "version": "1.11.0",
@@ -46,6 +46,60 @@
       "retryAt": null
     },
     "apps": [
+      {
+        "id": "joolay-bds-database",
+        "name": "BDS Database",
+        "version": "0.13.1",
+        "latest": "0.13.2",
+        "update": true,
+        "state": "ready",
+        "store": {
+          "id": "joolzapp",
+          "name": "JoolzApp",
+          "raw": "joolay"
+        },
+        "mode": "immediate",
+        "hidden": false,
+        "busy": true,
+        "progress": {
+          "phase": "updating",
+          "since": 1796897970914,
+          "pct": 62
+        },
+        "detectedAt": 1796897970912,
+        "result": {
+          "ok": true,
+          "at": 1796738407654,
+          "from": "0.13.0",
+          "to": "0.13.1"
+        },
+        "waiting": false
+      },
+      {
+        "id": "joolay-newsroom",
+        "name": "Newsroom",
+        "version": "1.0.4",
+        "latest": "1.0.5",
+        "update": true,
+        "state": "ready",
+        "store": {
+          "id": "joolzapp",
+          "name": "JoolzApp",
+          "raw": "joolay"
+        },
+        "mode": "immediate",
+        "hidden": false,
+        "busy": false,
+        "progress": null,
+        "detectedAt": 1796897970913,
+        "result": {
+          "ok": true,
+          "at": 1796853885899,
+          "from": "1.0.3",
+          "to": "1.0.4"
+        },
+        "waiting": false
+      },
       {
         "id": "openclaw",
         "name": "OpenClaw",
@@ -131,31 +185,6 @@
         "progress": null,
         "detectedAt": null,
         "result": null,
-        "waiting": false
-      },
-      {
-        "id": "joolay-bds-database",
-        "name": "BDS Database",
-        "version": "0.13.1",
-        "latest": "0.13.1",
-        "update": false,
-        "state": "ready",
-        "store": {
-          "id": "joolzapp",
-          "name": "JoolzApp",
-          "raw": "joolay"
-        },
-        "mode": "immediate",
-        "hidden": false,
-        "busy": false,
-        "progress": null,
-        "detectedAt": null,
-        "result": {
-          "ok": true,
-          "at": 1796738407654,
-          "from": "0.13.0",
-          "to": "0.13.1"
-        },
         "waiting": false
       },
       {
@@ -473,31 +502,6 @@
           "at": 1796475383460,
           "from": "1.5.0",
           "to": "1.5.1"
-        },
-        "waiting": false
-      },
-      {
-        "id": "joolay-newsroom",
-        "name": "Newsroom",
-        "version": "1.0.4",
-        "latest": "1.0.4",
-        "update": false,
-        "state": "ready",
-        "store": {
-          "id": "joolzapp",
-          "name": "JoolzApp",
-          "raw": "joolay"
-        },
-        "mode": "immediate",
-        "hidden": false,
-        "busy": false,
-        "progress": null,
-        "detectedAt": null,
-        "result": {
-          "ok": true,
-          "at": 1796853885899,
-          "from": "1.0.3",
-          "to": "1.0.4"
         },
         "waiting": false
       },
@@ -884,36 +888,21 @@
         }
       ],
       "error": null,
-      "at": 1796897815942
+      "at": 1796897955455
     },
     "check": {
-      "at": 1796897816184,
+      "at": 1796897970913,
       "error": null,
       "registryProc": "appStore.registry",
       "registryCount": 444
     },
     "repo": {
-      "at": 1796897815930,
+      "at": 1796897939973,
       "error": null,
-      "pending": [
-        {
-          "id": "joolay-bds-database",
-          "name": "BDS Database",
-          "repo": "0.13.2",
-          "umbrel": "0.13.1",
-          "kind": "update"
-        },
-        {
-          "id": "joolay-newsroom",
-          "name": "Newsroom",
-          "repo": "1.0.5",
-          "umbrel": "1.0.4",
-          "kind": "update"
-        }
-      ]
+      "pending": []
     },
     "storeRefresh": {
-      "ask": true,
+      "ask": false,
       "phase": "idle",
       "running": false,
       "result": {
@@ -924,6 +913,36 @@
       "removed": false
     },
     "log": [
+      {
+        "t": 1796897970914,
+        "level": "info",
+        "appId": "joolay-bds-database",
+        "message": "Updating BDS Database (detected, updating straight away)…"
+      },
+      {
+        "t": 1796897970913,
+        "level": "info",
+        "appId": "joolay-newsroom",
+        "message": "Update available: Newsroom 1.0.4 → 1.0.5"
+      },
+      {
+        "t": 1796897970912,
+        "level": "info",
+        "appId": "joolay-bds-database",
+        "message": "Update available: BDS Database 0.13.1 → 0.13.2"
+      },
+      {
+        "t": 1796897970912,
+        "level": "ok",
+        "appId": "joolay-newsroom",
+        "message": "umbrelOS now sees Newsroom 1.0.5"
+      },
+      {
+        "t": 1796897970911,
+        "level": "ok",
+        "appId": "joolay-bds-database",
+        "message": "umbrelOS now sees BDS Database 0.13.2"
+      },
       {
         "t": 1796897815931,
         "level": "warn",
@@ -1253,36 +1272,6 @@
         "level": "info",
         "appId": "joolay-newsroom",
         "message": "Update available: Newsroom 1.0.0 → 1.0.1"
-      },
-      {
-        "t": 1796843087415,
-        "level": "ok",
-        "appId": "joolay-newsroom",
-        "message": "umbrelOS now sees Newsroom 1.0.1"
-      },
-      {
-        "t": 1796842965435,
-        "level": "warn",
-        "appId": "joolay-newsroom",
-        "message": "New version on the repo, umbrelOS has not seen it yet: Newsroom 1.0.1 (umbrelOS lists 1.0.0)"
-      },
-      {
-        "t": 1796841565195,
-        "level": "ok",
-        "appId": "joolay-newsroom",
-        "message": "umbrelOS now sees Newsroom 1.0.0"
-      },
-      {
-        "t": 1796841504827,
-        "level": "warn",
-        "appId": "joolay-newsroom",
-        "message": "New app on the repo, umbrelOS has not seen it yet: Newsroom 1.0.0"
-      },
-      {
-        "t": 1796836578362,
-        "level": "info",
-        "appId": null,
-        "message": "Status feed sent after updating Spotify Sync (5 s)"
       }
     ],
     "diagnose": [
