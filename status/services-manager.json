@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-12-10T10:15:02.989Z",
-  "changedAt": "2026-12-10T10:15:02.989Z",
-  "rev": 24394,
-  "sig": "f16beb588f910752920e64c8675dcd27aa6f33fe8caa593e52729d8df2f141ec",
+  "at": "2026-12-10T10:16:03.009Z",
+  "changedAt": "2026-12-10T10:16:03.009Z",
+  "rev": 24395,
+  "sig": "2bc254a7a6ae708857ebd6906d484ae64f5df2e3c797d732112f25017c85cc10",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1796897693269,
+      "at": 1796897753273,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,6 +37,46 @@
         "created": ""
       },
       "proxies": [
+        {
+          "name": "theme-editor",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "listify",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "newsroom",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "app-updater",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "portaladmin",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "open-webui",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "adguard-home",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "diner-bell",
+          "status": "Running",
+          "paused": false
+        },
         {
           "name": "project-tracker",
           "status": "Running",
@@ -186,46 +226,6 @@
           "name": "openclaw",
           "status": "Running",
           "paused": false
-        },
-        {
-          "name": "theme-editor",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "listify",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "newsroom",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "app-updater",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "portaladmin",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "open-webui",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "adguard-home",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "diner-bell",
-          "status": "Running",
-          "paused": false
         }
       ],
       "wanted": [],
@@ -239,8 +239,8 @@
       }
     },
     "summary": {
-      "containers": 41,
-      "running": 41,
+      "containers": 40,
+      "running": 40,
       "problems": []
     },
     "services": [
@@ -551,30 +551,6 @@
             "image": "ghcr.io/joolay/jolly-grocer:1.6.0",
             "state": "running",
             "status": "Up 6 days",
-            "policy": "on-failure",
-            "self": false
-          }
-        ]
-      },
-      {
-        "key": "docker:joolay-joolzjamz",
-        "kind": "docker",
-        "id": "joolay-joolzjamz",
-        "name": "joolay-joolzjamz",
-        "state": "running",
-        "busy": false,
-        "on": true,
-        "autoStart": null,
-        "policy": "on-failure",
-        "pinned": null,
-        "protected": false,
-        "containers": [
-          {
-            "id": "28e4c3424ef8",
-            "name": "joolay-joolzjamz_web_1",
-            "image": "ghcr.io/joolay/joolzjamz:1.1.1",
-            "state": "running",
-            "status": "Up 2 hours",
             "policy": "on-failure",
             "self": false
           }
@@ -1159,7 +1135,7 @@
             "name": "wallos_server_1",
             "image": "bellamy/wallos:6.1.0@sha256:[hidden]",
             "state": "running",
-            "status": "Up 8 hours (healthy)",
+            "status": "Up 9 hours (healthy)",
             "policy": "on-failure",
             "self": false
           }
@@ -1216,26 +1192,11 @@
     ],
     "containers": [
       {
-        "id": "28e4c3424ef8",
-        "name": "joolay-joolzjamz_web_1",
-        "image": "ghcr.io/joolay/joolzjamz:1.1.1",
-        "state": "running",
-        "status": "Up 2 hours",
-        "restartPolicy": "on-failure",
-        "restarts": 0,
-        "exitCode": 0,
-        "oomKilled": false,
-        "startedAt": "2026-12-10T08:22:07.464103875Z",
-        "finishedAt": "0001-01-01T00:00:00Z",
-        "error": "",
-        "problem": false
-      },
-      {
         "id": "82f0b2d89b74",
         "name": "wallos_server_1",
         "image": "bellamy/wallos:6.1.0@sha256:[hidden]",
         "state": "running",
-        "status": "Up 8 hours (healthy)",
+        "status": "Up 9 hours (healthy)",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
