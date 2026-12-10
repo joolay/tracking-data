@@ -1,9 +1,9 @@
 {
   "app": "app-updater",
-  "at": "2026-12-10T04:35:41.989Z",
-  "changedAt": "2026-12-10T04:35:41.989Z",
-  "rev": 10969,
-  "sig": "32666e4e84598db42298f938ca5afe61d04f8eb49f0c37a0ca5767359e82ab88",
+  "at": "2026-12-10T04:36:13.317Z",
+  "changedAt": "2026-12-10T04:36:13.317Z",
+  "rev": 10970,
+  "sig": "e57738f808506196ec0d3f67f385865019a009a41b78fa8b334e7556b80e3e80",
   "seenClaude": 0,
   "data": {
     "version": "1.11.0",
@@ -46,35 +46,6 @@
       "retryAt": null
     },
     "apps": [
-      {
-        "id": "joolay-joolzjamz",
-        "name": "JoolzJamz",
-        "version": "1.0.2",
-        "latest": "1.0.3",
-        "update": true,
-        "state": "ready",
-        "store": {
-          "id": "joolzapp",
-          "name": "JoolzApp",
-          "raw": "joolay"
-        },
-        "mode": "immediate",
-        "hidden": false,
-        "busy": true,
-        "progress": {
-          "phase": "updating",
-          "since": 1796877275073,
-          "pct": 57
-        },
-        "detectedAt": 1796877275072,
-        "result": {
-          "ok": true,
-          "at": 1796853770928,
-          "from": "1.0.1",
-          "to": "1.0.2"
-        },
-        "waiting": false
-      },
       {
         "id": "adguard-home",
         "name": "AdGuard Home",
@@ -350,6 +321,35 @@
         "progress": null,
         "detectedAt": null,
         "result": null,
+        "waiting": false
+      },
+      {
+        "id": "joolay-joolzjamz",
+        "name": "JoolzJamz",
+        "version": "1.0.3",
+        "latest": "1.0.3",
+        "update": false,
+        "state": "ready",
+        "store": {
+          "id": "joolzapp",
+          "name": "JoolzApp",
+          "raw": "joolay"
+        },
+        "mode": "immediate",
+        "hidden": false,
+        "busy": true,
+        "progress": {
+          "phase": "finishing",
+          "since": 1796877275073,
+          "pct": 99
+        },
+        "detectedAt": null,
+        "result": {
+          "ok": true,
+          "at": 1796877372210,
+          "from": "1.0.2",
+          "to": "1.0.3"
+        },
         "waiting": false
       },
       {
@@ -891,13 +891,13 @@
       "at": 1796877214670
     },
     "check": {
-      "at": 1796877275072,
+      "at": 1796877373312,
       "error": null,
       "registryProc": "appStore.registry",
       "registryCount": 442
     },
     "repo": {
-      "at": 1796877214660,
+      "at": 1796877373312,
       "error": null,
       "pending": []
     },
@@ -913,6 +913,12 @@
       "removed": false
     },
     "log": [
+      {
+        "t": 1796877372210,
+        "level": "ok",
+        "appId": "joolay-joolzjamz",
+        "message": "JoolzJamz updated to 1.0.3 (state: ready)"
+      },
       {
         "t": 1796877275073,
         "level": "info",
@@ -1266,12 +1272,6 @@
         "level": "info",
         "appId": "joolay-spotify-sync",
         "message": "Update available: Spotify Sync 1.0.0 → 1.1.0"
-      },
-      {
-        "t": 1796752776155,
-        "level": "ok",
-        "appId": "joolay-spotify-sync",
-        "message": "umbrelOS now sees Spotify Sync 1.1.0"
       }
     ],
     "diagnose": [
