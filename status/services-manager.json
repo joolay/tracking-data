@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-12-10T02:32:01.886Z",
-  "changedAt": "2026-12-10T02:32:01.886Z",
-  "rev": 23941,
-  "sig": "38cd431a8f1a4461307779530c76608b26118c0b79426545b7481412b92d3545",
+  "at": "2026-12-10T02:33:01.865Z",
+  "changedAt": "2026-12-10T02:33:01.865Z",
+  "rev": 23942,
+  "sig": "847aafafa8a2318fb05ba5375c6a231a901df98fded3b26120126cae897abc04",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1796869910340,
+      "at": 1796869970346,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,6 +37,11 @@
         "created": ""
       },
       "proxies": [
+        {
+          "name": "gatekeeper",
+          "status": "Running",
+          "paused": false
+        },
         {
           "name": "ollama",
           "status": "Running",
@@ -224,11 +229,6 @@
         },
         {
           "name": "neighbourhood-watch",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "gatekeeper",
           "status": "Running",
           "paused": false
         }
@@ -579,7 +579,7 @@
             "name": "joolay-joolzjamz_web_1",
             "image": "ghcr.io/joolay/joolzjamz:1.0.2",
             "state": "running",
-            "status": "Up 4 hours",
+            "status": "Up 5 hours",
             "policy": "on-failure",
             "self": false
           }
@@ -1188,7 +1188,7 @@
             "name": "wallos_server_1",
             "image": "bellamy/wallos:6.1.0@sha256:[hidden]",
             "state": "running",
-            "status": "Up 46 minutes (healthy)",
+            "status": "Up 47 minutes (healthy)",
             "policy": "on-failure",
             "self": false
           }
@@ -1249,7 +1249,7 @@
         "name": "wallos_server_1",
         "image": "bellamy/wallos:6.1.0@sha256:[hidden]",
         "state": "running",
-        "status": "Up 46 minutes (healthy)",
+        "status": "Up 47 minutes (healthy)",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
@@ -1280,7 +1280,7 @@
         "name": "joolay-joolzjamz_web_1",
         "image": "ghcr.io/joolay/joolzjamz:1.0.2",
         "state": "running",
-        "status": "Up 4 hours",
+        "status": "Up 5 hours",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
