@@ -1,9 +1,9 @@
 {
   "app": "app-updater",
-  "at": "2026-12-10T04:31:41.981Z",
-  "changedAt": "2026-12-10T04:31:41.981Z",
-  "rev": 10967,
-  "sig": "56fc2af726b782e90d7bade8bceecae2de07634ca7ae7a0b2f9dd59424366eb0",
+  "at": "2026-12-10T04:34:41.986Z",
+  "changedAt": "2026-12-10T04:34:41.986Z",
+  "rev": 10968,
+  "sig": "da04d562fd2b949f67e2b0a075830de0b5c361b07872c87d6354a90f1467dac7",
   "seenClaude": 0,
   "data": {
     "version": "1.11.0",
@@ -46,6 +46,35 @@
       "retryAt": null
     },
     "apps": [
+      {
+        "id": "joolay-joolzjamz",
+        "name": "JoolzJamz",
+        "version": "1.0.2",
+        "latest": "1.0.3",
+        "update": true,
+        "state": "ready",
+        "store": {
+          "id": "joolzapp",
+          "name": "JoolzApp",
+          "raw": "joolay"
+        },
+        "mode": "immediate",
+        "hidden": false,
+        "busy": true,
+        "progress": {
+          "phase": "updating",
+          "since": 1796877275073,
+          "pct": 99
+        },
+        "detectedAt": 1796877275072,
+        "result": {
+          "ok": true,
+          "at": 1796853770928,
+          "from": "1.0.1",
+          "to": "1.0.2"
+        },
+        "waiting": false
+      },
       {
         "id": "adguard-home",
         "name": "AdGuard Home",
@@ -321,31 +350,6 @@
         "progress": null,
         "detectedAt": null,
         "result": null,
-        "waiting": false
-      },
-      {
-        "id": "joolay-joolzjamz",
-        "name": "JoolzJamz",
-        "version": "1.0.2",
-        "latest": "1.0.2",
-        "update": false,
-        "state": "ready",
-        "store": {
-          "id": "joolzapp",
-          "name": "JoolzApp",
-          "raw": "joolay"
-        },
-        "mode": "immediate",
-        "hidden": false,
-        "busy": false,
-        "progress": null,
-        "detectedAt": null,
-        "result": {
-          "ok": true,
-          "at": 1796853770928,
-          "from": "1.0.1",
-          "to": "1.0.2"
-        },
         "waiting": false
       },
       {
@@ -884,29 +888,21 @@
         }
       ],
       "error": null,
-      "at": 1796877092922
+      "at": 1796877214670
     },
     "check": {
-      "at": 1796877093177,
+      "at": 1796877275072,
       "error": null,
       "registryProc": "appStore.registry",
       "registryCount": 442
     },
     "repo": {
-      "at": 1796877092803,
+      "at": 1796877214660,
       "error": null,
-      "pending": [
-        {
-          "id": "joolay-joolzjamz",
-          "name": "JoolzJamz",
-          "repo": "1.0.3",
-          "umbrel": "1.0.2",
-          "kind": "update"
-        }
-      ]
+      "pending": []
     },
     "storeRefresh": {
-      "ask": true,
+      "ask": false,
       "phase": "idle",
       "running": false,
       "result": {
@@ -917,6 +913,24 @@
       "removed": false
     },
     "log": [
+      {
+        "t": 1796877275073,
+        "level": "info",
+        "appId": "joolay-joolzjamz",
+        "message": "Updating JoolzJamz (detected, updating straight away)…"
+      },
+      {
+        "t": 1796877275072,
+        "level": "info",
+        "appId": "joolay-joolzjamz",
+        "message": "Update available: JoolzJamz 1.0.2 → 1.0.3"
+      },
+      {
+        "t": 1796877275071,
+        "level": "ok",
+        "appId": "joolay-joolzjamz",
+        "message": "umbrelOS now sees JoolzJamz 1.0.3"
+      },
       {
         "t": 1796877092803,
         "level": "warn",
@@ -1258,24 +1272,6 @@
         "level": "ok",
         "appId": "joolay-spotify-sync",
         "message": "umbrelOS now sees Spotify Sync 1.1.0"
-      },
-      {
-        "t": 1796752715784,
-        "level": "warn",
-        "appId": "joolay-spotify-sync",
-        "message": "New version on the repo, umbrelOS has not seen it yet: Spotify Sync 1.1.0 (umbrelOS lists 1.0.0)"
-      },
-      {
-        "t": 1796747723450,
-        "level": "ok",
-        "appId": "joolay-spotify-sync",
-        "message": "umbrelOS now sees Spotify Sync 1.0.0"
-      },
-      {
-        "t": 1796747601769,
-        "level": "warn",
-        "appId": "joolay-spotify-sync",
-        "message": "New app on the repo, umbrelOS has not seen it yet: Spotify Sync 1.0.0"
       }
     ],
     "diagnose": [
