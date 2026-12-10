@@ -1,9 +1,9 @@
 {
   "app": "app-updater",
-  "at": "2026-12-10T01:31:41.992Z",
-  "changedAt": "2026-12-09T22:31:41.421Z",
-  "rev": 10959,
-  "sig": "1cbdf309b073d2f6d0cdb601d559fdd01c2f87950bc5ac01dbc6d38b88e1c145",
+  "at": "2026-12-10T01:45:07.836Z",
+  "changedAt": "2026-12-10T01:45:07.836Z",
+  "rev": 10960,
+  "sig": "d3168b10b8eaf0942c8cbcfbe4ed3b53e534fd191d96a05c18a28c66e757eed3",
   "seenClaude": 0,
   "data": {
     "version": "1.11.0",
@@ -809,8 +809,8 @@
       {
         "id": "wallos",
         "name": "Wallos",
-        "version": "6.0.1",
-        "latest": "6.0.1",
+        "version": "6.1.0",
+        "latest": "6.1.0",
         "update": false,
         "state": "ready",
         "store": {
@@ -819,14 +819,18 @@
         },
         "mode": "nightly",
         "hidden": false,
-        "busy": false,
-        "progress": null,
+        "busy": true,
+        "progress": {
+          "phase": "finishing",
+          "since": 1796867095463,
+          "pct": 99
+        },
         "detectedAt": null,
         "result": {
           "ok": true,
-          "at": 1796606904063,
-          "from": "5.13.0",
-          "to": "5.13.1"
+          "at": 1796867107592,
+          "from": "6.0.1",
+          "to": "6.1.0"
         },
         "waiting": false
       },
@@ -909,16 +913,16 @@
         }
       ],
       "error": null,
-      "at": 1796866244071
+      "at": 1796867034267
     },
     "check": {
-      "at": 1796866244305,
+      "at": 1796867107830,
       "error": null,
       "registryProc": "appStore.registry",
       "registryCount": 441
     },
     "repo": {
-      "at": 1796866244062,
+      "at": 1796867095420,
       "error": null,
       "pending": []
     },
@@ -934,6 +938,24 @@
       "removed": false
     },
     "log": [
+      {
+        "t": 1796867107592,
+        "level": "ok",
+        "appId": "wallos",
+        "message": "Wallos updated to 6.1.0 (state: ready)"
+      },
+      {
+        "t": 1796867095463,
+        "level": "info",
+        "appId": "wallos",
+        "message": "Updating Wallos (nightly window)…"
+      },
+      {
+        "t": 1796867095421,
+        "level": "info",
+        "appId": "wallos",
+        "message": "Update available: Wallos 6.0.1 → 6.1.0"
+      },
       {
         "t": 1796855106938,
         "level": "ok",
@@ -1275,24 +1297,6 @@
         "level": "ok",
         "appId": "joolay-bds-database",
         "message": "BDS Database updated to 0.13.1 (state: ready)"
-      },
-      {
-        "t": 1796738394082,
-        "level": "info",
-        "appId": "joolay-bds-database",
-        "message": "Updating BDS Database (detected, updating straight away)…"
-      },
-      {
-        "t": 1796738394082,
-        "level": "info",
-        "appId": "joolay-bds-database",
-        "message": "Update available: BDS Database 0.13.0 → 0.13.1"
-      },
-      {
-        "t": 1796738394081,
-        "level": "ok",
-        "appId": "joolay-bds-database",
-        "message": "umbrelOS now sees BDS Database 0.13.1"
       }
     ],
     "diagnose": [
