@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-12-10T04:36:02.015Z",
-  "changedAt": "2026-12-10T04:36:02.015Z",
-  "rev": 24062,
-  "sig": "06f9a28e49203b4429ba332eab47eafda855a2f7a94707dc4ccba2b4abbcea3f",
+  "at": "2026-12-10T04:37:02.028Z",
+  "changedAt": "2026-12-10T04:37:02.028Z",
+  "rev": 24063,
+  "sig": "6c41e7342de364de2ff17720242219da137308ec509f1cc8a9b0fd170683df9a",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1796877351075,
+      "at": 1796877411079,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,6 +37,21 @@
         "created": ""
       },
       "proxies": [
+        {
+          "name": "tv-remote",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "neighbourhood-watch",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "gatekeeper",
+          "status": "Running",
+          "paused": false
+        },
         {
           "name": "ollama",
           "status": "Running",
@@ -211,21 +226,6 @@
           "name": "jolly-grocer",
           "status": "Running",
           "paused": false
-        },
-        {
-          "name": "tv-remote",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "neighbourhood-watch",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "gatekeeper",
-          "status": "Running",
-          "paused": false
         }
       ],
       "wanted": [],
@@ -239,8 +239,8 @@
       }
     },
     "summary": {
-      "containers": 40,
-      "running": 40,
+      "containers": 41,
+      "running": 41,
       "problems": []
     },
     "services": [
@@ -551,6 +551,30 @@
             "image": "ghcr.io/joolay/jolly-grocer:1.6.0",
             "state": "running",
             "status": "Up 6 days",
+            "policy": "on-failure",
+            "self": false
+          }
+        ]
+      },
+      {
+        "key": "docker:joolay-joolzjamz",
+        "kind": "docker",
+        "id": "joolay-joolzjamz",
+        "name": "joolay-joolzjamz",
+        "state": "running",
+        "busy": false,
+        "on": true,
+        "autoStart": null,
+        "policy": "on-failure",
+        "pinned": null,
+        "protected": false,
+        "containers": [
+          {
+            "id": "5f98a608cf5d",
+            "name": "joolay-joolzjamz_web_1",
+            "image": "ghcr.io/joolay/joolzjamz:1.0.3",
+            "state": "running",
+            "status": "Up 51 seconds",
             "policy": "on-failure",
             "self": false
           }
@@ -1191,6 +1215,21 @@
       }
     ],
     "containers": [
+      {
+        "id": "5f98a608cf5d",
+        "name": "joolay-joolzjamz_web_1",
+        "image": "ghcr.io/joolay/joolzjamz:1.0.3",
+        "state": "running",
+        "status": "Up 51 seconds",
+        "restartPolicy": "on-failure",
+        "restarts": 0,
+        "exitCode": 0,
+        "oomKilled": false,
+        "startedAt": "2026-12-10T04:36:10.225321055Z",
+        "finishedAt": "0001-01-01T00:00:00Z",
+        "error": "",
+        "problem": false
+      },
       {
         "id": "82f0b2d89b74",
         "name": "wallos_server_1",
