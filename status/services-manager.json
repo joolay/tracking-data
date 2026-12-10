@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-12-10T08:21:02.564Z",
-  "changedAt": "2026-12-10T08:21:02.564Z",
-  "rev": 24283,
-  "sig": "a464b399c4830ef9facbda733ca6397e3ea494b35d7d8c25d61609e12e7d0f48",
+  "at": "2026-12-10T08:22:02.569Z",
+  "changedAt": "2026-12-10T08:22:02.569Z",
+  "rev": 24284,
+  "sig": "108ff95af84841b865cc7dbc1c3245d3d9c06dfeba8132723a83380b7a36aa35",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1796890852459,
+      "at": 1796890912467,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,6 +37,26 @@
         "created": ""
       },
       "proxies": [
+        {
+          "name": "port-master",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "home-assistant",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "joolztv",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "joolzapp",
+          "status": "Running",
+          "paused": false
+        },
         {
           "name": "webcheck",
           "status": "Running",
@@ -206,26 +226,6 @@
           "name": "bds-payroll",
           "status": "Running",
           "paused": false
-        },
-        {
-          "name": "port-master",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "home-assistant",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "joolztv",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "joolzapp",
-          "status": "Running",
-          "paused": false
         }
       ],
       "wanted": [],
@@ -239,8 +239,8 @@
       }
     },
     "summary": {
-      "containers": 41,
-      "running": 41,
+      "containers": 40,
+      "running": 40,
       "problems": []
     },
     "services": [
@@ -551,30 +551,6 @@
             "image": "ghcr.io/joolay/jolly-grocer:1.6.0",
             "state": "running",
             "status": "Up 6 days",
-            "policy": "on-failure",
-            "self": false
-          }
-        ]
-      },
-      {
-        "key": "docker:joolay-joolzjamz",
-        "kind": "docker",
-        "id": "joolay-joolzjamz",
-        "name": "joolay-joolzjamz",
-        "state": "running",
-        "busy": false,
-        "on": true,
-        "autoStart": null,
-        "policy": "on-failure",
-        "pinned": null,
-        "protected": false,
-        "containers": [
-          {
-            "id": "7158b7fa8ca9",
-            "name": "joolay-joolzjamz_web_1",
-            "image": "ghcr.io/joolay/joolzjamz:1.1.0",
-            "state": "running",
-            "status": "Up About an hour",
             "policy": "on-failure",
             "self": false
           }
@@ -1215,21 +1191,6 @@
       }
     ],
     "containers": [
-      {
-        "id": "7158b7fa8ca9",
-        "name": "joolay-joolzjamz_web_1",
-        "image": "ghcr.io/joolay/joolzjamz:1.1.0",
-        "state": "running",
-        "status": "Up About an hour",
-        "restartPolicy": "on-failure",
-        "restarts": 0,
-        "exitCode": 0,
-        "oomKilled": false,
-        "startedAt": "2026-12-10T07:02:04.955946613Z",
-        "finishedAt": "0001-01-01T00:00:00Z",
-        "error": "",
-        "problem": false
-      },
       {
         "id": "82f0b2d89b74",
         "name": "wallos_server_1",
