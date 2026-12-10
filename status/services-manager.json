@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-12-10T10:16:03.009Z",
-  "changedAt": "2026-12-10T10:16:03.009Z",
-  "rev": 24395,
-  "sig": "2bc254a7a6ae708857ebd6906d484ae64f5df2e3c797d732112f25017c85cc10",
+  "at": "2026-12-10T10:17:02.997Z",
+  "changedAt": "2026-12-10T10:17:02.997Z",
+  "rev": 24396,
+  "sig": "cef39236a82cab9f9243ebb39b7aff0e3117737c5a2019bcb1883f7f66598851",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1796897753273,
+      "at": 1796897813275,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,6 +37,81 @@
         "created": ""
       },
       "proxies": [
+        {
+          "name": "yuvomi",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "kiosk-manager",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "bds-database",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "bds-payroll",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "port-master",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "home-assistant",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "joolztv",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "joolzapp",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "webcheck",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "cctv",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "shutterworth",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "atvloadly",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "wallos",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "anything-llm",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "openclaw",
+          "status": "Running",
+          "paused": false
+        },
         {
           "name": "theme-editor",
           "status": "Running",
@@ -151,81 +226,6 @@
           "name": "whatsapp-triage",
           "status": "Running",
           "paused": false
-        },
-        {
-          "name": "yuvomi",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "kiosk-manager",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "bds-database",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "bds-payroll",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "port-master",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "home-assistant",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "joolztv",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "joolzapp",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "webcheck",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "cctv",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "shutterworth",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "atvloadly",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "wallos",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "anything-llm",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "openclaw",
-          "status": "Running",
-          "paused": false
         }
       ],
       "wanted": [],
@@ -239,8 +239,8 @@
       }
     },
     "summary": {
-      "containers": 40,
-      "running": 40,
+      "containers": 41,
+      "running": 41,
       "problems": []
     },
     "services": [
@@ -551,6 +551,30 @@
             "image": "ghcr.io/joolay/jolly-grocer:1.6.0",
             "state": "running",
             "status": "Up 6 days",
+            "policy": "on-failure",
+            "self": false
+          }
+        ]
+      },
+      {
+        "key": "docker:joolay-joolzjamz",
+        "kind": "docker",
+        "id": "joolay-joolzjamz",
+        "name": "joolay-joolzjamz",
+        "state": "running",
+        "busy": false,
+        "on": true,
+        "autoStart": null,
+        "policy": "on-failure",
+        "pinned": null,
+        "protected": false,
+        "containers": [
+          {
+            "id": "1c4b115219b1",
+            "name": "joolay-joolzjamz_web_1",
+            "image": "ghcr.io/joolay/joolzjamz:1.1.2",
+            "state": "running",
+            "status": "Up 41 seconds",
             "policy": "on-failure",
             "self": false
           }
@@ -1191,6 +1215,21 @@
       }
     ],
     "containers": [
+      {
+        "id": "1c4b115219b1",
+        "name": "joolay-joolzjamz_web_1",
+        "image": "ghcr.io/joolay/joolzjamz:1.1.2",
+        "state": "running",
+        "status": "Up 41 seconds",
+        "restartPolicy": "on-failure",
+        "restarts": 0,
+        "exitCode": 0,
+        "oomKilled": false,
+        "startedAt": "2026-12-10T10:16:21.90827783Z",
+        "finishedAt": "0001-01-01T00:00:00Z",
+        "error": "",
+        "problem": false
+      },
       {
         "id": "82f0b2d89b74",
         "name": "wallos_server_1",
