@@ -1,9 +1,9 @@
 {
   "app": "app-updater",
-  "at": "2026-12-10T13:44:48.621Z",
-  "changedAt": "2026-12-10T13:44:48.621Z",
-  "rev": 10989,
-  "sig": "12dadaa5fb8d1a7a3f616128e74173037a2f1de9d97612c53d7f58d3f7da8c9c",
+  "at": "2026-12-10T13:45:29.357Z",
+  "changedAt": "2026-12-10T13:45:29.357Z",
+  "rev": 10990,
+  "sig": "fbe3868eb7af5ca98acc44fcc9ad1b3aced8f2bb25cf4943595354825ed8017f",
   "seenClaude": 0,
   "data": {
     "version": "1.11.0",
@@ -46,35 +46,6 @@
       "retryAt": null
     },
     "apps": [
-      {
-        "id": "joolay-bds-database",
-        "name": "BDS Database",
-        "version": "0.13.2",
-        "latest": "0.14.0",
-        "update": true,
-        "state": "ready",
-        "store": {
-          "id": "joolzapp",
-          "name": "JoolzApp",
-          "raw": "joolay"
-        },
-        "mode": "immediate",
-        "hidden": false,
-        "busy": true,
-        "progress": {
-          "phase": "updating",
-          "since": 1796910267360,
-          "pct": 99
-        },
-        "detectedAt": 1796910267337,
-        "result": {
-          "ok": true,
-          "at": 1796897987551,
-          "from": "0.13.1",
-          "to": "0.13.2"
-        },
-        "waiting": false
-      },
       {
         "id": "openclaw",
         "name": "OpenClaw",
@@ -160,6 +131,31 @@
         "progress": null,
         "detectedAt": null,
         "result": null,
+        "waiting": false
+      },
+      {
+        "id": "joolay-bds-database",
+        "name": "BDS Database",
+        "version": "0.14.0",
+        "latest": "0.14.0",
+        "update": false,
+        "state": "ready",
+        "store": {
+          "id": "joolzapp",
+          "name": "JoolzApp",
+          "raw": "joolay"
+        },
+        "mode": "immediate",
+        "hidden": false,
+        "busy": false,
+        "progress": null,
+        "detectedAt": null,
+        "result": {
+          "ok": true,
+          "at": 1796910293834,
+          "from": "0.13.2",
+          "to": "0.14.0"
+        },
         "waiting": false
       },
       {
@@ -888,10 +884,10 @@
         }
       ],
       "error": null,
-      "at": 1796910205687
+      "at": 1796910326715
     },
     "check": {
-      "at": 1796910267359,
+      "at": 1796910327093,
       "error": null,
       "registryProc": "appStore.registry",
       "registryCount": 444
@@ -913,6 +909,18 @@
       "removed": false
     },
     "log": [
+      {
+        "t": 1796910294343,
+        "level": "info",
+        "appId": null,
+        "message": "Status feed sent after updating BDS Database (0 s)"
+      },
+      {
+        "t": 1796910293834,
+        "level": "ok",
+        "appId": "joolay-bds-database",
+        "message": "BDS Database updated to 0.14.0 (state: ready)"
+      },
       {
         "t": 1796910267360,
         "level": "info",
@@ -1260,18 +1268,6 @@
         "level": "info",
         "appId": "joolay-newsroom",
         "message": "Update available: Newsroom 1.0.2 → 1.0.3"
-      },
-      {
-        "t": 1796845579071,
-        "level": "info",
-        "appId": null,
-        "message": "Status feed sent after updating Spotify Sync (3 s)"
-      },
-      {
-        "t": 1796845574937,
-        "level": "ok",
-        "appId": "joolay-spotify-sync",
-        "message": "Spotify Sync updated to 1.5.1 (state: ready)"
       }
     ],
     "diagnose": [
