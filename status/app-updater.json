@@ -1,9 +1,9 @@
 {
   "app": "app-updater",
-  "at": "2026-12-10T08:20:42.507Z",
-  "changedAt": "2026-12-10T08:20:42.507Z",
-  "rev": 10979,
-  "sig": "dec5e85ec8990351d125a0759dfb0c1b54abdb354054c619f48a35bc52f68a4e",
+  "at": "2026-12-10T08:22:09.704Z",
+  "changedAt": "2026-12-10T08:22:09.704Z",
+  "rev": 10980,
+  "sig": "fd75f524c9038f650e22a8e377c8348e59883f7cb96db08e48c917f73734969c",
   "seenClaude": 0,
   "data": {
     "version": "1.11.0",
@@ -46,35 +46,6 @@
       "retryAt": null
     },
     "apps": [
-      {
-        "id": "joolay-joolzjamz",
-        "name": "JoolzJamz",
-        "version": "1.1.0",
-        "latest": "1.1.1",
-        "update": true,
-        "state": "ready",
-        "store": {
-          "id": "joolzapp",
-          "name": "JoolzApp",
-          "raw": "joolay"
-        },
-        "mode": "immediate",
-        "hidden": false,
-        "busy": true,
-        "progress": {
-          "phase": "updating",
-          "since": 1796890818556,
-          "pct": 99
-        },
-        "detectedAt": 1796890818553,
-        "result": {
-          "ok": true,
-          "at": 1796886126395,
-          "from": "1.0.3",
-          "to": "1.1.0"
-        },
-        "waiting": false
-      },
       {
         "id": "openclaw",
         "name": "OpenClaw",
@@ -374,6 +345,35 @@
         "progress": null,
         "detectedAt": null,
         "result": null,
+        "waiting": false
+      },
+      {
+        "id": "joolay-joolzjamz",
+        "name": "JoolzJamz",
+        "version": "1.1.1",
+        "latest": "1.1.1",
+        "update": false,
+        "state": "ready",
+        "store": {
+          "id": "joolzapp",
+          "name": "JoolzApp",
+          "raw": "joolay"
+        },
+        "mode": "immediate",
+        "hidden": false,
+        "busy": true,
+        "progress": {
+          "phase": "finishing",
+          "since": 1796890818556,
+          "pct": 99
+        },
+        "detectedAt": null,
+        "result": {
+          "ok": true,
+          "at": 1796890928921,
+          "from": "1.1.0",
+          "to": "1.1.1"
+        },
         "waiting": false
       },
       {
@@ -891,7 +891,7 @@
       "at": 1796890757391
     },
     "check": {
-      "at": 1796890818554,
+      "at": 1796890929700,
       "error": null,
       "registryProc": "appStore.registry",
       "registryCount": 444
@@ -913,6 +913,12 @@
       "removed": false
     },
     "log": [
+      {
+        "t": 1796890928921,
+        "level": "ok",
+        "appId": "joolay-joolzjamz",
+        "message": "JoolzJamz updated to 1.1.1 (state: ready)"
+      },
       {
         "t": 1796890818556,
         "level": "info",
@@ -1266,12 +1272,6 @@
         "level": "info",
         "appId": "joolay-spotify-sync",
         "message": "Update available: Spotify Sync 1.4.1 → 1.4.2"
-      },
-      {
-        "t": 1796815176145,
-        "level": "info",
-        "appId": "wallos",
-        "message": "Update available: Wallos 5.13.1 → 6.0.1"
       }
     ],
     "diagnose": [
