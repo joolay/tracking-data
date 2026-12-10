@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-12-10T08:22:02.569Z",
-  "changedAt": "2026-12-10T08:22:02.569Z",
-  "rev": 24284,
-  "sig": "108ff95af84841b865cc7dbc1c3245d3d9c06dfeba8132723a83380b7a36aa35",
+  "at": "2026-12-10T08:23:02.551Z",
+  "changedAt": "2026-12-10T08:23:02.551Z",
+  "rev": 24285,
+  "sig": "5221de5030302463c6636471b21b4280dad47934c9c57cfd4dfca00a8b4660a8",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1796890912467,
+      "at": 1796890972476,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,6 +37,26 @@
         "created": ""
       },
       "proxies": [
+        {
+          "name": "yuvomi",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "kiosk-manager",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "bds-database",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "bds-payroll",
+          "status": "Running",
+          "paused": false
+        },
         {
           "name": "port-master",
           "status": "Running",
@@ -206,26 +226,6 @@
           "name": "whatsapp-triage",
           "status": "Running",
           "paused": false
-        },
-        {
-          "name": "yuvomi",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "kiosk-manager",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "bds-database",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "bds-payroll",
-          "status": "Running",
-          "paused": false
         }
       ],
       "wanted": [],
@@ -239,8 +239,8 @@
       }
     },
     "summary": {
-      "containers": 40,
-      "running": 40,
+      "containers": 41,
+      "running": 41,
       "problems": []
     },
     "services": [
@@ -551,6 +551,30 @@
             "image": "ghcr.io/joolay/jolly-grocer:1.6.0",
             "state": "running",
             "status": "Up 6 days",
+            "policy": "on-failure",
+            "self": false
+          }
+        ]
+      },
+      {
+        "key": "docker:joolay-joolzjamz",
+        "kind": "docker",
+        "id": "joolay-joolzjamz",
+        "name": "joolay-joolzjamz",
+        "state": "running",
+        "busy": false,
+        "on": true,
+        "autoStart": null,
+        "policy": "on-failure",
+        "pinned": null,
+        "protected": false,
+        "containers": [
+          {
+            "id": "28e4c3424ef8",
+            "name": "joolay-joolzjamz_web_1",
+            "image": "ghcr.io/joolay/joolzjamz:1.1.1",
+            "state": "running",
+            "status": "Up 55 seconds",
             "policy": "on-failure",
             "self": false
           }
@@ -1191,6 +1215,21 @@
       }
     ],
     "containers": [
+      {
+        "id": "28e4c3424ef8",
+        "name": "joolay-joolzjamz_web_1",
+        "image": "ghcr.io/joolay/joolzjamz:1.1.1",
+        "state": "running",
+        "status": "Up 55 seconds",
+        "restartPolicy": "on-failure",
+        "restarts": 0,
+        "exitCode": 0,
+        "oomKilled": false,
+        "startedAt": "2026-12-10T08:22:07.464103875Z",
+        "finishedAt": "0001-01-01T00:00:00Z",
+        "error": "",
+        "problem": false
+      },
       {
         "id": "82f0b2d89b74",
         "name": "wallos_server_1",
