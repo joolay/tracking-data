@@ -1,9 +1,9 @@
 {
   "app": "routing-reporter",
-  "at": "2026-12-10T03:20:14.065Z",
-  "changedAt": "2026-12-10T03:20:14.065Z",
-  "rev": 23185,
-  "sig": "de89ab5769d47c93cd8197e1e4f19a7255775778be508169e1e18c227fea8f28",
+  "at": "2026-12-10T03:21:14.064Z",
+  "changedAt": "2026-12-10T03:21:14.064Z",
+  "rev": 23186,
+  "sig": "4a153f882eb8e57158d9ff8d8fedc15388066b1d609e3f66a5ec58d27bc7db76",
   "seenClaude": 0,
   "data": {
     "tsdproxy": {
@@ -17,42 +17,6 @@
       "pausedByPortMaster": [],
       "writeError": "",
       "proxies": [
-        {
-          "name": "atvloadly",
-          "status": "Running"
-        },
-        {
-          "name": "wallos",
-          "status": "Running"
-        },
-        {
-          "name": "anything-llm",
-          "status": "Running"
-        },
-        {
-          "name": "openclaw",
-          "status": "Running"
-        },
-        {
-          "name": "theme-editor",
-          "status": "Running"
-        },
-        {
-          "name": "listify",
-          "status": "Running"
-        },
-        {
-          "name": "spotify-sync",
-          "status": "Running"
-        },
-        {
-          "name": "newsroom",
-          "status": "Running"
-        },
-        {
-          "name": "app-updater",
-          "status": "Running"
-        },
         {
           "name": "portaladmin",
           "status": "Running"
@@ -172,17 +136,51 @@
         {
           "name": "shutterworth",
           "status": "Running"
+        },
+        {
+          "name": "atvloadly",
+          "status": "Running"
+        },
+        {
+          "name": "wallos",
+          "status": "Running"
+        },
+        {
+          "name": "anything-llm",
+          "status": "Running"
+        },
+        {
+          "name": "openclaw",
+          "status": "Running"
+        },
+        {
+          "name": "theme-editor",
+          "status": "Running"
+        },
+        {
+          "name": "listify",
+          "status": "Running"
+        },
+        {
+          "name": "newsroom",
+          "status": "Running"
+        },
+        {
+          "name": "app-updater",
+          "status": "Running"
         }
       ]
     },
     "names": {
       "auto": true,
-      "keptByPortMaster": 38,
+      "keptByPortMaster": 37,
       "withoutName": 0,
       "problems": [],
       "lastError": "",
       "note": "",
-      "fixed": []
+      "fixed": [
+        "Dropped the name spotify-sync: joolay-spotify-sync is not installed any more."
+      ]
     },
     "intervalMin": 5,
     "config": {
@@ -505,20 +503,6 @@
         "port": 3938,
         "app": "joolay-bds-payroll",
         "name": "Payroll & Leave",
-        "kind": "published",
-        "state": "up"
-      },
-      {
-        "port": 3939,
-        "app": "joolay-spotify-sync",
-        "name": "Spotify Sync",
-        "kind": "app",
-        "state": "up"
-      },
-      {
-        "port": 3940,
-        "app": "joolay-spotify-sync",
-        "name": "Spotify Sync",
         "kind": "published",
         "state": "up"
       },
@@ -1877,56 +1861,6 @@
             "status": 200,
             "error": "",
             "since": 1796325291448
-          }
-        ]
-      },
-      {
-        "id": "joolay-spotify-sync",
-        "name": "Spotify Sync",
-        "version": "1.5.1",
-        "joolzapp": true,
-        "portal": "locked",
-        "port": 3939,
-        "hostPorts": [
-          3940
-        ],
-        "published": "tailnet",
-        "routes": [
-          {
-            "key": "lan",
-            "url": "http://host.docker.internal:3939/",
-            "state": "up",
-            "ignored": false,
-            "status": 200,
-            "error": "",
-            "since": 1796849389696
-          },
-          {
-            "key": "local",
-            "url": "http://umbrel.local:3939/",
-            "state": "up",
-            "ignored": false,
-            "status": 200,
-            "error": "",
-            "since": 1796849389699
-          },
-          {
-            "key": "tailscale",
-            "url": "http://100.118.10.62:3939/",
-            "state": "up",
-            "ignored": false,
-            "status": 200,
-            "error": "",
-            "since": 1796849389711
-          },
-          {
-            "key": "name",
-            "url": "https://spotify-sync.macaw-chroma.ts.net/",
-            "state": "up",
-            "ignored": false,
-            "status": 200,
-            "error": "",
-            "since": 1796849389913
           }
         ]
       },
