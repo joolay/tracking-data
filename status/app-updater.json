@@ -1,9 +1,9 @@
 {
   "app": "app-updater",
-  "at": "2026-12-10T08:02:42.390Z",
-  "changedAt": "2026-12-10T07:02:42.089Z",
-  "rev": 10977,
-  "sig": "06511e70b6930054b49ea3e0a56d8823d4c9a620b48e262eeb141611cf17edad",
+  "at": "2026-12-10T08:15:42.481Z",
+  "changedAt": "2026-12-10T08:15:42.481Z",
+  "rev": 10978,
+  "sig": "3940b42f309207b00fac38c0d17f0a31d7484f5d69afc57f685a4448ac1d808f",
   "seenClaude": 0,
   "data": {
     "version": "1.11.0",
@@ -46,6 +46,30 @@
       "retryAt": null
     },
     "apps": [
+      {
+        "id": "openclaw",
+        "name": "OpenClaw",
+        "version": "2026.12.4",
+        "latest": "2026.12.7",
+        "update": true,
+        "state": "ready",
+        "store": {
+          "id": "umbrel",
+          "name": "Umbrel"
+        },
+        "mode": "nightly",
+        "hidden": false,
+        "busy": false,
+        "progress": null,
+        "detectedAt": 1796890510533,
+        "result": {
+          "ok": true,
+          "at": 1796693760530,
+          "from": "2026.12.2",
+          "to": "2026.12.4"
+        },
+        "waiting": true
+      },
       {
         "id": "adguard-home",
         "name": "AdGuard Home",
@@ -526,30 +550,6 @@
         "waiting": false
       },
       {
-        "id": "openclaw",
-        "name": "OpenClaw",
-        "version": "2026.12.4",
-        "latest": "2026.12.4",
-        "update": false,
-        "state": "ready",
-        "store": {
-          "id": "umbrel",
-          "name": "Umbrel"
-        },
-        "mode": "nightly",
-        "hidden": false,
-        "busy": false,
-        "progress": null,
-        "detectedAt": null,
-        "result": {
-          "ok": true,
-          "at": 1796693760530,
-          "from": "2026.12.2",
-          "to": "2026.12.4"
-        },
-        "waiting": false
-      },
-      {
         "id": "paperclip",
         "name": "Paperclip",
         "version": "2026.1106.0",
@@ -884,16 +884,16 @@
         }
       ],
       "error": null,
-      "at": 1796889720282
+      "at": 1796890541295
     },
     "check": {
-      "at": 1796889720503,
+      "at": 1796890541529,
       "error": null,
       "registryProc": "appStore.registry",
       "registryCount": 444
     },
     "repo": {
-      "at": 1796889720262,
+      "at": 1796890450018,
       "error": null,
       "pending": []
     },
@@ -909,6 +909,12 @@
       "removed": false
     },
     "log": [
+      {
+        "t": 1796890510533,
+        "level": "info",
+        "appId": "openclaw",
+        "message": "Update available: OpenClaw 2026.12.4 → 2026.12.7"
+      },
       {
         "t": 1796886129470,
         "level": "info",
@@ -1262,12 +1268,6 @@
         "level": "info",
         "appId": "joolay-spotify-sync",
         "message": "Update available: Spotify Sync 1.4.0 → 1.4.1"
-      },
-      {
-        "t": 1796758817560,
-        "level": "info",
-        "appId": "joolay-spotify-sync",
-        "message": "Update available: Spotify Sync 1.3.0 → 1.4.0"
       }
     ],
     "diagnose": [
