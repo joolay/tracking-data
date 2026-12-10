@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-12-10T04:35:02.025Z",
-  "changedAt": "2026-12-10T04:35:02.025Z",
-  "rev": 24061,
-  "sig": "0df4b48690a1ceada52c1208c1fbf9a853b6bbc0c28a0d91f2a0d07b1ac5e426",
+  "at": "2026-12-10T04:36:02.015Z",
+  "changedAt": "2026-12-10T04:36:02.015Z",
+  "rev": 24062,
+  "sig": "06f9a28e49203b4429ba332eab47eafda855a2f7a94707dc4ccba2b4abbcea3f",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1796877291062,
+      "at": 1796877351075,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,16 +37,6 @@
         "created": ""
       },
       "proxies": [
-        {
-          "name": "neighbourhood-watch",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "gatekeeper",
-          "status": "Running",
-          "paused": false
-        },
         {
           "name": "ollama",
           "status": "Running",
@@ -226,6 +216,16 @@
           "name": "tv-remote",
           "status": "Running",
           "paused": false
+        },
+        {
+          "name": "neighbourhood-watch",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "gatekeeper",
+          "status": "Running",
+          "paused": false
         }
       ],
       "wanted": [],
@@ -239,8 +239,8 @@
       }
     },
     "summary": {
-      "containers": 41,
-      "running": 41,
+      "containers": 40,
+      "running": 40,
       "problems": []
     },
     "services": [
@@ -551,30 +551,6 @@
             "image": "ghcr.io/joolay/jolly-grocer:1.6.0",
             "state": "running",
             "status": "Up 6 days",
-            "policy": "on-failure",
-            "self": false
-          }
-        ]
-      },
-      {
-        "key": "docker:joolay-joolzjamz",
-        "kind": "docker",
-        "id": "joolay-joolzjamz",
-        "name": "joolay-joolzjamz",
-        "state": "running",
-        "busy": false,
-        "on": true,
-        "autoStart": null,
-        "policy": "on-failure",
-        "pinned": null,
-        "protected": false,
-        "containers": [
-          {
-            "id": "7feb74ce5a69",
-            "name": "joolay-joolzjamz_web_1",
-            "image": "ghcr.io/joolay/joolzjamz:1.0.2",
-            "state": "running",
-            "status": "Up 7 hours",
             "policy": "on-failure",
             "self": false
           }
@@ -1242,21 +1218,6 @@
         "exitCode": 0,
         "oomKilled": false,
         "startedAt": "2026-12-09T22:04:43.598684171Z",
-        "finishedAt": "0001-01-01T00:00:00Z",
-        "error": "",
-        "problem": false
-      },
-      {
-        "id": "7feb74ce5a69",
-        "name": "joolay-joolzjamz_web_1",
-        "image": "ghcr.io/joolay/joolzjamz:1.0.2",
-        "state": "running",
-        "status": "Up 7 hours",
-        "restartPolicy": "on-failure",
-        "restarts": 0,
-        "exitCode": 0,
-        "oomKilled": false,
-        "startedAt": "2026-12-09T22:02:49.453199501Z",
         "finishedAt": "0001-01-01T00:00:00Z",
         "error": "",
         "problem": false
