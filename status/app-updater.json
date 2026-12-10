@@ -1,9 +1,9 @@
 {
   "app": "app-updater",
-  "at": "2026-12-10T20:56:47.704Z",
-  "changedAt": "2026-12-10T19:56:01.410Z",
-  "rev": 10995,
-  "sig": "9482daf36956ad5869ca36af28d936b5d07004cc70c1c8b29798b97fa805a798",
+  "at": "2026-12-10T21:04:48.036Z",
+  "changedAt": "2026-12-10T21:04:48.036Z",
+  "rev": 10996,
+  "sig": "a87541962e479446826febddfb9806e5444e64f6854ec5b46f5a6f3df7e2d07c",
   "seenClaude": 0,
   "data": {
     "version": "1.11.0",
@@ -851,13 +851,15 @@
     ],
     "install": {
       "enabled": true,
-      "queue": [
-        "joolay-jab-admin"
-      ],
-      "waiting": {
-        "joolay-jab-admin": 1796850225469
-      },
+      "queue": [],
+      "waiting": {},
       "last": [
+        {
+          "id": "joolay-jab-admin",
+          "ok": false,
+          "note": "Not listed in the app store after 24 hours",
+          "at": 1796936662915
+        },
         {
           "id": "joolay-jab",
           "ok": true,
@@ -884,16 +886,16 @@
         }
       ],
       "error": null,
-      "at": 1796936176529
+      "at": 1796936678260
     },
     "check": {
-      "at": 1796936176740,
+      "at": 1796936678436,
       "error": null,
       "registryProc": "appStore.registry",
       "registryCount": 444
     },
     "repo": {
-      "at": 1796936116098,
+      "at": 1796936602429,
       "error": null,
       "pending": []
     },
@@ -909,6 +911,12 @@
       "removed": false
     },
     "log": [
+      {
+        "t": 1796936662915,
+        "level": "error",
+        "appId": "joolay-jab-admin",
+        "message": "joolay-jab-admin: Not listed in the app store after 24 hours"
+      },
       {
         "t": 1796932526402,
         "level": "info",
@@ -1262,12 +1270,6 @@
         "level": "error",
         "appId": "joolay-joolzjamz",
         "message": "JoolzJamz update failed: [apps-settings-blocked] Cannot change settings for app 'joolay-joolzjamz' while it is updating"
-      },
-      {
-        "t": 1796851843358,
-        "level": "info",
-        "appId": "joolay-joolzjamz",
-        "message": "Updating JoolzJamz (detected, updating straight away)…"
       }
     ],
     "diagnose": [
