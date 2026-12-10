@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-12-10T01:44:01.753Z",
-  "changedAt": "2026-12-10T01:44:01.753Z",
-  "rev": 23893,
-  "sig": "ced156202b3532a96686dc9cee55f21c7dc82b8eb66b71f59b2fda7dfc211f49",
+  "at": "2026-12-10T01:45:01.762Z",
+  "changedAt": "2026-12-10T01:45:01.762Z",
+  "rev": 23894,
+  "sig": "4222d25fe39dfacea6de3692095a02b91034949e4feff90725fbb87db72341dc",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1796867030083,
+      "at": 1796867090091,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,6 +37,71 @@
         "created": ""
       },
       "proxies": [
+        {
+          "name": "atvloadly",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "wallos",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "anything-llm",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "openclaw",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "theme-editor",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "listify",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "spotify-sync",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "newsroom",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "app-updater",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "portaladmin",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "open-webui",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "adguard-home",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "diner-bell",
+          "status": "Running",
+          "paused": false
+        },
         {
           "name": "project-tracker",
           "status": "Running",
@@ -166,71 +231,6 @@
           "name": "shutterworth",
           "status": "Running",
           "paused": false
-        },
-        {
-          "name": "atvloadly",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "wallos",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "anything-llm",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "openclaw",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "theme-editor",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "listify",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "spotify-sync",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "newsroom",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "app-updater",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "portaladmin",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "open-webui",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "adguard-home",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "diner-bell",
-          "status": "Running",
-          "paused": false
         }
       ],
       "wanted": [],
@@ -244,8 +244,8 @@
       }
     },
     "summary": {
-      "containers": 42,
-      "running": 42,
+      "containers": 41,
+      "running": 41,
       "problems": []
     },
     "services": [
@@ -1171,30 +1171,6 @@
         ]
       },
       {
-        "key": "docker:wallos",
-        "kind": "docker",
-        "id": "wallos",
-        "name": "wallos",
-        "state": "running",
-        "busy": false,
-        "on": true,
-        "autoStart": null,
-        "policy": "on-failure",
-        "pinned": null,
-        "protected": false,
-        "containers": [
-          {
-            "id": "064a3cc61ce4",
-            "name": "wallos_server_1",
-            "image": "bellamy/wallos:6.0.1@sha256:[hidden]",
-            "state": "running",
-            "status": "Up 7 hours (healthy)",
-            "policy": "on-failure",
-            "self": false
-          }
-        ]
-      },
-      {
         "key": "docker:webcheck",
         "kind": "docker",
         "id": "webcheck",
@@ -1300,22 +1276,6 @@
         "exitCode": 0,
         "oomKilled": false,
         "startedAt": "2026-12-09T19:32:30.402017816Z",
-        "finishedAt": "0001-01-01T00:00:00Z",
-        "error": "",
-        "problem": false
-      },
-      {
-        "id": "064a3cc61ce4",
-        "name": "wallos_server_1",
-        "image": "bellamy/wallos:6.0.1@sha256:[hidden]",
-        "state": "running",
-        "status": "Up 7 hours (healthy)",
-        "restartPolicy": "on-failure",
-        "restarts": 0,
-        "exitCode": 0,
-        "oomKilled": false,
-        "health": "healthy",
-        "startedAt": "2026-12-09T18:50:37.475368374Z",
         "finishedAt": "0001-01-01T00:00:00Z",
         "error": "",
         "problem": false
