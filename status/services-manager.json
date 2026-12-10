@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-12-10T10:20:03.030Z",
-  "changedAt": "2026-12-10T10:20:03.030Z",
-  "rev": 24399,
-  "sig": "d18b31c381c1abe7f73af278020000154c4e6336dc45c543e7782ca9e5e20255",
+  "at": "2026-12-10T10:21:03.016Z",
+  "changedAt": "2026-12-10T10:21:03.016Z",
+  "rev": 24400,
+  "sig": "81aa04d5234ffedb941e54e2706821cb4f5dd0892ceb7184fca6b7740b0be09a",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1796897993291,
+      "at": 1796898053297,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,21 +37,6 @@
         "created": ""
       },
       "proxies": [
-        {
-          "name": "app-updater",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "portaladmin",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "open-webui",
-          "status": "Running",
-          "paused": false
-        },
         {
           "name": "adguard-home",
           "status": "Running",
@@ -226,6 +211,21 @@
           "name": "newsroom",
           "status": "Running",
           "paused": false
+        },
+        {
+          "name": "app-updater",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "portaladmin",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "open-webui",
+          "status": "Running",
+          "paused": false
         }
       ],
       "wanted": [],
@@ -382,7 +382,7 @@
             "name": "joolay-bds-database_web_1",
             "image": "ghcr.io/joolay/bds-database:0.13.2",
             "state": "running",
-            "status": "Up 18 seconds (healthy)",
+            "status": "Up About a minute (healthy)",
             "policy": "on-failure",
             "self": false
           }
@@ -574,7 +574,7 @@
             "name": "joolay-joolzjamz_web_1",
             "image": "ghcr.io/joolay/joolzjamz:1.1.2",
             "state": "running",
-            "status": "Up 3 minutes",
+            "status": "Up 4 minutes",
             "policy": "on-failure",
             "self": false
           }
@@ -699,11 +699,11 @@
         "protected": false,
         "containers": [
           {
-            "id": "5e0310dc550e",
+            "id": "d4e5143f9569",
             "name": "joolay-newsroom_web_1",
-            "image": "ghcr.io/joolay/newsroom:1.0.4",
+            "image": "ghcr.io/joolay/newsroom:1.0.5",
             "state": "running",
-            "status": "Up 12 hours",
+            "status": "Up 46 seconds",
             "policy": "on-failure",
             "self": false
           }
@@ -1216,11 +1216,26 @@
     ],
     "containers": [
       {
+        "id": "d4e5143f9569",
+        "name": "joolay-newsroom_web_1",
+        "image": "ghcr.io/joolay/newsroom:1.0.5",
+        "state": "running",
+        "status": "Up 46 seconds",
+        "restartPolicy": "on-failure",
+        "restarts": 0,
+        "exitCode": 0,
+        "oomKilled": false,
+        "startedAt": "2026-12-10T10:20:16.417661288Z",
+        "finishedAt": "0001-01-01T00:00:00Z",
+        "error": "",
+        "problem": false
+      },
+      {
         "id": "1e24f7f024cd",
         "name": "joolay-bds-database_web_1",
         "image": "ghcr.io/joolay/bds-database:0.13.2",
         "state": "running",
-        "status": "Up 18 seconds (healthy)",
+        "status": "Up About a minute (healthy)",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
@@ -1236,7 +1251,7 @@
         "name": "joolay-joolzjamz_web_1",
         "image": "ghcr.io/joolay/joolzjamz:1.1.2",
         "state": "running",
-        "status": "Up 3 minutes",
+        "status": "Up 4 minutes",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
@@ -1258,21 +1273,6 @@
         "oomKilled": false,
         "health": "healthy",
         "startedAt": "2026-12-10T01:45:06.071176547Z",
-        "finishedAt": "0001-01-01T00:00:00Z",
-        "error": "",
-        "problem": false
-      },
-      {
-        "id": "5e0310dc550e",
-        "name": "joolay-newsroom_web_1",
-        "image": "ghcr.io/joolay/newsroom:1.0.4",
-        "state": "running",
-        "status": "Up 12 hours",
-        "restartPolicy": "on-failure",
-        "restarts": 0,
-        "exitCode": 0,
-        "oomKilled": false,
-        "startedAt": "2026-12-09T22:04:43.598684171Z",
         "finishedAt": "0001-01-01T00:00:00Z",
         "error": "",
         "problem": false
