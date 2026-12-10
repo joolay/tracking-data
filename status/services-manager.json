@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-12-10T10:37:03.081Z",
-  "changedAt": "2026-12-10T10:37:03.081Z",
-  "rev": 24416,
-  "sig": "2a4a8a74512b3b1e82624097d1fccccc4a4613b62a7a96d9e33a9ad46cc54f00",
+  "at": "2026-12-10T10:38:03.081Z",
+  "changedAt": "2026-12-10T10:38:03.081Z",
+  "rev": 24417,
+  "sig": "f9a1b66eb32b353fef541352c808fe6825adbdc4ca9e7f30130415fc9eb444a7",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1796899013367,
+      "at": 1796899073369,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,6 +37,21 @@
         "created": ""
       },
       "proxies": [
+        {
+          "name": "webcheck",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "cctv",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "shutterworth",
+          "status": "Running",
+          "paused": false
+        },
         {
           "name": "atvloadly",
           "status": "Running",
@@ -211,21 +226,6 @@
           "name": "joolzapp",
           "status": "Running",
           "paused": false
-        },
-        {
-          "name": "webcheck",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "cctv",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "shutterworth",
-          "status": "Running",
-          "paused": false
         }
       ],
       "wanted": [],
@@ -382,7 +382,7 @@
             "name": "joolay-bds-database_web_1",
             "image": "ghcr.io/joolay/bds-database:0.13.2",
             "state": "running",
-            "status": "Up 17 minutes (healthy)",
+            "status": "Up 18 minutes (healthy)",
             "policy": "on-failure",
             "self": false
           }
@@ -574,7 +574,7 @@
             "name": "joolay-joolzjamz_web_1",
             "image": "ghcr.io/joolay/joolzjamz:1.1.2",
             "state": "running",
-            "status": "Up 20 minutes",
+            "status": "Up 21 minutes",
             "policy": "on-failure",
             "self": false
           }
@@ -703,7 +703,7 @@
             "name": "joolay-newsroom_web_1",
             "image": "ghcr.io/joolay/newsroom:1.0.5",
             "state": "running",
-            "status": "Up 16 minutes",
+            "status": "Up 17 minutes",
             "policy": "on-failure",
             "self": false
           }
@@ -1220,7 +1220,7 @@
         "name": "joolay-newsroom_web_1",
         "image": "ghcr.io/joolay/newsroom:1.0.5",
         "state": "running",
-        "status": "Up 16 minutes",
+        "status": "Up 17 minutes",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
@@ -1235,7 +1235,7 @@
         "name": "joolay-bds-database_web_1",
         "image": "ghcr.io/joolay/bds-database:0.13.2",
         "state": "running",
-        "status": "Up 17 minutes (healthy)",
+        "status": "Up 18 minutes (healthy)",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
@@ -1251,7 +1251,7 @@
         "name": "joolay-joolzjamz_web_1",
         "image": "ghcr.io/joolay/joolzjamz:1.1.2",
         "state": "running",
-        "status": "Up 20 minutes",
+        "status": "Up 21 minutes",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
