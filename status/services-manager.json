@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-12-10T06:15:02.353Z",
-  "changedAt": "2026-12-10T06:15:02.353Z",
-  "rev": 24159,
-  "sig": "757dfb132d216bf1891930e74b0efbbd4bb04a910137fc2dfec6b84b333c87ea",
+  "at": "2026-12-10T06:16:02.358Z",
+  "changedAt": "2026-12-10T06:16:02.358Z",
+  "rev": 24160,
+  "sig": "b7d9bcd27270f439b9318e5e2a0b9c8b05f88cac1d2462430f5b4556fcf7d54d",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1796883291778,
+      "at": 1796883351783,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,6 +37,21 @@
         "created": ""
       },
       "proxies": [
+        {
+          "name": "tailscale",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "gym-guru",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "kokoro",
+          "status": "Running",
+          "paused": false
+        },
         {
           "name": "paperclip",
           "status": "Running",
@@ -209,21 +224,6 @@
         },
         {
           "name": "ollama",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "tailscale",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "gym-guru",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "kokoro",
           "status": "Running",
           "paused": false
         }
@@ -1159,7 +1159,7 @@
             "name": "wallos_server_1",
             "image": "bellamy/wallos:6.1.0@sha256:[hidden]",
             "state": "running",
-            "status": "Up 4 hours (healthy)",
+            "status": "Up 5 hours (healthy)",
             "policy": "on-failure",
             "self": false
           }
@@ -1235,7 +1235,7 @@
         "name": "wallos_server_1",
         "image": "bellamy/wallos:6.1.0@sha256:[hidden]",
         "state": "running",
-        "status": "Up 4 hours (healthy)",
+        "status": "Up 5 hours (healthy)",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
