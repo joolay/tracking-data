@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-12-10T01:45:01.762Z",
-  "changedAt": "2026-12-10T01:45:01.762Z",
-  "rev": 23894,
-  "sig": "4222d25fe39dfacea6de3692095a02b91034949e4feff90725fbb87db72341dc",
+  "at": "2026-12-10T01:46:01.768Z",
+  "changedAt": "2026-12-10T01:46:01.768Z",
+  "rev": 23895,
+  "sig": "695b5c56720873d94499e22059e493116e846ba0b04ac9b90854f74b3ff01fac",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1796867090091,
+      "at": 1796867150097,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,31 +37,6 @@
         "created": ""
       },
       "proxies": [
-        {
-          "name": "atvloadly",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "wallos",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "anything-llm",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "openclaw",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "theme-editor",
-          "status": "Running",
-          "paused": false
-        },
         {
           "name": "listify",
           "status": "Running",
@@ -231,6 +206,31 @@
           "name": "shutterworth",
           "status": "Running",
           "paused": false
+        },
+        {
+          "name": "atvloadly",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "wallos",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "anything-llm",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "openclaw",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "theme-editor",
+          "status": "Running",
+          "paused": false
         }
       ],
       "wanted": [],
@@ -244,8 +244,8 @@
       }
     },
     "summary": {
-      "containers": 41,
-      "running": 41,
+      "containers": 42,
+      "running": 42,
       "problems": []
     },
     "services": [
@@ -1171,6 +1171,30 @@
         ]
       },
       {
+        "key": "docker:wallos",
+        "kind": "docker",
+        "id": "wallos",
+        "name": "wallos",
+        "state": "running",
+        "busy": false,
+        "on": true,
+        "autoStart": null,
+        "policy": "on-failure",
+        "pinned": null,
+        "protected": false,
+        "containers": [
+          {
+            "id": "82f0b2d89b74",
+            "name": "wallos_server_1",
+            "image": "bellamy/wallos:6.1.0@sha256:[hidden]",
+            "state": "running",
+            "status": "Up 55 seconds (health: starting)",
+            "policy": "on-failure",
+            "self": false
+          }
+        ]
+      },
+      {
         "key": "docker:webcheck",
         "kind": "docker",
         "id": "webcheck",
@@ -1220,6 +1244,22 @@
       }
     ],
     "containers": [
+      {
+        "id": "82f0b2d89b74",
+        "name": "wallos_server_1",
+        "image": "bellamy/wallos:6.1.0@sha256:[hidden]",
+        "state": "running",
+        "status": "Up 55 seconds (health: starting)",
+        "restartPolicy": "on-failure",
+        "restarts": 0,
+        "exitCode": 0,
+        "oomKilled": false,
+        "health": "starting",
+        "startedAt": "2026-12-10T01:45:06.071176547Z",
+        "finishedAt": "0001-01-01T00:00:00Z",
+        "error": "",
+        "problem": false
+      },
       {
         "id": "5e0310dc550e",
         "name": "joolay-newsroom_web_1",
