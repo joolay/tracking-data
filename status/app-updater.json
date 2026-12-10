@@ -1,9 +1,9 @@
 {
   "app": "app-updater",
-  "at": "2026-12-10T04:11:42.179Z",
-  "changedAt": "2026-12-10T04:11:42.179Z",
-  "rev": 10966,
-  "sig": "12fd627641f47fd3a7e785bce8fb6a00553d5f22b10c03aec97fa451c406abc9",
+  "at": "2026-12-10T04:31:41.981Z",
+  "changedAt": "2026-12-10T04:31:41.981Z",
+  "rev": 10967,
+  "sig": "56fc2af726b782e90d7bade8bceecae2de07634ca7ae7a0b2f9dd59424366eb0",
   "seenClaude": 0,
   "data": {
     "version": "1.11.0",
@@ -884,21 +884,29 @@
         }
       ],
       "error": null,
-      "at": 1796875875709
+      "at": 1796877092922
     },
     "check": {
-      "at": 1796875875951,
+      "at": 1796877093177,
       "error": null,
       "registryProc": "appStore.registry",
       "registryCount": 442
     },
     "repo": {
-      "at": 1796875875699,
+      "at": 1796877092803,
       "error": null,
-      "pending": []
+      "pending": [
+        {
+          "id": "joolay-joolzjamz",
+          "name": "JoolzJamz",
+          "repo": "1.0.3",
+          "umbrel": "1.0.2",
+          "kind": "update"
+        }
+      ]
     },
     "storeRefresh": {
-      "ask": false,
+      "ask": true,
       "phase": "idle",
       "running": false,
       "result": {
@@ -909,6 +917,12 @@
       "removed": false
     },
     "log": [
+      {
+        "t": 1796877092803,
+        "level": "warn",
+        "appId": "joolay-joolzjamz",
+        "message": "New version on the repo, umbrelOS has not seen it yet: JoolzJamz 1.0.3 (umbrelOS lists 1.0.2)"
+      },
       {
         "t": 1796867110079,
         "level": "info",
@@ -1262,12 +1276,6 @@
         "level": "warn",
         "appId": "joolay-spotify-sync",
         "message": "New app on the repo, umbrelOS has not seen it yet: Spotify Sync 1.0.0"
-      },
-      {
-        "t": 1796738412033,
-        "level": "info",
-        "appId": null,
-        "message": "Status feed sent after updating BDS Database (4 s)"
       }
     ],
     "diagnose": [
