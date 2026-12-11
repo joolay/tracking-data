@@ -1,9 +1,9 @@
 {
   "app": "app-updater",
-  "at": "2026-12-11T02:33:50.097Z",
-  "changedAt": "2026-12-11T01:03:49.162Z",
-  "rev": 11002,
-  "sig": "0f1d4a555e8b06334523abe1dec280e459b55c88428bd6b066cdff516f0e40f6",
+  "at": "2026-12-11T02:42:50.131Z",
+  "changedAt": "2026-12-11T02:42:50.131Z",
+  "rev": 11003,
+  "sig": "8952a43178dd6f53ba670cc852aa991c39c401674a7593866e4fb72909c886df",
   "seenClaude": 0,
   "data": {
     "version": "1.11.0",
@@ -886,21 +886,29 @@
         }
       ],
       "error": null,
-      "at": 1796956409993
+      "at": 1796956957720
     },
     "check": {
-      "at": 1796956410134,
+      "at": 1796956957903,
       "error": null,
       "registryProc": "appStore.registry",
       "registryCount": 444
     },
     "repo": {
-      "at": 1796956349592,
+      "at": 1796956957710,
       "error": null,
-      "pending": []
+      "pending": [
+        {
+          "id": "joolay-joolzjamz",
+          "name": "JoolzJamz",
+          "repo": "1.2.0",
+          "umbrel": "1.1.2",
+          "kind": "update"
+        }
+      ]
     },
     "storeRefresh": {
-      "ask": false,
+      "ask": true,
       "phase": "idle",
       "running": false,
       "result": {
@@ -911,6 +919,12 @@
       "removed": false
     },
     "log": [
+      {
+        "t": 1796956957710,
+        "level": "warn",
+        "appId": "joolay-joolzjamz",
+        "message": "New version on the repo, umbrelOS has not seen it yet: JoolzJamz 1.2.0 (umbrelOS lists 1.1.2)"
+      },
       {
         "t": 1796950996650,
         "level": "info",
@@ -1264,12 +1278,6 @@
         "level": "info",
         "appId": "joolay-joolzjamz",
         "message": "Updating JoolzJamz (detected, updating straight away)…"
-      },
-      {
-        "t": 1796853596056,
-        "level": "info",
-        "appId": "joolay-joolzjamz",
-        "message": "Update available: JoolzJamz 1.0.1 → 1.0.2"
       }
     ],
     "diagnose": [
