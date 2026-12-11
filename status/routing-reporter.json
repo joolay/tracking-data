@@ -1,9 +1,9 @@
 {
   "app": "routing-reporter",
-  "at": "2026-12-11T01:00:18.336Z",
-  "changedAt": "2026-12-11T01:00:18.336Z",
-  "rev": 24415,
-  "sig": "afbcc0070e8122b9a3d4c1111e7f0687b99d5514199dad9e30d92d9f4e356e92",
+  "at": "2026-12-11T01:01:18.342Z",
+  "changedAt": "2026-12-11T01:01:18.342Z",
+  "rev": 24416,
+  "sig": "4d6f81e1e0bc20605efac13803764f319d2a413f3d44b0d7b3326b952706912f",
   "seenClaude": 0,
   "data": {
     "tsdproxy": {
@@ -17,6 +17,38 @@
       "pausedByPortMaster": [],
       "writeError": "",
       "proxies": [
+        {
+          "name": "services-manager",
+          "status": "Running"
+        },
+        {
+          "name": "jolly-grocer",
+          "status": "Running"
+        },
+        {
+          "name": "tv-remote",
+          "status": "Running"
+        },
+        {
+          "name": "neighbourhood-watch",
+          "status": "Running"
+        },
+        {
+          "name": "gatekeeper",
+          "status": "Running"
+        },
+        {
+          "name": "ollama",
+          "status": "Running"
+        },
+        {
+          "name": "tailscale",
+          "status": "Running"
+        },
+        {
+          "name": "gym-guru",
+          "status": "Running"
+        },
         {
           "name": "kokoro",
           "status": "Running"
@@ -135,38 +167,6 @@
         },
         {
           "name": "joolzjamz",
-          "status": "Running"
-        },
-        {
-          "name": "services-manager",
-          "status": "Running"
-        },
-        {
-          "name": "jolly-grocer",
-          "status": "Running"
-        },
-        {
-          "name": "tv-remote",
-          "status": "Running"
-        },
-        {
-          "name": "neighbourhood-watch",
-          "status": "Running"
-        },
-        {
-          "name": "gatekeeper",
-          "status": "Running"
-        },
-        {
-          "name": "ollama",
-          "status": "Running"
-        },
-        {
-          "name": "tailscale",
-          "status": "Running"
-        },
-        {
-          "name": "gym-guru",
           "status": "Running"
         }
       ]
@@ -2157,7 +2157,7 @@
       {
         "id": "openclaw",
         "name": "OpenClaw",
-        "version": "2026.12.4",
+        "version": "2026.12.7",
         "joolzapp": false,
         "portal": "off",
         "port": 18789,
@@ -2169,8 +2169,8 @@
             "url": "http://host.docker.internal:18789/",
             "state": "up",
             "ignored": false,
-            "status": 302,
-            "error": "",
+            "status": 0,
+            "error": "connection refused (nothing listening)",
             "since": 1796325290245
           },
           {
@@ -2178,8 +2178,8 @@
             "url": "http://umbrel.local:18789/",
             "state": "up",
             "ignored": false,
-            "status": 302,
-            "error": "",
+            "status": 0,
+            "error": "connection refused (nothing listening)",
             "since": 1796325290253
           },
           {
@@ -2187,8 +2187,8 @@
             "url": "http://100.118.10.62:18789/",
             "state": "up",
             "ignored": false,
-            "status": 302,
-            "error": "",
+            "status": 0,
+            "error": "connection refused (nothing listening)",
             "since": 1796325290248
           },
           {
@@ -2196,8 +2196,8 @@
             "url": "https://openclaw.macaw-chroma.ts.net/",
             "state": "up",
             "ignored": false,
-            "status": 200,
-            "error": "",
+            "status": 502,
+            "error": "the app behind it is not answering (502)",
             "since": 1796325290288
           }
         ]
