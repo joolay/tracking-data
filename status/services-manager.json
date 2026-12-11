@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-12-11T01:00:04.749Z",
-  "changedAt": "2026-12-11T01:00:04.749Z",
-  "rev": 25251,
-  "sig": "2a37c9a9f46031fc842efd193490fa84e5f19eb824145652902c566aa6a9cea0",
+  "at": "2026-12-11T01:01:04.761Z",
+  "changedAt": "2026-12-11T01:01:04.761Z",
+  "rev": 25252,
+  "sig": "ef3d56ba2201c5117934cf105372b7e608026b4c7dbd03a78410d3cf5a1811cc",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1796950800005,
+      "at": 1796950860019,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,6 +37,16 @@
         "created": ""
       },
       "proxies": [
+        {
+          "name": "listify",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "newsroom",
+          "status": "Running",
+          "paused": false
+        },
         {
           "name": "app-updater",
           "status": "Running",
@@ -216,16 +226,6 @@
           "name": "theme-editor",
           "status": "Running",
           "paused": false
-        },
-        {
-          "name": "listify",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "newsroom",
-          "status": "Running",
-          "paused": false
         }
       ],
       "wanted": [],
@@ -239,8 +239,8 @@
       }
     },
     "summary": {
-      "containers": 41,
-      "running": 41,
+      "containers": 40,
+      "running": 40,
       "problems": []
     },
     "services": [
@@ -998,30 +998,6 @@
         ]
       },
       {
-        "key": "docker:openclaw",
-        "kind": "docker",
-        "id": "openclaw",
-        "name": "openclaw",
-        "state": "running",
-        "busy": false,
-        "on": true,
-        "autoStart": null,
-        "policy": "on-failure",
-        "pinned": null,
-        "protected": false,
-        "containers": [
-          {
-            "id": "11daa90c9392",
-            "name": "openclaw_gateway_1",
-            "image": "ghcr.io/getumbrel/openclaw-umbrel:2026.12.4@sha256:[hidden]",
-            "state": "running",
-            "status": "Up 2 days",
-            "policy": "on-failure",
-            "self": false
-          }
-        ]
-      },
-      {
         "key": "docker:paperclip",
         "kind": "docker",
         "id": "paperclip",
@@ -1335,21 +1311,6 @@
         "exitCode": 0,
         "oomKilled": false,
         "startedAt": "2026-12-08T01:37:36.728550626Z",
-        "finishedAt": "0001-01-01T00:00:00Z",
-        "error": "",
-        "problem": false
-      },
-      {
-        "id": "11daa90c9392",
-        "name": "openclaw_gateway_1",
-        "image": "ghcr.io/getumbrel/openclaw-umbrel:2026.12.4@sha256:[hidden]",
-        "state": "running",
-        "status": "Up 2 days",
-        "restartPolicy": "on-failure",
-        "restarts": 0,
-        "exitCode": 0,
-        "oomKilled": false,
-        "startedAt": "2026-12-08T01:35:59.293609232Z",
         "finishedAt": "0001-01-01T00:00:00Z",
         "error": "",
         "problem": false
