@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-12-11T06:25:05.478Z",
-  "changedAt": "2026-12-11T06:25:05.478Z",
-  "rev": 25567,
-  "sig": "8086a719c09544b3efca0cb250dee4ab7126ab6582749a354724cd727bfd59f3",
+  "at": "2026-12-11T06:26:05.477Z",
+  "changedAt": "2026-12-11T06:26:05.477Z",
+  "rev": 25568,
+  "sig": "77d64e10ae59d11505c4cf0573466984578dbda8eb8c1ceffd29b7c6e01d1bc4",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1796970303082,
+      "at": 1796970363095,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,6 +37,46 @@
         "created": ""
       },
       "proxies": [
+        {
+          "name": "bds-payroll",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "port-master",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "home-assistant",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "joolztv",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "joolzapp",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "webcheck",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "cctv",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "shutterworth",
+          "status": "Running",
+          "paused": false
+        },
         {
           "name": "atvloadly",
           "status": "Running",
@@ -184,46 +224,6 @@
         },
         {
           "name": "bds-database",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "bds-payroll",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "port-master",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "home-assistant",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "joolztv",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "joolzapp",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "webcheck",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "cctv",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "shutterworth",
           "status": "Running",
           "paused": false
         }
@@ -378,11 +378,11 @@
         "protected": false,
         "containers": [
           {
-            "id": "870a9e7649ad",
+            "id": "d849da2af90b",
             "name": "joolay-bds-database_web_1",
-            "image": "ghcr.io/joolay/bds-database:0.14.1",
+            "image": "ghcr.io/joolay/bds-database:0.14.2",
             "state": "running",
-            "status": "Up 10 hours (healthy)",
+            "status": "Up 41 seconds (healthy)",
             "policy": "on-failure",
             "self": false
           }
@@ -1216,6 +1216,22 @@
     ],
     "containers": [
       {
+        "id": "d849da2af90b",
+        "name": "joolay-bds-database_web_1",
+        "image": "ghcr.io/joolay/bds-database:0.14.2",
+        "state": "running",
+        "status": "Up 41 seconds (healthy)",
+        "restartPolicy": "on-failure",
+        "restarts": 0,
+        "exitCode": 0,
+        "oomKilled": false,
+        "health": "healthy",
+        "startedAt": "2026-12-11T06:25:23.657724109Z",
+        "finishedAt": "0001-01-01T00:00:00Z",
+        "error": "",
+        "problem": false
+      },
+      {
         "id": "ba2b6af5db2c",
         "name": "joolay-joolzjamz_web_1",
         "image": "ghcr.io/joolay/joolzjamz:1.2.0",
@@ -1241,22 +1257,6 @@
         "exitCode": 0,
         "oomKilled": false,
         "startedAt": "2026-12-11T01:03:13.244150997Z",
-        "finishedAt": "0001-01-01T00:00:00Z",
-        "error": "",
-        "problem": false
-      },
-      {
-        "id": "870a9e7649ad",
-        "name": "joolay-bds-database_web_1",
-        "image": "ghcr.io/joolay/bds-database:0.14.1",
-        "state": "running",
-        "status": "Up 10 hours (healthy)",
-        "restartPolicy": "on-failure",
-        "restarts": 0,
-        "exitCode": 0,
-        "oomKilled": false,
-        "health": "healthy",
-        "startedAt": "2026-12-10T19:55:20.347845981Z",
         "finishedAt": "0001-01-01T00:00:00Z",
         "error": "",
         "problem": false
