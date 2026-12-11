@@ -1,9 +1,9 @@
 {
   "app": "app-updater",
-  "at": "2026-12-11T01:02:49.168Z",
-  "changedAt": "2026-12-11T01:02:49.168Z",
-  "rev": 11001,
-  "sig": "5d8107f8bb627f834a1598a027855dda7898ba02465bcaf898ebe8fe0cc5a864",
+  "at": "2026-12-11T01:03:49.162Z",
+  "changedAt": "2026-12-11T01:03:49.162Z",
+  "rev": 11002,
+  "sig": "0f1d4a555e8b06334523abe1dec280e459b55c88428bd6b066cdff516f0e40f6",
   "seenClaude": 0,
   "data": {
     "version": "1.11.0",
@@ -46,34 +46,6 @@
       "retryAt": null
     },
     "apps": [
-      {
-        "id": "openclaw",
-        "name": "OpenClaw",
-        "version": "2026.12.4",
-        "latest": "2026.12.7",
-        "update": true,
-        "state": "ready",
-        "store": {
-          "id": "umbrel",
-          "name": "Umbrel"
-        },
-        "mode": "nightly",
-        "hidden": false,
-        "busy": true,
-        "progress": {
-          "phase": "updating",
-          "since": 1796950834886,
-          "pct": 97
-        },
-        "detectedAt": 1796890510533,
-        "result": {
-          "ok": true,
-          "at": 1796693760530,
-          "from": "2026.12.2",
-          "to": "2026.12.4"
-        },
-        "waiting": false
-      },
       {
         "id": "adguard-home",
         "name": "AdGuard Home",
@@ -554,6 +526,30 @@
         "waiting": false
       },
       {
+        "id": "openclaw",
+        "name": "OpenClaw",
+        "version": "2026.12.7",
+        "latest": "2026.12.7",
+        "update": false,
+        "state": "ready",
+        "store": {
+          "id": "umbrel",
+          "name": "Umbrel"
+        },
+        "mode": "nightly",
+        "hidden": false,
+        "busy": false,
+        "progress": null,
+        "detectedAt": null,
+        "result": {
+          "ok": true,
+          "at": 1796950995600,
+          "from": "2026.12.4",
+          "to": "2026.12.7"
+        },
+        "waiting": false
+      },
+      {
         "id": "paperclip",
         "name": "Paperclip",
         "version": "2026.1106.0",
@@ -890,16 +886,16 @@
         }
       ],
       "error": null,
-      "at": 1796950773672
+      "at": 1796951027514
     },
     "check": {
-      "at": 1796950834885,
+      "at": 1796951027695,
       "error": null,
       "registryProc": "appStore.registry",
       "registryCount": 444
     },
     "repo": {
-      "at": 1796950834885,
+      "at": 1796950996643,
       "error": null,
       "pending": []
     },
@@ -915,6 +911,18 @@
       "removed": false
     },
     "log": [
+      {
+        "t": 1796950996650,
+        "level": "info",
+        "appId": null,
+        "message": "Status feed sent after updating OpenClaw (0 s)"
+      },
+      {
+        "t": 1796950995600,
+        "level": "ok",
+        "appId": "openclaw",
+        "message": "OpenClaw updated to 2026.12.7 (state: ready)"
+      },
       {
         "t": 1796950834886,
         "level": "info",
@@ -1262,18 +1270,6 @@
         "level": "info",
         "appId": "joolay-joolzjamz",
         "message": "Update available: JoolzJamz 1.0.1 → 1.0.2"
-      },
-      {
-        "t": 1796853596056,
-        "level": "ok",
-        "appId": "joolay-joolzjamz",
-        "message": "umbrelOS now sees JoolzJamz 1.0.2"
-      },
-      {
-        "t": 1796853414017,
-        "level": "warn",
-        "appId": "joolay-joolzjamz",
-        "message": "New version on the repo, umbrelOS has not seen it yet: JoolzJamz 1.0.2 (umbrelOS lists 1.0.1)"
       }
     ],
     "diagnose": [
