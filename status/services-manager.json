@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-12-11T16:25:06.562Z",
-  "changedAt": "2026-12-11T16:25:06.562Z",
-  "rev": 26153,
-  "sig": "726758329a162a4e2c6e5d467dd5380633abb3c18e6c70705236605e9ee161cd",
+  "at": "2026-12-11T16:26:06.566Z",
+  "changedAt": "2026-12-11T16:26:06.566Z",
+  "rev": 26154,
+  "sig": "d694a022dee29ed22933b0d4fb6792eb9175caa6f762a3b76284e90440ee79d8",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1797006293193,
+      "at": 1797006353196,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,6 +37,11 @@
         "created": ""
       },
       "proxies": [
+        {
+          "name": "bds-database",
+          "status": "Running",
+          "paused": false
+        },
         {
           "name": "bds-payroll",
           "status": "Running",
@@ -219,11 +224,6 @@
         },
         {
           "name": "kiosk-manager",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "bds-database",
           "status": "Running",
           "paused": false
         }
@@ -703,7 +703,7 @@
             "name": "joolay-newsroom_web_1",
             "image": "ghcr.io/joolay/newsroom:1.0.6",
             "state": "running",
-            "status": "Up 49 minutes",
+            "status": "Up 50 minutes",
             "policy": "on-failure",
             "self": false
           }
@@ -1220,7 +1220,7 @@
         "name": "joolay-newsroom_web_1",
         "image": "ghcr.io/joolay/newsroom:1.0.6",
         "state": "running",
-        "status": "Up 49 minutes",
+        "status": "Up 50 minutes",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
