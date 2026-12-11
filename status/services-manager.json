@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-12-11T02:46:05.034Z",
-  "changedAt": "2026-12-11T02:46:05.034Z",
-  "rev": 25357,
-  "sig": "d512e6f4e33ed04854e038cf701ffe67dd6c1b9a1bb2fdce2128f1665fa10169",
+  "at": "2026-12-11T02:47:05.015Z",
+  "changedAt": "2026-12-11T02:47:05.015Z",
+  "rev": 25358,
+  "sig": "50db36ee6d937bc6399cbeb65a759d6d07bd22778019e7e3b39979786e4e8cf7",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1796957161154,
+      "at": 1796957221163,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,6 +37,36 @@
         "created": ""
       },
       "proxies": [
+        {
+          "name": "atvloadly",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "wallos",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "anything-llm",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "openclaw",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "theme-editor",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "listify",
+          "status": "Running",
+          "paused": false
+        },
         {
           "name": "newsroom",
           "status": "Running",
@@ -196,36 +226,6 @@
           "name": "shutterworth",
           "status": "Running",
           "paused": false
-        },
-        {
-          "name": "atvloadly",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "wallos",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "anything-llm",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "openclaw",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "theme-editor",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "listify",
-          "status": "Running",
-          "paused": false
         }
       ],
       "wanted": [],
@@ -239,8 +239,8 @@
       }
     },
     "summary": {
-      "containers": 40,
-      "running": 40,
+      "containers": 41,
+      "running": 41,
       "problems": []
     },
     "services": [
@@ -551,6 +551,30 @@
             "image": "ghcr.io/joolay/jolly-grocer:1.6.0",
             "state": "running",
             "status": "Up 7 days",
+            "policy": "on-failure",
+            "self": false
+          }
+        ]
+      },
+      {
+        "key": "docker:joolay-joolzjamz",
+        "kind": "docker",
+        "id": "joolay-joolzjamz",
+        "name": "joolay-joolzjamz",
+        "state": "running",
+        "busy": false,
+        "on": true,
+        "autoStart": null,
+        "policy": "on-failure",
+        "pinned": null,
+        "protected": false,
+        "containers": [
+          {
+            "id": "ba2b6af5db2c",
+            "name": "joolay-joolzjamz_web_1",
+            "image": "ghcr.io/joolay/joolzjamz:1.2.0",
+            "state": "running",
+            "status": "Up 47 seconds",
             "policy": "on-failure",
             "self": false
           }
@@ -1191,6 +1215,21 @@
       }
     ],
     "containers": [
+      {
+        "id": "ba2b6af5db2c",
+        "name": "joolay-joolzjamz_web_1",
+        "image": "ghcr.io/joolay/joolzjamz:1.2.0",
+        "state": "running",
+        "status": "Up 47 seconds",
+        "restartPolicy": "on-failure",
+        "restarts": 0,
+        "exitCode": 0,
+        "oomKilled": false,
+        "startedAt": "2026-12-11T02:46:17.64419885Z",
+        "finishedAt": "0001-01-01T00:00:00Z",
+        "error": "",
+        "problem": false
+      },
       {
         "id": "cbd1e643bb12",
         "name": "openclaw_gateway_1",
