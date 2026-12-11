@@ -1,9 +1,9 @@
 {
   "app": "app-updater",
-  "at": "2026-12-11T02:42:50.131Z",
-  "changedAt": "2026-12-11T02:42:50.131Z",
-  "rev": 11003,
-  "sig": "8952a43178dd6f53ba670cc852aa991c39c401674a7593866e4fb72909c886df",
+  "at": "2026-12-11T02:44:50.298Z",
+  "changedAt": "2026-12-11T02:44:50.298Z",
+  "rev": 11004,
+  "sig": "8a995306d53e40ecfd3335da71b3d7caad345b895592221bfc27d72c9640895c",
   "seenClaude": 0,
   "data": {
     "version": "1.11.0",
@@ -46,6 +46,35 @@
       "retryAt": null
     },
     "apps": [
+      {
+        "id": "joolay-joolzjamz",
+        "name": "JoolzJamz",
+        "version": "1.1.2",
+        "latest": "1.2.0",
+        "update": true,
+        "state": "ready",
+        "store": {
+          "id": "joolzapp",
+          "name": "JoolzApp",
+          "raw": "joolay"
+        },
+        "mode": "immediate",
+        "hidden": false,
+        "busy": true,
+        "progress": {
+          "phase": "updating",
+          "since": 1796957079294,
+          "pct": 99
+        },
+        "detectedAt": 1796957079292,
+        "result": {
+          "ok": true,
+          "at": 1796897783789,
+          "from": "1.1.1",
+          "to": "1.1.2"
+        },
+        "waiting": false
+      },
       {
         "id": "adguard-home",
         "name": "AdGuard Home",
@@ -321,31 +350,6 @@
         "progress": null,
         "detectedAt": null,
         "result": null,
-        "waiting": false
-      },
-      {
-        "id": "joolay-joolzjamz",
-        "name": "JoolzJamz",
-        "version": "1.1.2",
-        "latest": "1.1.2",
-        "update": false,
-        "state": "ready",
-        "store": {
-          "id": "joolzapp",
-          "name": "JoolzApp",
-          "raw": "joolay"
-        },
-        "mode": "immediate",
-        "hidden": false,
-        "busy": false,
-        "progress": null,
-        "detectedAt": null,
-        "result": {
-          "ok": true,
-          "at": 1796897783789,
-          "from": "1.1.1",
-          "to": "1.1.2"
-        },
         "waiting": false
       },
       {
@@ -886,29 +890,21 @@
         }
       ],
       "error": null,
-      "at": 1796956957720
+      "at": 1796957018114
     },
     "check": {
-      "at": 1796956957903,
+      "at": 1796957079293,
       "error": null,
       "registryProc": "appStore.registry",
       "registryCount": 444
     },
     "repo": {
-      "at": 1796956957710,
+      "at": 1796957079291,
       "error": null,
-      "pending": [
-        {
-          "id": "joolay-joolzjamz",
-          "name": "JoolzJamz",
-          "repo": "1.2.0",
-          "umbrel": "1.1.2",
-          "kind": "update"
-        }
-      ]
+      "pending": []
     },
     "storeRefresh": {
-      "ask": true,
+      "ask": false,
       "phase": "idle",
       "running": false,
       "result": {
@@ -919,6 +915,24 @@
       "removed": false
     },
     "log": [
+      {
+        "t": 1796957079294,
+        "level": "info",
+        "appId": "joolay-joolzjamz",
+        "message": "Updating JoolzJamz (detected, updating straight away)…"
+      },
+      {
+        "t": 1796957079292,
+        "level": "info",
+        "appId": "joolay-joolzjamz",
+        "message": "Update available: JoolzJamz 1.1.2 → 1.2.0"
+      },
+      {
+        "t": 1796957079291,
+        "level": "ok",
+        "appId": "joolay-joolzjamz",
+        "message": "umbrelOS now sees JoolzJamz 1.2.0"
+      },
       {
         "t": 1796956957710,
         "level": "warn",
@@ -1260,24 +1274,6 @@
         "level": "info",
         "appId": "joolay-newsroom",
         "message": "Update available: Newsroom 1.0.3 → 1.0.4"
-      },
-      {
-        "t": 1796853773845,
-        "level": "info",
-        "appId": null,
-        "message": "Status feed sent after updating JoolzJamz (2 s)"
-      },
-      {
-        "t": 1796853770928,
-        "level": "ok",
-        "appId": "joolay-joolzjamz",
-        "message": "JoolzJamz updated to 1.0.2 (state: ready)"
-      },
-      {
-        "t": 1796853658503,
-        "level": "info",
-        "appId": "joolay-joolzjamz",
-        "message": "Updating JoolzJamz (detected, updating straight away)…"
       }
     ],
     "diagnose": [
