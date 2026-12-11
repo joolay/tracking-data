@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-12-11T01:03:04.780Z",
-  "changedAt": "2026-12-11T01:03:04.780Z",
-  "rev": 25254,
-  "sig": "e29c555ce062d46f5f24eee495c0fcc5d894db365caa509faa76f05fa85e9d54",
+  "at": "2026-12-11T01:04:04.787Z",
+  "changedAt": "2026-12-11T01:04:04.787Z",
+  "rev": 25255,
+  "sig": "c7f5a91b00362d256a685a8f380008504f9bf7a470f8a5e0e4795d124b356cf9",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1796950980087,
+      "at": 1796951040099,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,11 +37,6 @@
         "created": ""
       },
       "proxies": [
-        {
-          "name": "tv-remote",
-          "status": "Running",
-          "paused": false
-        },
         {
           "name": "neighbourhood-watch",
           "status": "Running",
@@ -226,6 +221,11 @@
           "name": "jolly-grocer",
           "status": "Running",
           "paused": false
+        },
+        {
+          "name": "tv-remote",
+          "status": "Running",
+          "paused": false
         }
       ],
       "wanted": [],
@@ -239,8 +239,8 @@
       }
     },
     "summary": {
-      "containers": 40,
-      "running": 40,
+      "containers": 41,
+      "running": 41,
       "problems": []
     },
     "services": [
@@ -998,6 +998,30 @@
         ]
       },
       {
+        "key": "docker:openclaw",
+        "kind": "docker",
+        "id": "openclaw",
+        "name": "openclaw",
+        "state": "running",
+        "busy": false,
+        "on": true,
+        "autoStart": null,
+        "policy": "on-failure",
+        "pinned": null,
+        "protected": false,
+        "containers": [
+          {
+            "id": "cbd1e643bb12",
+            "name": "openclaw_gateway_1",
+            "image": "ghcr.io/getumbrel/openclaw-umbrel:2026.12.7@sha256:[hidden]",
+            "state": "running",
+            "status": "Up 51 seconds",
+            "policy": "on-failure",
+            "self": false
+          }
+        ]
+      },
+      {
         "key": "docker:paperclip",
         "kind": "docker",
         "id": "paperclip",
@@ -1191,6 +1215,21 @@
       }
     ],
     "containers": [
+      {
+        "id": "cbd1e643bb12",
+        "name": "openclaw_gateway_1",
+        "image": "ghcr.io/getumbrel/openclaw-umbrel:2026.12.7@sha256:[hidden]",
+        "state": "running",
+        "status": "Up 51 seconds",
+        "restartPolicy": "on-failure",
+        "restarts": 0,
+        "exitCode": 0,
+        "oomKilled": false,
+        "startedAt": "2026-12-11T01:03:13.244150997Z",
+        "finishedAt": "0001-01-01T00:00:00Z",
+        "error": "",
+        "problem": false
+      },
       {
         "id": "870a9e7649ad",
         "name": "joolay-bds-database_web_1",
