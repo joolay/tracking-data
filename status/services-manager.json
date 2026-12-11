@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-12-11T02:02:04.970Z",
-  "changedAt": "2026-12-11T02:02:04.970Z",
-  "rev": 25313,
-  "sig": "0b9604f4ac4656bfe14322d86faa025dbf62c972f68968eb3bc37a7d7962f800",
+  "at": "2026-12-11T02:03:04.958Z",
+  "changedAt": "2026-12-11T02:03:04.958Z",
+  "rev": 25314,
+  "sig": "3a9e3a12ca216b6fbd09e88df7374d509b32528157deee4cbe35f9782cce65ee",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1796954520684,
+      "at": 1796954580699,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,6 +37,11 @@
         "created": ""
       },
       "proxies": [
+        {
+          "name": "yuvomi",
+          "status": "Running",
+          "paused": false
+        },
         {
           "name": "kiosk-manager",
           "status": "Running",
@@ -219,11 +224,6 @@
         },
         {
           "name": "whatsapp-triage",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "yuvomi",
           "status": "Running",
           "paused": false
         }
@@ -919,7 +919,7 @@
             "name": "joolay-whatsapp-triage_web_1",
             "image": "ghcr.io/joolay/whatsapp-triage:0.1.0",
             "state": "running",
-            "status": "Up 30 hours",
+            "status": "Up 31 hours",
             "policy": "on-failure",
             "self": false
           }
@@ -1015,7 +1015,7 @@
             "name": "openclaw_gateway_1",
             "image": "ghcr.io/getumbrel/openclaw-umbrel:2026.12.7@sha256:[hidden]",
             "state": "running",
-            "status": "Up 58 minutes",
+            "status": "Up 59 minutes",
             "policy": "on-failure",
             "self": false
           }
@@ -1220,7 +1220,7 @@
         "name": "openclaw_gateway_1",
         "image": "ghcr.io/getumbrel/openclaw-umbrel:2026.12.7@sha256:[hidden]",
         "state": "running",
-        "status": "Up 58 minutes",
+        "status": "Up 59 minutes",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
@@ -1297,7 +1297,7 @@
         "name": "joolay-whatsapp-triage_web_1",
         "image": "ghcr.io/joolay/whatsapp-triage:0.1.0",
         "state": "running",
-        "status": "Up 30 hours",
+        "status": "Up 31 hours",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
