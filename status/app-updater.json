@@ -1,9 +1,9 @@
 {
   "app": "app-updater",
-  "at": "2026-12-11T00:45:49.152Z",
-  "changedAt": "2026-12-10T22:45:48.576Z",
-  "rev": 10998,
-  "sig": "a87541962e479446826febddfb9806e5444e64f6854ec5b46f5a6f3df7e2d07c",
+  "at": "2026-12-11T01:00:49.160Z",
+  "changedAt": "2026-12-11T01:00:49.160Z",
+  "rev": 10999,
+  "sig": "2eefa109e4835d9eb1580e4675ea83e93e3150c324ae9d2da2d29e6450ba0a6f",
   "seenClaude": 0,
   "data": {
     "version": "1.11.0",
@@ -59,8 +59,12 @@
         },
         "mode": "nightly",
         "hidden": false,
-        "busy": false,
-        "progress": null,
+        "busy": true,
+        "progress": {
+          "phase": "updating",
+          "since": 1796950834886,
+          "pct": 9
+        },
         "detectedAt": 1796890510533,
         "result": {
           "ok": true,
@@ -68,7 +72,7 @@
           "from": "2026.12.2",
           "to": "2026.12.4"
         },
-        "waiting": true
+        "waiting": false
       },
       {
         "id": "adguard-home",
@@ -886,16 +890,16 @@
         }
       ],
       "error": null,
-      "at": 1796949922926
+      "at": 1796950773672
     },
     "check": {
-      "at": 1796949923099,
+      "at": 1796950834885,
       "error": null,
       "registryProc": "appStore.registry",
       "registryCount": 444
     },
     "repo": {
-      "at": 1796949862365,
+      "at": 1796950834885,
       "error": null,
       "pending": []
     },
@@ -911,6 +915,12 @@
       "removed": false
     },
     "log": [
+      {
+        "t": 1796950834886,
+        "level": "info",
+        "appId": "openclaw",
+        "message": "Updating OpenClaw (nightly window)…"
+      },
       {
         "t": 1796936662915,
         "level": "error",
@@ -1264,12 +1274,6 @@
         "level": "warn",
         "appId": "joolay-joolzjamz",
         "message": "New version on the repo, umbrelOS has not seen it yet: JoolzJamz 1.0.2 (umbrelOS lists 1.0.1)"
-      },
-      {
-        "t": 1796851843679,
-        "level": "error",
-        "appId": "joolay-joolzjamz",
-        "message": "JoolzJamz update failed: [apps-settings-blocked] Cannot change settings for app 'joolay-joolzjamz' while it is updating"
       }
     ],
     "diagnose": [
