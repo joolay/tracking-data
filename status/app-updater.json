@@ -1,9 +1,9 @@
 {
   "app": "app-updater",
-  "at": "2026-12-11T15:16:55.285Z",
-  "changedAt": "2026-12-11T14:46:04.174Z",
-  "rev": 11018,
-  "sig": "d79797d697ed276ac37d3f531657ab9291535d9a2e8893c32ef796dc9e54db71",
+  "at": "2026-12-11T15:35:29.530Z",
+  "changedAt": "2026-12-11T15:35:29.530Z",
+  "rev": 11019,
+  "sig": "ad0c3731a8d9cbc7c3ab4dffedf7bdb32b22564336a9d14a0c4b3d1e4be9b16b",
   "seenClaude": 0,
   "data": {
     "version": "1.11.0",
@@ -455,8 +455,8 @@
       {
         "id": "joolay-newsroom",
         "name": "Newsroom",
-        "version": "1.0.5",
-        "latest": "1.0.5",
+        "version": "1.0.6",
+        "latest": "1.0.6",
         "update": false,
         "state": "ready",
         "store": {
@@ -466,14 +466,18 @@
         },
         "mode": "immediate",
         "hidden": false,
-        "busy": false,
-        "progress": null,
+        "busy": true,
+        "progress": {
+          "phase": "finishing",
+          "since": 1797003307397,
+          "pct": 99
+        },
         "detectedAt": null,
         "result": {
           "ok": true,
-          "at": 1796898018503,
-          "from": "1.0.4",
-          "to": "1.0.5"
+          "at": 1797003329250,
+          "from": "1.0.5",
+          "to": "1.0.6"
         },
         "waiting": false
       },
@@ -886,16 +890,16 @@
         }
       ],
       "error": null,
-      "at": 1797002212718
+      "at": 1797003247069
     },
     "check": {
-      "at": 1797002212894,
+      "at": 1797003329522,
       "error": null,
       "registryProc": "appStore.registry",
       "registryCount": 446
     },
     "repo": {
-      "at": 1797002152365,
+      "at": 1797003247063,
       "error": null,
       "pending": []
     },
@@ -911,6 +915,24 @@
       "removed": false
     },
     "log": [
+      {
+        "t": 1797003329250,
+        "level": "ok",
+        "appId": "joolay-newsroom",
+        "message": "Newsroom updated to 1.0.6 (state: ready)"
+      },
+      {
+        "t": 1797003307397,
+        "level": "info",
+        "appId": "joolay-newsroom",
+        "message": "Updating Newsroom (detected, updating straight away)…"
+      },
+      {
+        "t": 1797003307396,
+        "level": "info",
+        "appId": "joolay-newsroom",
+        "message": "Update available: Newsroom 1.0.5 → 1.0.6"
+      },
       {
         "t": 1797000329165,
         "level": "info",
@@ -1252,24 +1274,6 @@
         "level": "info",
         "appId": null,
         "message": "Status feed sent after updating JoolzJamz (3 s)"
-      },
-      {
-        "t": 1796890928921,
-        "level": "ok",
-        "appId": "joolay-joolzjamz",
-        "message": "JoolzJamz updated to 1.1.1 (state: ready)"
-      },
-      {
-        "t": 1796890818556,
-        "level": "info",
-        "appId": "joolay-joolzjamz",
-        "message": "Updating JoolzJamz (detected, updating straight away)…"
-      },
-      {
-        "t": 1796890818553,
-        "level": "info",
-        "appId": "joolay-joolzjamz",
-        "message": "Update available: JoolzJamz 1.1.0 → 1.1.1"
       }
     ],
     "diagnose": [
