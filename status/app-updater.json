@@ -1,9 +1,9 @@
 {
   "app": "app-updater",
-  "at": "2026-12-11T06:09:51.305Z",
-  "changedAt": "2026-12-11T03:09:50.214Z",
-  "rev": 11007,
-  "sig": "bbd28f58ac761a585c70e374e375a8c348f6511edc20ad5ce6547dd4bef4b6d5",
+  "at": "2026-12-11T06:24:51.863Z",
+  "changedAt": "2026-12-11T06:24:51.863Z",
+  "rev": 11008,
+  "sig": "14b8397db23f52646c3149cdfe672dac2461e65344407055fb68f8615a1cbb9f",
   "seenClaude": 0,
   "data": {
     "version": "1.11.0",
@@ -886,21 +886,29 @@
         }
       ],
       "error": null,
-      "at": 1796969337877
+      "at": 1796970249822
     },
     "check": {
-      "at": 1796969338072,
+      "at": 1796970249984,
       "error": null,
       "registryProc": "appStore.registry",
       "registryCount": 444
     },
     "repo": {
-      "at": 1796969277525,
+      "at": 1796970249814,
       "error": null,
-      "pending": []
+      "pending": [
+        {
+          "id": "joolay-bds-database",
+          "name": "BDS Database",
+          "repo": "0.14.2",
+          "umbrel": "0.14.1",
+          "kind": "update"
+        }
+      ]
     },
     "storeRefresh": {
-      "ask": false,
+      "ask": true,
       "phase": "idle",
       "running": false,
       "result": {
@@ -911,6 +919,12 @@
       "removed": false
     },
     "log": [
+      {
+        "t": 1796970249814,
+        "level": "warn",
+        "appId": "joolay-bds-database",
+        "message": "New version on the repo, umbrelOS has not seen it yet: BDS Database 0.14.2 (umbrelOS lists 0.14.1)"
+      },
       {
         "t": 1796958581389,
         "level": "info",
@@ -1264,12 +1278,6 @@
         "level": "warn",
         "appId": "joolay-spotify-sync",
         "message": "New app on the repo, umbrelOS has not seen it yet: Spotify Sync 1.5.1"
-      },
-      {
-        "t": 1796853886157,
-        "level": "info",
-        "appId": null,
-        "message": "Status feed sent after updating Newsroom (0 s)"
       }
     ],
     "diagnose": [
