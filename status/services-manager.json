@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-12-11T07:13:05.568Z",
-  "changedAt": "2026-12-11T07:13:05.568Z",
-  "rev": 25615,
-  "sig": "9d5843e5908629cb210e1a4425d2611dffe7d5050781cde35b967110a0803fba",
+  "at": "2026-12-11T07:14:05.562Z",
+  "changedAt": "2026-12-11T07:14:05.562Z",
+  "rev": 25616,
+  "sig": "df213d7b8d44e2b0d102ce15048e8ea2aef0044d5ab006f63c2b0a85e0608412",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1796973183631,
+      "at": 1796973243646,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,6 +37,26 @@
         "created": ""
       },
       "proxies": [
+        {
+          "name": "port-master",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "home-assistant",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "joolztv",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "joolzapp",
+          "status": "Running",
+          "paused": false
+        },
         {
           "name": "webcheck",
           "status": "Running",
@@ -206,26 +226,6 @@
           "name": "bds-payroll",
           "status": "Running",
           "paused": false
-        },
-        {
-          "name": "port-master",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "home-assistant",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "joolztv",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "joolzapp",
-          "status": "Running",
-          "paused": false
         }
       ],
       "wanted": [],
@@ -382,7 +382,7 @@
             "name": "joolay-bds-database_web_1",
             "image": "ghcr.io/joolay/bds-database:0.14.3",
             "state": "running",
-            "status": "Up 18 minutes (healthy)",
+            "status": "Up 19 minutes (healthy)",
             "policy": "on-failure",
             "self": false
           }
@@ -1220,7 +1220,7 @@
         "name": "joolay-bds-database_web_1",
         "image": "ghcr.io/joolay/bds-database:0.14.3",
         "state": "running",
-        "status": "Up 18 minutes (healthy)",
+        "status": "Up 19 minutes (healthy)",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
