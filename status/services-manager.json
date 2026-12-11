@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-12-11T14:49:06.422Z",
-  "changedAt": "2026-12-11T14:49:06.422Z",
-  "rev": 26057,
-  "sig": "9e8409f42c64bb4138ed6eb0955c83694d2dd0838f841f9780033c1aa2580d78",
+  "at": "2026-12-11T14:50:06.420Z",
+  "changedAt": "2026-12-11T14:50:06.420Z",
+  "rev": 26058,
+  "sig": "48aa4b19f130b23a8d56a2065b1b8065db611321375fa95bf5bd631f5d24f5eb",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1797000532751,
+      "at": 1797000592759,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,6 +37,11 @@
         "created": ""
       },
       "proxies": [
+        {
+          "name": "neighbourhood-watch",
+          "status": "Running",
+          "paused": false
+        },
         {
           "name": "gatekeeper",
           "status": "Running",
@@ -221,11 +226,6 @@
           "name": "tv-remote",
           "status": "Running",
           "paused": false
-        },
-        {
-          "name": "neighbourhood-watch",
-          "status": "Running",
-          "paused": false
         }
       ],
       "wanted": [],
@@ -382,7 +382,7 @@
             "name": "joolay-bds-database_web_1",
             "image": "ghcr.io/joolay/bds-database:0.14.5",
             "state": "running",
-            "status": "Up 3 minutes (healthy)",
+            "status": "Up 4 minutes (healthy)",
             "policy": "on-failure",
             "self": false
           }
@@ -1220,7 +1220,7 @@
         "name": "joolay-bds-database_web_1",
         "image": "ghcr.io/joolay/bds-database:0.14.5",
         "state": "running",
-        "status": "Up 3 minutes (healthy)",
+        "status": "Up 4 minutes (healthy)",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
