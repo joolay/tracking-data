@@ -1,9 +1,9 @@
 {
   "app": "app-updater",
-  "at": "2026-12-11T02:46:50.129Z",
-  "changedAt": "2026-12-11T02:46:50.129Z",
-  "rev": 11006,
-  "sig": "1328a0e1fe77b42c25eaae8342e395bcbd0499152c0a417e0d3c62bc20d3af92",
+  "at": "2026-12-11T03:09:50.214Z",
+  "changedAt": "2026-12-11T03:09:50.214Z",
+  "rev": 11007,
+  "sig": "bbd28f58ac761a585c70e374e375a8c348f6511edc20ad5ce6547dd4bef4b6d5",
   "seenClaude": 0,
   "data": {
     "version": "1.11.0",
@@ -46,6 +46,30 @@
       "retryAt": null
     },
     "apps": [
+      {
+        "id": "home-assistant",
+        "name": "Home Assistant",
+        "version": "2026.12.1",
+        "latest": "2026.12.2",
+        "update": true,
+        "state": "ready",
+        "store": {
+          "id": "umbrel",
+          "name": "Umbrel"
+        },
+        "mode": "nightly",
+        "hidden": false,
+        "busy": false,
+        "progress": null,
+        "detectedAt": 1796958581388,
+        "result": {
+          "ok": true,
+          "at": 1796693499845,
+          "from": "2026.12.0",
+          "to": "2026.12.1"
+        },
+        "waiting": true
+      },
       {
         "id": "adguard-home",
         "name": "AdGuard Home",
@@ -212,30 +236,6 @@
         "progress": null,
         "detectedAt": null,
         "result": null,
-        "waiting": false
-      },
-      {
-        "id": "home-assistant",
-        "name": "Home Assistant",
-        "version": "2026.12.1",
-        "latest": "2026.12.1",
-        "update": false,
-        "state": "ready",
-        "store": {
-          "id": "umbrel",
-          "name": "Umbrel"
-        },
-        "mode": "nightly",
-        "hidden": false,
-        "busy": false,
-        "progress": null,
-        "detectedAt": null,
-        "result": {
-          "ok": true,
-          "at": 1796693499845,
-          "from": "2026.12.0",
-          "to": "2026.12.1"
-        },
         "waiting": false
       },
       {
@@ -886,16 +886,16 @@
         }
       ],
       "error": null,
-      "at": 1796957195152
+      "at": 1796958581404
     },
     "check": {
-      "at": 1796957195292,
+      "at": 1796958581567,
       "error": null,
       "registryProc": "appStore.registry",
       "registryCount": 444
     },
     "repo": {
-      "at": 1796957079291,
+      "at": 1796958581388,
       "error": null,
       "pending": []
     },
@@ -911,6 +911,12 @@
       "removed": false
     },
     "log": [
+      {
+        "t": 1796958581389,
+        "level": "info",
+        "appId": "home-assistant",
+        "message": "Update available: Home Assistant 2026.12.1 → 2026.12.2"
+      },
       {
         "t": 1796957179806,
         "level": "info",
@@ -1264,12 +1270,6 @@
         "level": "info",
         "appId": null,
         "message": "Status feed sent after updating Newsroom (0 s)"
-      },
-      {
-        "t": 1796853885899,
-        "level": "ok",
-        "appId": "joolay-newsroom",
-        "message": "Newsroom updated to 1.0.4 (state: ready)"
       }
     ],
     "diagnose": [
