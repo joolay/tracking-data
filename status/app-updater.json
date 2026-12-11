@@ -1,9 +1,9 @@
 {
   "app": "app-updater",
-  "at": "2026-12-11T02:45:50.130Z",
-  "changedAt": "2026-12-11T02:45:50.130Z",
-  "rev": 11005,
-  "sig": "aeec3f45555852cd1f7810ddf7bdbd815e51252e528b36bbc211ce22b8724c15",
+  "at": "2026-12-11T02:46:50.129Z",
+  "changedAt": "2026-12-11T02:46:50.129Z",
+  "rev": 11006,
+  "sig": "1328a0e1fe77b42c25eaae8342e395bcbd0499152c0a417e0d3c62bc20d3af92",
   "seenClaude": 0,
   "data": {
     "version": "1.11.0",
@@ -46,35 +46,6 @@
       "retryAt": null
     },
     "apps": [
-      {
-        "id": "joolay-joolzjamz",
-        "name": "JoolzJamz",
-        "version": "1.1.2",
-        "latest": "1.2.0",
-        "update": true,
-        "state": "ready",
-        "store": {
-          "id": "joolzapp",
-          "name": "JoolzApp",
-          "raw": "joolay"
-        },
-        "mode": "immediate",
-        "hidden": false,
-        "busy": true,
-        "progress": {
-          "phase": "updating",
-          "since": 1796957079294,
-          "pct": 45
-        },
-        "detectedAt": 1796957079292,
-        "result": {
-          "ok": true,
-          "at": 1796897783789,
-          "from": "1.1.1",
-          "to": "1.1.2"
-        },
-        "waiting": false
-      },
       {
         "id": "adguard-home",
         "name": "AdGuard Home",
@@ -350,6 +321,31 @@
         "progress": null,
         "detectedAt": null,
         "result": null,
+        "waiting": false
+      },
+      {
+        "id": "joolay-joolzjamz",
+        "name": "JoolzJamz",
+        "version": "1.2.0",
+        "latest": "1.2.0",
+        "update": false,
+        "state": "ready",
+        "store": {
+          "id": "joolzapp",
+          "name": "JoolzApp",
+          "raw": "joolay"
+        },
+        "mode": "immediate",
+        "hidden": false,
+        "busy": false,
+        "progress": null,
+        "detectedAt": null,
+        "result": {
+          "ok": true,
+          "at": 1796957179000,
+          "from": "1.1.2",
+          "to": "1.2.0"
+        },
         "waiting": false
       },
       {
@@ -890,10 +886,10 @@
         }
       ],
       "error": null,
-      "at": 1796957018114
+      "at": 1796957195152
     },
     "check": {
-      "at": 1796957079293,
+      "at": 1796957195292,
       "error": null,
       "registryProc": "appStore.registry",
       "registryCount": 444
@@ -915,6 +911,18 @@
       "removed": false
     },
     "log": [
+      {
+        "t": 1796957179806,
+        "level": "info",
+        "appId": null,
+        "message": "Status feed sent after updating JoolzJamz (0 s)"
+      },
+      {
+        "t": 1796957179000,
+        "level": "ok",
+        "appId": "joolay-joolzjamz",
+        "message": "JoolzJamz updated to 1.2.0 (state: ready)"
+      },
       {
         "t": 1796957079294,
         "level": "info",
@@ -1262,18 +1270,6 @@
         "level": "ok",
         "appId": "joolay-newsroom",
         "message": "Newsroom updated to 1.0.4 (state: ready)"
-      },
-      {
-        "t": 1796853865093,
-        "level": "info",
-        "appId": "joolay-newsroom",
-        "message": "Updating Newsroom (detected, updating straight away)…"
-      },
-      {
-        "t": 1796853865093,
-        "level": "info",
-        "appId": "joolay-newsroom",
-        "message": "Update available: Newsroom 1.0.3 → 1.0.4"
       }
     ],
     "diagnose": [
