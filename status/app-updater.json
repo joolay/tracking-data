@@ -1,9 +1,9 @@
 {
   "app": "app-updater",
-  "at": "2026-12-12T00:36:59.825Z",
-  "changedAt": "2026-12-11T15:36:06.731Z",
-  "rev": 11020,
-  "sig": "b6b895589aba80f1a61cb07261959ba64e09b0039108690d7ebf795d00c485b1",
+  "at": "2026-12-12T01:00:59.960Z",
+  "changedAt": "2026-12-12T01:00:59.960Z",
+  "rev": 11021,
+  "sig": "3e5dd63d98069c58a9e23fcb9b24ab9218d360ac5956267e3e30e04e349f5245",
   "seenClaude": 0,
   "data": {
     "version": "1.11.0",
@@ -59,8 +59,12 @@
         },
         "mode": "nightly",
         "hidden": false,
-        "busy": false,
-        "progress": null,
+        "busy": true,
+        "progress": {
+          "phase": "updating",
+          "since": 1797037240057,
+          "pct": 99
+        },
         "detectedAt": 1796958581388,
         "result": {
           "ok": true,
@@ -68,7 +72,7 @@
           "from": "2026.12.0",
           "to": "2026.12.1"
         },
-        "waiting": true
+        "waiting": false
       },
       {
         "id": "adguard-home",
@@ -886,16 +890,16 @@
         }
       ],
       "error": null,
-      "at": 1797035781145
+      "at": 1797037179643
     },
     "check": {
-      "at": 1797035781285,
+      "at": 1797037240057,
       "error": null,
       "registryProc": "appStore.registry",
       "registryCount": 446
     },
     "repo": {
-      "at": 1797035720771,
+      "at": 1797037179632,
       "error": null,
       "pending": []
     },
@@ -911,6 +915,12 @@
       "removed": false
     },
     "log": [
+      {
+        "t": 1797037240057,
+        "level": "info",
+        "appId": "home-assistant",
+        "message": "Updating Home Assistant (nightly window)…"
+      },
       {
         "t": 1797003331722,
         "level": "info",
@@ -1264,12 +1274,6 @@
         "level": "info",
         "appId": "joolay-joolzjamz",
         "message": "Updating JoolzJamz (detected, updating straight away)…"
-      },
-      {
-        "t": 1796897687730,
-        "level": "info",
-        "appId": "joolay-joolzjamz",
-        "message": "Update available: JoolzJamz 1.1.1 → 1.1.2"
       }
     ],
     "diagnose": [
