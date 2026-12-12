@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-12-12T05:16:24.090Z",
-  "changedAt": "2026-12-12T05:16:24.090Z",
-  "rev": 26897,
-  "sig": "63c39e89d57428d6754b53b0207bfb964265c1b9599b1cc797dd1bbf3aceef32",
+  "at": "2026-12-12T05:17:21.583Z",
+  "changedAt": "2026-12-12T05:17:21.583Z",
+  "rev": 26898,
+  "sig": "2a42515bc24e1ce2c299c219f3199cd9e8f9004509dc4ee082f5116d6d8dd169",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1797052581541,
+      "at": 1797052641549,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,76 +37,6 @@
         "created": ""
       },
       "proxies": [
-        {
-          "name": "yuvomi",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "kiosk-manager",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "bds-database",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "bds-payroll",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "port-master",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "home-assistant",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "joolztv",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "joolzapp",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "webcheck",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "cctv",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "shutterworth",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "atvloadly",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "wallos",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "anything-llm",
-          "status": "Running",
-          "paused": false
-        },
         {
           "name": "openclaw",
           "status": "Running",
@@ -226,6 +156,76 @@
           "name": "whatsapp-triage",
           "status": "Running",
           "paused": false
+        },
+        {
+          "name": "yuvomi",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "kiosk-manager",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "bds-database",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "bds-payroll",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "port-master",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "home-assistant",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "joolztv",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "joolzapp",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "webcheck",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "cctv",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "shutterworth",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "atvloadly",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "wallos",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "anything-llm",
+          "status": "Running",
+          "paused": false
         }
       ],
       "wanted": [],
@@ -239,8 +239,8 @@
       }
     },
     "summary": {
-      "containers": 40,
-      "running": 40,
+      "containers": 41,
+      "running": 41,
       "problems": []
     },
     "services": [
@@ -286,7 +286,7 @@
             "name": "anything-llm_app_1",
             "image": "mintplexlabs/anythingllm:1.21.0@sha256:[hidden]",
             "state": "running",
-            "status": "Up 4 minutes (healthy)",
+            "status": "Up 5 minutes (healthy)",
             "policy": "on-failure",
             "self": false
           }
@@ -950,6 +950,30 @@
         ]
       },
       {
+        "key": "docker:ollama",
+        "kind": "docker",
+        "id": "ollama",
+        "name": "ollama",
+        "state": "running",
+        "busy": false,
+        "on": true,
+        "autoStart": null,
+        "policy": "on-failure",
+        "pinned": null,
+        "protected": false,
+        "containers": [
+          {
+            "id": "cb5e8c8719e6",
+            "name": "ollama_ollama_1",
+            "image": "ollama/ollama:0.40.22@sha256:[hidden]",
+            "state": "running",
+            "status": "Up 42 seconds",
+            "policy": "on-failure",
+            "self": false
+          }
+        ]
+      },
+      {
         "key": "docker:open-webui",
         "kind": "docker",
         "id": "open-webui",
@@ -1192,11 +1216,26 @@
     ],
     "containers": [
       {
+        "id": "cb5e8c8719e6",
+        "name": "ollama_ollama_1",
+        "image": "ollama/ollama:0.40.22@sha256:[hidden]",
+        "state": "running",
+        "status": "Up 42 seconds",
+        "restartPolicy": "on-failure",
+        "restarts": 0,
+        "exitCode": 0,
+        "oomKilled": false,
+        "startedAt": "2026-12-12T05:16:39.056752002Z",
+        "finishedAt": "0001-01-01T00:00:00Z",
+        "error": "",
+        "problem": false
+      },
+      {
         "id": "322df0208279",
         "name": "anything-llm_app_1",
         "image": "mintplexlabs/anythingllm:1.21.0@sha256:[hidden]",
         "state": "running",
-        "status": "Up 4 minutes (healthy)",
+        "status": "Up 5 minutes (healthy)",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
