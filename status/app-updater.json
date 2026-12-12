@@ -1,9 +1,9 @@
 {
   "app": "app-updater",
-  "at": "2026-12-12T04:50:01.706Z",
-  "changedAt": "2026-12-12T02:50:00.298Z",
-  "rev": 11024,
-  "sig": "47c8c774841d82bcfd9f6c09afa5472d474ad32194e72304ae45da4b811f6eb1",
+  "at": "2026-12-12T05:10:01.822Z",
+  "changedAt": "2026-12-12T05:10:01.822Z",
+  "rev": 11025,
+  "sig": "010955729b68705fb0590ffb92a392b6dd7081204ff8ebf20f6adce2a78b8cf1",
   "seenClaude": 0,
   "data": {
     "version": "1.11.0",
@@ -47,49 +47,6 @@
     },
     "apps": [
       {
-        "id": "anything-llm",
-        "name": "AnythingLLM",
-        "version": "1.20.0",
-        "latest": "1.21.0",
-        "update": true,
-        "state": "ready",
-        "store": {
-          "id": "umbrel",
-          "name": "Umbrel"
-        },
-        "mode": "nightly",
-        "hidden": false,
-        "busy": false,
-        "progress": null,
-        "detectedAt": 1797043791063,
-        "result": null,
-        "waiting": true
-      },
-      {
-        "id": "ollama",
-        "name": "Ollama",
-        "version": "0.40.21",
-        "latest": "0.40.22",
-        "update": true,
-        "state": "ready",
-        "store": {
-          "id": "umbrel",
-          "name": "Umbrel"
-        },
-        "mode": "nightly",
-        "hidden": false,
-        "busy": false,
-        "progress": null,
-        "detectedAt": 1797043791065,
-        "result": {
-          "ok": true,
-          "at": 1796606856650,
-          "from": "0.40.19",
-          "to": "0.40.21"
-        },
-        "waiting": true
-      },
-      {
         "id": "adguard-home",
         "name": "AdGuard Home",
         "version": "1.0.2",
@@ -111,6 +68,29 @@
           "from": "1.0.1",
           "to": "1.0.2"
         },
+        "waiting": false
+      },
+      {
+        "id": "anything-llm",
+        "name": "AnythingLLM",
+        "version": "1.21.0",
+        "latest": "1.21.0",
+        "update": false,
+        "state": "updating",
+        "store": {
+          "id": "umbrel",
+          "name": "Umbrel"
+        },
+        "mode": "nightly",
+        "hidden": false,
+        "busy": true,
+        "progress": {
+          "phase": "updating",
+          "since": 1797052201819,
+          "pct": null
+        },
+        "detectedAt": null,
+        "result": null,
         "waiting": false
       },
       {
@@ -502,6 +482,34 @@
         "waiting": false
       },
       {
+        "id": "ollama",
+        "name": "Ollama",
+        "version": "0.40.22",
+        "latest": "0.40.22",
+        "update": false,
+        "state": "updating",
+        "store": {
+          "id": "umbrel",
+          "name": "Umbrel"
+        },
+        "mode": "nightly",
+        "hidden": false,
+        "busy": true,
+        "progress": {
+          "phase": "updating",
+          "since": 1797052201819,
+          "pct": null
+        },
+        "detectedAt": null,
+        "result": {
+          "ok": true,
+          "at": 1796606856650,
+          "from": "0.40.19",
+          "to": "0.40.21"
+        },
+        "waiting": false
+      },
+      {
         "id": "open-webui",
         "name": "Open WebUI",
         "version": "0.14.0",
@@ -886,16 +894,16 @@
         }
       ],
       "error": null,
-      "at": 1797050966628
+      "at": 1797052182174
     },
     "check": {
-      "at": 1797050966775,
+      "at": 1797052182339,
       "error": null,
       "registryProc": "appStore.registry",
       "registryCount": 446
     },
     "repo": {
-      "at": 1797050966622,
+      "at": 1797052182165,
       "error": null,
       "pending": []
     },
