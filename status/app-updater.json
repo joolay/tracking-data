@@ -1,9 +1,9 @@
 {
   "app": "app-updater",
-  "at": "2026-12-12T02:33:00.226Z",
-  "changedAt": "2026-12-12T01:02:59.674Z",
-  "rev": 11023,
-  "sig": "d35c6aee95e0bb8c5c07e5db893af6e8f169ebf3fc79131fa9b20ed30200956a",
+  "at": "2026-12-12T02:50:00.298Z",
+  "changedAt": "2026-12-12T02:50:00.298Z",
+  "rev": 11024,
+  "sig": "47c8c774841d82bcfd9f6c09afa5472d474ad32194e72304ae45da4b811f6eb1",
   "seenClaude": 0,
   "data": {
     "version": "1.11.0",
@@ -47,6 +47,49 @@
     },
     "apps": [
       {
+        "id": "anything-llm",
+        "name": "AnythingLLM",
+        "version": "1.20.0",
+        "latest": "1.21.0",
+        "update": true,
+        "state": "ready",
+        "store": {
+          "id": "umbrel",
+          "name": "Umbrel"
+        },
+        "mode": "nightly",
+        "hidden": false,
+        "busy": false,
+        "progress": null,
+        "detectedAt": 1797043791063,
+        "result": null,
+        "waiting": true
+      },
+      {
+        "id": "ollama",
+        "name": "Ollama",
+        "version": "0.40.21",
+        "latest": "0.40.22",
+        "update": true,
+        "state": "ready",
+        "store": {
+          "id": "umbrel",
+          "name": "Umbrel"
+        },
+        "mode": "nightly",
+        "hidden": false,
+        "busy": false,
+        "progress": null,
+        "detectedAt": 1797043791065,
+        "result": {
+          "ok": true,
+          "at": 1796606856650,
+          "from": "0.40.19",
+          "to": "0.40.21"
+        },
+        "waiting": true
+      },
+      {
         "id": "adguard-home",
         "name": "AdGuard Home",
         "version": "1.0.2",
@@ -68,25 +111,6 @@
           "from": "1.0.1",
           "to": "1.0.2"
         },
-        "waiting": false
-      },
-      {
-        "id": "anything-llm",
-        "name": "AnythingLLM",
-        "version": "1.20.0",
-        "latest": "1.20.0",
-        "update": false,
-        "state": "ready",
-        "store": {
-          "id": "umbrel",
-          "name": "Umbrel"
-        },
-        "mode": "nightly",
-        "hidden": false,
-        "busy": false,
-        "progress": null,
-        "detectedAt": null,
-        "result": null,
         "waiting": false
       },
       {
@@ -478,30 +502,6 @@
         "waiting": false
       },
       {
-        "id": "ollama",
-        "name": "Ollama",
-        "version": "0.40.21",
-        "latest": "0.40.21",
-        "update": false,
-        "state": "ready",
-        "store": {
-          "id": "umbrel",
-          "name": "Umbrel"
-        },
-        "mode": "nightly",
-        "hidden": false,
-        "busy": false,
-        "progress": null,
-        "detectedAt": null,
-        "result": {
-          "ok": true,
-          "at": 1796606856650,
-          "from": "0.40.19",
-          "to": "0.40.21"
-        },
-        "waiting": false
-      },
-      {
         "id": "open-webui",
         "name": "Open WebUI",
         "version": "0.14.0",
@@ -886,16 +886,16 @@
         }
       ],
       "error": null,
-      "at": 1797042756784
+      "at": 1797043791077
     },
     "check": {
-      "at": 1797042756924,
+      "at": 1797043791403,
       "error": null,
       "registryProc": "appStore.registry",
       "registryCount": 446
     },
     "repo": {
-      "at": 1797042696412,
+      "at": 1797043791063,
       "error": null,
       "pending": []
     },
@@ -911,6 +911,18 @@
       "removed": false
     },
     "log": [
+      {
+        "t": 1797043791065,
+        "level": "info",
+        "appId": "ollama",
+        "message": "Update available: Ollama 0.40.21 → 0.40.22"
+      },
+      {
+        "t": 1797043791064,
+        "level": "info",
+        "appId": "anything-llm",
+        "message": "Update available: AnythingLLM 1.20.0 → 1.21.0"
+      },
       {
         "t": 1797037344667,
         "level": "info",
@@ -1258,18 +1270,6 @@
         "level": "warn",
         "appId": "joolay-newsroom",
         "message": "New version on the repo, umbrelOS has not seen it yet: Newsroom 1.0.5 (umbrelOS lists 1.0.4)"
-      },
-      {
-        "t": 1796897815930,
-        "level": "warn",
-        "appId": "joolay-bds-database",
-        "message": "New version on the repo, umbrelOS has not seen it yet: BDS Database 0.13.2 (umbrelOS lists 0.13.1)"
-      },
-      {
-        "t": 1796897786575,
-        "level": "info",
-        "appId": null,
-        "message": "Status feed sent after updating JoolzJamz (3 s)"
       }
     ],
     "diagnose": [
