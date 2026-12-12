@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-12-12T05:17:21.583Z",
-  "changedAt": "2026-12-12T05:17:21.583Z",
-  "rev": 26898,
-  "sig": "2a42515bc24e1ce2c299c219f3199cd9e8f9004509dc4ee082f5116d6d8dd169",
+  "at": "2026-12-12T05:18:21.589Z",
+  "changedAt": "2026-12-12T05:18:21.589Z",
+  "rev": 26899,
+  "sig": "da0ab1cf5e83fbb169967a254dbd2ed8c92e7f2ab0c3884ab840250118fe4661",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1797052641549,
+      "at": 1797052701559,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,6 +37,21 @@
         "created": ""
       },
       "proxies": [
+        {
+          "name": "atvloadly",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "wallos",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "anything-llm",
+          "status": "Running",
+          "paused": false
+        },
         {
           "name": "openclaw",
           "status": "Running",
@@ -211,21 +226,6 @@
           "name": "shutterworth",
           "status": "Running",
           "paused": false
-        },
-        {
-          "name": "atvloadly",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "wallos",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "anything-llm",
-          "status": "Running",
-          "paused": false
         }
       ],
       "wanted": [],
@@ -286,7 +286,7 @@
             "name": "anything-llm_app_1",
             "image": "mintplexlabs/anythingllm:1.21.0@sha256:[hidden]",
             "state": "running",
-            "status": "Up 5 minutes (healthy)",
+            "status": "Up 6 minutes (healthy)",
             "policy": "on-failure",
             "self": false
           }
@@ -967,7 +967,7 @@
             "name": "ollama_ollama_1",
             "image": "ollama/ollama:0.40.22@sha256:[hidden]",
             "state": "running",
-            "status": "Up 42 seconds",
+            "status": "Up About a minute",
             "policy": "on-failure",
             "self": false
           }
@@ -1220,7 +1220,7 @@
         "name": "ollama_ollama_1",
         "image": "ollama/ollama:0.40.22@sha256:[hidden]",
         "state": "running",
-        "status": "Up 42 seconds",
+        "status": "Up About a minute",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
@@ -1235,7 +1235,7 @@
         "name": "anything-llm_app_1",
         "image": "mintplexlabs/anythingllm:1.21.0@sha256:[hidden]",
         "state": "running",
-        "status": "Up 5 minutes (healthy)",
+        "status": "Up 6 minutes (healthy)",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
