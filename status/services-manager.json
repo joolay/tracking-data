@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-12-12T06:10:21.787Z",
-  "changedAt": "2026-12-12T06:10:21.787Z",
-  "rev": 26951,
-  "sig": "4d7f5de23c4d791d4111df4fa9368643cb9f6d3a7c45abbdddbcde70beff3dd6",
+  "at": "2026-12-12T06:11:21.791Z",
+  "changedAt": "2026-12-12T06:11:21.791Z",
+  "rev": 26952,
+  "sig": "de03133f5a8a6690e5fbf2049098f2ad628d9a8858741e13b195c043164209fc",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1797055806812,
+      "at": 1797055866820,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,6 +37,21 @@
         "created": ""
       },
       "proxies": [
+        {
+          "name": "port-master",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "home-assistant",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "joolztv",
+          "status": "Running",
+          "paused": false
+        },
         {
           "name": "joolzapp",
           "status": "Running",
@@ -211,21 +226,6 @@
           "name": "bds-payroll",
           "status": "Running",
           "paused": false
-        },
-        {
-          "name": "port-master",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "home-assistant",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "joolztv",
-          "status": "Running",
-          "paused": false
         }
       ],
       "wanted": [],
@@ -286,7 +286,7 @@
             "name": "anything-llm_app_1",
             "image": "mintplexlabs/anythingllm:1.21.0@sha256:[hidden]",
             "state": "running",
-            "status": "Up 58 minutes (healthy)",
+            "status": "Up 59 minutes (healthy)",
             "policy": "on-failure",
             "self": false
           }
@@ -967,7 +967,7 @@
             "name": "ollama_ollama_1",
             "image": "ollama/ollama:0.40.22@sha256:[hidden]",
             "state": "running",
-            "status": "Up 53 minutes",
+            "status": "Up 54 minutes",
             "policy": "on-failure",
             "self": false
           }
@@ -1220,7 +1220,7 @@
         "name": "ollama_ollama_1",
         "image": "ollama/ollama:0.40.22@sha256:[hidden]",
         "state": "running",
-        "status": "Up 53 minutes",
+        "status": "Up 54 minutes",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
@@ -1235,7 +1235,7 @@
         "name": "anything-llm_app_1",
         "image": "mintplexlabs/anythingllm:1.21.0@sha256:[hidden]",
         "state": "running",
-        "status": "Up 58 minutes (healthy)",
+        "status": "Up 59 minutes (healthy)",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
