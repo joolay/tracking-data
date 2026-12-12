@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-12-12T19:02:23.569Z",
-  "changedAt": "2026-12-12T19:02:23.569Z",
-  "rev": 27701,
-  "sig": "94c8c57615482633cb2fd6bb118661dc526ee380738b77de1164bc8a6b452f2b",
+  "at": "2026-12-12T19:03:23.580Z",
+  "changedAt": "2026-12-12T19:03:23.580Z",
+  "rev": 27702,
+  "sig": "d58e0d5e98851c2be656248014bf7209089d3c33103a7f520f35a4aab7f6ffd4",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1797102131594,
+      "at": 1797102191599,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,6 +37,16 @@
         "created": ""
       },
       "proxies": [
+        {
+          "name": "pocketbase",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "jab",
+          "status": "Running",
+          "paused": false
+        },
         {
           "name": "whatsapp-triage",
           "status": "Running",
@@ -214,16 +224,6 @@
         },
         {
           "name": "paperclip",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "pocketbase",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "jab",
           "status": "Running",
           "paused": false
         }
@@ -919,7 +919,7 @@
             "name": "joolay-whatsapp-triage_web_1",
             "image": "ghcr.io/joolay/whatsapp-triage:0.1.0",
             "state": "running",
-            "status": "Up 2 days",
+            "status": "Up 3 days",
             "policy": "on-failure",
             "self": false
           }
@@ -1343,7 +1343,7 @@
         "name": "joolay-whatsapp-triage_web_1",
         "image": "ghcr.io/joolay/whatsapp-triage:0.1.0",
         "state": "running",
-        "status": "Up 2 days",
+        "status": "Up 3 days",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
