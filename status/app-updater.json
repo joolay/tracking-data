@@ -1,9 +1,9 @@
 {
   "app": "app-updater",
-  "at": "2026-12-12T01:01:59.958Z",
-  "changedAt": "2026-12-12T01:01:59.958Z",
-  "rev": 11022,
-  "sig": "3a2a2a18f34f0a21d614444cf23886f13a2970890643071015b007c45ad9e2e5",
+  "at": "2026-12-12T01:02:59.674Z",
+  "changedAt": "2026-12-12T01:02:59.674Z",
+  "rev": 11023,
+  "sig": "d35c6aee95e0bb8c5c07e5db893af6e8f169ebf3fc79131fa9b20ed30200956a",
   "seenClaude": 0,
   "data": {
     "version": "1.11.0",
@@ -46,34 +46,6 @@
       "retryAt": null
     },
     "apps": [
-      {
-        "id": "home-assistant",
-        "name": "Home Assistant",
-        "version": "2026.12.1",
-        "latest": "2026.12.2",
-        "update": true,
-        "state": "ready",
-        "store": {
-          "id": "umbrel",
-          "name": "Umbrel"
-        },
-        "mode": "nightly",
-        "hidden": false,
-        "busy": true,
-        "progress": {
-          "phase": "updating",
-          "since": 1797037240057,
-          "pct": 91
-        },
-        "detectedAt": 1796958581388,
-        "result": {
-          "ok": true,
-          "at": 1796693499845,
-          "from": "2026.12.0",
-          "to": "2026.12.1"
-        },
-        "waiting": false
-      },
       {
         "id": "adguard-home",
         "name": "AdGuard Home",
@@ -240,6 +212,30 @@
         "progress": null,
         "detectedAt": null,
         "result": null,
+        "waiting": false
+      },
+      {
+        "id": "home-assistant",
+        "name": "Home Assistant",
+        "version": "2026.12.2",
+        "latest": "2026.12.2",
+        "update": false,
+        "state": "ready",
+        "store": {
+          "id": "umbrel",
+          "name": "Umbrel"
+        },
+        "mode": "nightly",
+        "hidden": false,
+        "busy": false,
+        "progress": null,
+        "detectedAt": null,
+        "result": {
+          "ok": true,
+          "at": 1797037343577,
+          "from": "2026.12.1",
+          "to": "2026.12.2"
+        },
         "waiting": false
       },
       {
@@ -890,16 +886,16 @@
         }
       ],
       "error": null,
-      "at": 1797037179643
+      "at": 1797037375350
     },
     "check": {
-      "at": 1797037240057,
+      "at": 1797037375528,
       "error": null,
       "registryProc": "appStore.registry",
       "registryCount": 446
     },
     "repo": {
-      "at": 1797037179632,
+      "at": 1797037344649,
       "error": null,
       "pending": []
     },
@@ -915,6 +911,18 @@
       "removed": false
     },
     "log": [
+      {
+        "t": 1797037344667,
+        "level": "info",
+        "appId": null,
+        "message": "Status feed sent after updating Home Assistant (0 s)"
+      },
+      {
+        "t": 1797037343577,
+        "level": "ok",
+        "appId": "home-assistant",
+        "message": "Home Assistant updated to 2026.12.2 (state: ready)"
+      },
       {
         "t": 1797037240057,
         "level": "info",
@@ -1262,18 +1270,6 @@
         "level": "info",
         "appId": null,
         "message": "Status feed sent after updating JoolzJamz (3 s)"
-      },
-      {
-        "t": 1796897783789,
-        "level": "ok",
-        "appId": "joolay-joolzjamz",
-        "message": "JoolzJamz updated to 1.1.2 (state: ready)"
-      },
-      {
-        "t": 1796897687733,
-        "level": "info",
-        "appId": "joolay-joolzjamz",
-        "message": "Updating JoolzJamz (detected, updating straight away)…"
       }
     ],
     "diagnose": [
