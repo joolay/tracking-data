@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-12-12T05:11:08.272Z",
-  "changedAt": "2026-12-12T05:11:08.272Z",
-  "rev": 26892,
-  "sig": "5b3f2254b0b2aa487b281b1af8cc28e8f205217a22ae47e9a60cd7a876032553",
+  "at": "2026-12-12T05:12:08.289Z",
+  "changedAt": "2026-12-12T05:12:08.289Z",
+  "rev": 26893,
+  "sig": "41af5589eefa8e50ec65774f16374721b5cd8cd52b66cf54221cfc651a1b2162",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1797052258340,
+      "at": 1797052318343,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,51 +37,6 @@
         "created": ""
       },
       "proxies": [
-        {
-          "name": "gatekeeper",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "ollama",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "tailscale",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "gym-guru",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "kokoro",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "paperclip",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "pocketbase",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "jab",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "whatsapp-triage",
-          "status": "Running",
-          "paused": false
-        },
         {
           "name": "yuvomi",
           "status": "Running",
@@ -226,11 +181,56 @@
           "name": "neighbourhood-watch",
           "status": "Running",
           "paused": false
+        },
+        {
+          "name": "gatekeeper",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "ollama",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "tailscale",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "gym-guru",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "kokoro",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "paperclip",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "pocketbase",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "jab",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "whatsapp-triage",
+          "status": "Running",
+          "paused": false
         }
       ],
       "wanted": [],
       "update": {
-        "checkedAt": 1797009115493,
+        "checkedAt": 1797052320978,
         "latestImage": "33631a10f74b",
         "latestVersion": "2.3.4",
         "available": false,
@@ -239,8 +239,8 @@
       }
     },
     "summary": {
-      "containers": 39,
-      "running": 39,
+      "containers": 40,
+      "running": 40,
       "problems": []
     },
     "services": [
@@ -263,6 +263,30 @@
             "image": "adguard/adguardhome:v1.0.2@sha256:[hidden]",
             "state": "running",
             "status": "Up 4 days",
+            "policy": "on-failure",
+            "self": false
+          }
+        ]
+      },
+      {
+        "key": "docker:anything-llm",
+        "kind": "docker",
+        "id": "anything-llm",
+        "name": "anything-llm",
+        "state": "running",
+        "busy": false,
+        "on": true,
+        "autoStart": null,
+        "policy": "on-failure",
+        "pinned": null,
+        "protected": false,
+        "containers": [
+          {
+            "id": "322df0208279",
+            "name": "anything-llm_app_1",
+            "image": "mintplexlabs/anythingllm:1.21.0@sha256:[hidden]",
+            "state": "running",
+            "status": "Up 13 seconds (healthy)",
             "policy": "on-failure",
             "self": false
           }
@@ -1167,6 +1191,22 @@
       }
     ],
     "containers": [
+      {
+        "id": "322df0208279",
+        "name": "anything-llm_app_1",
+        "image": "mintplexlabs/anythingllm:1.21.0@sha256:[hidden]",
+        "state": "running",
+        "status": "Up 13 seconds (healthy)",
+        "restartPolicy": "on-failure",
+        "restarts": 0,
+        "exitCode": 0,
+        "oomKilled": false,
+        "health": "healthy",
+        "startedAt": "2026-12-12T05:11:54.366600505Z",
+        "finishedAt": "0001-01-01T00:00:00Z",
+        "error": "",
+        "problem": false
+      },
       {
         "id": "11c791089f0b",
         "name": "home-assistant_server_1",
