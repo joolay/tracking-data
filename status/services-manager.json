@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-12-12T01:02:07.704Z",
-  "changedAt": "2026-12-12T01:02:07.704Z",
-  "rev": 26648,
-  "sig": "6e2d8218507b68bbe41233ea688e1b39625e571adb53f045ea69f4b3dbdbb346",
+  "at": "2026-12-12T01:03:07.725Z",
+  "changedAt": "2026-12-12T01:03:07.725Z",
+  "rev": 26649,
+  "sig": "b086b6968c4512b190981413958fdb3ba4b509d560b8e39aaed61ec44bbc81b8",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1797037316383,
+      "at": 1797037376391,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,101 +37,6 @@
         "created": ""
       },
       "proxies": [
-        {
-          "name": "port-master",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "home-assistant",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "joolztv",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "joolzapp",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "webcheck",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "cctv",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "shutterworth",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "atvloadly",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "wallos",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "anything-llm",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "openclaw",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "theme-editor",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "listify",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "newsroom",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "app-updater",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "portaladmin",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "open-webui",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "adguard-home",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "diner-bell",
-          "status": "Running",
-          "paused": false
-        },
         {
           "name": "project-tracker",
           "status": "Running",
@@ -226,6 +131,101 @@
           "name": "bds-payroll",
           "status": "Running",
           "paused": false
+        },
+        {
+          "name": "port-master",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "home-assistant",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "joolztv",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "joolzapp",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "webcheck",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "cctv",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "shutterworth",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "atvloadly",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "wallos",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "anything-llm",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "openclaw",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "theme-editor",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "listify",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "newsroom",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "app-updater",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "portaladmin",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "open-webui",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "adguard-home",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "diner-bell",
+          "status": "Running",
+          "paused": false
         }
       ],
       "wanted": [],
@@ -239,8 +239,8 @@
       }
     },
     "summary": {
-      "containers": 40,
-      "running": 40,
+      "containers": 41,
+      "running": 41,
       "problems": []
     },
     "services": [
@@ -288,6 +288,30 @@
             "state": "running",
             "status": "Up 8 days (healthy)",
             "policy": "on-failure",
+            "self": false
+          }
+        ]
+      },
+      {
+        "key": "docker:home-assistant",
+        "kind": "docker",
+        "id": "home-assistant",
+        "name": "home-assistant",
+        "state": "running",
+        "busy": false,
+        "on": true,
+        "autoStart": null,
+        "policy": "no",
+        "pinned": null,
+        "protected": false,
+        "containers": [
+          {
+            "id": "11c791089f0b",
+            "name": "home-assistant_server_1",
+            "image": "homeassistant/home-assistant:2026.12.2@sha256:[hidden]",
+            "state": "running",
+            "status": "Up 45 seconds",
+            "policy": "no",
             "self": false
           }
         ]
@@ -1191,6 +1215,21 @@
       }
     ],
     "containers": [
+      {
+        "id": "11c791089f0b",
+        "name": "home-assistant_server_1",
+        "image": "homeassistant/home-assistant:2026.12.2@sha256:[hidden]",
+        "state": "running",
+        "status": "Up 45 seconds",
+        "restartPolicy": "no",
+        "restarts": 0,
+        "exitCode": 0,
+        "oomKilled": false,
+        "startedAt": "2026-12-12T01:02:22.273250187Z",
+        "finishedAt": "0001-01-01T00:00:00Z",
+        "error": "",
+        "problem": false
+      },
       {
         "id": "381cf2dce6e8",
         "name": "joolay-newsroom_web_1",
