@@ -1,9 +1,9 @@
 {
   "app": "app-updater",
-  "at": "2026-12-12T05:13:01.829Z",
-  "changedAt": "2026-12-12T05:13:01.829Z",
-  "rev": 11026,
-  "sig": "5748688724204ada4a7bbcae7d8ab3b5673e4ff577cf830fd6382195674b98ba",
+  "at": "2026-12-12T05:17:01.838Z",
+  "changedAt": "2026-12-12T05:17:01.838Z",
+  "rev": 11027,
+  "sig": "eb90d763d8db34dad584d4b52fadba0823d8e89319973a1d7ca0cc874144c100",
   "seenClaude": 0,
   "data": {
     "version": "1.11.0",
@@ -889,17 +889,17 @@
           "at": 1796675930977
         }
       ],
-      "error": null,
-      "at": 1797052364102
+      "error": "can't reach Portal Admin at http://host.docker.internal:3899 (The operation was aborted due to timeout)",
+      "at": 1797052485754
     },
     "check": {
-      "at": 1797052364358,
+      "at": 1797052568946,
       "error": null,
       "registryProc": "appStore.registry",
       "registryCount": 446
     },
     "repo": {
-      "at": 1797052303725,
+      "at": 1797052548692,
       "error": null,
       "pending": []
     },
@@ -915,6 +915,12 @@
       "removed": false
     },
     "log": [
+      {
+        "t": 1797052581828,
+        "level": "warn",
+        "appId": null,
+        "message": "Status feed: The operation was aborted due to timeout"
+      },
       {
         "t": 1797043791065,
         "level": "info",
@@ -1268,12 +1274,6 @@
         "level": "ok",
         "appId": "joolay-bds-database",
         "message": "umbrelOS now sees BDS Database 0.13.2"
-      },
-      {
-        "t": 1796897815931,
-        "level": "warn",
-        "appId": "joolay-newsroom",
-        "message": "New version on the repo, umbrelOS has not seen it yet: Newsroom 1.0.5 (umbrelOS lists 1.0.4)"
       }
     ],
     "diagnose": [
