@@ -1,9 +1,9 @@
 {
   "app": "routing-reporter",
-  "at": "2026-12-12T05:11:29.954Z",
-  "changedAt": "2026-12-12T05:11:29.954Z",
-  "rev": 26022,
-  "sig": "0064def0a861af44dcb912ec4c33473d6ece6e81926108af07e0e11a8a3b3d04",
+  "at": "2026-12-12T05:12:29.958Z",
+  "changedAt": "2026-12-12T05:12:29.958Z",
+  "rev": 26023,
+  "sig": "04543b420351c4be65ff90b96a085241cc13f717e728b67160a7f9d1ab3b6c55",
   "seenClaude": 0,
   "data": {
     "tsdproxy": {
@@ -17,6 +17,50 @@
       "pausedByPortMaster": [],
       "writeError": "",
       "proxies": [
+        {
+          "name": "pocketbase",
+          "status": "Running"
+        },
+        {
+          "name": "jab",
+          "status": "Running"
+        },
+        {
+          "name": "whatsapp-triage",
+          "status": "Running"
+        },
+        {
+          "name": "yuvomi",
+          "status": "Running"
+        },
+        {
+          "name": "kiosk-manager",
+          "status": "Running"
+        },
+        {
+          "name": "bds-database",
+          "status": "Running"
+        },
+        {
+          "name": "bds-payroll",
+          "status": "Running"
+        },
+        {
+          "name": "port-master",
+          "status": "Running"
+        },
+        {
+          "name": "home-assistant",
+          "status": "Running"
+        },
+        {
+          "name": "joolztv",
+          "status": "Running"
+        },
+        {
+          "name": "joolzapp",
+          "status": "Running"
+        },
         {
           "name": "webcheck",
           "status": "Running"
@@ -123,50 +167,6 @@
         },
         {
           "name": "paperclip",
-          "status": "Running"
-        },
-        {
-          "name": "pocketbase",
-          "status": "Running"
-        },
-        {
-          "name": "jab",
-          "status": "Running"
-        },
-        {
-          "name": "whatsapp-triage",
-          "status": "Running"
-        },
-        {
-          "name": "yuvomi",
-          "status": "Running"
-        },
-        {
-          "name": "kiosk-manager",
-          "status": "Running"
-        },
-        {
-          "name": "bds-database",
-          "status": "Running"
-        },
-        {
-          "name": "bds-payroll",
-          "status": "Running"
-        },
-        {
-          "name": "port-master",
-          "status": "Running"
-        },
-        {
-          "name": "home-assistant",
-          "status": "Running"
-        },
-        {
-          "name": "joolztv",
-          "status": "Running"
-        },
-        {
-          "name": "joolzapp",
           "status": "Running"
         }
       ]
@@ -676,7 +676,7 @@
       {
         "id": "anything-llm",
         "name": "AnythingLLM",
-        "version": "1.20.0",
+        "version": "1.21.0",
         "joolzapp": false,
         "portal": "off",
         "port": 3031,
@@ -2061,7 +2061,7 @@
       {
         "id": "ollama",
         "name": "Ollama",
-        "version": "0.40.21",
+        "version": "0.40.22",
         "joolzapp": false,
         "portal": "off",
         "port": 11434,
@@ -2073,8 +2073,8 @@
             "url": "http://host.docker.internal:11434/",
             "state": "up",
             "ignored": false,
-            "status": 200,
-            "error": "",
+            "status": 0,
+            "error": "connection refused (nothing listening)",
             "since": 1796607123523
           },
           {
@@ -2082,8 +2082,8 @@
             "url": "http://umbrel.local:11434/",
             "state": "up",
             "ignored": false,
-            "status": 200,
-            "error": "",
+            "status": 0,
+            "error": "connection refused (nothing listening)",
             "since": 1796607123530
           },
           {
@@ -2091,8 +2091,8 @@
             "url": "http://100.118.10.62:11434/",
             "state": "up",
             "ignored": false,
-            "status": 200,
-            "error": "",
+            "status": 0,
+            "error": "connection refused (nothing listening)",
             "since": 1796607123534
           },
           {
@@ -2100,8 +2100,8 @@
             "url": "https://ollama.macaw-chroma.ts.net/",
             "state": "up",
             "ignored": false,
-            "status": 200,
-            "error": "",
+            "status": 502,
+            "error": "the app behind it is not answering (502)",
             "since": 1796607123753
           }
         ]
