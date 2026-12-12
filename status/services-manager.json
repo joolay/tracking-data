@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-12-12T01:00:07.708Z",
-  "changedAt": "2026-12-12T01:00:07.708Z",
-  "rev": 26646,
-  "sig": "ce16ccdca6707b565086606c008cdfbc5cd711be4fc977256b0129a5eb986328",
+  "at": "2026-12-12T01:01:07.714Z",
+  "changedAt": "2026-12-12T01:01:07.714Z",
+  "rev": 26647,
+  "sig": "a107e9ea230b8ff2423d20e6773f4c0c10c3ed0085a32aa1c58163c412b32d7d",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1797037196378,
+      "at": 1797037256379,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,21 +37,6 @@
         "created": ""
       },
       "proxies": [
-        {
-          "name": "atvloadly",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "wallos",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "anything-llm",
-          "status": "Running",
-          "paused": false
-        },
         {
           "name": "openclaw",
           "status": "Running",
@@ -226,6 +211,21 @@
           "name": "shutterworth",
           "status": "Running",
           "paused": false
+        },
+        {
+          "name": "atvloadly",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "wallos",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "anything-llm",
+          "status": "Running",
+          "paused": false
         }
       ],
       "wanted": [],
@@ -239,8 +239,8 @@
       }
     },
     "summary": {
-      "containers": 41,
-      "running": 41,
+      "containers": 40,
+      "running": 40,
       "problems": []
     },
     "services": [
@@ -288,30 +288,6 @@
             "state": "running",
             "status": "Up 8 days (healthy)",
             "policy": "on-failure",
-            "self": false
-          }
-        ]
-      },
-      {
-        "key": "docker:home-assistant",
-        "kind": "docker",
-        "id": "home-assistant",
-        "name": "home-assistant",
-        "state": "running",
-        "busy": false,
-        "on": true,
-        "autoStart": null,
-        "policy": "no",
-        "pinned": null,
-        "protected": false,
-        "containers": [
-          {
-            "id": "57c233cc7f96",
-            "name": "home-assistant_server_1",
-            "image": "homeassistant/home-assistant:2026.12.1@sha256:[hidden]",
-            "state": "running",
-            "status": "Up 3 days",
-            "policy": "no",
             "self": false
           }
         ]
@@ -1350,21 +1326,6 @@
         "exitCode": 0,
         "oomKilled": false,
         "startedAt": "2026-12-08T01:37:36.728550626Z",
-        "finishedAt": "0001-01-01T00:00:00Z",
-        "error": "",
-        "problem": false
-      },
-      {
-        "id": "57c233cc7f96",
-        "name": "home-assistant_server_1",
-        "image": "homeassistant/home-assistant:2026.12.1@sha256:[hidden]",
-        "state": "running",
-        "status": "Up 3 days",
-        "restartPolicy": "no",
-        "restarts": 0,
-        "exitCode": 0,
-        "oomKilled": false,
-        "startedAt": "2026-12-08T01:31:37.83153137Z",
         "finishedAt": "0001-01-01T00:00:00Z",
         "error": "",
         "problem": false
