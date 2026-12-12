@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-12-12T16:38:23.248Z",
-  "changedAt": "2026-12-12T16:38:23.248Z",
-  "rev": 27560,
-  "sig": "1e4a42ff9ae9b02686fea9ac74eca73d125e941fa77df204513f21c042db39dc",
+  "at": "2026-12-12T16:39:23.253Z",
+  "changedAt": "2026-12-12T16:39:23.253Z",
+  "rev": 27561,
+  "sig": "b2af17fffc89a244a72cbcb184052f83bb83b0364897098dfe7bd1fdbbc172cb",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1797093490626,
+      "at": 1797093550629,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,26 +37,6 @@
         "created": ""
       },
       "proxies": [
-        {
-          "name": "webcheck",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "cctv",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "shutterworth",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "atvloadly",
-          "status": "Running",
-          "paused": false
-        },
         {
           "name": "wallos",
           "status": "Running",
@@ -224,6 +204,26 @@
         },
         {
           "name": "joolzapp",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "webcheck",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "cctv",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "shutterworth",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "atvloadly",
           "status": "Running",
           "paused": false
         }
@@ -1111,7 +1111,7 @@
             "name": "tsdproxy-tsdproxy-1",
             "image": "almeidapaulopt/tsdproxy:2",
             "state": "running",
-            "status": "Up 8 days (healthy)",
+            "status": "Up 9 days (healthy)",
             "policy": "unless-stopped",
             "self": false
           }
@@ -1135,7 +1135,7 @@
             "name": "tor_proxy",
             "image": "ghcr.io/getumbrel/tor:0.4.9.11@sha256:[hidden]",
             "state": "running",
-            "status": "Up 8 days",
+            "status": "Up 9 days",
             "policy": "on-failure",
             "self": false
           }
@@ -1821,7 +1821,7 @@
         "name": "tor_proxy",
         "image": "ghcr.io/getumbrel/tor:0.4.9.11@sha256:[hidden]",
         "state": "running",
-        "status": "Up 8 days",
+        "status": "Up 9 days",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
@@ -1836,7 +1836,7 @@
         "name": "tsdproxy-tsdproxy-1",
         "image": "almeidapaulopt/tsdproxy:2",
         "state": "running",
-        "status": "Up 8 days (healthy)",
+        "status": "Up 9 days (healthy)",
         "restartPolicy": "unless-stopped",
         "restarts": 0,
         "exitCode": 0,
