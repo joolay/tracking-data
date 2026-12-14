@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-12-14T01:22:27.537Z",
-  "changedAt": "2026-12-14T01:22:27.537Z",
-  "rev": 29429,
-  "sig": "eeed0f0e135193df165aff09a980f44eb629101942f41b9415173f23e4c309fc",
+  "at": "2026-12-14T01:23:27.515Z",
+  "changedAt": "2026-12-14T01:23:27.515Z",
+  "rev": 29430,
+  "sig": "e41be18e93c57481c79a0ce271ebcde236f46b810bf7953e440916f8d0b8092a",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1797211346996,
+      "at": 1797211407005,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,6 +37,21 @@
         "created": ""
       },
       "proxies": [
+        {
+          "name": "webcheck",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "cctv",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "shutterworth",
+          "status": "Running",
+          "paused": false
+        },
         {
           "name": "atvloadly",
           "status": "Running",
@@ -209,21 +224,6 @@
         },
         {
           "name": "joolzapp",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "webcheck",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "cctv",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "shutterworth",
           "status": "Running",
           "paused": false
         }
@@ -1087,7 +1087,7 @@
             "name": "tailscale_web_1",
             "image": "tailscale/tailscale:v1.106.5@sha256:[hidden]",
             "state": "running",
-            "status": "Up 21 minutes",
+            "status": "Up 22 minutes",
             "policy": "on-failure",
             "self": false
           }
@@ -1220,7 +1220,7 @@
         "name": "tailscale_web_1",
         "image": "tailscale/tailscale:v1.106.5@sha256:[hidden]",
         "state": "running",
-        "status": "Up 21 minutes",
+        "status": "Up 22 minutes",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
