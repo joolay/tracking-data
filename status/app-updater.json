@@ -1,9 +1,9 @@
 {
   "app": "app-updater",
-  "at": "2026-12-14T00:40:20.954Z",
-  "changedAt": "2026-12-14T00:40:20.954Z",
-  "rev": 11029,
-  "sig": "262b45fff96a38b6c9681a582575b7d95a63e7a62ba1505a70c3f89e5320034c",
+  "at": "2026-12-14T01:00:21.005Z",
+  "changedAt": "2026-12-14T01:00:21.005Z",
+  "rev": 11030,
+  "sig": "ddb0878aaee0d67667db8bb4df03182fab558cad93e1e60a747e439992e284e3",
   "seenClaude": 0,
   "data": {
     "version": "1.11.0",
@@ -59,8 +59,12 @@
         },
         "mode": "nightly",
         "hidden": false,
-        "busy": false,
-        "progress": null,
+        "busy": true,
+        "progress": {
+          "phase": "starting",
+          "since": 1797210019606,
+          "pct": null
+        },
         "detectedAt": 1797208800372,
         "result": {
           "ok": true,
@@ -68,7 +72,7 @@
           "from": "v1.106.3",
           "to": "v1.106.4"
         },
-        "waiting": true
+        "waiting": false
       },
       {
         "id": "adguard-home",
@@ -886,16 +890,16 @@
         }
       ],
       "error": null,
-      "at": 1797208815791
+      "at": 1797209958466
     },
     "check": {
-      "at": 1797208815959,
+      "at": 1797210019604,
       "error": null,
       "registryProc": "appStore.registry",
       "registryCount": 446
     },
     "repo": {
-      "at": 1797208800372,
+      "at": 1797210019603,
       "error": null,
       "pending": []
     },
@@ -911,6 +915,12 @@
       "removed": false
     },
     "log": [
+      {
+        "t": 1797210019606,
+        "level": "info",
+        "appId": "tailscale",
+        "message": "Updating Tailscale (nightly window)…"
+      },
       {
         "t": 1797208800373,
         "level": "info",
@@ -1264,12 +1274,6 @@
         "level": "info",
         "appId": "joolay-bds-database",
         "message": "Update available: BDS Database 0.13.1 → 0.13.2"
-      },
-      {
-        "t": 1796897970912,
-        "level": "ok",
-        "appId": "joolay-newsroom",
-        "message": "umbrelOS now sees Newsroom 1.0.5"
       }
     ],
     "diagnose": [
