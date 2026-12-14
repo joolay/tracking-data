@@ -1,9 +1,9 @@
 {
   "app": "app-updater",
-  "at": "2026-12-14T22:31:30.740Z",
-  "changedAt": "2026-12-14T17:01:28.304Z",
-  "rev": 11032,
-  "sig": "ba4f2c2a80ff1c474a36ce92dbdf3ae97d8356e57715252c1324eaab2ba26bd2",
+  "at": "2026-12-14T22:55:31.203Z",
+  "changedAt": "2026-12-14T22:55:31.203Z",
+  "rev": 11033,
+  "sig": "c6de4116b131cf10bb249f4824643027436a16633b1135e490c80bc554e764ef",
   "seenClaude": 0,
   "data": {
     "version": "1.11.0",
@@ -46,6 +46,30 @@
       "retryAt": null
     },
     "apps": [
+      {
+        "id": "wallos",
+        "name": "Wallos",
+        "version": "6.1.0",
+        "latest": "6.1.1",
+        "update": true,
+        "state": "ready",
+        "store": {
+          "id": "umbrel",
+          "name": "Umbrel"
+        },
+        "mode": "nightly",
+        "hidden": false,
+        "busy": false,
+        "progress": null,
+        "detectedAt": 1797288893678,
+        "result": {
+          "ok": true,
+          "at": 1796867107592,
+          "from": "6.0.1",
+          "to": "6.1.0"
+        },
+        "waiting": true
+      },
       {
         "id": "adguard-home",
         "name": "AdGuard Home",
@@ -782,30 +806,6 @@
         "waiting": false
       },
       {
-        "id": "wallos",
-        "name": "Wallos",
-        "version": "6.1.0",
-        "latest": "6.1.0",
-        "update": false,
-        "state": "ready",
-        "store": {
-          "id": "umbrel",
-          "name": "Umbrel"
-        },
-        "mode": "nightly",
-        "hidden": false,
-        "busy": false,
-        "progress": null,
-        "detectedAt": null,
-        "result": {
-          "ok": true,
-          "at": 1796867107592,
-          "from": "6.0.1",
-          "to": "6.1.0"
-        },
-        "waiting": false
-      },
-      {
         "id": "webcheck",
         "name": "WebCheck",
         "version": "2.4.0",
@@ -886,16 +886,16 @@
         }
       ],
       "error": null,
-      "at": 1797287434789
+      "at": 1797288924444
     },
     "check": {
-      "at": 1797287434940,
+      "at": 1797288924625,
       "error": null,
       "registryProc": "appStore.registry",
       "registryCount": 446
     },
     "repo": {
-      "at": 1797287374351,
+      "at": 1797288833314,
       "error": null,
       "pending": []
     },
@@ -911,6 +911,12 @@
       "removed": false
     },
     "log": [
+      {
+        "t": 1797288893679,
+        "level": "info",
+        "appId": "wallos",
+        "message": "Update available: Wallos 6.1.0 → 6.1.1"
+      },
       {
         "t": 1797267665990,
         "level": "info",
@@ -1264,12 +1270,6 @@
         "level": "info",
         "appId": "joolay-newsroom",
         "message": "Updating Newsroom (detected, updating straight away)…"
-      },
-      {
-        "t": 1796897987551,
-        "level": "ok",
-        "appId": "joolay-bds-database",
-        "message": "BDS Database updated to 0.13.2 (state: ready)"
       }
     ],
     "diagnose": [
