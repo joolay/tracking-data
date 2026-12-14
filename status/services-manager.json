@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-12-14T00:41:27.513Z",
-  "changedAt": "2026-12-14T00:41:27.513Z",
-  "rev": 29388,
-  "sig": "88c3b7c3b35c958b80ae744c4121a1a0609889d5dcf23174458ad487e56a7c0c",
+  "at": "2026-12-14T00:42:27.506Z",
+  "changedAt": "2026-12-14T00:42:27.506Z",
+  "rev": 29389,
+  "sig": "02ee5491d447aba21ebf3a92ac5c5f3c2960320ed19500196d1f4e9f604a25a7",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1797208886523,
+      "at": 1797208946535,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,6 +37,21 @@
         "created": ""
       },
       "proxies": [
+        {
+          "name": "gatekeeper",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "ollama",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "tailscale",
+          "status": "Running",
+          "paused": false
+        },
         {
           "name": "gym-guru",
           "status": "Running",
@@ -211,21 +226,6 @@
           "name": "neighbourhood-watch",
           "status": "Running",
           "paused": false
-        },
-        {
-          "name": "gatekeeper",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "ollama",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "tailscale",
-          "status": "Running",
-          "paused": false
         }
       ],
       "wanted": [],
@@ -286,7 +286,7 @@
             "name": "anything-llm_app_1",
             "image": "mintplexlabs/anythingllm:1.21.0@sha256:[hidden]",
             "state": "running",
-            "status": "Up 43 hours (healthy)",
+            "status": "Up 44 hours (healthy)",
             "policy": "on-failure",
             "self": false
           }
@@ -1235,7 +1235,7 @@
         "name": "anything-llm_app_1",
         "image": "mintplexlabs/anythingllm:1.21.0@sha256:[hidden]",
         "state": "running",
-        "status": "Up 43 hours (healthy)",
+        "status": "Up 44 hours (healthy)",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
