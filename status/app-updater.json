@@ -1,9 +1,9 @@
 {
   "app": "app-updater",
-  "at": "2026-12-14T00:18:20.798Z",
-  "changedAt": "2026-12-12T05:18:01.850Z",
-  "rev": 11028,
-  "sig": "9a66256c3e5fd5a8e13795cc38af6dae8790d5fa23e700750455851cb5205bc3",
+  "at": "2026-12-14T00:40:20.954Z",
+  "changedAt": "2026-12-14T00:40:20.954Z",
+  "rev": 11029,
+  "sig": "262b45fff96a38b6c9681a582575b7d95a63e7a62ba1505a70c3f89e5320034c",
   "seenClaude": 0,
   "data": {
     "version": "1.11.0",
@@ -46,6 +46,30 @@
       "retryAt": null
     },
     "apps": [
+      {
+        "id": "tailscale",
+        "name": "Tailscale",
+        "version": "v1.106.4",
+        "latest": "v1.106.5",
+        "update": true,
+        "state": "ready",
+        "store": {
+          "id": "umbrel",
+          "name": "Umbrel"
+        },
+        "mode": "nightly",
+        "hidden": false,
+        "busy": false,
+        "progress": null,
+        "detectedAt": 1797208800372,
+        "result": {
+          "ok": true,
+          "at": 1796606882666,
+          "from": "v1.106.3",
+          "to": "v1.106.4"
+        },
+        "waiting": true
+      },
       {
         "id": "adguard-home",
         "name": "AdGuard Home",
@@ -718,30 +742,6 @@
         "waiting": false
       },
       {
-        "id": "tailscale",
-        "name": "Tailscale",
-        "version": "v1.106.4",
-        "latest": "v1.106.4",
-        "update": false,
-        "state": "ready",
-        "store": {
-          "id": "umbrel",
-          "name": "Umbrel"
-        },
-        "mode": "nightly",
-        "hidden": false,
-        "busy": false,
-        "progress": null,
-        "detectedAt": null,
-        "result": {
-          "ok": true,
-          "at": 1796606882666,
-          "from": "v1.106.3",
-          "to": "v1.106.4"
-        },
-        "waiting": false
-      },
-      {
         "id": "joolay-theme-editor",
         "name": "Theme Editor",
         "version": "1.1.1",
@@ -886,16 +886,16 @@
         }
       ],
       "error": null,
-      "at": 1797207463666
+      "at": 1797208815791
     },
     "check": {
-      "at": 1797207463827,
+      "at": 1797208815959,
       "error": null,
       "registryProc": "appStore.registry",
       "registryCount": 446
     },
     "repo": {
-      "at": 1797207463656,
+      "at": 1797208800372,
       "error": null,
       "pending": []
     },
@@ -911,6 +911,12 @@
       "removed": false
     },
     "log": [
+      {
+        "t": 1797208800373,
+        "level": "info",
+        "appId": "tailscale",
+        "message": "Update available: Tailscale v1.106.4 → v1.106.5"
+      },
       {
         "t": 1797052581828,
         "level": "warn",
@@ -1264,12 +1270,6 @@
         "level": "ok",
         "appId": "joolay-newsroom",
         "message": "umbrelOS now sees Newsroom 1.0.5"
-      },
-      {
-        "t": 1796897970911,
-        "level": "ok",
-        "appId": "joolay-bds-database",
-        "message": "umbrelOS now sees BDS Database 0.13.2"
       }
     ],
     "diagnose": [
