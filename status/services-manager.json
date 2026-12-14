@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-12-14T16:38:29.528Z",
-  "changedAt": "2026-12-14T16:38:29.528Z",
-  "rev": 30298,
-  "sig": "1d56ab67c276ad0ffd802718abda4ea8266e184aaec591d01024a1cec617c47a",
+  "at": "2026-12-14T16:39:29.531Z",
+  "changedAt": "2026-12-14T16:39:29.531Z",
+  "rev": 30299,
+  "sig": "e0172d8f2e4f2a3e1bc43f8b74174d0c54fbe933185a1a58d971a198ba8c72c4",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1797266296410,
+      "at": 1797266356412,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,6 +37,21 @@
         "created": ""
       },
       "proxies": [
+        {
+          "name": "webcheck",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "cctv",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "shutterworth",
+          "status": "Running",
+          "paused": false
+        },
         {
           "name": "atvloadly",
           "status": "Running",
@@ -209,21 +224,6 @@
         },
         {
           "name": "joolzapp",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "webcheck",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "cctv",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "shutterworth",
           "status": "Running",
           "paused": false
         }
@@ -943,7 +943,7 @@
             "name": "kokoro_web_1",
             "image": "ghcr.io/remsky/kokoro-fastapi-cpu:v0.10.0@sha256:[hidden]",
             "state": "running",
-            "status": "Up 10 days",
+            "status": "Up 11 days",
             "policy": "on-failure",
             "self": false
           }
@@ -1111,7 +1111,7 @@
             "name": "tsdproxy-tsdproxy-1",
             "image": "almeidapaulopt/tsdproxy:2",
             "state": "running",
-            "status": "Up 10 days (healthy)",
+            "status": "Up 11 days (healthy)",
             "policy": "unless-stopped",
             "self": false
           }
@@ -1135,7 +1135,7 @@
             "name": "tor_proxy",
             "image": "ghcr.io/getumbrel/tor:0.4.9.11@sha256:[hidden]",
             "state": "running",
-            "status": "Up 10 days",
+            "status": "Up 11 days",
             "policy": "on-failure",
             "self": false
           }
@@ -1806,7 +1806,7 @@
         "name": "kokoro_web_1",
         "image": "ghcr.io/remsky/kokoro-fastapi-cpu:v0.10.0@sha256:[hidden]",
         "state": "running",
-        "status": "Up 10 days",
+        "status": "Up 11 days",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
@@ -1821,7 +1821,7 @@
         "name": "tor_proxy",
         "image": "ghcr.io/getumbrel/tor:0.4.9.11@sha256:[hidden]",
         "state": "running",
-        "status": "Up 10 days",
+        "status": "Up 11 days",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
@@ -1836,7 +1836,7 @@
         "name": "tsdproxy-tsdproxy-1",
         "image": "almeidapaulopt/tsdproxy:2",
         "state": "running",
-        "status": "Up 10 days (healthy)",
+        "status": "Up 11 days (healthy)",
         "restartPolicy": "unless-stopped",
         "restarts": 0,
         "exitCode": 0,
