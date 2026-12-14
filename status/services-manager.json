@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-12-14T01:00:27.519Z",
-  "changedAt": "2026-12-14T01:00:27.519Z",
-  "rev": 29407,
-  "sig": "97a33fbd40e7c20c0744ad9e22b37a4b53ea4c24981b1729575c2e4cd4acdd5c",
+  "at": "2026-12-14T01:01:27.523Z",
+  "changedAt": "2026-12-14T01:01:27.523Z",
+  "rev": 29408,
+  "sig": "ff409921830da05d0e15aba0b999f8d2b16d5b2bf7a5114526b08d48f18d7b74",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1797210026763,
+      "at": 1797210086779,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,31 +37,6 @@
         "created": ""
       },
       "proxies": [
-        {
-          "name": "newsroom",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "app-updater",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "portaladmin",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "open-webui",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "adguard-home",
-          "status": "Running",
-          "paused": false
-        },
         {
           "name": "diner-bell",
           "status": "Running",
@@ -226,6 +201,31 @@
           "name": "listify",
           "status": "Running",
           "paused": false
+        },
+        {
+          "name": "newsroom",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "app-updater",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "portaladmin",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "open-webui",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "adguard-home",
+          "status": "Running",
+          "paused": false
         }
       ],
       "wanted": [],
@@ -239,8 +239,8 @@
       }
     },
     "summary": {
-      "containers": 40,
-      "running": 40,
+      "containers": 41,
+      "running": 41,
       "problems": []
     },
     "services": [
@@ -1070,6 +1070,30 @@
         ]
       },
       {
+        "key": "docker:tailscale",
+        "kind": "docker",
+        "id": "tailscale",
+        "name": "tailscale",
+        "state": "running",
+        "busy": false,
+        "on": true,
+        "autoStart": null,
+        "policy": "on-failure",
+        "pinned": null,
+        "protected": false,
+        "containers": [
+          {
+            "id": "dd2f23a265ea",
+            "name": "tailscale_web_1",
+            "image": "tailscale/tailscale:v1.106.5@sha256:[hidden]",
+            "state": "running",
+            "status": "Up 53 seconds",
+            "policy": "on-failure",
+            "self": false
+          }
+        ]
+      },
+      {
         "key": "docker:tsdproxy",
         "kind": "docker",
         "id": "tsdproxy",
@@ -1191,6 +1215,21 @@
       }
     ],
     "containers": [
+      {
+        "id": "dd2f23a265ea",
+        "name": "tailscale_web_1",
+        "image": "tailscale/tailscale:v1.106.5@sha256:[hidden]",
+        "state": "running",
+        "status": "Up 53 seconds",
+        "restartPolicy": "on-failure",
+        "restarts": 0,
+        "exitCode": 0,
+        "oomKilled": false,
+        "startedAt": "2026-12-14T01:00:34.408291028Z",
+        "finishedAt": "0001-01-01T00:00:00Z",
+        "error": "",
+        "problem": false
+      },
       {
         "id": "cb5e8c8719e6",
         "name": "ollama_ollama_1",
