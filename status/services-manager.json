@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-12-15T22:18:07.579Z",
-  "changedAt": "2026-12-15T22:18:07.579Z",
-  "rev": 32017,
-  "sig": "a42463552c1eb638745e1d6e2ec99e8f804d17b893c20899572a287c71a7830b",
+  "at": "2026-12-15T22:19:07.573Z",
+  "changedAt": "2026-12-15T22:19:07.573Z",
+  "rev": 32018,
+  "sig": "ca89e90c11a889fa5a6e305c932dfed054d3b1ab06599f7f09b8f47fc186bce3",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1797373073422,
+      "at": 1797373133430,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,21 +37,6 @@
         "created": ""
       },
       "proxies": [
-        {
-          "name": "app-updater",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "services-manager",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "atvloadly",
-          "status": "Running",
-          "paused": false
-        },
         {
           "name": "ollama",
           "status": "Running",
@@ -231,6 +216,21 @@
           "name": "adguard-home",
           "status": "Running",
           "paused": false
+        },
+        {
+          "name": "app-updater",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "services-manager",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "atvloadly",
+          "status": "Running",
+          "paused": false
         }
       ],
       "wanted": [],
@@ -244,8 +244,8 @@
       }
     },
     "summary": {
-      "containers": 43,
-      "running": 43,
+      "containers": 45,
+      "running": 45,
       "problems": []
     },
     "services": [
@@ -436,6 +436,39 @@
             "image": "ghcr.io/joolay/cctv:1.0.4",
             "state": "running",
             "status": "Up 4 hours",
+            "policy": "on-failure",
+            "self": false
+          }
+        ]
+      },
+      {
+        "key": "docker:joolay-dicom-server",
+        "kind": "docker",
+        "id": "joolay-dicom-server",
+        "name": "joolay-dicom-server",
+        "state": "running",
+        "busy": false,
+        "on": true,
+        "autoStart": null,
+        "policy": "on-failure",
+        "pinned": null,
+        "protected": false,
+        "containers": [
+          {
+            "id": "e0d8d340727e",
+            "name": "joolay-dicom-server_web_1",
+            "image": "ghcr.io/joolay/dicom-server:1.1.0",
+            "state": "running",
+            "status": "Up 16 seconds (healthy)",
+            "policy": "on-failure",
+            "self": false
+          },
+          {
+            "id": "7e1a58e19007",
+            "name": "joolay-dicom-server_orthanc_1",
+            "image": "orthancteam/orthanc:26.11.1",
+            "state": "running",
+            "status": "Up 17 seconds",
             "policy": "on-failure",
             "self": false
           }
@@ -1253,6 +1286,37 @@
       }
     ],
     "containers": [
+      {
+        "id": "e0d8d340727e",
+        "name": "joolay-dicom-server_web_1",
+        "image": "ghcr.io/joolay/dicom-server:1.1.0",
+        "state": "running",
+        "status": "Up 16 seconds (healthy)",
+        "restartPolicy": "on-failure",
+        "restarts": 0,
+        "exitCode": 0,
+        "oomKilled": false,
+        "health": "healthy",
+        "startedAt": "2026-12-15T22:18:50.753033011Z",
+        "finishedAt": "0001-01-01T00:00:00Z",
+        "error": "",
+        "problem": false
+      },
+      {
+        "id": "7e1a58e19007",
+        "name": "joolay-dicom-server_orthanc_1",
+        "image": "orthancteam/orthanc:26.11.1",
+        "state": "running",
+        "status": "Up 17 seconds",
+        "restartPolicy": "on-failure",
+        "restarts": 0,
+        "exitCode": 0,
+        "oomKilled": false,
+        "startedAt": "2026-12-15T22:18:49.741722436Z",
+        "finishedAt": "0001-01-01T00:00:00Z",
+        "error": "",
+        "problem": false
+      },
       {
         "id": "157fb3c165af",
         "name": "murmur_hermes_1",
