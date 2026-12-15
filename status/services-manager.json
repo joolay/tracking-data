@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-12-15T05:29:31.106Z",
-  "changedAt": "2026-12-15T05:29:31.106Z",
-  "rev": 31041,
-  "sig": "571d1e1f40ed0fd3f1d34a43af3d51df246af8da365c5edf151aa64cf371aabb",
+  "at": "2026-12-15T05:30:31.117Z",
+  "changedAt": "2026-12-15T05:30:31.117Z",
+  "rev": 31042,
+  "sig": "fffac43e8bb32603888cac1dea0e1c1454c0817026ae394aef42aa615ddf0da3",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1797312560631,
+      "at": 1797312620643,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,6 +37,11 @@
         "created": ""
       },
       "proxies": [
+        {
+          "name": "portaladmin",
+          "status": "Running",
+          "paused": false
+        },
         {
           "name": "open-webui",
           "status": "Running",
@@ -219,11 +224,6 @@
         },
         {
           "name": "app-updater",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "portaladmin",
           "status": "Running",
           "paused": false
         }
@@ -1159,7 +1159,7 @@
             "name": "wallos_server_1",
             "image": "bellamy/wallos:6.1.1@sha256:[hidden]",
             "state": "running",
-            "status": "Up 4 hours (healthy)",
+            "status": "Up 5 hours (healthy)",
             "policy": "on-failure",
             "self": false
           }
@@ -1220,7 +1220,7 @@
         "name": "wallos_server_1",
         "image": "bellamy/wallos:6.1.1@sha256:[hidden]",
         "state": "running",
-        "status": "Up 4 hours (healthy)",
+        "status": "Up 5 hours (healthy)",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
