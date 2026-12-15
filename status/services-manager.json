@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-12-15T00:59:30.430Z",
-  "changedAt": "2026-12-15T00:59:30.430Z",
-  "rev": 30778,
-  "sig": "3c807dc9cd53c7c36dcad1e9cf2ea6b368850ba27ee39292b25b39be0475e460",
+  "at": "2026-12-15T01:00:30.434Z",
+  "changedAt": "2026-12-15T01:00:30.434Z",
+  "rev": 30779,
+  "sig": "9b1d33d74a74b0720305e899567d570fa64d1b7d9687359cceaa63ce5f65658b",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1797296358911,
+      "at": 1797296418917,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,16 +37,6 @@
         "created": ""
       },
       "proxies": [
-        {
-          "name": "bds-database",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "bds-payroll",
-          "status": "Running",
-          "paused": false
-        },
         {
           "name": "port-master",
           "status": "Running",
@@ -226,6 +216,16 @@
           "name": "kiosk-manager",
           "status": "Running",
           "paused": false
+        },
+        {
+          "name": "bds-database",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "bds-payroll",
+          "status": "Running",
+          "paused": false
         }
       ],
       "wanted": [],
@@ -262,7 +262,7 @@
             "name": "adguard-home_server_1",
             "image": "adguard/adguardhome:v1.0.2@sha256:[hidden]",
             "state": "running",
-            "status": "Up 6 days",
+            "status": "Up 7 days",
             "policy": "on-failure",
             "self": false
           }
@@ -1155,11 +1155,11 @@
         "protected": false,
         "containers": [
           {
-            "id": "82f0b2d89b74",
+            "id": "167c3120de7d",
             "name": "wallos_server_1",
-            "image": "bellamy/wallos:6.1.0@sha256:[hidden]",
+            "image": "bellamy/wallos:6.1.1@sha256:[hidden]",
             "state": "running",
-            "status": "Up 4 days (healthy)",
+            "status": "Up 3 seconds (health: starting)",
             "policy": "on-failure",
             "self": false
           }
@@ -1215,6 +1215,22 @@
       }
     ],
     "containers": [
+      {
+        "id": "167c3120de7d",
+        "name": "wallos_server_1",
+        "image": "bellamy/wallos:6.1.1@sha256:[hidden]",
+        "state": "running",
+        "status": "Up 3 seconds (health: starting)",
+        "restartPolicy": "on-failure",
+        "restarts": 0,
+        "exitCode": 0,
+        "oomKilled": false,
+        "health": "starting",
+        "startedAt": "2026-12-15T01:00:26.768366973Z",
+        "finishedAt": "0001-01-01T00:00:00Z",
+        "error": "",
+        "problem": false
+      },
       {
         "id": "dd2f23a265ea",
         "name": "tailscale_web_1",
@@ -1338,22 +1354,6 @@
         "problem": false
       },
       {
-        "id": "82f0b2d89b74",
-        "name": "wallos_server_1",
-        "image": "bellamy/wallos:6.1.0@sha256:[hidden]",
-        "state": "running",
-        "status": "Up 4 days (healthy)",
-        "restartPolicy": "on-failure",
-        "restarts": 0,
-        "exitCode": 0,
-        "oomKilled": false,
-        "health": "healthy",
-        "startedAt": "2026-12-10T01:45:06.071176547Z",
-        "finishedAt": "0001-01-01T00:00:00Z",
-        "error": "",
-        "problem": false
-      },
-      {
         "id": "07630565253e",
         "name": "joolay-whatsapp-triage_web_1",
         "image": "ghcr.io/joolay/whatsapp-triage:0.1.0",
@@ -1420,7 +1420,7 @@
         "name": "adguard-home_server_1",
         "image": "adguard/adguardhome:v1.0.2@sha256:[hidden]",
         "state": "running",
-        "status": "Up 6 days",
+        "status": "Up 7 days",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
