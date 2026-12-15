@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-12-15T12:24:32.184Z",
-  "changedAt": "2026-12-15T12:24:32.184Z",
-  "rev": 31437,
-  "sig": "5444cfbe6e0729c5f292b7bcfdd8da347ea2a85710ac66a8c560abd1c22fc870",
+  "at": "2026-12-15T12:25:32.192Z",
+  "changedAt": "2026-12-15T12:25:32.192Z",
+  "rev": 31438,
+  "sig": "2d8eac3b38f14eec8dfc04b3a2e6086a1282527535daa443f710996c77e9f4dd",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1797337463007,
+      "at": 1797337523011,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,6 +37,11 @@
         "created": ""
       },
       "proxies": [
+        {
+          "name": "gym-guru",
+          "status": "Running",
+          "paused": false
+        },
         {
           "name": "kokoro",
           "status": "Running",
@@ -221,11 +226,6 @@
           "name": "tailscale",
           "status": "Running",
           "paused": false
-        },
-        {
-          "name": "gym-guru",
-          "status": "Running",
-          "paused": false
         }
       ],
       "wanted": [],
@@ -382,7 +382,7 @@
             "name": "joolay-bds-database_web_1",
             "image": "ghcr.io/joolay/bds-database:0.14.6",
             "state": "running",
-            "status": "Up About an hour (healthy)",
+            "status": "Up 2 hours (healthy)",
             "policy": "on-failure",
             "self": false
           }
@@ -1220,7 +1220,7 @@
         "name": "joolay-bds-database_web_1",
         "image": "ghcr.io/joolay/bds-database:0.14.6",
         "state": "running",
-        "status": "Up About an hour (healthy)",
+        "status": "Up 2 hours (healthy)",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
