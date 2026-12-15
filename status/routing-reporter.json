@@ -1,9 +1,9 @@
 {
   "app": "routing-reporter",
-  "at": "2026-12-15T20:08:31.343Z",
-  "changedAt": "2026-12-15T20:08:31.343Z",
-  "rev": 30968,
-  "sig": "26c55cf92ed4f5a3cb1c5303b72c2c1a2405a65b3c7700a6c0a7388d77c25703",
+  "at": "2026-12-15T20:09:31.334Z",
+  "changedAt": "2026-12-15T20:09:31.334Z",
+  "rev": 30969,
+  "sig": "32b812feaca97937fb6a722ce08596dea5afcedb07249e1f4291b6ea74786c47",
   "seenClaude": 0,
   "data": {
     "tsdproxy": {
@@ -17,6 +17,54 @@
       "pausedByPortMaster": [],
       "writeError": "",
       "proxies": [
+        {
+          "name": "app-updater",
+          "status": "Running"
+        },
+        {
+          "name": "services-manager",
+          "status": "Running"
+        },
+        {
+          "name": "atvloadly",
+          "status": "Running"
+        },
+        {
+          "name": "ollama",
+          "status": "Running"
+        },
+        {
+          "name": "kokoro",
+          "status": "Running"
+        },
+        {
+          "name": "kiosk-manager",
+          "status": "Running"
+        },
+        {
+          "name": "openclaw",
+          "status": "Running"
+        },
+        {
+          "name": "shutterworth",
+          "status": "Running"
+        },
+        {
+          "name": "jolly-grocer",
+          "status": "Running"
+        },
+        {
+          "name": "bds-database",
+          "status": "Running"
+        },
+        {
+          "name": "listify",
+          "status": "Running"
+        },
+        {
+          "name": "tv-remote",
+          "status": "Running"
+        },
         {
           "name": "portaladmin",
           "status": "Running"
@@ -63,7 +111,7 @@
         },
         {
           "name": "murmur",
-          "status": "Error"
+          "status": "Running"
         },
         {
           "name": "port-master",
@@ -124,61 +172,13 @@
         {
           "name": "adguard-home",
           "status": "Running"
-        },
-        {
-          "name": "app-updater",
-          "status": "Running"
-        },
-        {
-          "name": "services-manager",
-          "status": "Running"
-        },
-        {
-          "name": "atvloadly",
-          "status": "Running"
-        },
-        {
-          "name": "ollama",
-          "status": "Running"
-        },
-        {
-          "name": "kokoro",
-          "status": "Running"
-        },
-        {
-          "name": "kiosk-manager",
-          "status": "Running"
-        },
-        {
-          "name": "openclaw",
-          "status": "Running"
-        },
-        {
-          "name": "shutterworth",
-          "status": "Running"
-        },
-        {
-          "name": "jolly-grocer",
-          "status": "Running"
-        },
-        {
-          "name": "bds-database",
-          "status": "Running"
-        },
-        {
-          "name": "listify",
-          "status": "Running"
-        },
-        {
-          "name": "tv-remote",
-          "status": "Running"
         }
       ]
     },
     "names": {
       "auto": true,
       "keptByPortMaster": 38,
-      "withoutName": 1,
+      "withoutName": 0,
       "problems": [],
       "lastError": "",
       "note": "",
@@ -396,6 +396,27 @@
         "url": "http://umbrel.local:8877/",
         "error": "the .local name did not resolve (mDNS/Avahi), the IP address may still work",
         "since": 1797358251777
+      },
+      {
+        "app": "murmur",
+        "route": "lan",
+        "url": "http://host.docker.internal:18793/",
+        "error": "connection refused (nothing listening)",
+        "since": 1797365315592
+      },
+      {
+        "app": "murmur",
+        "route": "local",
+        "url": "http://umbrel.local:18793/",
+        "error": "the .local name did not resolve (mDNS/Avahi), the IP address may still work",
+        "since": 1797365318098
+      },
+      {
+        "app": "murmur",
+        "route": "tailscale",
+        "url": "http://100.118.10.62:18793/",
+        "error": "connection refused (nothing listening)",
+        "since": 1797365316415
       },
       {
         "app": "ollama",
@@ -899,7 +920,7 @@
         "app": "murmur",
         "name": "Murmur",
         "kind": "app",
-        "state": "checking"
+        "state": "down"
       }
     ],
     "apps": [
@@ -2344,34 +2365,43 @@
         "portal": "off",
         "port": 18793,
         "hostPorts": [],
-        "published": "",
+        "published": "tailnet",
         "routes": [
           {
             "key": "lan",
             "url": "http://host.docker.internal:18793/",
-            "state": "checking",
+            "state": "down",
             "ignored": false,
             "status": 0,
             "error": "connection refused (nothing listening)",
-            "since": 1797365295730
+            "since": 1797365315592
           },
           {
             "key": "local",
             "url": "http://umbrel.local:18793/",
-            "state": "checking",
+            "state": "down",
             "ignored": false,
             "status": 0,
             "error": "the .local name did not resolve (mDNS/Avahi), the IP address may still work",
-            "since": 1797365298234
+            "since": 1797365318098
           },
           {
             "key": "tailscale",
             "url": "http://100.118.10.62:18793/",
-            "state": "checking",
+            "state": "down",
             "ignored": false,
             "status": 0,
             "error": "connection refused (nothing listening)",
-            "since": 1797365295992
+            "since": 1797365316415
+          },
+          {
+            "key": "name",
+            "url": "https://murmur.macaw-chroma.ts.net/",
+            "state": "checking",
+            "ignored": false,
+            "status": 0,
+            "error": "timed out",
+            "since": 1797365332622
           }
         ]
       },
