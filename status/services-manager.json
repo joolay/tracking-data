@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-12-15T17:53:32.846Z",
-  "changedAt": "2026-12-15T17:53:32.846Z",
-  "rev": 31760,
-  "sig": "c205f88fd04fc4574ec18478e1c02fcf65a6644998a0d350d8dff14587334897",
+  "at": "2026-12-15T17:54:32.818Z",
+  "changedAt": "2026-12-15T17:54:32.818Z",
+  "rev": 31761,
+  "sig": "a721574d7550c0f2319a29b18ef9e486e709ed773528e4f2e72e952c8a0f215d",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1797357205023,
+      "at": 1797357265027,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,6 +37,61 @@
         "created": ""
       },
       "proxies": [
+        {
+          "name": "yuvomi",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "kiosk-manager",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "bds-database",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "bds-payroll",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "port-master",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "home-assistant",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "joolztv",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "joolzapp",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "webcheck",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "cctv",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "shutterworth",
+          "status": "Running",
+          "paused": false
+        },
         {
           "name": "atvloadly",
           "status": "Running",
@@ -169,61 +224,6 @@
         },
         {
           "name": "whatsapp-triage",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "yuvomi",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "kiosk-manager",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "bds-database",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "bds-payroll",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "port-master",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "home-assistant",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "joolztv",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "joolzapp",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "webcheck",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "cctv",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "shutterworth",
           "status": "Running",
           "paused": false
         }
@@ -963,11 +963,11 @@
         "protected": false,
         "containers": [
           {
-            "id": "cb5e8c8719e6",
+            "id": "5a4bd8553492",
             "name": "ollama_ollama_1",
             "image": "ollama/ollama:0.40.22@sha256:[hidden]",
             "state": "running",
-            "status": "Up 3 days",
+            "status": "Up 50 seconds",
             "policy": "on-failure",
             "self": false
           }
@@ -1083,11 +1083,11 @@
         "protected": false,
         "containers": [
           {
-            "id": "dd2f23a265ea",
+            "id": "0b590b44cc2c",
             "name": "tailscale_web_1",
-            "image": "tailscale/tailscale:v1.106.5@sha256:[hidden]",
+            "image": "tailscale/tailscale:v1.106.6@sha256:[hidden]",
             "state": "running",
-            "status": "Up 41 hours",
+            "status": "Up 23 seconds",
             "policy": "on-failure",
             "self": false
           }
@@ -1203,11 +1203,11 @@
         "protected": false,
         "containers": [
           {
-            "id": "33690f26178f",
+            "id": "d7946020cf01",
             "name": "yuvomi_web_1",
-            "image": "ghcr.io/ulsklyc/yuvomi:2.99.0@sha256:[hidden]",
+            "image": "ghcr.io/ulsklyc/yuvomi:2.100.0@sha256:[hidden]",
             "state": "running",
-            "status": "Up 7 days",
+            "status": "Up 18 seconds",
             "policy": "on-failure",
             "self": false
           }
@@ -1215,6 +1215,51 @@
       }
     ],
     "containers": [
+      {
+        "id": "d7946020cf01",
+        "name": "yuvomi_web_1",
+        "image": "ghcr.io/ulsklyc/yuvomi:2.100.0@sha256:[hidden]",
+        "state": "running",
+        "status": "Up 18 seconds",
+        "restartPolicy": "on-failure",
+        "restarts": 0,
+        "exitCode": 0,
+        "oomKilled": false,
+        "startedAt": "2026-12-15T17:54:14.554821387Z",
+        "finishedAt": "0001-01-01T00:00:00Z",
+        "error": "",
+        "problem": false
+      },
+      {
+        "id": "0b590b44cc2c",
+        "name": "tailscale_web_1",
+        "image": "tailscale/tailscale:v1.106.6@sha256:[hidden]",
+        "state": "running",
+        "status": "Up 23 seconds",
+        "restartPolicy": "on-failure",
+        "restarts": 0,
+        "exitCode": 0,
+        "oomKilled": false,
+        "startedAt": "2026-12-15T17:54:08.924021655Z",
+        "finishedAt": "0001-01-01T00:00:00Z",
+        "error": "",
+        "problem": false
+      },
+      {
+        "id": "5a4bd8553492",
+        "name": "ollama_ollama_1",
+        "image": "ollama/ollama:0.40.22@sha256:[hidden]",
+        "state": "running",
+        "status": "Up 50 seconds",
+        "restartPolicy": "on-failure",
+        "restarts": 0,
+        "exitCode": 0,
+        "oomKilled": false,
+        "startedAt": "2026-12-15T17:53:42.706073618Z",
+        "finishedAt": "0001-01-01T00:00:00Z",
+        "error": "",
+        "problem": false
+      },
       {
         "id": "fe8c645bf70c",
         "name": "joolay-bds-database_web_1",
@@ -1243,36 +1288,6 @@
         "oomKilled": false,
         "health": "healthy",
         "startedAt": "2026-12-15T01:00:26.768366973Z",
-        "finishedAt": "0001-01-01T00:00:00Z",
-        "error": "",
-        "problem": false
-      },
-      {
-        "id": "dd2f23a265ea",
-        "name": "tailscale_web_1",
-        "image": "tailscale/tailscale:v1.106.5@sha256:[hidden]",
-        "state": "running",
-        "status": "Up 41 hours",
-        "restartPolicy": "on-failure",
-        "restarts": 0,
-        "exitCode": 0,
-        "oomKilled": false,
-        "startedAt": "2026-12-14T01:00:34.408291028Z",
-        "finishedAt": "0001-01-01T00:00:00Z",
-        "error": "",
-        "problem": false
-      },
-      {
-        "id": "cb5e8c8719e6",
-        "name": "ollama_ollama_1",
-        "image": "ollama/ollama:0.40.22@sha256:[hidden]",
-        "state": "running",
-        "status": "Up 3 days",
-        "restartPolicy": "on-failure",
-        "restarts": 0,
-        "exitCode": 0,
-        "oomKilled": false,
-        "startedAt": "2026-12-12T05:16:39.056752002Z",
         "finishedAt": "0001-01-01T00:00:00Z",
         "error": "",
         "problem": false
@@ -1396,21 +1411,6 @@
         "oomKilled": false,
         "health": "healthy",
         "startedAt": "2026-12-08T04:55:41.008829643Z",
-        "finishedAt": "0001-01-01T00:00:00Z",
-        "error": "",
-        "problem": false
-      },
-      {
-        "id": "33690f26178f",
-        "name": "yuvomi_web_1",
-        "image": "ghcr.io/ulsklyc/yuvomi:2.99.0@sha256:[hidden]",
-        "state": "running",
-        "status": "Up 7 days",
-        "restartPolicy": "on-failure",
-        "restarts": 0,
-        "exitCode": 0,
-        "oomKilled": false,
-        "startedAt": "2026-12-08T01:37:36.728550626Z",
         "finishedAt": "0001-01-01T00:00:00Z",
         "error": "",
         "problem": false
