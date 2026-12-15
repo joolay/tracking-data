@@ -1,9 +1,9 @@
 {
   "app": "app-updater",
-  "at": "2026-12-15T10:55:36.164Z",
-  "changedAt": "2026-12-15T10:55:36.164Z",
-  "rev": 11046,
-  "sig": "37f32cf4bd3f24df5da0004204ce917421801eeddd88b67fc12578f4432842bf",
+  "at": "2026-12-15T11:20:36.006Z",
+  "changedAt": "2026-12-15T11:20:36.006Z",
+  "rev": 11047,
+  "sig": "704033045634357d5806704513e97c029e4629986fbf50b94f3be391cabc2ee2",
   "seenClaude": 0,
   "data": {
     "version": "1.11.0",
@@ -46,6 +46,54 @@
       "retryAt": null
     },
     "apps": [
+      {
+        "id": "ollama",
+        "name": "Ollama",
+        "version": "0.40.22",
+        "latest": "0.40.22-patch.1",
+        "update": true,
+        "state": "ready",
+        "store": {
+          "id": "umbrel",
+          "name": "Umbrel"
+        },
+        "mode": "nightly",
+        "hidden": false,
+        "busy": false,
+        "progress": null,
+        "detectedAt": 1797333622355,
+        "result": {
+          "ok": true,
+          "at": 1796606856650,
+          "from": "0.40.19",
+          "to": "0.40.21"
+        },
+        "waiting": true
+      },
+      {
+        "id": "tailscale",
+        "name": "Tailscale",
+        "version": "v1.106.5",
+        "latest": "v1.106.6",
+        "update": true,
+        "state": "ready",
+        "store": {
+          "id": "umbrel",
+          "name": "Umbrel"
+        },
+        "mode": "nightly",
+        "hidden": false,
+        "busy": false,
+        "progress": null,
+        "detectedAt": 1797333622355,
+        "result": {
+          "ok": true,
+          "at": 1797210035585,
+          "from": "v1.106.4",
+          "to": "v1.106.5"
+        },
+        "waiting": true
+      },
       {
         "id": "yuvomi",
         "name": "Yuvomi",
@@ -502,30 +550,6 @@
         "waiting": false
       },
       {
-        "id": "ollama",
-        "name": "Ollama",
-        "version": "0.40.22",
-        "latest": "0.40.22",
-        "update": false,
-        "state": "ready",
-        "store": {
-          "id": "umbrel",
-          "name": "Umbrel"
-        },
-        "mode": "nightly",
-        "hidden": false,
-        "busy": false,
-        "progress": null,
-        "detectedAt": null,
-        "result": {
-          "ok": true,
-          "at": 1796606856650,
-          "from": "0.40.19",
-          "to": "0.40.21"
-        },
-        "waiting": false
-      },
-      {
         "id": "open-webui",
         "name": "Open WebUI",
         "version": "0.14.0",
@@ -742,30 +766,6 @@
         "waiting": false
       },
       {
-        "id": "tailscale",
-        "name": "Tailscale",
-        "version": "v1.106.5",
-        "latest": "v1.106.5",
-        "update": false,
-        "state": "ready",
-        "store": {
-          "id": "umbrel",
-          "name": "Umbrel"
-        },
-        "mode": "nightly",
-        "hidden": false,
-        "busy": false,
-        "progress": null,
-        "detectedAt": null,
-        "result": {
-          "ok": true,
-          "at": 1797210035585,
-          "from": "v1.106.4",
-          "to": "v1.106.5"
-        },
-        "waiting": false
-      },
-      {
         "id": "joolay-theme-editor",
         "name": "Theme Editor",
         "version": "1.1.1",
@@ -886,16 +886,16 @@
         }
       ],
       "error": null,
-      "at": 1797332133558
+      "at": 1797333622364
     },
     "check": {
-      "at": 1797332133744,
+      "at": 1797333622550,
       "error": null,
       "registryProc": "appStore.registry",
       "registryCount": 452
     },
     "repo": {
-      "at": 1797332027435,
+      "at": 1797333622354,
       "error": null,
       "pending": []
     },
@@ -911,6 +911,18 @@
       "removed": false
     },
     "log": [
+      {
+        "t": 1797333622355,
+        "level": "info",
+        "appId": "tailscale",
+        "message": "Update available: Tailscale v1.106.5 → v1.106.6"
+      },
+      {
+        "t": 1797333622355,
+        "level": "info",
+        "appId": "ollama",
+        "message": "Update available: Ollama 0.40.22 → 0.40.22-patch.1"
+      },
       {
         "t": 1797332105629,
         "level": "info",
@@ -1258,18 +1270,6 @@
         "level": "info",
         "appId": null,
         "message": "Status feed sent after updating BDS Database (2 s)"
-      },
-      {
-        "t": 1796932523792,
-        "level": "ok",
-        "appId": "joolay-bds-database",
-        "message": "BDS Database updated to 0.14.1 (state: ready)"
-      },
-      {
-        "t": 1796932506492,
-        "level": "info",
-        "appId": "joolay-bds-database",
-        "message": "Updating BDS Database (detected, updating straight away)…"
       }
     ],
     "diagnose": [
