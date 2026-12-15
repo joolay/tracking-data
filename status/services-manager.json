@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-12-15T18:05:30.496Z",
-  "changedAt": "2026-12-15T18:05:30.496Z",
-  "rev": 31767,
-  "sig": "fa44cb28c6e9f88dc8abe813295aa715c70f25e0a6543eb66ba511575fc5fc41",
+  "at": "2026-12-15T18:05:30.477Z",
+  "changedAt": "2026-12-15T18:05:30.477Z",
+  "rev": 31768,
+  "sig": "3bc1fd56b0546985cc0ae17b4db0442b870bcbb94c454629e2d814fa81fe5d7c",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -240,7 +240,7 @@
     },
     "summary": {
       "containers": 41,
-      "running": 41,
+      "running": 40,
       "problems": []
     },
     "services": [
@@ -249,9 +249,9 @@
         "kind": "docker",
         "id": "adguard-home",
         "name": "adguard-home",
-        "state": "running",
+        "state": "stopped",
         "busy": false,
-        "on": true,
+        "on": false,
         "autoStart": null,
         "policy": "on-failure",
         "pinned": null,
@@ -261,8 +261,8 @@
             "id": "886e00ce13f5",
             "name": "adguard-home_server_1",
             "image": "adguard/adguardhome:v1.0.2@sha256:[hidden]",
-            "state": "running",
-            "status": "Up 41 seconds",
+            "state": "created",
+            "status": "Created",
             "policy": "on-failure",
             "self": false
           }
@@ -286,7 +286,7 @@
             "name": "anything-llm_app_1",
             "image": "mintplexlabs/anythingllm:1.21.0@sha256:[hidden]",
             "state": "running",
-            "status": "Up About a minute (health: starting)",
+            "status": "Up 28 seconds (health: starting)",
             "policy": "on-failure",
             "self": false
           }
@@ -310,7 +310,7 @@
             "name": "home-assistant_server_1",
             "image": "homeassistant/home-assistant:2026.12.2@sha256:[hidden]",
             "state": "running",
-            "status": "Up About a minute",
+            "status": "Up 31 seconds",
             "policy": "no",
             "self": false
           }
@@ -334,7 +334,7 @@
             "name": "joolay-app-updater_web_1",
             "image": "ghcr.io/joolay/app-updater:1.11.0",
             "state": "running",
-            "status": "Up About a minute (healthy)",
+            "status": "Up 35 seconds (healthy)",
             "policy": "on-failure",
             "self": false
           }
@@ -345,9 +345,9 @@
         "kind": "docker",
         "id": "joolay-atvloadly",
         "name": "joolay-atvloadly",
-        "state": "running",
+        "state": "stopped",
         "busy": false,
-        "on": true,
+        "on": false,
         "autoStart": null,
         "policy": "on-failure",
         "pinned": null,
@@ -357,8 +357,8 @@
             "id": "e4beb444324b",
             "name": "joolay-atvloadly_web_1",
             "image": "bitxeno/atvloadly:v0.3.7",
-            "state": "running",
-            "status": "Up About a minute",
+            "state": "created",
+            "status": "Created",
             "policy": "on-failure",
             "self": false
           }
@@ -369,9 +369,9 @@
         "kind": "docker",
         "id": "joolay-bds-database",
         "name": "joolay-bds-database",
-        "state": "running",
+        "state": "stopped",
         "busy": false,
-        "on": true,
+        "on": false,
         "autoStart": null,
         "policy": "on-failure",
         "pinned": null,
@@ -381,8 +381,8 @@
             "id": "c805392d42d5",
             "name": "joolay-bds-database_web_1",
             "image": "ghcr.io/joolay/bds-database:0.14.6",
-            "state": "running",
-            "status": "Up About a minute (health: starting)",
+            "state": "created",
+            "status": "Created",
             "policy": "on-failure",
             "self": false
           }
@@ -393,9 +393,9 @@
         "kind": "docker",
         "id": "joolay-bds-payroll",
         "name": "joolay-bds-payroll",
-        "state": "running",
+        "state": "stopped",
         "busy": false,
-        "on": true,
+        "on": false,
         "autoStart": null,
         "policy": "on-failure",
         "pinned": null,
@@ -405,8 +405,8 @@
             "id": "e8d872c1cc50",
             "name": "joolay-bds-payroll_web_1",
             "image": "ghcr.io/joolay/bds-payroll:1.2.0",
-            "state": "running",
-            "status": "Up About a minute (health: starting)",
+            "state": "created",
+            "status": "Created",
             "policy": "on-failure",
             "self": false
           }
@@ -430,7 +430,7 @@
             "name": "joolay-cctv_web_1",
             "image": "ghcr.io/joolay/cctv:1.0.4",
             "state": "running",
-            "status": "Up About a minute",
+            "status": "Up 30 seconds",
             "policy": "on-failure",
             "self": false
           }
@@ -454,7 +454,7 @@
             "name": "joolay-diner-bell_web_1",
             "image": "ghcr.io/joolay/diner-bell:2.2.0",
             "state": "running",
-            "status": "Up About a minute",
+            "status": "Up 21 seconds",
             "policy": "on-failure",
             "self": false
           }
@@ -502,7 +502,7 @@
             "name": "joolay-gym-guru_web_1",
             "image": "ghcr.io/joolay/gym-guru:1.0.0",
             "state": "running",
-            "status": "Up About a minute",
+            "status": "Up 31 seconds",
             "policy": "on-failure",
             "self": false
           }
@@ -550,7 +550,7 @@
             "name": "joolay-jolly-grocer_web_1",
             "image": "ghcr.io/joolay/jolly-grocer:1.6.0",
             "state": "running",
-            "status": "Up About a minute",
+            "status": "Up 33 seconds",
             "policy": "on-failure",
             "self": false
           }
@@ -607,7 +607,7 @@
             "name": "joolay-joolztv_web_1",
             "image": "ghcr.io/joolay/joolztv:1.18.7",
             "state": "running",
-            "status": "Up About a minute",
+            "status": "Up 34 seconds",
             "policy": "on-failure",
             "self": false
           }
@@ -631,7 +631,7 @@
             "name": "joolay-kiosk-manager_web_1",
             "image": "ghcr.io/joolay/kiosk-manager:1.2.1",
             "state": "running",
-            "status": "Up About a minute (healthy)",
+            "status": "Up 22 seconds (health: starting)",
             "policy": "on-failure",
             "self": false
           }
@@ -655,7 +655,7 @@
             "name": "joolay-listify_web_1",
             "image": "ghcr.io/joolay/listify:1.2.0",
             "state": "running",
-            "status": "Up About a minute",
+            "status": "Up 32 seconds",
             "policy": "on-failure",
             "self": false
           }
@@ -775,31 +775,7 @@
             "name": "joolay-project-tracker_web_1",
             "image": "ghcr.io/joolay/project-tracker:1.10.0",
             "state": "running",
-            "status": "Up About a minute",
-            "policy": "on-failure",
-            "self": false
-          }
-        ]
-      },
-      {
-        "key": "docker:joolay-routing-reporter",
-        "kind": "docker",
-        "id": "joolay-routing-reporter",
-        "name": "joolay-routing-reporter",
-        "state": "stopped",
-        "busy": false,
-        "on": false,
-        "autoStart": null,
-        "policy": "on-failure",
-        "pinned": null,
-        "protected": false,
-        "containers": [
-          {
-            "id": "19f6f19a9882",
-            "name": "joolay-routing-reporter_web_1",
-            "image": "ghcr.io/joolay/routing-reporter:1.10.4",
-            "state": "created",
-            "status": "Created",
+            "status": "Up 21 seconds",
             "policy": "on-failure",
             "self": false
           }
@@ -823,7 +799,7 @@
             "name": "joolay-services-manager_web_1",
             "image": "ghcr.io/joolay/services-manager:1.4.3",
             "state": "running",
-            "status": "Up About a minute (healthy)",
+            "status": "Up 31 seconds (health: starting)",
             "policy": "on-failure",
             "self": true
           }
@@ -871,7 +847,7 @@
             "name": "joolay-theme-editor_web_1",
             "image": "ghcr.io/joolay/theme-editor:1.1.1",
             "state": "running",
-            "status": "Up About a minute (healthy)",
+            "status": "Up 32 seconds (healthy)",
             "policy": "on-failure",
             "self": false
           }
@@ -919,7 +895,7 @@
             "name": "joolay-whatsapp-triage_web_1",
             "image": "ghcr.io/joolay/whatsapp-triage:0.1.0",
             "state": "running",
-            "status": "Up About a minute",
+            "status": "Up 22 seconds",
             "policy": "on-failure",
             "self": false
           }
@@ -930,9 +906,9 @@
         "kind": "docker",
         "id": "kokoro",
         "name": "kokoro",
-        "state": "running",
+        "state": "stopped",
         "busy": false,
-        "on": true,
+        "on": false,
         "autoStart": null,
         "policy": "on-failure",
         "pinned": null,
@@ -942,8 +918,8 @@
             "id": "d2f7972d959d",
             "name": "kokoro_web_1",
             "image": "ghcr.io/remsky/kokoro-fastapi-cpu:v0.10.0@sha256:[hidden]",
-            "state": "running",
-            "status": "Up About a minute",
+            "state": "created",
+            "status": "Created",
             "policy": "on-failure",
             "self": false
           }
@@ -954,9 +930,9 @@
         "kind": "docker",
         "id": "ollama",
         "name": "ollama",
-        "state": "running",
+        "state": "stopped",
         "busy": false,
-        "on": true,
+        "on": false,
         "autoStart": null,
         "policy": "on-failure",
         "pinned": null,
@@ -966,8 +942,8 @@
             "id": "1d880931c1bb",
             "name": "ollama_ollama_1",
             "image": "ollama/ollama:0.40.22@sha256:[hidden]",
-            "state": "running",
-            "status": "Up About a minute",
+            "state": "created",
+            "status": "Created",
             "policy": "on-failure",
             "self": false
           }
@@ -1026,9 +1002,9 @@
         "kind": "docker",
         "id": "paperclip",
         "name": "paperclip",
-        "state": "running",
+        "state": "stopped",
         "busy": false,
-        "on": true,
+        "on": false,
         "autoStart": null,
         "policy": "on-failure",
         "pinned": null,
@@ -1038,8 +1014,8 @@
             "id": "03216a7ecc6e",
             "name": "paperclip_server_1",
             "image": "ghcr.io/paperclipai/paperclip:2026.1106.0@sha256:[hidden]",
-            "state": "running",
-            "status": "Up About a minute",
+            "state": "created",
+            "status": "Created",
             "policy": "on-failure",
             "self": false
           }
@@ -1050,9 +1026,9 @@
         "kind": "docker",
         "id": "pocketbase",
         "name": "pocketbase",
-        "state": "running",
+        "state": "stopped",
         "busy": false,
-        "on": true,
+        "on": false,
         "autoStart": null,
         "policy": "on-failure",
         "pinned": null,
@@ -1062,8 +1038,8 @@
             "id": "b0073b9cc391",
             "name": "pocketbase_app_1",
             "image": "ghcr.io/muchobien/pocketbase:0.40.6@sha256:[hidden]",
-            "state": "running",
-            "status": "Up About a minute",
+            "state": "created",
+            "status": "Created",
             "policy": "on-failure",
             "self": false
           }
@@ -1074,9 +1050,9 @@
         "kind": "docker",
         "id": "tailscale",
         "name": "tailscale",
-        "state": "running",
+        "state": "stopped",
         "busy": false,
-        "on": true,
+        "on": false,
         "autoStart": null,
         "policy": "on-failure",
         "pinned": null,
@@ -1086,8 +1062,8 @@
             "id": "e8ee26cce237",
             "name": "tailscale_web_1",
             "image": "tailscale/tailscale:v1.106.6@sha256:[hidden]",
-            "state": "running",
-            "status": "Up 44 seconds",
+            "state": "created",
+            "status": "Created",
             "policy": "on-failure",
             "self": false
           }
@@ -1111,7 +1087,7 @@
             "name": "tsdproxy-tsdproxy-1",
             "image": "almeidapaulopt/tsdproxy:2",
             "state": "running",
-            "status": "Up 3 minutes (healthy)",
+            "status": "Up 2 minutes (healthy)",
             "policy": "unless-stopped",
             "self": false
           }
@@ -1135,7 +1111,7 @@
             "name": "tor_proxy",
             "image": "ghcr.io/getumbrel/tor:0.4.9.14@sha256:[hidden]",
             "state": "running",
-            "status": "Up 2 minutes",
+            "status": "Up About a minute",
             "policy": "on-failure",
             "self": false
           }
@@ -1194,9 +1170,9 @@
         "kind": "docker",
         "id": "yuvomi",
         "name": "yuvomi",
-        "state": "running",
+        "state": "stopped",
         "busy": false,
-        "on": true,
+        "on": false,
         "autoStart": null,
         "policy": "on-failure",
         "pinned": null,
@@ -1206,8 +1182,8 @@
             "id": "b99e8a1ee6f7",
             "name": "yuvomi_web_1",
             "image": "ghcr.io/ulsklyc/yuvomi:2.100.0@sha256:[hidden]",
-            "state": "running",
-            "status": "Up 42 seconds",
+            "state": "created",
+            "status": "Created",
             "policy": "on-failure",
             "self": false
           }
@@ -1356,8 +1332,8 @@
         "id": "19f6f19a9882",
         "name": "joolay-routing-reporter_web_1",
         "image": "ghcr.io/joolay/routing-reporter:1.10.4",
-        "state": "running",
-        "status": "Up 30 seconds (health: starting)",
+        "state": "created",
+        "status": "Created",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
