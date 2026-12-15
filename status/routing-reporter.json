@@ -1,9 +1,9 @@
 {
   "app": "routing-reporter",
-  "at": "2026-12-15T20:07:31.339Z",
-  "changedAt": "2026-12-15T20:07:31.339Z",
-  "rev": 30967,
-  "sig": "f0d3c3c1c9a3d8050e25c518b6fbd67d1bb8e910feedbbb9afaac5013d8aa3ff",
+  "at": "2026-12-15T20:08:31.343Z",
+  "changedAt": "2026-12-15T20:08:31.343Z",
+  "rev": 30968,
+  "sig": "26c55cf92ed4f5a3cb1c5303b72c2c1a2405a65b3c7700a6c0a7388d77c25703",
   "seenClaude": 0,
   "data": {
     "tsdproxy": {
@@ -17,6 +17,90 @@
       "pausedByPortMaster": [],
       "writeError": "",
       "proxies": [
+        {
+          "name": "portaladmin",
+          "status": "Running"
+        },
+        {
+          "name": "paperclip",
+          "status": "Running"
+        },
+        {
+          "name": "anything-llm",
+          "status": "Running"
+        },
+        {
+          "name": "joolztv",
+          "status": "Running"
+        },
+        {
+          "name": "jab",
+          "status": "Running"
+        },
+        {
+          "name": "gym-guru",
+          "status": "Running"
+        },
+        {
+          "name": "neighbourhood-watch",
+          "status": "Running"
+        },
+        {
+          "name": "open-webui",
+          "status": "Running"
+        },
+        {
+          "name": "wallos",
+          "status": "Running"
+        },
+        {
+          "name": "joolzjamz",
+          "status": "Running"
+        },
+        {
+          "name": "whatsapp-triage",
+          "status": "Running"
+        },
+        {
+          "name": "murmur",
+          "status": "Error"
+        },
+        {
+          "name": "port-master",
+          "status": "Running"
+        },
+        {
+          "name": "cctv",
+          "status": "Running"
+        },
+        {
+          "name": "webcheck",
+          "status": "Running"
+        },
+        {
+          "name": "home-assistant",
+          "status": "Running"
+        },
+        {
+          "name": "bds-payroll",
+          "status": "Running"
+        },
+        {
+          "name": "gatekeeper",
+          "status": "Running"
+        },
+        {
+          "name": "yuvomi",
+          "status": "Running"
+        },
+        {
+          "name": "pocketbase",
+          "status": "Running"
+        },
+        {
+          "name": "joolzapp",
+          "status": "Running"
+        },
         {
           "name": "diner-bell",
           "status": "Running"
@@ -88,93 +172,13 @@
         {
           "name": "tv-remote",
           "status": "Running"
-        },
-        {
-          "name": "portaladmin",
-          "status": "Running"
-        },
-        {
-          "name": "paperclip",
-          "status": "Running"
-        },
-        {
-          "name": "anything-llm",
-          "status": "Running"
-        },
-        {
-          "name": "joolztv",
-          "status": "Running"
-        },
-        {
-          "name": "jab",
-          "status": "Running"
-        },
-        {
-          "name": "gym-guru",
-          "status": "Running"
-        },
-        {
-          "name": "neighbourhood-watch",
-          "status": "Running"
-        },
-        {
-          "name": "open-webui",
-          "status": "Running"
-        },
-        {
-          "name": "wallos",
-          "status": "Running"
-        },
-        {
-          "name": "joolzjamz",
-          "status": "Running"
-        },
-        {
-          "name": "whatsapp-triage",
-          "status": "Running"
-        },
-        {
-          "name": "port-master",
-          "status": "Running"
-        },
-        {
-          "name": "cctv",
-          "status": "Running"
-        },
-        {
-          "name": "webcheck",
-          "status": "Running"
-        },
-        {
-          "name": "home-assistant",
-          "status": "Running"
-        },
-        {
-          "name": "bds-payroll",
-          "status": "Running"
-        },
-        {
-          "name": "gatekeeper",
-          "status": "Running"
-        },
-        {
-          "name": "yuvomi",
-          "status": "Running"
-        },
-        {
-          "name": "pocketbase",
-          "status": "Running"
-        },
-        {
-          "name": "joolzapp",
-          "status": "Running"
         }
       ]
     },
     "names": {
       "auto": true,
-      "keptByPortMaster": 37,
-      "withoutName": 0,
+      "keptByPortMaster": 38,
+      "withoutName": 1,
       "problems": [],
       "lastError": "",
       "note": "",
@@ -889,6 +893,13 @@
         "name": "OpenClaw",
         "kind": "app",
         "state": "down"
+      },
+      {
+        "port": 18793,
+        "app": "murmur",
+        "name": "Murmur",
+        "kind": "app",
+        "state": "checking"
       }
     ],
     "apps": [
@@ -2322,6 +2333,45 @@
             "status": 404,
             "error": "",
             "since": 1797358249313
+          }
+        ]
+      },
+      {
+        "id": "murmur",
+        "name": "Murmur",
+        "version": "0.22.0",
+        "joolzapp": false,
+        "portal": "off",
+        "port": 18793,
+        "hostPorts": [],
+        "published": "",
+        "routes": [
+          {
+            "key": "lan",
+            "url": "http://host.docker.internal:18793/",
+            "state": "checking",
+            "ignored": false,
+            "status": 0,
+            "error": "connection refused (nothing listening)",
+            "since": 1797365295730
+          },
+          {
+            "key": "local",
+            "url": "http://umbrel.local:18793/",
+            "state": "checking",
+            "ignored": false,
+            "status": 0,
+            "error": "the .local name did not resolve (mDNS/Avahi), the IP address may still work",
+            "since": 1797365298234
+          },
+          {
+            "key": "tailscale",
+            "url": "http://100.118.10.62:18793/",
+            "state": "checking",
+            "ignored": false,
+            "status": 0,
+            "error": "connection refused (nothing listening)",
+            "since": 1797365295992
           }
         ]
       },
