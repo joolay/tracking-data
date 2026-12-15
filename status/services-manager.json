@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-12-15T10:54:31.979Z",
-  "changedAt": "2026-12-15T10:54:31.979Z",
-  "rev": 31350,
-  "sig": "700beec740d458922bbbdf4f534098970aba25ef7347c34f6664dd0fedc8e13f",
+  "at": "2026-12-15T10:55:31.988Z",
+  "changedAt": "2026-12-15T10:55:31.988Z",
+  "rev": 31351,
+  "sig": "2dccbfa9a2ebd865bb7703d0d0b3e98b2f81641e7cb549f185def337e3d814d6",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1797332062475,
+      "at": 1797332122484,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,6 +37,36 @@
         "created": ""
       },
       "proxies": [
+        {
+          "name": "home-assistant",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "joolztv",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "joolzapp",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "webcheck",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "cctv",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "shutterworth",
+          "status": "Running",
+          "paused": false
+        },
         {
           "name": "atvloadly",
           "status": "Running",
@@ -196,36 +226,6 @@
           "name": "port-master",
           "status": "Running",
           "paused": false
-        },
-        {
-          "name": "home-assistant",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "joolztv",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "joolzapp",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "webcheck",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "cctv",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "shutterworth",
-          "status": "Running",
-          "paused": false
         }
       ],
       "wanted": [],
@@ -378,11 +378,11 @@
         "protected": false,
         "containers": [
           {
-            "id": "c08f41c70495",
+            "id": "fe8c645bf70c",
             "name": "joolay-bds-database_web_1",
-            "image": "ghcr.io/joolay/bds-database:0.14.5",
+            "image": "ghcr.io/joolay/bds-database:0.14.6",
             "state": "running",
-            "status": "Up 3 days (healthy)",
+            "status": "Up 31 seconds (healthy)",
             "policy": "on-failure",
             "self": false
           }
@@ -1216,6 +1216,22 @@
     ],
     "containers": [
       {
+        "id": "fe8c645bf70c",
+        "name": "joolay-bds-database_web_1",
+        "image": "ghcr.io/joolay/bds-database:0.14.6",
+        "state": "running",
+        "status": "Up 31 seconds (healthy)",
+        "restartPolicy": "on-failure",
+        "restarts": 0,
+        "exitCode": 0,
+        "oomKilled": false,
+        "health": "healthy",
+        "startedAt": "2026-12-15T10:55:00.052908214Z",
+        "finishedAt": "0001-01-01T00:00:00Z",
+        "error": "",
+        "problem": false
+      },
+      {
         "id": "167c3120de7d",
         "name": "wallos_server_1",
         "image": "bellamy/wallos:6.1.1@sha256:[hidden]",
@@ -1303,22 +1319,6 @@
         "exitCode": 0,
         "oomKilled": false,
         "startedAt": "2026-12-11T15:35:27.104647044Z",
-        "finishedAt": "0001-01-01T00:00:00Z",
-        "error": "",
-        "problem": false
-      },
-      {
-        "id": "c08f41c70495",
-        "name": "joolay-bds-database_web_1",
-        "image": "ghcr.io/joolay/bds-database:0.14.5",
-        "state": "running",
-        "status": "Up 3 days (healthy)",
-        "restartPolicy": "on-failure",
-        "restarts": 0,
-        "exitCode": 0,
-        "oomKilled": false,
-        "health": "healthy",
-        "startedAt": "2026-12-11T14:45:24.443855246Z",
         "finishedAt": "0001-01-01T00:00:00Z",
         "error": "",
         "problem": false
