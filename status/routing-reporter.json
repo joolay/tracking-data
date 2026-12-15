@@ -1,9 +1,9 @@
 {
   "app": "routing-reporter",
-  "at": "2026-12-15T22:22:31.518Z",
-  "changedAt": "2026-12-15T22:22:31.518Z",
-  "rev": 31094,
-  "sig": "8f2e7fbf45a537e6e2f90c7bf5598bae5411c132711e3316089bfadd0cf87f65",
+  "at": "2026-12-15T22:23:31.519Z",
+  "changedAt": "2026-12-15T22:23:31.519Z",
+  "rev": 31095,
+  "sig": "ff1f1aa049c207d33834df770081539b4cc85ca21df50cc103856cb64278fa93",
   "seenClaude": 0,
   "data": {
     "tsdproxy": {
@@ -17,62 +17,6 @@
       "pausedByPortMaster": [],
       "writeError": "",
       "proxies": [
-        {
-          "name": "port-master",
-          "status": "Running"
-        },
-        {
-          "name": "cctv",
-          "status": "Running"
-        },
-        {
-          "name": "webcheck",
-          "status": "Running"
-        },
-        {
-          "name": "home-assistant",
-          "status": "Running"
-        },
-        {
-          "name": "bds-payroll",
-          "status": "Running"
-        },
-        {
-          "name": "gatekeeper",
-          "status": "Running"
-        },
-        {
-          "name": "yuvomi",
-          "status": "Running"
-        },
-        {
-          "name": "pocketbase",
-          "status": "Running"
-        },
-        {
-          "name": "joolzapp",
-          "status": "Running"
-        },
-        {
-          "name": "diner-bell",
-          "status": "Running"
-        },
-        {
-          "name": "newsroom",
-          "status": "Running"
-        },
-        {
-          "name": "tailscale",
-          "status": "Running"
-        },
-        {
-          "name": "theme-editor",
-          "status": "Running"
-        },
-        {
-          "name": "project-tracker",
-          "status": "Running"
-        },
         {
           "name": "adguard-home",
           "status": "Running"
@@ -172,12 +116,72 @@
         {
           "name": "murmur",
           "status": "Running"
+        },
+        {
+          "name": "port-master",
+          "status": "Running"
+        },
+        {
+          "name": "cctv",
+          "status": "Running"
+        },
+        {
+          "name": "webcheck",
+          "status": "Running"
+        },
+        {
+          "name": "home-assistant",
+          "status": "Running"
+        },
+        {
+          "name": "bds-payroll",
+          "status": "Running"
+        },
+        {
+          "name": "gatekeeper",
+          "status": "Running"
+        },
+        {
+          "name": "yuvomi",
+          "status": "Running"
+        },
+        {
+          "name": "pocketbase",
+          "status": "Running"
+        },
+        {
+          "name": "joolzapp",
+          "status": "Running"
+        },
+        {
+          "name": "diner-bell",
+          "status": "Running"
+        },
+        {
+          "name": "newsroom",
+          "status": "Running"
+        },
+        {
+          "name": "tailscale",
+          "status": "Running"
+        },
+        {
+          "name": "dicom-server",
+          "status": "Running"
+        },
+        {
+          "name": "theme-editor",
+          "status": "Running"
+        },
+        {
+          "name": "project-tracker",
+          "status": "Running"
         }
       ]
     },
     "names": {
       "auto": true,
-      "keptByPortMaster": 38,
+      "keptByPortMaster": 39,
       "withoutName": 0,
       "problems": [],
       "lastError": "",
@@ -249,6 +253,13 @@
         "url": "http://umbrel.local:3902/",
         "error": "the .local name did not resolve (mDNS/Avahi), the IP address may still work",
         "since": 1797358241293
+      },
+      {
+        "app": "joolay-dicom-server",
+        "route": "local",
+        "url": "http://umbrel.local:3947/",
+        "error": "the .local name did not resolve (mDNS/Avahi), the IP address may still work",
+        "since": 1797373365969
       },
       {
         "app": "joolay-diner-bell",
@@ -485,6 +496,42 @@
             "source": "joolzapp",
             "kind": "published",
             "suggestedPort": 3948
+          }
+        ]
+      },
+      {
+        "port": 3947,
+        "keep": [
+          {
+            "id": "btctracker",
+            "source": "official",
+            "installed": false
+          }
+        ],
+        "change": [
+          {
+            "id": "joolay-dicom-server",
+            "source": "joolzapp",
+            "kind": "app",
+            "suggestedPort": 3949
+          }
+        ]
+      },
+      {
+        "port": 4242,
+        "keep": [
+          {
+            "id": "lnmarkets",
+            "source": "official",
+            "installed": false
+          }
+        ],
+        "change": [
+          {
+            "id": "joolay-dicom-server",
+            "source": "joolzapp",
+            "kind": "published",
+            "suggestedPort": 4245
           }
         ]
       }
@@ -825,6 +872,20 @@
         "state": "down"
       },
       {
+        "port": 3947,
+        "app": "joolay-dicom-server",
+        "name": "DICOM Server",
+        "kind": "app",
+        "state": "down"
+      },
+      {
+        "port": 4242,
+        "app": "joolay-dicom-server",
+        "name": "DICOM Server",
+        "kind": "published",
+        "state": "down"
+      },
+      {
         "port": 5400,
         "app": "pocketbase",
         "name": "PocketBase",
@@ -836,6 +897,13 @@
         "app": "joolay-atvloadly",
         "name": "atvloadly",
         "kind": "app",
+        "state": "down"
+      },
+      {
+        "port": 7785,
+        "app": "joolay-dicom-server",
+        "name": "DICOM Server",
+        "kind": "published",
         "state": "down"
       },
       {
@@ -1297,6 +1365,57 @@
             "status": 200,
             "error": "",
             "since": 1797357941495
+          }
+        ]
+      },
+      {
+        "id": "joolay-dicom-server",
+        "name": "DICOM Server",
+        "version": "1.1.0",
+        "joolzapp": true,
+        "portal": "locked",
+        "port": 3947,
+        "hostPorts": [
+          4242,
+          7785
+        ],
+        "published": "tailnet",
+        "routes": [
+          {
+            "key": "lan",
+            "url": "http://host.docker.internal:3947/",
+            "state": "up",
+            "ignored": false,
+            "status": 302,
+            "error": "",
+            "since": 1797373342391
+          },
+          {
+            "key": "local",
+            "url": "http://umbrel.local:3947/",
+            "state": "down",
+            "ignored": false,
+            "status": 0,
+            "error": "the .local name did not resolve (mDNS/Avahi), the IP address may still work",
+            "since": 1797373365969
+          },
+          {
+            "key": "tailscale",
+            "url": "http://100.118.10.62:3947/",
+            "state": "up",
+            "ignored": false,
+            "status": 302,
+            "error": "",
+            "since": 1797373342393
+          },
+          {
+            "key": "name",
+            "url": "https://dicom-server.macaw-chroma.ts.net/",
+            "state": "checking",
+            "ignored": false,
+            "status": 0,
+            "error": "timed out",
+            "since": 1797373384904
           }
         ]
       },
