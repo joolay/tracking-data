@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-12-15T22:25:07.558Z",
-  "changedAt": "2026-12-15T22:25:07.558Z",
-  "rev": 32024,
-  "sig": "33424d999f6f8eb9e9509204e00235cb5fdb3cce1e62185cd9b9a0f30bd8efef",
+  "at": "2026-12-15T22:26:07.565Z",
+  "changedAt": "2026-12-15T22:26:07.565Z",
+  "rev": 32025,
+  "sig": "34b372d7bfcbf694cc3b910cef092b7a9399f328683a319798b876cee919aa10",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1797373493490,
+      "at": 1797373553495,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,6 +37,11 @@
         "created": ""
       },
       "proxies": [
+        {
+          "name": "listify",
+          "status": "Running",
+          "paused": false
+        },
         {
           "name": "tv-remote",
           "status": "Running",
@@ -229,11 +234,6 @@
         },
         {
           "name": "bds-database",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "listify",
           "status": "Running",
           "paused": false
         }
@@ -464,7 +464,7 @@
             "name": "joolay-dicom-server_web_1",
             "image": "ghcr.io/joolay/dicom-server:1.1.0",
             "state": "running",
-            "status": "Up 6 minutes (healthy)",
+            "status": "Up 7 minutes (healthy)",
             "policy": "on-failure",
             "self": false
           },
@@ -473,7 +473,7 @@
             "name": "joolay-dicom-server_orthanc_1",
             "image": "orthancteam/orthanc:26.11.1",
             "state": "running",
-            "status": "Up 6 minutes",
+            "status": "Up 7 minutes",
             "policy": "on-failure",
             "self": false
           }
@@ -1296,7 +1296,7 @@
         "name": "joolay-dicom-server_web_1",
         "image": "ghcr.io/joolay/dicom-server:1.1.0",
         "state": "running",
-        "status": "Up 6 minutes (healthy)",
+        "status": "Up 7 minutes (healthy)",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
@@ -1312,7 +1312,7 @@
         "name": "joolay-dicom-server_orthanc_1",
         "image": "orthancteam/orthanc:26.11.1",
         "state": "running",
-        "status": "Up 6 minutes",
+        "status": "Up 7 minutes",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
