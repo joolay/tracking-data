@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-12-15T20:10:07.379Z",
-  "changedAt": "2026-12-15T20:10:07.379Z",
-  "rev": 31891,
-  "sig": "a98c5822af6d6bf8ca21946ae82a3e37d6348bcd6ec087459be1919cbcf473c7",
+  "at": "2026-12-15T20:11:07.346Z",
+  "changedAt": "2026-12-15T20:11:07.346Z",
+  "rev": 31892,
+  "sig": "fddd4ce8fe9193f1b60a10ec82760f28a9befe63b073b03aa4c82b837d2503c2",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1797365392848,
+      "at": 1797365452849,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,61 +37,6 @@
         "created": ""
       },
       "proxies": [
-        {
-          "name": "cctv",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "webcheck",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "home-assistant",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "bds-payroll",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "gatekeeper",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "yuvomi",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "pocketbase",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "joolzapp",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "diner-bell",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "newsroom",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "tailscale",
-          "status": "Running",
-          "paused": false
-        },
         {
           "name": "theme-editor",
           "status": "Running",
@@ -231,6 +176,61 @@
           "name": "port-master",
           "status": "Running",
           "paused": false
+        },
+        {
+          "name": "cctv",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "webcheck",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "home-assistant",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "bds-payroll",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "gatekeeper",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "yuvomi",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "pocketbase",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "joolzapp",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "diner-bell",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "newsroom",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "tailscale",
+          "status": "Running",
+          "paused": false
         }
       ],
       "wanted": [],
@@ -244,8 +244,8 @@
       }
     },
     "summary": {
-      "containers": 41,
-      "running": 41,
+      "containers": 43,
+      "running": 43,
       "problems": []
     },
     "services": [
@@ -955,6 +955,39 @@
         ]
       },
       {
+        "key": "docker:murmur",
+        "kind": "docker",
+        "id": "murmur",
+        "name": "murmur",
+        "state": "running",
+        "busy": false,
+        "on": true,
+        "autoStart": null,
+        "policy": "on-failure",
+        "pinned": null,
+        "protected": false,
+        "containers": [
+          {
+            "id": "157fb3c165af",
+            "name": "murmur_hermes_1",
+            "image": "ghcr.io/getumbrel/hermes-agent-umbrel:v1.0.2-1@sha256:[hidden]",
+            "state": "running",
+            "status": "Up 38 seconds",
+            "policy": "on-failure",
+            "self": false
+          },
+          {
+            "id": "a7f221e14ffa",
+            "name": "murmur_web_1",
+            "image": "ghcr.io/getumbrel/murmur:v0.22.0@sha256:[hidden]",
+            "state": "running",
+            "status": "Up 40 seconds (healthy)",
+            "policy": "on-failure",
+            "self": false
+          }
+        ]
+      },
+      {
         "key": "docker:ollama",
         "kind": "docker",
         "id": "ollama",
@@ -1220,6 +1253,37 @@
       }
     ],
     "containers": [
+      {
+        "id": "157fb3c165af",
+        "name": "murmur_hermes_1",
+        "image": "ghcr.io/getumbrel/hermes-agent-umbrel:v1.0.2-1@sha256:[hidden]",
+        "state": "running",
+        "status": "Up 38 seconds",
+        "restartPolicy": "on-failure",
+        "restarts": 0,
+        "exitCode": 0,
+        "oomKilled": false,
+        "startedAt": "2026-12-15T20:10:28.441046028Z",
+        "finishedAt": "0001-01-01T00:00:00Z",
+        "error": "",
+        "problem": false
+      },
+      {
+        "id": "a7f221e14ffa",
+        "name": "murmur_web_1",
+        "image": "ghcr.io/getumbrel/murmur:v0.22.0@sha256:[hidden]",
+        "state": "running",
+        "status": "Up 40 seconds (healthy)",
+        "restartPolicy": "on-failure",
+        "restarts": 0,
+        "exitCode": 0,
+        "oomKilled": false,
+        "health": "healthy",
+        "startedAt": "2026-12-15T20:10:27.074518625Z",
+        "finishedAt": "0001-01-01T00:00:00Z",
+        "error": "",
+        "problem": false
+      },
       {
         "id": "fe1045709e37",
         "name": "open-webui_web_1",
