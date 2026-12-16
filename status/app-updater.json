@@ -1,9 +1,9 @@
 {
   "app": "app-updater",
-  "at": "2026-12-16T17:28:05.357Z",
-  "changedAt": "2026-12-16T17:28:05.357Z",
-  "rev": 11087,
-  "sig": "283ffb00d05278267af26b7b3f51c4435c94551d1f71f0247d0dfc2db3981b20",
+  "at": "2026-12-16T17:28:55.272Z",
+  "changedAt": "2026-12-16T17:28:55.272Z",
+  "rev": 11088,
+  "sig": "4344e6819b86bcc410f3919c94affc8c83397bd11d01f5cbf1e84eb34ebf9f97",
   "seenClaude": 0,
   "data": {
     "version": "1.11.0",
@@ -47,35 +47,6 @@
     },
     "apps": [
       {
-        "id": "joolay-bds-database",
-        "name": "BDS Database",
-        "version": "0.17.0",
-        "latest": "0.18.0",
-        "update": true,
-        "state": "ready",
-        "store": {
-          "id": "joolzapp",
-          "name": "JoolzApp",
-          "raw": "joolay"
-        },
-        "mode": "immediate",
-        "hidden": false,
-        "busy": true,
-        "progress": {
-          "phase": "updating",
-          "since": 1797442075490,
-          "pct": 63
-        },
-        "detectedAt": 1797442075488,
-        "result": {
-          "ok": true,
-          "at": 1797430659493,
-          "from": "0.16.0",
-          "to": "0.17.0"
-        },
-        "waiting": false
-      },
-      {
         "id": "joolay-dicom-server",
         "name": "DICOM Server",
         "version": "1.6.0",
@@ -89,8 +60,12 @@
         },
         "mode": "immediate",
         "hidden": false,
-        "busy": false,
-        "progress": null,
+        "busy": true,
+        "progress": {
+          "phase": "updating",
+          "since": 1797442100257,
+          "pct": 99
+        },
         "detectedAt": 1797442075489,
         "result": {
           "ok": true,
@@ -156,6 +131,31 @@
         "progress": null,
         "detectedAt": null,
         "result": null,
+        "waiting": false
+      },
+      {
+        "id": "joolay-bds-database",
+        "name": "BDS Database",
+        "version": "0.18.0",
+        "latest": "0.18.0",
+        "update": false,
+        "state": "ready",
+        "store": {
+          "id": "joolzapp",
+          "name": "JoolzApp",
+          "raw": "joolay"
+        },
+        "mode": "immediate",
+        "hidden": false,
+        "busy": false,
+        "progress": null,
+        "detectedAt": null,
+        "result": {
+          "ok": true,
+          "at": 1797442100005,
+          "from": "0.17.0",
+          "to": "0.18.0"
+        },
         "waiting": false
       },
       {
@@ -836,7 +836,7 @@
       "at": 1797442014993
     },
     "check": {
-      "at": 1797442075490,
+      "at": 1797442100256,
       "error": null,
       "registryProc": "appStore.registry",
       "registryCount": 456
@@ -854,6 +854,24 @@
       "removed": false
     },
     "log": [
+      {
+        "t": 1797442100266,
+        "level": "info",
+        "appId": null,
+        "message": "Status feed sent after updating BDS Database (0 s)"
+      },
+      {
+        "t": 1797442100257,
+        "level": "info",
+        "appId": "joolay-dicom-server",
+        "message": "Updating DICOM Server (detected, updating straight away)…"
+      },
+      {
+        "t": 1797442100005,
+        "level": "ok",
+        "appId": "joolay-bds-database",
+        "message": "BDS Database updated to 0.18.0 (state: ready)"
+      },
       {
         "t": 1797442075490,
         "level": "info",
@@ -1195,24 +1213,6 @@
         "level": "info",
         "appId": "tailscale",
         "message": "Update available: Tailscale v1.106.4 → v1.106.5"
-      },
-      {
-        "t": 1797052581828,
-        "level": "warn",
-        "appId": null,
-        "message": "Status feed: The operation was aborted due to timeout"
-      },
-      {
-        "t": 1797043791065,
-        "level": "info",
-        "appId": "ollama",
-        "message": "Update available: Ollama 0.40.21 → 0.40.22"
-      },
-      {
-        "t": 1797043791064,
-        "level": "info",
-        "appId": "anything-llm",
-        "message": "Update available: AnythingLLM 1.20.0 → 1.21.0"
       }
     ],
     "diagnose": [
