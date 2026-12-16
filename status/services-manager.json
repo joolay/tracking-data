@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-12-16T11:50:09.307Z",
-  "changedAt": "2026-12-16T11:50:09.307Z",
-  "rev": 32799,
-  "sig": "43b5e2f8346e63594adadf5685becf2171fd91f23a3208f941026742b223d277",
+  "at": "2026-12-16T11:51:09.325Z",
+  "changedAt": "2026-12-16T11:51:09.325Z",
+  "rev": 32800,
+  "sig": "e8ec2184a86b22c2d55cd47ed882e778eec275c5bb29c2566f442416585ee40f",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1797421798868,
+      "at": 1797421858871,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,36 +37,6 @@
         "created": ""
       },
       "proxies": [
-        {
-          "name": "listify",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "tv-remote",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "portaladmin",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "paperclip",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "anything-llm",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "joolztv",
-          "status": "Running",
-          "paused": false
-        },
         {
           "name": "jab",
           "status": "Running",
@@ -236,6 +206,36 @@
           "name": "bds-database",
           "status": "Running",
           "paused": false
+        },
+        {
+          "name": "listify",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "tv-remote",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "portaladmin",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "paperclip",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "anything-llm",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "joolztv",
+          "status": "Running",
+          "paused": false
         }
       ],
       "wanted": [],
@@ -392,7 +392,7 @@
             "name": "joolay-bds-database_web_1",
             "image": "ghcr.io/joolay/bds-database:0.15.0",
             "state": "running",
-            "status": "Up 42 minutes (healthy)",
+            "status": "Up 43 minutes (healthy)",
             "policy": "on-failure",
             "self": false
           }
@@ -464,7 +464,7 @@
             "name": "joolay-dicom-server_web_1",
             "image": "ghcr.io/joolay/dicom-server:1.4.0",
             "state": "running",
-            "status": "Up 41 minutes (healthy)",
+            "status": "Up 42 minutes (healthy)",
             "policy": "on-failure",
             "self": false
           },
@@ -473,7 +473,7 @@
             "name": "joolay-dicom-server_orthanc_1",
             "image": "orthancteam/orthanc:26.11.1",
             "state": "running",
-            "status": "Up 41 minutes",
+            "status": "Up 42 minutes",
             "policy": "on-failure",
             "self": false
           }
@@ -1159,11 +1159,11 @@
         "protected": false,
         "containers": [
           {
-            "id": "e8ee26cce237",
+            "id": "1aa9fb40558c",
             "name": "tailscale_web_1",
             "image": "tailscale/tailscale:v1.106.6@sha256:[hidden]",
             "state": "running",
-            "status": "Up 18 hours",
+            "status": "Up 17 seconds",
             "policy": "on-failure",
             "self": false
           }
@@ -1231,11 +1231,11 @@
         "protected": false,
         "containers": [
           {
-            "id": "f79e4415e8af",
+            "id": "bdb01ffadb18",
             "name": "wallos_server_1",
-            "image": "bellamy/wallos:6.1.1@sha256:[hidden]",
+            "image": "bellamy/wallos:6.2.0@sha256:[hidden]",
             "state": "running",
-            "status": "Up 18 hours (healthy)",
+            "status": "Up 12 seconds (health: starting)",
             "policy": "on-failure",
             "self": false
           }
@@ -1292,11 +1292,42 @@
     ],
     "containers": [
       {
+        "id": "bdb01ffadb18",
+        "name": "wallos_server_1",
+        "image": "bellamy/wallos:6.2.0@sha256:[hidden]",
+        "state": "running",
+        "status": "Up 12 seconds (health: starting)",
+        "restartPolicy": "on-failure",
+        "restarts": 0,
+        "exitCode": 0,
+        "oomKilled": false,
+        "health": "starting",
+        "startedAt": "2026-12-16T11:50:56.794950233Z",
+        "finishedAt": "0001-01-01T00:00:00Z",
+        "error": "",
+        "problem": false
+      },
+      {
+        "id": "1aa9fb40558c",
+        "name": "tailscale_web_1",
+        "image": "tailscale/tailscale:v1.106.6@sha256:[hidden]",
+        "state": "running",
+        "status": "Up 17 seconds",
+        "restartPolicy": "on-failure",
+        "restarts": 0,
+        "exitCode": 0,
+        "oomKilled": false,
+        "startedAt": "2026-12-16T11:50:51.819948429Z",
+        "finishedAt": "0001-01-01T00:00:00Z",
+        "error": "",
+        "problem": false
+      },
+      {
         "id": "e0be26eaa297",
         "name": "joolay-dicom-server_web_1",
         "image": "ghcr.io/joolay/dicom-server:1.4.0",
         "state": "running",
-        "status": "Up 41 minutes (healthy)",
+        "status": "Up 42 minutes (healthy)",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
@@ -1312,7 +1343,7 @@
         "name": "joolay-dicom-server_orthanc_1",
         "image": "orthancteam/orthanc:26.11.1",
         "state": "running",
-        "status": "Up 41 minutes",
+        "status": "Up 42 minutes",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
@@ -1327,7 +1358,7 @@
         "name": "joolay-bds-database_web_1",
         "image": "ghcr.io/joolay/bds-database:0.15.0",
         "state": "running",
-        "status": "Up 42 minutes (healthy)",
+        "status": "Up 43 minutes (healthy)",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
@@ -1753,21 +1784,6 @@
         "problem": false
       },
       {
-        "id": "e8ee26cce237",
-        "name": "tailscale_web_1",
-        "image": "tailscale/tailscale:v1.106.6@sha256:[hidden]",
-        "state": "running",
-        "status": "Up 18 hours",
-        "restartPolicy": "on-failure",
-        "restarts": 0,
-        "exitCode": 0,
-        "oomKilled": false,
-        "startedAt": "2026-12-15T18:04:22.052429324Z",
-        "finishedAt": "0001-01-01T00:00:00Z",
-        "error": "",
-        "problem": false
-      },
-      {
         "id": "4cb4d67b9337",
         "name": "joolay-app-updater_web_1",
         "image": "ghcr.io/joolay/app-updater:1.11.0",
@@ -1888,22 +1904,6 @@
         "oomKilled": false,
         "health": "healthy",
         "startedAt": "2026-12-15T18:04:04.108830074Z",
-        "finishedAt": "0001-01-01T00:00:00Z",
-        "error": "",
-        "problem": false
-      },
-      {
-        "id": "f79e4415e8af",
-        "name": "wallos_server_1",
-        "image": "bellamy/wallos:6.1.1@sha256:[hidden]",
-        "state": "running",
-        "status": "Up 18 hours (healthy)",
-        "restartPolicy": "on-failure",
-        "restarts": 0,
-        "exitCode": 0,
-        "oomKilled": false,
-        "health": "healthy",
-        "startedAt": "2026-12-15T18:04:23.05642413Z",
         "finishedAt": "0001-01-01T00:00:00Z",
         "error": "",
         "problem": false
