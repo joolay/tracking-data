@@ -1,9 +1,9 @@
 {
   "app": "app-updater",
-  "at": "2026-12-16T17:28:55.272Z",
-  "changedAt": "2026-12-16T17:28:55.272Z",
-  "rev": 11088,
-  "sig": "4344e6819b86bcc410f3919c94affc8c83397bd11d01f5cbf1e84eb34ebf9f97",
+  "at": "2026-12-16T17:30:05.367Z",
+  "changedAt": "2026-12-16T17:30:05.367Z",
+  "rev": 11089,
+  "sig": "a851bb78f82ecd788e9be85e623f6d7c0cfab2255895c13bb1ba0aaeaaeb272d",
   "seenClaude": 0,
   "data": {
     "version": "1.11.0",
@@ -46,35 +46,6 @@
       "retryAt": null
     },
     "apps": [
-      {
-        "id": "joolay-dicom-server",
-        "name": "DICOM Server",
-        "version": "1.6.0",
-        "latest": "1.7.0",
-        "update": true,
-        "state": "ready",
-        "store": {
-          "id": "joolzapp",
-          "name": "JoolzApp",
-          "raw": "joolay"
-        },
-        "mode": "immediate",
-        "hidden": false,
-        "busy": true,
-        "progress": {
-          "phase": "updating",
-          "since": 1797442100257,
-          "pct": 99
-        },
-        "detectedAt": 1797442075489,
-        "result": {
-          "ok": true,
-          "at": 1797430695909,
-          "from": "1.5.0",
-          "to": "1.6.0"
-        },
-        "waiting": false
-      },
       {
         "id": "adguard-home",
         "name": "AdGuard Home",
@@ -176,6 +147,31 @@
         "progress": null,
         "detectedAt": null,
         "result": null,
+        "waiting": false
+      },
+      {
+        "id": "joolay-dicom-server",
+        "name": "DICOM Server",
+        "version": "1.7.0",
+        "latest": "1.7.0",
+        "update": false,
+        "state": "ready",
+        "store": {
+          "id": "joolzapp",
+          "name": "JoolzApp",
+          "raw": "joolay"
+        },
+        "mode": "immediate",
+        "hidden": false,
+        "busy": false,
+        "progress": null,
+        "detectedAt": null,
+        "result": {
+          "ok": true,
+          "at": 1797442135704,
+          "from": "1.6.0",
+          "to": "1.7.0"
+        },
         "waiting": false
       },
       {
@@ -833,16 +829,16 @@
       "waiting": {},
       "last": [],
       "error": null,
-      "at": 1797442014993
+      "at": 1797442197523
     },
     "check": {
-      "at": 1797442100256,
+      "at": 1797442197679,
       "error": null,
       "registryProc": "appStore.registry",
       "registryCount": 456
     },
     "repo": {
-      "at": 1797442075487,
+      "at": 1797442197512,
       "error": null,
       "pending": []
     },
@@ -854,6 +850,12 @@
       "removed": false
     },
     "log": [
+      {
+        "t": 1797442135704,
+        "level": "ok",
+        "appId": "joolay-dicom-server",
+        "message": "DICOM Server updated to 1.7.0 (state: ready)"
+      },
       {
         "t": 1797442100266,
         "level": "info",
@@ -1207,12 +1209,6 @@
         "level": "info",
         "appId": "tailscale",
         "message": "Updating Tailscale (nightly window)…"
-      },
-      {
-        "t": 1797208800373,
-        "level": "info",
-        "appId": "tailscale",
-        "message": "Update available: Tailscale v1.106.4 → v1.106.5"
       }
     ],
     "diagnose": [
