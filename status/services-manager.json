@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-12-16T12:38:09.335Z",
-  "changedAt": "2026-12-16T12:38:09.335Z",
-  "rev": 32847,
-  "sig": "369b633c57dce7ec50d27de69e98cf4d61371f72b10a6709fe76ee3ef826fa9f",
+  "at": "2026-12-16T12:39:09.336Z",
+  "changedAt": "2026-12-16T12:39:09.336Z",
+  "rev": 32848,
+  "sig": "e81f8dec751d9b1ad1af8e61b36ec49253f802e8180acc9f2cbaec019325e911",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1797424679150,
+      "at": 1797424739162,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,6 +37,11 @@
         "created": ""
       },
       "proxies": [
+        {
+          "name": "gatekeeper",
+          "status": "Running",
+          "paused": false
+        },
         {
           "name": "yuvomi",
           "status": "Running",
@@ -229,11 +234,6 @@
         },
         {
           "name": "bds-payroll",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "gatekeeper",
           "status": "Running",
           "paused": false
         }
@@ -464,7 +464,7 @@
             "name": "joolay-dicom-server_web_1",
             "image": "ghcr.io/joolay/dicom-server:1.4.0",
             "state": "running",
-            "status": "Up About an hour (healthy)",
+            "status": "Up 2 hours (healthy)",
             "policy": "on-failure",
             "self": false
           },
@@ -473,7 +473,7 @@
             "name": "joolay-dicom-server_orthanc_1",
             "image": "orthancteam/orthanc:26.11.1",
             "state": "running",
-            "status": "Up About an hour",
+            "status": "Up 2 hours",
             "policy": "on-failure",
             "self": false
           }
@@ -1163,7 +1163,7 @@
             "name": "tailscale_web_1",
             "image": "tailscale/tailscale:v1.106.6@sha256:[hidden]",
             "state": "running",
-            "status": "Up 47 minutes",
+            "status": "Up 48 minutes",
             "policy": "on-failure",
             "self": false
           }
@@ -1235,7 +1235,7 @@
             "name": "wallos_server_1",
             "image": "bellamy/wallos:6.2.0@sha256:[hidden]",
             "state": "running",
-            "status": "Up 47 minutes (healthy)",
+            "status": "Up 48 minutes (healthy)",
             "policy": "on-failure",
             "self": false
           }
@@ -1296,7 +1296,7 @@
         "name": "wallos_server_1",
         "image": "bellamy/wallos:6.2.0@sha256:[hidden]",
         "state": "running",
-        "status": "Up 47 minutes (healthy)",
+        "status": "Up 48 minutes (healthy)",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
@@ -1312,7 +1312,7 @@
         "name": "tailscale_web_1",
         "image": "tailscale/tailscale:v1.106.6@sha256:[hidden]",
         "state": "running",
-        "status": "Up 47 minutes",
+        "status": "Up 48 minutes",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
@@ -1327,7 +1327,7 @@
         "name": "joolay-dicom-server_web_1",
         "image": "ghcr.io/joolay/dicom-server:1.4.0",
         "state": "running",
-        "status": "Up About an hour (healthy)",
+        "status": "Up 2 hours (healthy)",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
@@ -1343,7 +1343,7 @@
         "name": "joolay-dicom-server_orthanc_1",
         "image": "orthancteam/orthanc:26.11.1",
         "state": "running",
-        "status": "Up About an hour",
+        "status": "Up 2 hours",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
