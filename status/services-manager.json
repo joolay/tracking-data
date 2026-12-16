@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-12-16T09:58:09.060Z",
-  "changedAt": "2026-12-16T09:58:09.060Z",
-  "rev": 32687,
-  "sig": "3227ea8148895f497e038277178f15317e3c205bb6d82628c1ed53188b67cd8d",
+  "at": "2026-12-16T09:59:09.085Z",
+  "changedAt": "2026-12-16T09:59:09.085Z",
+  "rev": 32688,
+  "sig": "aa4e2b0e21adc5d490af44bafb8e773876e2716731f4d60cfd11c5d895b225ab",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1797415078168,
+      "at": 1797415138174,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,6 +37,61 @@
         "created": ""
       },
       "proxies": [
+        {
+          "name": "atvloadly",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "ollama",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "kokoro",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "kiosk-manager",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "openclaw",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "shutterworth",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "jolly-grocer",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "bds-database",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "listify",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "tv-remote",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "portaladmin",
+          "status": "Running",
+          "paused": false
+        },
         {
           "name": "paperclip",
           "status": "Running",
@@ -181,61 +236,6 @@
           "name": "services-manager",
           "status": "Running",
           "paused": false
-        },
-        {
-          "name": "atvloadly",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "ollama",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "kokoro",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "kiosk-manager",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "openclaw",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "shutterworth",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "jolly-grocer",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "bds-database",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "listify",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "tv-remote",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "portaladmin",
-          "status": "Running",
-          "paused": false
         }
       ],
       "wanted": [],
@@ -249,8 +249,8 @@
       }
     },
     "summary": {
-      "containers": 43,
-      "running": 43,
+      "containers": 45,
+      "running": 45,
       "problems": []
     },
     "services": [
@@ -441,6 +441,39 @@
             "image": "ghcr.io/joolay/cctv:1.0.4",
             "state": "running",
             "status": "Up 16 hours",
+            "policy": "on-failure",
+            "self": false
+          }
+        ]
+      },
+      {
+        "key": "docker:joolay-dicom-server",
+        "kind": "docker",
+        "id": "joolay-dicom-server",
+        "name": "joolay-dicom-server",
+        "state": "running",
+        "busy": false,
+        "on": true,
+        "autoStart": null,
+        "policy": "on-failure",
+        "pinned": null,
+        "protected": false,
+        "containers": [
+          {
+            "id": "459358b50748",
+            "name": "joolay-dicom-server_web_1",
+            "image": "ghcr.io/joolay/dicom-server:1.3.0",
+            "state": "running",
+            "status": "Up 57 seconds (healthy)",
+            "policy": "on-failure",
+            "self": false
+          },
+          {
+            "id": "0b6bef6e7e8c",
+            "name": "joolay-dicom-server_orthanc_1",
+            "image": "orthancteam/orthanc:26.11.1",
+            "state": "running",
+            "status": "Up 58 seconds",
             "policy": "on-failure",
             "self": false
           }
@@ -1258,6 +1291,37 @@
       }
     ],
     "containers": [
+      {
+        "id": "459358b50748",
+        "name": "joolay-dicom-server_web_1",
+        "image": "ghcr.io/joolay/dicom-server:1.3.0",
+        "state": "running",
+        "status": "Up 57 seconds (healthy)",
+        "restartPolicy": "on-failure",
+        "restarts": 0,
+        "exitCode": 0,
+        "oomKilled": false,
+        "health": "healthy",
+        "startedAt": "2026-12-16T09:58:11.639116641Z",
+        "finishedAt": "0001-01-01T00:00:00Z",
+        "error": "",
+        "problem": false
+      },
+      {
+        "id": "0b6bef6e7e8c",
+        "name": "joolay-dicom-server_orthanc_1",
+        "image": "orthancteam/orthanc:26.11.1",
+        "state": "running",
+        "status": "Up 58 seconds",
+        "restartPolicy": "on-failure",
+        "restarts": 0,
+        "exitCode": 0,
+        "oomKilled": false,
+        "startedAt": "2026-12-16T09:58:10.593433605Z",
+        "finishedAt": "0001-01-01T00:00:00Z",
+        "error": "",
+        "problem": false
+      },
       {
         "id": "157fb3c165af",
         "name": "murmur_hermes_1",
