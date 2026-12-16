@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-12-16T14:17:09.751Z",
-  "changedAt": "2026-12-16T14:17:09.751Z",
-  "rev": 32943,
-  "sig": "42db433f16e94a698c33f1a3588510ee29c6be16f13a299aa766effd6aa1b385",
+  "at": "2026-12-16T14:18:09.716Z",
+  "changedAt": "2026-12-16T14:18:09.716Z",
+  "rev": 32944,
+  "sig": "31f0f6a306a10186626de9c09d05f11a2650ed185c4175228e9ab1633bf67312",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1797430619861,
+      "at": 1797430679867,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,6 +37,81 @@
         "created": ""
       },
       "proxies": [
+        {
+          "name": "bds-database",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "listify",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "tv-remote",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "portaladmin",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "paperclip",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "anything-llm",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "joolztv",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "jab",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "gym-guru",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "neighbourhood-watch",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "open-webui",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "wallos",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "joolzjamz",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "whatsapp-triage",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "murmur",
+          "status": "Running",
+          "paused": false
+        },
         {
           "name": "port-master",
           "status": "Running",
@@ -161,81 +236,6 @@
           "name": "jolly-grocer",
           "status": "Running",
           "paused": false
-        },
-        {
-          "name": "bds-database",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "listify",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "tv-remote",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "portaladmin",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "paperclip",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "anything-llm",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "joolztv",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "jab",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "gym-guru",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "neighbourhood-watch",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "open-webui",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "wallos",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "joolzjamz",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "whatsapp-triage",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "murmur",
-          "status": "Running",
-          "paused": false
         }
       ],
       "wanted": [],
@@ -249,8 +249,8 @@
       }
     },
     "summary": {
-      "containers": 45,
-      "running": 45,
+      "containers": 43,
+      "running": 43,
       "problems": []
     },
     "services": [
@@ -388,11 +388,11 @@
         "protected": false,
         "containers": [
           {
-            "id": "5c2c6abcea2b",
+            "id": "9a23313da58c",
             "name": "joolay-bds-database_web_1",
-            "image": "ghcr.io/joolay/bds-database:0.16.0",
+            "image": "ghcr.io/joolay/bds-database:0.17.0",
             "state": "running",
-            "status": "Up 58 minutes (healthy)",
+            "status": "Up 30 seconds (healthy)",
             "policy": "on-failure",
             "self": false
           }
@@ -441,39 +441,6 @@
             "image": "ghcr.io/joolay/cctv:1.0.4",
             "state": "running",
             "status": "Up 20 hours",
-            "policy": "on-failure",
-            "self": false
-          }
-        ]
-      },
-      {
-        "key": "docker:joolay-dicom-server",
-        "kind": "docker",
-        "id": "joolay-dicom-server",
-        "name": "joolay-dicom-server",
-        "state": "running",
-        "busy": false,
-        "on": true,
-        "autoStart": null,
-        "policy": "on-failure",
-        "pinned": null,
-        "protected": false,
-        "containers": [
-          {
-            "id": "840574ce1629",
-            "name": "joolay-dicom-server_web_1",
-            "image": "ghcr.io/joolay/dicom-server:1.5.0",
-            "state": "running",
-            "status": "Up 58 minutes (healthy)",
-            "policy": "on-failure",
-            "self": false
-          },
-          {
-            "id": "c3d3d476aecd",
-            "name": "joolay-dicom-server_orthanc_1",
-            "image": "orthancteam/orthanc:26.11.1",
-            "state": "running",
-            "status": "Up 58 minutes",
             "policy": "on-failure",
             "self": false
           }
@@ -1292,48 +1259,17 @@
     ],
     "containers": [
       {
-        "id": "840574ce1629",
-        "name": "joolay-dicom-server_web_1",
-        "image": "ghcr.io/joolay/dicom-server:1.5.0",
-        "state": "running",
-        "status": "Up 58 minutes (healthy)",
-        "restartPolicy": "on-failure",
-        "restarts": 0,
-        "exitCode": 0,
-        "oomKilled": false,
-        "health": "healthy",
-        "startedAt": "2026-12-16T13:18:48.230463665Z",
-        "finishedAt": "0001-01-01T00:00:00Z",
-        "error": "",
-        "problem": false
-      },
-      {
-        "id": "c3d3d476aecd",
-        "name": "joolay-dicom-server_orthanc_1",
-        "image": "orthancteam/orthanc:26.11.1",
-        "state": "running",
-        "status": "Up 58 minutes",
-        "restartPolicy": "on-failure",
-        "restarts": 0,
-        "exitCode": 0,
-        "oomKilled": false,
-        "startedAt": "2026-12-16T13:18:46.762769107Z",
-        "finishedAt": "0001-01-01T00:00:00Z",
-        "error": "",
-        "problem": false
-      },
-      {
-        "id": "5c2c6abcea2b",
+        "id": "9a23313da58c",
         "name": "joolay-bds-database_web_1",
-        "image": "ghcr.io/joolay/bds-database:0.16.0",
+        "image": "ghcr.io/joolay/bds-database:0.17.0",
         "state": "running",
-        "status": "Up 58 minutes (healthy)",
+        "status": "Up 31 seconds (healthy)",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
         "oomKilled": false,
         "health": "healthy",
-        "startedAt": "2026-12-16T13:18:11.916816315Z",
+        "startedAt": "2026-12-16T14:17:38.690692257Z",
         "finishedAt": "0001-01-01T00:00:00Z",
         "error": "",
         "problem": false
