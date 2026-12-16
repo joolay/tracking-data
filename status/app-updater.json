@@ -1,9 +1,9 @@
 {
   "app": "app-updater",
-  "at": "2026-12-16T16:59:05.260Z",
-  "changedAt": "2026-12-16T14:29:04.207Z",
-  "rev": 11084,
-  "sig": "f7b8399929d61e762f0aa44354d7a3b102ee8d7ee76b6149a60209495d3e2a7b",
+  "at": "2026-12-16T17:24:05.351Z",
+  "changedAt": "2026-12-16T17:24:05.351Z",
+  "rev": 11085,
+  "sig": "1f4d5426bd54893a99104ce4892a664fa8f7592e7a9a96ad7fe9f702d8a11f92",
   "seenClaude": 0,
   "data": {
     "version": "1.11.0",
@@ -829,27 +829,41 @@
       "waiting": {},
       "last": [],
       "error": null,
-      "at": 1797440319768
+      "at": 1797441833523
     },
     "check": {
-      "at": 1797440319897,
+      "at": 1797441833648,
       "error": null,
       "registryProc": "appStore.registry",
       "registryCount": 456
     },
     "repo": {
-      "at": 1797440259455,
+      "at": 1797441833516,
       "error": null,
-      "pending": []
+      "pending": [
+        {
+          "id": "joolay-bds-database",
+          "name": "BDS Database",
+          "repo": "0.18.0",
+          "umbrel": "0.17.0",
+          "kind": "update"
+        }
+      ]
     },
     "storeRefresh": {
-      "ask": false,
+      "ask": true,
       "phase": "idle",
       "running": false,
       "result": null,
       "removed": false
     },
     "log": [
+      {
+        "t": 1797441833516,
+        "level": "warn",
+        "appId": "joolay-bds-database",
+        "message": "New version on the repo, umbrelOS has not seen it yet: BDS Database 0.18.0 (umbrelOS lists 0.17.0)"
+      },
       {
         "t": 1797430695909,
         "level": "ok",
@@ -1203,12 +1217,6 @@
         "level": "info",
         "appId": "joolay-newsroom",
         "message": "Updating Newsroom (detected, updating straight away)…"
-      },
-      {
-        "t": 1797003307396,
-        "level": "info",
-        "appId": "joolay-newsroom",
-        "message": "Update available: Newsroom 1.0.5 → 1.0.6"
       }
     ],
     "diagnose": [
