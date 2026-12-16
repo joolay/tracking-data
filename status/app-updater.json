@@ -1,9 +1,9 @@
 {
   "app": "app-updater",
-  "at": "2026-12-16T10:59:02.625Z",
-  "changedAt": "2026-12-16T09:58:48.380Z",
-  "rev": 11072,
-  "sig": "5732d304d9a88932dc9fde9c3ea53874bb7da55d142c3adfec4016fff81186c6",
+  "at": "2026-12-16T11:08:02.651Z",
+  "changedAt": "2026-12-16T11:08:02.651Z",
+  "rev": 11073,
+  "sig": "c5508cbd5a8e443600ffc8bd96a91124873f0fe7132b49d7388478c1380948e8",
   "seenClaude": 0,
   "data": {
     "version": "1.11.0",
@@ -46,6 +46,55 @@
       "retryAt": null
     },
     "apps": [
+      {
+        "id": "joolay-bds-database",
+        "name": "BDS Database",
+        "version": "0.14.6",
+        "latest": "0.15.0",
+        "update": true,
+        "state": "ready",
+        "store": {
+          "id": "joolzapp",
+          "name": "JoolzApp",
+          "raw": "joolay"
+        },
+        "mode": "immediate",
+        "hidden": false,
+        "busy": true,
+        "progress": {
+          "phase": "updating",
+          "since": 1797419274106,
+          "pct": 70
+        },
+        "detectedAt": 1797419274100,
+        "result": null,
+        "waiting": false
+      },
+      {
+        "id": "joolay-dicom-server",
+        "name": "DICOM Server",
+        "version": "1.3.0",
+        "latest": "1.4.0",
+        "update": true,
+        "state": "ready",
+        "store": {
+          "id": "joolzapp",
+          "name": "JoolzApp",
+          "raw": "joolay"
+        },
+        "mode": "immediate",
+        "hidden": false,
+        "busy": false,
+        "progress": null,
+        "detectedAt": 1797419274103,
+        "result": {
+          "ok": true,
+          "at": 1797415093183,
+          "from": "1.2.0",
+          "to": "1.3.0"
+        },
+        "waiting": false
+      },
       {
         "id": "tailscale",
         "name": "Tailscale",
@@ -143,26 +192,6 @@
         "waiting": false
       },
       {
-        "id": "joolay-bds-database",
-        "name": "BDS Database",
-        "version": "0.14.6",
-        "latest": "0.14.6",
-        "update": false,
-        "state": "ready",
-        "store": {
-          "id": "joolzapp",
-          "name": "JoolzApp",
-          "raw": "joolay"
-        },
-        "mode": "immediate",
-        "hidden": false,
-        "busy": false,
-        "progress": null,
-        "detectedAt": null,
-        "result": null,
-        "waiting": false
-      },
-      {
         "id": "joolay-whatsapp-triage",
         "name": "Comms Triage",
         "version": "0.1.0",
@@ -180,31 +209,6 @@
         "progress": null,
         "detectedAt": null,
         "result": null,
-        "waiting": false
-      },
-      {
-        "id": "joolay-dicom-server",
-        "name": "DICOM Server",
-        "version": "1.3.0",
-        "latest": "1.3.0",
-        "update": false,
-        "state": "ready",
-        "store": {
-          "id": "joolzapp",
-          "name": "JoolzApp",
-          "raw": "joolay"
-        },
-        "mode": "immediate",
-        "hidden": false,
-        "busy": false,
-        "progress": null,
-        "detectedAt": null,
-        "result": {
-          "ok": true,
-          "at": 1797415093183,
-          "from": "1.2.0",
-          "to": "1.3.0"
-        },
         "waiting": false
       },
       {
@@ -824,16 +828,16 @@
       "waiting": {},
       "last": [],
       "error": null,
-      "at": 1797418728582
+      "at": 1797419213319
     },
     "check": {
-      "at": 1797418728699,
+      "at": 1797419274104,
       "error": null,
       "registryProc": "appStore.registry",
       "registryCount": 456
     },
     "repo": {
-      "at": 1797418668220,
+      "at": 1797419274100,
       "error": null,
       "pending": []
     },
@@ -845,6 +849,24 @@
       "removed": false
     },
     "log": [
+      {
+        "t": 1797419274106,
+        "level": "info",
+        "appId": "joolay-bds-database",
+        "message": "Updating BDS Database (detected, updating straight away)…"
+      },
+      {
+        "t": 1797419274103,
+        "level": "info",
+        "appId": "joolay-dicom-server",
+        "message": "Update available: DICOM Server 1.3.0 → 1.4.0"
+      },
+      {
+        "t": 1797419274102,
+        "level": "info",
+        "appId": "joolay-bds-database",
+        "message": "Update available: BDS Database 0.14.6 → 0.15.0"
+      },
       {
         "t": 1797415093373,
         "level": "info",
@@ -1186,24 +1208,6 @@
         "level": "info",
         "appId": "home-assistant",
         "message": "Update available: Home Assistant 2026.12.1 → 2026.12.2"
-      },
-      {
-        "t": 1796957179806,
-        "level": "info",
-        "appId": null,
-        "message": "Status feed sent after updating JoolzJamz (0 s)"
-      },
-      {
-        "t": 1796957179000,
-        "level": "ok",
-        "appId": "joolay-joolzjamz",
-        "message": "JoolzJamz updated to 1.2.0 (state: ready)"
-      },
-      {
-        "t": 1796957079294,
-        "level": "info",
-        "appId": "joolay-joolzjamz",
-        "message": "Updating JoolzJamz (detected, updating straight away)…"
       }
     ],
     "diagnose": [
