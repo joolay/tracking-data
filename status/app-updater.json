@@ -1,9 +1,9 @@
 {
   "app": "app-updater",
-  "at": "2026-12-16T13:18:03.588Z",
-  "changedAt": "2026-12-16T13:18:03.588Z",
-  "rev": 11078,
-  "sig": "85699fe5be2188e4577bff1e824f3ab31f62b0076c73b865ac10fcf3b69d1c54",
+  "at": "2026-12-16T13:18:48.012Z",
+  "changedAt": "2026-12-16T13:18:48.012Z",
+  "rev": 11079,
+  "sig": "2d4aa6eec067f41d2633b83380bf5c0f40c82252fb116ba510c93cdeb94d2e47",
   "seenClaude": 0,
   "data": {
     "version": "1.11.0",
@@ -47,35 +47,6 @@
     },
     "apps": [
       {
-        "id": "joolay-bds-database",
-        "name": "BDS Database",
-        "version": "0.15.0",
-        "latest": "0.16.0",
-        "update": true,
-        "state": "ready",
-        "store": {
-          "id": "joolzapp",
-          "name": "JoolzApp",
-          "raw": "joolay"
-        },
-        "mode": "immediate",
-        "hidden": false,
-        "busy": true,
-        "progress": {
-          "phase": "updating",
-          "since": 1797427079111,
-          "pct": 99
-        },
-        "detectedAt": 1797427079105,
-        "result": {
-          "ok": true,
-          "at": 1797419286246,
-          "from": "0.14.6",
-          "to": "0.15.0"
-        },
-        "waiting": false
-      },
-      {
         "id": "joolay-dicom-server",
         "name": "DICOM Server",
         "version": "1.4.0",
@@ -89,8 +60,12 @@
         },
         "mode": "immediate",
         "hidden": false,
-        "busy": false,
-        "progress": null,
+        "busy": true,
+        "progress": {
+          "phase": "updating",
+          "since": 1797427092955,
+          "pct": 99
+        },
         "detectedAt": 1797427079107,
         "result": {
           "ok": true,
@@ -156,6 +131,31 @@
         "progress": null,
         "detectedAt": null,
         "result": null,
+        "waiting": false
+      },
+      {
+        "id": "joolay-bds-database",
+        "name": "BDS Database",
+        "version": "0.16.0",
+        "latest": "0.16.0",
+        "update": false,
+        "state": "ready",
+        "store": {
+          "id": "joolzapp",
+          "name": "JoolzApp",
+          "raw": "joolay"
+        },
+        "mode": "immediate",
+        "hidden": false,
+        "busy": false,
+        "progress": null,
+        "detectedAt": null,
+        "result": {
+          "ok": true,
+          "at": 1797427092838,
+          "from": "0.15.0",
+          "to": "0.16.0"
+        },
         "waiting": false
       },
       {
@@ -836,7 +836,7 @@
       "at": 1797427018336
     },
     "check": {
-      "at": 1797427079110,
+      "at": 1797427092954,
       "error": null,
       "registryProc": "appStore.registry",
       "registryCount": 456
@@ -854,6 +854,24 @@
       "removed": false
     },
     "log": [
+      {
+        "t": 1797427093004,
+        "level": "info",
+        "appId": null,
+        "message": "Status feed sent after updating BDS Database (0 s)"
+      },
+      {
+        "t": 1797427092955,
+        "level": "info",
+        "appId": "joolay-dicom-server",
+        "message": "Updating DICOM Server (detected, updating straight away)…"
+      },
+      {
+        "t": 1797427092838,
+        "level": "ok",
+        "appId": "joolay-bds-database",
+        "message": "BDS Database updated to 0.16.0 (state: ready)"
+      },
       {
         "t": 1797427079111,
         "level": "info",
@@ -1195,24 +1213,6 @@
         "level": "ok",
         "appId": "joolay-bds-database",
         "message": "BDS Database updated to 0.14.4 (state: ready)"
-      },
-      {
-        "t": 1796986505968,
-        "level": "info",
-        "appId": "joolay-bds-database",
-        "message": "Updating BDS Database (detected, updating straight away)…"
-      },
-      {
-        "t": 1796986505967,
-        "level": "info",
-        "appId": "joolay-bds-database",
-        "message": "Update available: BDS Database 0.14.3 → 0.14.4"
-      },
-      {
-        "t": 1796972110668,
-        "level": "info",
-        "appId": null,
-        "message": "Status feed sent after updating BDS Database (3 s)"
       }
     ],
     "diagnose": [
