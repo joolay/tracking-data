@@ -1,9 +1,9 @@
 {
   "app": "app-updater",
-  "at": "2026-12-16T07:34:00.833Z",
-  "changedAt": "2026-12-16T07:34:00.833Z",
-  "rev": 11067,
-  "sig": "1043e65cdedc1aa14c0572cb9a3ff8ee129343e88aa0c1f1b0725719ada65846",
+  "at": "2026-12-16T07:43:01.034Z",
+  "changedAt": "2026-12-16T07:43:01.034Z",
+  "rev": 11068,
+  "sig": "5ffc5ab1c5bce889e1d6ec44e95519b5cc62a643c16ffbbdf71f11b45bb95213",
   "seenClaude": 0,
   "data": {
     "version": "1.11.0",
@@ -46,26 +46,6 @@
       "retryAt": null
     },
     "apps": [
-      {
-        "id": "joolay-dicom-server",
-        "name": "DICOM Server",
-        "version": "1.1.0",
-        "latest": "1.2.0",
-        "update": true,
-        "state": "ready",
-        "store": {
-          "id": "joolzapp",
-          "name": "JoolzApp",
-          "raw": "joolay"
-        },
-        "mode": "off",
-        "hidden": false,
-        "busy": false,
-        "progress": null,
-        "detectedAt": 1797399485339,
-        "result": null,
-        "waiting": false
-      },
       {
         "id": "adguard-home",
         "name": "AdGuard Home",
@@ -160,6 +140,30 @@
         "hidden": false,
         "busy": false,
         "progress": null,
+        "detectedAt": null,
+        "result": null,
+        "waiting": false
+      },
+      {
+        "id": "joolay-dicom-server",
+        "name": "DICOM Server",
+        "version": "1.2.0",
+        "latest": "1.2.0",
+        "update": false,
+        "state": "updating",
+        "store": {
+          "id": "joolzapp",
+          "name": "JoolzApp",
+          "raw": "joolay"
+        },
+        "mode": "immediate",
+        "hidden": false,
+        "busy": true,
+        "progress": {
+          "phase": "updating",
+          "since": 1797406979423,
+          "pct": null
+        },
         "detectedAt": null,
         "result": null,
         "waiting": false
@@ -819,16 +823,16 @@
       "waiting": {},
       "last": [],
       "error": null,
-      "at": 1797406391200
+      "at": 1797406978951
     },
     "check": {
-      "at": 1797406391339,
+      "at": 1797406979096,
       "error": null,
       "registryProc": "appStore.registry",
       "registryCount": 456
     },
     "repo": {
-      "at": 1797406391188,
+      "at": 1797406875645,
       "error": null,
       "pending": []
     },
