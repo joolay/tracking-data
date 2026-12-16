@@ -1,9 +1,9 @@
 {
   "app": "app-updater",
-  "at": "2026-12-16T11:08:02.651Z",
-  "changedAt": "2026-12-16T11:08:02.651Z",
-  "rev": 11073,
-  "sig": "c5508cbd5a8e443600ffc8bd96a91124873f0fe7132b49d7388478c1380948e8",
+  "at": "2026-12-16T11:08:41.412Z",
+  "changedAt": "2026-12-16T11:08:41.412Z",
+  "rev": 11074,
+  "sig": "3c68ef052dc309df425f200d49aa29ef0fe06f47ae6ff830d7f37612471e1997",
   "seenClaude": 0,
   "data": {
     "version": "1.11.0",
@@ -47,30 +47,6 @@
     },
     "apps": [
       {
-        "id": "joolay-bds-database",
-        "name": "BDS Database",
-        "version": "0.14.6",
-        "latest": "0.15.0",
-        "update": true,
-        "state": "ready",
-        "store": {
-          "id": "joolzapp",
-          "name": "JoolzApp",
-          "raw": "joolay"
-        },
-        "mode": "immediate",
-        "hidden": false,
-        "busy": true,
-        "progress": {
-          "phase": "updating",
-          "since": 1797419274106,
-          "pct": 70
-        },
-        "detectedAt": 1797419274100,
-        "result": null,
-        "waiting": false
-      },
-      {
         "id": "joolay-dicom-server",
         "name": "DICOM Server",
         "version": "1.3.0",
@@ -84,8 +60,12 @@
         },
         "mode": "immediate",
         "hidden": false,
-        "busy": false,
-        "progress": null,
+        "busy": true,
+        "progress": {
+          "phase": "updating",
+          "since": 1797419286400,
+          "pct": 79
+        },
         "detectedAt": 1797419274103,
         "result": {
           "ok": true,
@@ -189,6 +169,31 @@
         "progress": null,
         "detectedAt": null,
         "result": null,
+        "waiting": false
+      },
+      {
+        "id": "joolay-bds-database",
+        "name": "BDS Database",
+        "version": "0.15.0",
+        "latest": "0.15.0",
+        "update": false,
+        "state": "ready",
+        "store": {
+          "id": "joolzapp",
+          "name": "JoolzApp",
+          "raw": "joolay"
+        },
+        "mode": "immediate",
+        "hidden": false,
+        "busy": false,
+        "progress": null,
+        "detectedAt": null,
+        "result": {
+          "ok": true,
+          "at": 1797419286246,
+          "from": "0.14.6",
+          "to": "0.15.0"
+        },
         "waiting": false
       },
       {
@@ -831,7 +836,7 @@
       "at": 1797419213319
     },
     "check": {
-      "at": 1797419274104,
+      "at": 1797419286398,
       "error": null,
       "registryProc": "appStore.registry",
       "registryCount": 456
@@ -849,6 +854,24 @@
       "removed": false
     },
     "log": [
+      {
+        "t": 1797419286405,
+        "level": "info",
+        "appId": null,
+        "message": "Status feed sent after updating BDS Database (0 s)"
+      },
+      {
+        "t": 1797419286400,
+        "level": "info",
+        "appId": "joolay-dicom-server",
+        "message": "Updating DICOM Server (detected, updating straight away)…"
+      },
+      {
+        "t": 1797419286246,
+        "level": "ok",
+        "appId": "joolay-bds-database",
+        "message": "BDS Database updated to 0.15.0 (state: ready)"
+      },
       {
         "t": 1797419274106,
         "level": "info",
@@ -1190,24 +1213,6 @@
         "level": "info",
         "appId": "joolay-bds-database",
         "message": "Update available: BDS Database 0.14.1 → 0.14.2"
-      },
-      {
-        "t": 1796970310179,
-        "level": "ok",
-        "appId": "joolay-bds-database",
-        "message": "umbrelOS now sees BDS Database 0.14.2"
-      },
-      {
-        "t": 1796970249814,
-        "level": "warn",
-        "appId": "joolay-bds-database",
-        "message": "New version on the repo, umbrelOS has not seen it yet: BDS Database 0.14.2 (umbrelOS lists 0.14.1)"
-      },
-      {
-        "t": 1796958581389,
-        "level": "info",
-        "appId": "home-assistant",
-        "message": "Update available: Home Assistant 2026.12.1 → 2026.12.2"
       }
     ],
     "diagnose": [
