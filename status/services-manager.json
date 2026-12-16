@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-12-16T03:32:08.246Z",
-  "changedAt": "2026-12-16T03:32:08.246Z",
-  "rev": 32322,
-  "sig": "1ad71edf0cfd127fca1ed5561337d6c8dd80db728db1c7f5265a208708d5bf4c",
+  "at": "2026-12-16T03:33:08.252Z",
+  "changedAt": "2026-12-16T03:33:08.252Z",
+  "rev": 32323,
+  "sig": "289e503ae8ed4921731139ec07b3af4208ca66514269037e93323ef7f15bbb76",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1797391915518,
+      "at": 1797391975526,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,6 +37,26 @@
         "created": ""
       },
       "proxies": [
+        {
+          "name": "cctv",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "webcheck",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "home-assistant",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "bds-payroll",
+          "status": "Running",
+          "paused": false
+        },
         {
           "name": "gatekeeper",
           "status": "Running",
@@ -214,26 +234,6 @@
         },
         {
           "name": "port-master",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "cctv",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "webcheck",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "home-assistant",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "bds-payroll",
           "status": "Running",
           "paused": false
         }
@@ -1211,7 +1211,7 @@
             "name": "tor_proxy",
             "image": "ghcr.io/getumbrel/tor:0.4.9.14@sha256:[hidden]",
             "state": "running",
-            "status": "Up 9 hours",
+            "status": "Up 10 hours",
             "policy": "on-failure",
             "self": false
           }
@@ -1959,7 +1959,7 @@
         "name": "tor_proxy",
         "image": "ghcr.io/getumbrel/tor:0.4.9.14@sha256:[hidden]",
         "state": "running",
-        "status": "Up 9 hours",
+        "status": "Up 10 hours",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
