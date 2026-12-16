@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-12-16T00:32:07.851Z",
-  "changedAt": "2026-12-16T00:32:07.851Z",
-  "rev": 32151,
-  "sig": "7315fbcec2720ac8c8f93175cd01a1ab891c26812134e63564296c62a8f4dc97",
+  "at": "2026-12-16T00:33:07.857Z",
+  "changedAt": "2026-12-16T00:33:07.857Z",
+  "rev": 32152,
+  "sig": "b50b21354a93a73ef382c4470e0504ca0a426c54e8c7165462fbcbeb711adb99",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1797381114455,
+      "at": 1797381174459,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,6 +37,21 @@
         "created": ""
       },
       "proxies": [
+        {
+          "name": "whatsapp-triage",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "murmur",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "port-master",
+          "status": "Running",
+          "paused": false
+        },
         {
           "name": "cctv",
           "status": "Running",
@@ -219,21 +234,6 @@
         },
         {
           "name": "joolzjamz",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "whatsapp-triage",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "murmur",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "port-master",
           "status": "Running",
           "paused": false
         }
@@ -1211,7 +1211,7 @@
             "name": "tor_proxy",
             "image": "ghcr.io/getumbrel/tor:0.4.9.14@sha256:[hidden]",
             "state": "running",
-            "status": "Up 6 hours",
+            "status": "Up 7 hours",
             "policy": "on-failure",
             "self": false
           }
@@ -1959,7 +1959,7 @@
         "name": "tor_proxy",
         "image": "ghcr.io/getumbrel/tor:0.4.9.14@sha256:[hidden]",
         "state": "running",
-        "status": "Up 6 hours",
+        "status": "Up 7 hours",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
