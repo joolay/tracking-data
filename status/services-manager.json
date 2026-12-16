@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-12-16T17:28:10.119Z",
-  "changedAt": "2026-12-16T17:28:10.119Z",
-  "rev": 33128,
-  "sig": "5a3c51f33f661cfb732337b7595d656c7f62fee2fbe8d9c12456f92e8bfd5795",
+  "at": "2026-12-16T17:29:10.125Z",
+  "changedAt": "2026-12-16T17:29:10.125Z",
+  "rev": 33129,
+  "sig": "1e481d062ae46099563321ae786541d1a64462511f30da9264c7d58bef3fb156",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1797442080923,
+      "at": 1797442140928,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,31 +37,6 @@
         "created": ""
       },
       "proxies": [
-        {
-          "name": "whatsapp-triage",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "murmur",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "port-master",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "cctv",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "webcheck",
-          "status": "Running",
-          "paused": false
-        },
         {
           "name": "home-assistant",
           "status": "Running",
@@ -236,6 +211,31 @@
           "name": "joolzjamz",
           "status": "Running",
           "paused": false
+        },
+        {
+          "name": "whatsapp-triage",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "murmur",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "port-master",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "cctv",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "webcheck",
+          "status": "Running",
+          "paused": false
         }
       ],
       "wanted": [],
@@ -249,8 +249,8 @@
       }
     },
     "summary": {
-      "containers": 44,
-      "running": 44,
+      "containers": 45,
+      "running": 45,
       "problems": []
     },
     "services": [
@@ -375,6 +375,30 @@
         ]
       },
       {
+        "key": "docker:joolay-bds-database",
+        "kind": "docker",
+        "id": "joolay-bds-database",
+        "name": "joolay-bds-database",
+        "state": "running",
+        "busy": false,
+        "on": true,
+        "autoStart": null,
+        "policy": "on-failure",
+        "pinned": null,
+        "protected": false,
+        "containers": [
+          {
+            "id": "621513e088cd",
+            "name": "joolay-bds-database_web_1",
+            "image": "ghcr.io/joolay/bds-database:0.18.0",
+            "state": "running",
+            "status": "Up 50 seconds (healthy)",
+            "policy": "on-failure",
+            "self": false
+          }
+        ]
+      },
+      {
         "key": "docker:joolay-bds-payroll",
         "kind": "docker",
         "id": "joolay-bds-payroll",
@@ -436,20 +460,20 @@
         "protected": false,
         "containers": [
           {
-            "id": "b02eb21a3026",
+            "id": "27eea3f3c0a3",
             "name": "joolay-dicom-server_web_1",
-            "image": "ghcr.io/joolay/dicom-server:1.6.0",
+            "image": "ghcr.io/joolay/dicom-server:1.7.0",
             "state": "running",
-            "status": "Up 3 hours (healthy)",
+            "status": "Up 16 seconds (healthy)",
             "policy": "on-failure",
             "self": false
           },
           {
-            "id": "fc39d9cfc1ed",
+            "id": "c3534f719ff9",
             "name": "joolay-dicom-server_orthanc_1",
             "image": "orthancteam/orthanc:26.11.1",
             "state": "running",
-            "status": "Up 3 hours",
+            "status": "Up 17 seconds",
             "policy": "on-failure",
             "self": false
           }
@@ -1268,32 +1292,48 @@
     ],
     "containers": [
       {
-        "id": "b02eb21a3026",
+        "id": "27eea3f3c0a3",
         "name": "joolay-dicom-server_web_1",
-        "image": "ghcr.io/joolay/dicom-server:1.6.0",
+        "image": "ghcr.io/joolay/dicom-server:1.7.0",
         "state": "running",
-        "status": "Up 3 hours (healthy)",
+        "status": "Up 16 seconds (healthy)",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
         "oomKilled": false,
         "health": "healthy",
-        "startedAt": "2026-12-16T14:18:13.958625463Z",
+        "startedAt": "2026-12-16T17:28:53.860669586Z",
         "finishedAt": "0001-01-01T00:00:00Z",
         "error": "",
         "problem": false
       },
       {
-        "id": "fc39d9cfc1ed",
+        "id": "c3534f719ff9",
         "name": "joolay-dicom-server_orthanc_1",
         "image": "orthancteam/orthanc:26.11.1",
         "state": "running",
-        "status": "Up 3 hours",
+        "status": "Up 17 seconds",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
         "oomKilled": false,
-        "startedAt": "2026-12-16T14:18:12.846689509Z",
+        "startedAt": "2026-12-16T17:28:52.681553341Z",
+        "finishedAt": "0001-01-01T00:00:00Z",
+        "error": "",
+        "problem": false
+      },
+      {
+        "id": "621513e088cd",
+        "name": "joolay-bds-database_web_1",
+        "image": "ghcr.io/joolay/bds-database:0.18.0",
+        "state": "running",
+        "status": "Up 50 seconds (healthy)",
+        "restartPolicy": "on-failure",
+        "restarts": 0,
+        "exitCode": 0,
+        "oomKilled": false,
+        "health": "healthy",
+        "startedAt": "2026-12-16T17:28:19.188409033Z",
         "finishedAt": "0001-01-01T00:00:00Z",
         "error": "",
         "problem": false
