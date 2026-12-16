@@ -1,9 +1,9 @@
 {
   "app": "app-updater",
-  "at": "2026-12-16T05:25:00.187Z",
-  "changedAt": "2026-12-16T03:54:59.400Z",
-  "rev": 11064,
-  "sig": "ff5a907cbf77d17e6b4b71a164eae254b7895c3d65e7fb349107a83b5d8b7dba",
+  "at": "2026-12-16T05:39:00.180Z",
+  "changedAt": "2026-12-16T05:39:00.180Z",
+  "rev": 11065,
+  "sig": "1043e65cdedc1aa14c0572cb9a3ff8ee129343e88aa0c1f1b0725719ada65846",
   "seenClaude": 0,
   "data": {
     "version": "1.11.0",
@@ -46,6 +46,26 @@
       "retryAt": null
     },
     "apps": [
+      {
+        "id": "joolay-dicom-server",
+        "name": "DICOM Server",
+        "version": "1.1.0",
+        "latest": "1.2.0",
+        "update": true,
+        "state": "ready",
+        "store": {
+          "id": "joolzapp",
+          "name": "JoolzApp",
+          "raw": "joolay"
+        },
+        "mode": "off",
+        "hidden": false,
+        "busy": false,
+        "progress": null,
+        "detectedAt": 1797399485339,
+        "result": null,
+        "waiting": false
+      },
       {
         "id": "adguard-home",
         "name": "AdGuard Home",
@@ -129,26 +149,6 @@
         "name": "Comms Triage",
         "version": "0.1.0",
         "latest": "0.1.0",
-        "update": false,
-        "state": "ready",
-        "store": {
-          "id": "joolzapp",
-          "name": "JoolzApp",
-          "raw": "joolay"
-        },
-        "mode": "off",
-        "hidden": false,
-        "busy": false,
-        "progress": null,
-        "detectedAt": null,
-        "result": null,
-        "waiting": false
-      },
-      {
-        "id": "joolay-dicom-server",
-        "name": "DICOM Server",
-        "version": "1.1.0",
-        "latest": "1.1.0",
         "update": false,
         "state": "ready",
         "store": {
@@ -819,16 +819,16 @@
       "waiting": {},
       "last": [],
       "error": null,
-      "at": 1797398698333
+      "at": 1797399531106
     },
     "check": {
-      "at": 1797398698440,
+      "at": 1797399531210,
       "error": null,
       "registryProc": "appStore.registry",
       "registryCount": 456
     },
     "repo": {
-      "at": 1797398638007,
+      "at": 1797399485339,
       "error": null,
       "pending": []
     },
@@ -840,6 +840,12 @@
       "removed": false
     },
     "log": [
+      {
+        "t": 1797399485343,
+        "level": "info",
+        "appId": "joolay-dicom-server",
+        "message": "Update available: DICOM Server 1.1.0 → 1.2.0"
+      },
       {
         "t": 1797357854932,
         "level": "warn",
@@ -1193,12 +1199,6 @@
         "level": "info",
         "appId": "openclaw",
         "message": "Updating OpenClaw (nightly window)…"
-      },
-      {
-        "t": 1796936662915,
-        "level": "error",
-        "appId": "joolay-jab-admin",
-        "message": "joolay-jab-admin: Not listed in the app store after 24 hours"
       }
     ],
     "diagnose": [
