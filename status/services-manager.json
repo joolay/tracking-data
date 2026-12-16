@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-12-16T13:18:09.486Z",
-  "changedAt": "2026-12-16T13:18:09.486Z",
-  "rev": 32885,
-  "sig": "53c8392c9dbf8edeff4dea4c68c540e7c722b027769c709c0556731199aa51f1",
+  "at": "2026-12-16T13:19:09.493Z",
+  "changedAt": "2026-12-16T13:19:09.493Z",
+  "rev": 32886,
+  "sig": "f5c0328fb9506f277478d4b8b7b7670c471a0d49d665b2553ad3c5c88bacb15b",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1797427079526,
+      "at": 1797427139532,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,51 +37,6 @@
         "created": ""
       },
       "proxies": [
-        {
-          "name": "app-updater",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "services-manager",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "atvloadly",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "ollama",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "kokoro",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "kiosk-manager",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "openclaw",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "shutterworth",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "jolly-grocer",
-          "status": "Running",
-          "paused": false
-        },
         {
           "name": "bds-database",
           "status": "Running",
@@ -236,6 +191,51 @@
           "name": "adguard-home",
           "status": "Running",
           "paused": false
+        },
+        {
+          "name": "app-updater",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "services-manager",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "atvloadly",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "ollama",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "kokoro",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "kiosk-manager",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "openclaw",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "shutterworth",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "jolly-grocer",
+          "status": "Running",
+          "paused": false
         }
       ],
       "wanted": [],
@@ -249,8 +249,8 @@
       }
     },
     "summary": {
-      "containers": 44,
-      "running": 44,
+      "containers": 45,
+      "running": 45,
       "problems": []
     },
     "services": [
@@ -375,6 +375,30 @@
         ]
       },
       {
+        "key": "docker:joolay-bds-database",
+        "kind": "docker",
+        "id": "joolay-bds-database",
+        "name": "joolay-bds-database",
+        "state": "running",
+        "busy": false,
+        "on": true,
+        "autoStart": null,
+        "policy": "on-failure",
+        "pinned": null,
+        "protected": false,
+        "containers": [
+          {
+            "id": "5c2c6abcea2b",
+            "name": "joolay-bds-database_web_1",
+            "image": "ghcr.io/joolay/bds-database:0.16.0",
+            "state": "running",
+            "status": "Up 57 seconds (healthy)",
+            "policy": "on-failure",
+            "self": false
+          }
+        ]
+      },
+      {
         "key": "docker:joolay-bds-payroll",
         "kind": "docker",
         "id": "joolay-bds-payroll",
@@ -436,20 +460,20 @@
         "protected": false,
         "containers": [
           {
-            "id": "e0be26eaa297",
+            "id": "840574ce1629",
             "name": "joolay-dicom-server_web_1",
-            "image": "ghcr.io/joolay/dicom-server:1.4.0",
+            "image": "ghcr.io/joolay/dicom-server:1.5.0",
             "state": "running",
-            "status": "Up 2 hours (healthy)",
+            "status": "Up 21 seconds (healthy)",
             "policy": "on-failure",
             "self": false
           },
           {
-            "id": "3abaa391e71a",
+            "id": "c3d3d476aecd",
             "name": "joolay-dicom-server_orthanc_1",
             "image": "orthancteam/orthanc:26.11.1",
             "state": "running",
-            "status": "Up 2 hours",
+            "status": "Up 22 seconds",
             "policy": "on-failure",
             "self": false
           }
@@ -1268,6 +1292,53 @@
     ],
     "containers": [
       {
+        "id": "840574ce1629",
+        "name": "joolay-dicom-server_web_1",
+        "image": "ghcr.io/joolay/dicom-server:1.5.0",
+        "state": "running",
+        "status": "Up 21 seconds (healthy)",
+        "restartPolicy": "on-failure",
+        "restarts": 0,
+        "exitCode": 0,
+        "oomKilled": false,
+        "health": "healthy",
+        "startedAt": "2026-12-16T13:18:48.230463665Z",
+        "finishedAt": "0001-01-01T00:00:00Z",
+        "error": "",
+        "problem": false
+      },
+      {
+        "id": "c3d3d476aecd",
+        "name": "joolay-dicom-server_orthanc_1",
+        "image": "orthancteam/orthanc:26.11.1",
+        "state": "running",
+        "status": "Up 22 seconds",
+        "restartPolicy": "on-failure",
+        "restarts": 0,
+        "exitCode": 0,
+        "oomKilled": false,
+        "startedAt": "2026-12-16T13:18:46.762769107Z",
+        "finishedAt": "0001-01-01T00:00:00Z",
+        "error": "",
+        "problem": false
+      },
+      {
+        "id": "5c2c6abcea2b",
+        "name": "joolay-bds-database_web_1",
+        "image": "ghcr.io/joolay/bds-database:0.16.0",
+        "state": "running",
+        "status": "Up 57 seconds (healthy)",
+        "restartPolicy": "on-failure",
+        "restarts": 0,
+        "exitCode": 0,
+        "oomKilled": false,
+        "health": "healthy",
+        "startedAt": "2026-12-16T13:18:11.916816315Z",
+        "finishedAt": "0001-01-01T00:00:00Z",
+        "error": "",
+        "problem": false
+      },
+      {
         "id": "bdb01ffadb18",
         "name": "wallos_server_1",
         "image": "bellamy/wallos:6.2.0@sha256:[hidden]",
@@ -1294,37 +1365,6 @@
         "exitCode": 0,
         "oomKilled": false,
         "startedAt": "2026-12-16T11:50:51.819948429Z",
-        "finishedAt": "0001-01-01T00:00:00Z",
-        "error": "",
-        "problem": false
-      },
-      {
-        "id": "e0be26eaa297",
-        "name": "joolay-dicom-server_web_1",
-        "image": "ghcr.io/joolay/dicom-server:1.4.0",
-        "state": "running",
-        "status": "Up 2 hours (healthy)",
-        "restartPolicy": "on-failure",
-        "restarts": 0,
-        "exitCode": 0,
-        "oomKilled": false,
-        "health": "healthy",
-        "startedAt": "2026-12-16T11:08:44.382439912Z",
-        "finishedAt": "0001-01-01T00:00:00Z",
-        "error": "",
-        "problem": false
-      },
-      {
-        "id": "3abaa391e71a",
-        "name": "joolay-dicom-server_orthanc_1",
-        "image": "orthancteam/orthanc:26.11.1",
-        "state": "running",
-        "status": "Up 2 hours",
-        "restartPolicy": "on-failure",
-        "restarts": 0,
-        "exitCode": 0,
-        "oomKilled": false,
-        "startedAt": "2026-12-16T11:08:43.315395406Z",
         "finishedAt": "0001-01-01T00:00:00Z",
         "error": "",
         "problem": false
