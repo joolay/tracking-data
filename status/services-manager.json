@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-12-16T07:43:10.248Z",
-  "changedAt": "2026-12-16T07:43:10.248Z",
-  "rev": 32557,
-  "sig": "8c8ea6b4536c1b543c65ba681a062f8e29e5374d4655080a49eeade37a7f233e",
+  "at": "2026-12-16T07:44:08.771Z",
+  "changedAt": "2026-12-16T07:44:08.771Z",
+  "rev": 32558,
+  "sig": "34c6c65c00e4e52d69ffd064d3af2b1bf84da888ae90b8cb61e862bad364aa2c",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1797406977042,
+      "at": 1797407037050,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,81 +37,6 @@
         "created": ""
       },
       "proxies": [
-        {
-          "name": "port-master",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "cctv",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "webcheck",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "home-assistant",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "bds-payroll",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "gatekeeper",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "yuvomi",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "pocketbase",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "joolzapp",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "diner-bell",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "newsroom",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "tailscale",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "dicom-server",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "theme-editor",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "project-tracker",
-          "status": "Running",
-          "paused": false
-        },
         {
           "name": "adguard-home",
           "status": "Running",
@@ -234,6 +159,81 @@
         },
         {
           "name": "murmur",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "port-master",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "cctv",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "webcheck",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "home-assistant",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "bds-payroll",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "gatekeeper",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "yuvomi",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "pocketbase",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "joolzapp",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "diner-bell",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "newsroom",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "tailscale",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "dicom-server",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "theme-editor",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "project-tracker",
           "status": "Running",
           "paused": false
         }
@@ -463,8 +463,8 @@
             "id": "66f714b07c8f",
             "name": "joolay-dicom-server_web_1",
             "image": "ghcr.io/joolay/dicom-server:1.2.0",
-            "state": "created",
-            "status": "Created",
+            "state": "running",
+            "status": "Up 59 seconds (healthy)",
             "policy": "on-failure",
             "self": false
           },
@@ -473,7 +473,7 @@
             "name": "joolay-dicom-server_orthanc_1",
             "image": "orthancteam/orthanc:26.11.1",
             "state": "running",
-            "status": "Up Less than a second",
+            "status": "Up About a minute",
             "policy": "on-failure",
             "self": false
           }
@@ -1296,12 +1296,12 @@
         "name": "joolay-dicom-server_web_1",
         "image": "ghcr.io/joolay/dicom-server:1.2.0",
         "state": "running",
-        "status": "Up 1 second (health: starting)",
+        "status": "Up 59 seconds (healthy)",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
         "oomKilled": false,
-        "health": "starting",
+        "health": "healthy",
         "startedAt": "2026-12-16T07:43:09.057472291Z",
         "finishedAt": "0001-01-01T00:00:00Z",
         "error": "",
@@ -1312,7 +1312,7 @@
         "name": "joolay-dicom-server_orthanc_1",
         "image": "orthancteam/orthanc:26.11.1",
         "state": "running",
-        "status": "Up 2 seconds",
+        "status": "Up About a minute",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
