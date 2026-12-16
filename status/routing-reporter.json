@@ -1,9 +1,9 @@
 {
   "app": "routing-reporter",
-  "at": "2026-12-16T11:51:32.950Z",
-  "changedAt": "2026-12-16T11:51:32.950Z",
-  "rev": 31865,
-  "sig": "dd8788f94833386d16913a77820152bfcfd7fe813f065e2678ea62b0dd251acb",
+  "at": "2026-12-16T11:52:32.942Z",
+  "changedAt": "2026-12-16T11:52:32.942Z",
+  "rev": 31866,
+  "sig": "e1f05feb493792df949781aa52390d23371b70292db090d603a4535ceca67c94",
   "seenClaude": 0,
   "data": {
     "tsdproxy": {
@@ -17,6 +17,78 @@
       "pausedByPortMaster": [],
       "writeError": "",
       "proxies": [
+        {
+          "name": "services-manager",
+          "status": "Running"
+        },
+        {
+          "name": "atvloadly",
+          "status": "Running"
+        },
+        {
+          "name": "ollama",
+          "status": "Running"
+        },
+        {
+          "name": "kokoro",
+          "status": "Running"
+        },
+        {
+          "name": "kiosk-manager",
+          "status": "Running"
+        },
+        {
+          "name": "openclaw",
+          "status": "Running"
+        },
+        {
+          "name": "shutterworth",
+          "status": "Running"
+        },
+        {
+          "name": "jolly-grocer",
+          "status": "Running"
+        },
+        {
+          "name": "bds-database",
+          "status": "Running"
+        },
+        {
+          "name": "listify",
+          "status": "Running"
+        },
+        {
+          "name": "tv-remote",
+          "status": "Running"
+        },
+        {
+          "name": "portaladmin",
+          "status": "Running"
+        },
+        {
+          "name": "paperclip",
+          "status": "Running"
+        },
+        {
+          "name": "anything-llm",
+          "status": "Running"
+        },
+        {
+          "name": "joolztv",
+          "status": "Running"
+        },
+        {
+          "name": "jab",
+          "status": "Running"
+        },
+        {
+          "name": "gym-guru",
+          "status": "Running"
+        },
+        {
+          "name": "neighbourhood-watch",
+          "status": "Running"
+        },
         {
           "name": "open-webui",
           "status": "Running"
@@ -103,78 +175,6 @@
         },
         {
           "name": "app-updater",
-          "status": "Running"
-        },
-        {
-          "name": "services-manager",
-          "status": "Running"
-        },
-        {
-          "name": "atvloadly",
-          "status": "Running"
-        },
-        {
-          "name": "ollama",
-          "status": "Running"
-        },
-        {
-          "name": "kokoro",
-          "status": "Running"
-        },
-        {
-          "name": "kiosk-manager",
-          "status": "Running"
-        },
-        {
-          "name": "openclaw",
-          "status": "Running"
-        },
-        {
-          "name": "shutterworth",
-          "status": "Running"
-        },
-        {
-          "name": "jolly-grocer",
-          "status": "Running"
-        },
-        {
-          "name": "bds-database",
-          "status": "Running"
-        },
-        {
-          "name": "listify",
-          "status": "Running"
-        },
-        {
-          "name": "tv-remote",
-          "status": "Running"
-        },
-        {
-          "name": "portaladmin",
-          "status": "Running"
-        },
-        {
-          "name": "paperclip",
-          "status": "Running"
-        },
-        {
-          "name": "anything-llm",
-          "status": "Running"
-        },
-        {
-          "name": "joolztv",
-          "status": "Running"
-        },
-        {
-          "name": "jab",
-          "status": "Running"
-        },
-        {
-          "name": "gym-guru",
-          "status": "Running"
-        },
-        {
-          "name": "neighbourhood-watch",
           "status": "Running"
         }
       ]
@@ -2753,7 +2753,7 @@
       {
         "id": "tailscale",
         "name": "Tailscale",
-        "version": "v1.106.6",
+        "version": "v1.106.6-patch.1",
         "joolzapp": false,
         "portal": "off",
         "port": 8240,
@@ -2765,7 +2765,7 @@
             "url": "http://host.docker.internal:8240/",
             "state": "up",
             "ignored": false,
-            "status": 200,
+            "status": 302,
             "error": "",
             "since": 1797357954754
           },
@@ -2783,7 +2783,7 @@
             "url": "http://100.118.10.62:8240/",
             "state": "up",
             "ignored": false,
-            "status": 200,
+            "status": 302,
             "error": "",
             "since": 1797357954794
           },
@@ -2792,7 +2792,7 @@
             "url": "https://tailscale.macaw-chroma.ts.net/",
             "state": "up",
             "ignored": false,
-            "status": 200,
+            "status": 302,
             "error": "",
             "since": 1797357955038
           }
@@ -2801,7 +2801,7 @@
       {
         "id": "wallos",
         "name": "Wallos",
-        "version": "6.1.1",
+        "version": "6.2.0",
         "joolzapp": false,
         "portal": "off",
         "port": 8282,
@@ -2813,8 +2813,8 @@
             "url": "http://host.docker.internal:8282/",
             "state": "up",
             "ignored": false,
-            "status": 302,
-            "error": "",
+            "status": 0,
+            "error": "connection refused (nothing listening)",
             "since": 1797358251845
           },
           {
@@ -2831,8 +2831,8 @@
             "url": "http://100.118.10.62:8282/",
             "state": "up",
             "ignored": false,
-            "status": 302,
-            "error": "",
+            "status": 0,
+            "error": "connection refused (nothing listening)",
             "since": 1797358252793
           },
           {
@@ -2840,8 +2840,8 @@
             "url": "https://wallos.macaw-chroma.ts.net/",
             "state": "up",
             "ignored": false,
-            "status": 302,
-            "error": "",
+            "status": 502,
+            "error": "the app behind it is not answering (502)",
             "since": 1797358252995
           }
         ]
