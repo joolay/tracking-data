@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-12-16T09:57:09.077Z",
-  "changedAt": "2026-12-16T09:57:09.077Z",
-  "rev": 32686,
-  "sig": "bb12852569a7ee9aa6d65cd7fa00ece69c0ce17e68ea3d8e67089ee502396c59",
+  "at": "2026-12-16T09:58:09.060Z",
+  "changedAt": "2026-12-16T09:58:09.060Z",
+  "rev": 32687,
+  "sig": "3227ea8148895f497e038277178f15317e3c205bb6d82628c1ed53188b67cd8d",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1797415018160,
+      "at": 1797415078168,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,6 +37,11 @@
         "created": ""
       },
       "proxies": [
+        {
+          "name": "paperclip",
+          "status": "Running",
+          "paused": false
+        },
         {
           "name": "anything-llm",
           "status": "Running",
@@ -231,11 +236,6 @@
           "name": "portaladmin",
           "status": "Running",
           "paused": false
-        },
-        {
-          "name": "paperclip",
-          "status": "Running",
-          "paused": false
         }
       ],
       "wanted": [],
@@ -249,8 +249,8 @@
       }
     },
     "summary": {
-      "containers": 45,
-      "running": 45,
+      "containers": 43,
+      "running": 43,
       "problems": []
     },
     "services": [
@@ -441,39 +441,6 @@
             "image": "ghcr.io/joolay/cctv:1.0.4",
             "state": "running",
             "status": "Up 16 hours",
-            "policy": "on-failure",
-            "self": false
-          }
-        ]
-      },
-      {
-        "key": "docker:joolay-dicom-server",
-        "kind": "docker",
-        "id": "joolay-dicom-server",
-        "name": "joolay-dicom-server",
-        "state": "running",
-        "busy": false,
-        "on": true,
-        "autoStart": null,
-        "policy": "on-failure",
-        "pinned": null,
-        "protected": false,
-        "containers": [
-          {
-            "id": "66f714b07c8f",
-            "name": "joolay-dicom-server_web_1",
-            "image": "ghcr.io/joolay/dicom-server:1.2.0",
-            "state": "running",
-            "status": "Up 2 hours (healthy)",
-            "policy": "on-failure",
-            "self": false
-          },
-          {
-            "id": "aa67860b3a74",
-            "name": "joolay-dicom-server_orthanc_1",
-            "image": "orthancteam/orthanc:26.11.1",
-            "state": "running",
-            "status": "Up 2 hours",
             "policy": "on-failure",
             "self": false
           }
@@ -1291,37 +1258,6 @@
       }
     ],
     "containers": [
-      {
-        "id": "66f714b07c8f",
-        "name": "joolay-dicom-server_web_1",
-        "image": "ghcr.io/joolay/dicom-server:1.2.0",
-        "state": "running",
-        "status": "Up 2 hours (healthy)",
-        "restartPolicy": "on-failure",
-        "restarts": 0,
-        "exitCode": 0,
-        "oomKilled": false,
-        "health": "healthy",
-        "startedAt": "2026-12-16T07:43:09.057472291Z",
-        "finishedAt": "0001-01-01T00:00:00Z",
-        "error": "",
-        "problem": false
-      },
-      {
-        "id": "aa67860b3a74",
-        "name": "joolay-dicom-server_orthanc_1",
-        "image": "orthancteam/orthanc:26.11.1",
-        "state": "running",
-        "status": "Up 2 hours",
-        "restartPolicy": "on-failure",
-        "restarts": 0,
-        "exitCode": 0,
-        "oomKilled": false,
-        "startedAt": "2026-12-16T07:43:07.801122292Z",
-        "finishedAt": "0001-01-01T00:00:00Z",
-        "error": "",
-        "problem": false
-      },
       {
         "id": "157fb3c165af",
         "name": "murmur_hermes_1",
