@@ -1,9 +1,9 @@
 {
   "app": "app-updater",
-  "at": "2026-12-16T08:44:01.570Z",
-  "changedAt": "2026-12-16T07:44:01.056Z",
-  "rev": 11069,
-  "sig": "324c17948c78587890e1dc14c5f9d51a80dc53ea87ed96679e57cebf44a123fb",
+  "at": "2026-12-16T09:14:01.742Z",
+  "changedAt": "2026-12-16T09:14:01.742Z",
+  "rev": 11070,
+  "sig": "d7ef67a36332579aac02dc76f0f485522490095c74bda1e0dc21206a268156a5",
   "seenClaude": 0,
   "data": {
     "version": "1.11.0",
@@ -46,6 +46,44 @@
       "retryAt": null
     },
     "apps": [
+      {
+        "id": "tailscale",
+        "name": "Tailscale",
+        "version": "v1.106.6",
+        "latest": "v1.106.6-patch.1",
+        "update": true,
+        "state": "ready",
+        "store": {
+          "id": "umbrel",
+          "name": "Umbrel"
+        },
+        "mode": "nightly",
+        "hidden": false,
+        "busy": false,
+        "progress": null,
+        "detectedAt": 1797412385465,
+        "result": null,
+        "waiting": true
+      },
+      {
+        "id": "wallos",
+        "name": "Wallos",
+        "version": "6.1.1",
+        "latest": "6.2.0",
+        "update": true,
+        "state": "ready",
+        "store": {
+          "id": "umbrel",
+          "name": "Umbrel"
+        },
+        "mode": "nightly",
+        "hidden": false,
+        "busy": false,
+        "progress": null,
+        "detectedAt": 1797412385467,
+        "result": null,
+        "waiting": true
+      },
       {
         "id": "adguard-home",
         "name": "AdGuard Home",
@@ -697,25 +735,6 @@
         "waiting": false
       },
       {
-        "id": "tailscale",
-        "name": "Tailscale",
-        "version": "v1.106.6",
-        "latest": "v1.106.6",
-        "update": false,
-        "state": "ready",
-        "store": {
-          "id": "umbrel",
-          "name": "Umbrel"
-        },
-        "mode": "nightly",
-        "hidden": false,
-        "busy": false,
-        "progress": null,
-        "detectedAt": null,
-        "result": null,
-        "waiting": false
-      },
-      {
         "id": "joolay-theme-editor",
         "name": "Theme Editor",
         "version": "1.1.1",
@@ -748,25 +767,6 @@
           "raw": "joolay"
         },
         "mode": "immediate",
-        "hidden": false,
-        "busy": false,
-        "progress": null,
-        "detectedAt": null,
-        "result": null,
-        "waiting": false
-      },
-      {
-        "id": "wallos",
-        "name": "Wallos",
-        "version": "6.1.1",
-        "latest": "6.1.1",
-        "update": false,
-        "state": "ready",
-        "store": {
-          "id": "umbrel",
-          "name": "Umbrel"
-        },
-        "mode": "nightly",
         "hidden": false,
         "busy": false,
         "progress": null,
@@ -819,16 +819,16 @@
       "waiting": {},
       "last": [],
       "error": null,
-      "at": 1797410629632
+      "at": 1797412431350
     },
     "check": {
-      "at": 1797410629764,
+      "at": 1797412431460,
       "error": null,
       "registryProc": "appStore.registry",
       "registryCount": 456
     },
     "repo": {
-      "at": 1797410629621,
+      "at": 1797412325141,
       "error": null,
       "pending": []
     },
@@ -840,6 +840,18 @@
       "removed": false
     },
     "log": [
+      {
+        "t": 1797412385467,
+        "level": "info",
+        "appId": "wallos",
+        "message": "Update available: Wallos 6.1.1 → 6.2.0"
+      },
+      {
+        "t": 1797412385466,
+        "level": "info",
+        "appId": "tailscale",
+        "message": "Update available: Tailscale v1.106.6 → v1.106.6-patch.1"
+      },
       {
         "t": 1797399485343,
         "level": "info",
@@ -1187,18 +1199,6 @@
         "level": "info",
         "appId": null,
         "message": "Status feed sent after updating OpenClaw (0 s)"
-      },
-      {
-        "t": 1796950995600,
-        "level": "ok",
-        "appId": "openclaw",
-        "message": "OpenClaw updated to 2026.12.7 (state: ready)"
-      },
-      {
-        "t": 1796950834886,
-        "level": "info",
-        "appId": "openclaw",
-        "message": "Updating OpenClaw (nightly window)…"
       }
     ],
     "diagnose": [
