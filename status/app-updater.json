@@ -1,9 +1,9 @@
 {
   "app": "app-updater",
-  "at": "2026-12-16T09:58:02.274Z",
-  "changedAt": "2026-12-16T09:58:02.274Z",
-  "rev": 11071,
-  "sig": "aa6961a49f3030171286561ed7e355b964da3d2d9985eef44477f94f5d953dee",
+  "at": "2026-12-16T09:58:48.380Z",
+  "changedAt": "2026-12-16T09:58:48.380Z",
+  "rev": 11072,
+  "sig": "5732d304d9a88932dc9fde9c3ea53874bb7da55d142c3adfec4016fff81186c6",
   "seenClaude": 0,
   "data": {
     "version": "1.11.0",
@@ -46,30 +46,6 @@
       "retryAt": null
     },
     "apps": [
-      {
-        "id": "joolay-dicom-server",
-        "name": "DICOM Server",
-        "version": "1.2.0",
-        "latest": "1.3.0",
-        "update": true,
-        "state": "ready",
-        "store": {
-          "id": "joolzapp",
-          "name": "JoolzApp",
-          "raw": "joolay"
-        },
-        "mode": "immediate",
-        "hidden": false,
-        "busy": true,
-        "progress": {
-          "phase": "updating",
-          "since": 1797415052289,
-          "pct": 52
-        },
-        "detectedAt": 1797415052286,
-        "result": null,
-        "waiting": false
-      },
       {
         "id": "tailscale",
         "name": "Tailscale",
@@ -204,6 +180,31 @@
         "progress": null,
         "detectedAt": null,
         "result": null,
+        "waiting": false
+      },
+      {
+        "id": "joolay-dicom-server",
+        "name": "DICOM Server",
+        "version": "1.3.0",
+        "latest": "1.3.0",
+        "update": false,
+        "state": "ready",
+        "store": {
+          "id": "joolzapp",
+          "name": "JoolzApp",
+          "raw": "joolay"
+        },
+        "mode": "immediate",
+        "hidden": false,
+        "busy": false,
+        "progress": null,
+        "detectedAt": null,
+        "result": {
+          "ok": true,
+          "at": 1797415093183,
+          "from": "1.2.0",
+          "to": "1.3.0"
+        },
         "waiting": false
       },
       {
@@ -823,16 +824,16 @@
       "waiting": {},
       "last": [],
       "error": null,
-      "at": 1797414991939
+      "at": 1797415124332
     },
     "check": {
-      "at": 1797415052288,
+      "at": 1797415124438,
       "error": null,
       "registryProc": "appStore.registry",
       "registryCount": 456
     },
     "repo": {
-      "at": 1797414991929,
+      "at": 1797415124325,
       "error": null,
       "pending": []
     },
@@ -844,6 +845,18 @@
       "removed": false
     },
     "log": [
+      {
+        "t": 1797415093373,
+        "level": "info",
+        "appId": null,
+        "message": "Status feed sent after updating DICOM Server (0 s)"
+      },
+      {
+        "t": 1797415093183,
+        "level": "ok",
+        "appId": "joolay-dicom-server",
+        "message": "DICOM Server updated to 1.3.0 (state: ready)"
+      },
       {
         "t": 1797415052290,
         "level": "info",
@@ -1191,18 +1204,6 @@
         "level": "info",
         "appId": "joolay-joolzjamz",
         "message": "Updating JoolzJamz (detected, updating straight away)…"
-      },
-      {
-        "t": 1796957079292,
-        "level": "info",
-        "appId": "joolay-joolzjamz",
-        "message": "Update available: JoolzJamz 1.1.2 → 1.2.0"
-      },
-      {
-        "t": 1796957079291,
-        "level": "ok",
-        "appId": "joolay-joolzjamz",
-        "message": "umbrelOS now sees JoolzJamz 1.2.0"
       }
     ],
     "diagnose": [
