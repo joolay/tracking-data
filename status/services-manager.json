@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-12-16T17:27:10.127Z",
-  "changedAt": "2026-12-16T17:27:10.127Z",
-  "rev": 33127,
-  "sig": "51ddacf222d1189faea4e2bbe45b26145d164e14dadd7edc1f4043a1604b8270",
+  "at": "2026-12-16T17:28:10.119Z",
+  "changedAt": "2026-12-16T17:28:10.119Z",
+  "rev": 33128,
+  "sig": "5a3c51f33f661cfb732337b7595d656c7f62fee2fbe8d9c12456f92e8bfd5795",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1797442020918,
+      "at": 1797442080923,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,6 +37,56 @@
         "created": ""
       },
       "proxies": [
+        {
+          "name": "whatsapp-triage",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "murmur",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "port-master",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "cctv",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "webcheck",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "home-assistant",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "bds-payroll",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "gatekeeper",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "yuvomi",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "pocketbase",
+          "status": "Running",
+          "paused": false
+        },
         {
           "name": "joolzapp",
           "status": "Running",
@@ -186,56 +236,6 @@
           "name": "joolzjamz",
           "status": "Running",
           "paused": false
-        },
-        {
-          "name": "whatsapp-triage",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "murmur",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "port-master",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "cctv",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "webcheck",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "home-assistant",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "bds-payroll",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "gatekeeper",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "yuvomi",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "pocketbase",
-          "status": "Running",
-          "paused": false
         }
       ],
       "wanted": [],
@@ -249,8 +249,8 @@
       }
     },
     "summary": {
-      "containers": 45,
-      "running": 45,
+      "containers": 44,
+      "running": 44,
       "problems": []
     },
     "services": [
@@ -369,30 +369,6 @@
             "image": "bitxeno/atvloadly:v0.3.7",
             "state": "running",
             "status": "Up 23 hours",
-            "policy": "on-failure",
-            "self": false
-          }
-        ]
-      },
-      {
-        "key": "docker:joolay-bds-database",
-        "kind": "docker",
-        "id": "joolay-bds-database",
-        "name": "joolay-bds-database",
-        "state": "running",
-        "busy": false,
-        "on": true,
-        "autoStart": null,
-        "policy": "on-failure",
-        "pinned": null,
-        "protected": false,
-        "containers": [
-          {
-            "id": "9a23313da58c",
-            "name": "joolay-bds-database_web_1",
-            "image": "ghcr.io/joolay/bds-database:0.17.0",
-            "state": "running",
-            "status": "Up 3 hours (healthy)",
             "policy": "on-failure",
             "self": false
           }
@@ -1318,22 +1294,6 @@
         "exitCode": 0,
         "oomKilled": false,
         "startedAt": "2026-12-16T14:18:12.846689509Z",
-        "finishedAt": "0001-01-01T00:00:00Z",
-        "error": "",
-        "problem": false
-      },
-      {
-        "id": "9a23313da58c",
-        "name": "joolay-bds-database_web_1",
-        "image": "ghcr.io/joolay/bds-database:0.17.0",
-        "state": "running",
-        "status": "Up 3 hours (healthy)",
-        "restartPolicy": "on-failure",
-        "restarts": 0,
-        "exitCode": 0,
-        "oomKilled": false,
-        "health": "healthy",
-        "startedAt": "2026-12-16T14:17:38.690692257Z",
         "finishedAt": "0001-01-01T00:00:00Z",
         "error": "",
         "problem": false
