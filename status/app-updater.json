@@ -1,9 +1,9 @@
 {
   "app": "app-updater",
-  "at": "2026-12-16T14:17:39.712Z",
-  "changedAt": "2026-12-16T14:17:39.712Z",
-  "rev": 11082,
-  "sig": "4ed1508eab1d972f6d0f469390e5a67a8669b42a2c3a82cdce918e75e6a8e2b0",
+  "at": "2026-12-16T14:18:17.330Z",
+  "changedAt": "2026-12-16T14:18:17.330Z",
+  "rev": 11083,
+  "sig": "00edef6283d975c9372283d65b49d7fb71068072ce5fb68c8305fb4761256e2d",
   "seenClaude": 0,
   "data": {
     "version": "1.11.0",
@@ -46,31 +46,6 @@
       "retryAt": null
     },
     "apps": [
-      {
-        "id": "joolay-dicom-server",
-        "name": "DICOM Server",
-        "version": "1.5.0",
-        "latest": "1.6.0",
-        "update": true,
-        "state": "ready",
-        "store": {
-          "id": "joolzapp",
-          "name": "JoolzApp",
-          "raw": "joolay"
-        },
-        "mode": "immediate",
-        "hidden": false,
-        "busy": false,
-        "progress": null,
-        "detectedAt": 1797430643382,
-        "result": {
-          "ok": true,
-          "at": 1797427130123,
-          "from": "1.4.0",
-          "to": "1.5.0"
-        },
-        "waiting": false
-      },
       {
         "id": "adguard-home",
         "name": "AdGuard Home",
@@ -143,12 +118,8 @@
         },
         "mode": "immediate",
         "hidden": false,
-        "busy": true,
-        "progress": {
-          "phase": "finishing",
-          "since": 1797430643385,
-          "pct": 99
-        },
+        "busy": false,
+        "progress": null,
         "detectedAt": null,
         "result": {
           "ok": true,
@@ -176,6 +147,31 @@
         "progress": null,
         "detectedAt": null,
         "result": null,
+        "waiting": false
+      },
+      {
+        "id": "joolay-dicom-server",
+        "name": "DICOM Server",
+        "version": "1.6.0",
+        "latest": "1.6.0",
+        "update": false,
+        "state": "ready",
+        "store": {
+          "id": "joolzapp",
+          "name": "JoolzApp",
+          "raw": "joolay"
+        },
+        "mode": "immediate",
+        "hidden": false,
+        "busy": false,
+        "progress": null,
+        "detectedAt": null,
+        "result": {
+          "ok": true,
+          "at": 1797430695909,
+          "from": "1.5.0",
+          "to": "1.6.0"
+        },
         "waiting": false
       },
       {
@@ -833,10 +829,10 @@
       "waiting": {},
       "last": [],
       "error": null,
-      "at": 1797430583065
+      "at": 1797430696185
     },
     "check": {
-      "at": 1797430659708,
+      "at": 1797430696314,
       "error": null,
       "registryProc": "appStore.registry",
       "registryCount": 456
@@ -854,6 +850,24 @@
       "removed": false
     },
     "log": [
+      {
+        "t": 1797430695909,
+        "level": "ok",
+        "appId": "joolay-dicom-server",
+        "message": "DICOM Server updated to 1.6.0 (state: ready)"
+      },
+      {
+        "t": 1797430662322,
+        "level": "info",
+        "appId": null,
+        "message": "Status feed sent after updating BDS Database (3 s)"
+      },
+      {
+        "t": 1797430659709,
+        "level": "info",
+        "appId": "joolay-dicom-server",
+        "message": "Updating DICOM Server (detected, updating straight away)…"
+      },
       {
         "t": 1797430659493,
         "level": "ok",
@@ -1195,24 +1209,6 @@
         "level": "info",
         "appId": "joolay-newsroom",
         "message": "Update available: Newsroom 1.0.5 → 1.0.6"
-      },
-      {
-        "t": 1797000329165,
-        "level": "info",
-        "appId": null,
-        "message": "Status feed sent after updating BDS Database (2 s)"
-      },
-      {
-        "t": 1797000326729,
-        "level": "ok",
-        "appId": "joolay-bds-database",
-        "message": "BDS Database updated to 0.14.5 (state: ready)"
-      },
-      {
-        "t": 1797000312285,
-        "level": "info",
-        "appId": "joolay-bds-database",
-        "message": "Updating BDS Database (detected, updating straight away)…"
       }
     ],
     "diagnose": [
