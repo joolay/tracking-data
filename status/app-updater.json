@@ -1,9 +1,9 @@
 {
   "app": "app-updater",
-  "at": "2026-12-16T17:24:05.351Z",
-  "changedAt": "2026-12-16T17:24:05.351Z",
-  "rev": 11085,
-  "sig": "1f4d5426bd54893a99104ce4892a664fa8f7592e7a9a96ad7fe9f702d8a11f92",
+  "at": "2026-12-16T17:26:05.356Z",
+  "changedAt": "2026-12-16T17:26:05.356Z",
+  "rev": 11086,
+  "sig": "cafe2918a751a1cb4e78269056f5b96f77d5842469d2feed260dcaba23ee74a2",
   "seenClaude": 0,
   "data": {
     "version": "1.11.0",
@@ -829,16 +829,16 @@
       "waiting": {},
       "last": [],
       "error": null,
-      "at": 1797441833523
+      "at": 1797441954681
     },
     "check": {
-      "at": 1797441833648,
+      "at": 1797441954811,
       "error": null,
       "registryProc": "appStore.registry",
       "registryCount": 456
     },
     "repo": {
-      "at": 1797441833516,
+      "at": 1797441954672,
       "error": null,
       "pending": [
         {
@@ -846,6 +846,13 @@
           "name": "BDS Database",
           "repo": "0.18.0",
           "umbrel": "0.17.0",
+          "kind": "update"
+        },
+        {
+          "id": "joolay-dicom-server",
+          "name": "DICOM Server",
+          "repo": "1.7.0",
+          "umbrel": "1.6.0",
           "kind": "update"
         }
       ]
@@ -858,6 +865,12 @@
       "removed": false
     },
     "log": [
+      {
+        "t": 1797441954672,
+        "level": "warn",
+        "appId": "joolay-dicom-server",
+        "message": "New version on the repo, umbrelOS has not seen it yet: DICOM Server 1.7.0 (umbrelOS lists 1.6.0)"
+      },
       {
         "t": 1797441833516,
         "level": "warn",
@@ -1211,12 +1224,6 @@
         "level": "ok",
         "appId": "joolay-newsroom",
         "message": "Newsroom updated to 1.0.6 (state: ready)"
-      },
-      {
-        "t": 1797003307397,
-        "level": "info",
-        "appId": "joolay-newsroom",
-        "message": "Updating Newsroom (detected, updating straight away)…"
       }
     ],
     "diagnose": [
