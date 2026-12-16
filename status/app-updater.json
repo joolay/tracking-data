@@ -1,9 +1,9 @@
 {
   "app": "app-updater",
-  "at": "2026-12-16T17:26:05.356Z",
-  "changedAt": "2026-12-16T17:26:05.356Z",
-  "rev": 11086,
-  "sig": "cafe2918a751a1cb4e78269056f5b96f77d5842469d2feed260dcaba23ee74a2",
+  "at": "2026-12-16T17:28:05.357Z",
+  "changedAt": "2026-12-16T17:28:05.357Z",
+  "rev": 11087,
+  "sig": "283ffb00d05278267af26b7b3f51c4435c94551d1f71f0247d0dfc2db3981b20",
   "seenClaude": 0,
   "data": {
     "version": "1.11.0",
@@ -46,6 +46,60 @@
       "retryAt": null
     },
     "apps": [
+      {
+        "id": "joolay-bds-database",
+        "name": "BDS Database",
+        "version": "0.17.0",
+        "latest": "0.18.0",
+        "update": true,
+        "state": "ready",
+        "store": {
+          "id": "joolzapp",
+          "name": "JoolzApp",
+          "raw": "joolay"
+        },
+        "mode": "immediate",
+        "hidden": false,
+        "busy": true,
+        "progress": {
+          "phase": "updating",
+          "since": 1797442075490,
+          "pct": 63
+        },
+        "detectedAt": 1797442075488,
+        "result": {
+          "ok": true,
+          "at": 1797430659493,
+          "from": "0.16.0",
+          "to": "0.17.0"
+        },
+        "waiting": false
+      },
+      {
+        "id": "joolay-dicom-server",
+        "name": "DICOM Server",
+        "version": "1.6.0",
+        "latest": "1.7.0",
+        "update": true,
+        "state": "ready",
+        "store": {
+          "id": "joolzapp",
+          "name": "JoolzApp",
+          "raw": "joolay"
+        },
+        "mode": "immediate",
+        "hidden": false,
+        "busy": false,
+        "progress": null,
+        "detectedAt": 1797442075489,
+        "result": {
+          "ok": true,
+          "at": 1797430695909,
+          "from": "1.5.0",
+          "to": "1.6.0"
+        },
+        "waiting": false
+      },
       {
         "id": "adguard-home",
         "name": "AdGuard Home",
@@ -105,31 +159,6 @@
         "waiting": false
       },
       {
-        "id": "joolay-bds-database",
-        "name": "BDS Database",
-        "version": "0.17.0",
-        "latest": "0.17.0",
-        "update": false,
-        "state": "ready",
-        "store": {
-          "id": "joolzapp",
-          "name": "JoolzApp",
-          "raw": "joolay"
-        },
-        "mode": "immediate",
-        "hidden": false,
-        "busy": false,
-        "progress": null,
-        "detectedAt": null,
-        "result": {
-          "ok": true,
-          "at": 1797430659493,
-          "from": "0.16.0",
-          "to": "0.17.0"
-        },
-        "waiting": false
-      },
-      {
         "id": "joolay-whatsapp-triage",
         "name": "Comms Triage",
         "version": "0.1.0",
@@ -147,31 +176,6 @@
         "progress": null,
         "detectedAt": null,
         "result": null,
-        "waiting": false
-      },
-      {
-        "id": "joolay-dicom-server",
-        "name": "DICOM Server",
-        "version": "1.6.0",
-        "latest": "1.6.0",
-        "update": false,
-        "state": "ready",
-        "store": {
-          "id": "joolzapp",
-          "name": "JoolzApp",
-          "raw": "joolay"
-        },
-        "mode": "immediate",
-        "hidden": false,
-        "busy": false,
-        "progress": null,
-        "detectedAt": null,
-        "result": {
-          "ok": true,
-          "at": 1797430695909,
-          "from": "1.5.0",
-          "to": "1.6.0"
-        },
         "waiting": false
       },
       {
@@ -829,42 +833,57 @@
       "waiting": {},
       "last": [],
       "error": null,
-      "at": 1797441954681
+      "at": 1797442014993
     },
     "check": {
-      "at": 1797441954811,
+      "at": 1797442075490,
       "error": null,
       "registryProc": "appStore.registry",
       "registryCount": 456
     },
     "repo": {
-      "at": 1797441954672,
+      "at": 1797442075487,
       "error": null,
-      "pending": [
-        {
-          "id": "joolay-bds-database",
-          "name": "BDS Database",
-          "repo": "0.18.0",
-          "umbrel": "0.17.0",
-          "kind": "update"
-        },
-        {
-          "id": "joolay-dicom-server",
-          "name": "DICOM Server",
-          "repo": "1.7.0",
-          "umbrel": "1.6.0",
-          "kind": "update"
-        }
-      ]
+      "pending": []
     },
     "storeRefresh": {
-      "ask": true,
+      "ask": false,
       "phase": "idle",
       "running": false,
       "result": null,
       "removed": false
     },
     "log": [
+      {
+        "t": 1797442075490,
+        "level": "info",
+        "appId": "joolay-bds-database",
+        "message": "Updating BDS Database (detected, updating straight away)…"
+      },
+      {
+        "t": 1797442075489,
+        "level": "info",
+        "appId": "joolay-dicom-server",
+        "message": "Update available: DICOM Server 1.6.0 → 1.7.0"
+      },
+      {
+        "t": 1797442075488,
+        "level": "info",
+        "appId": "joolay-bds-database",
+        "message": "Update available: BDS Database 0.17.0 → 0.18.0"
+      },
+      {
+        "t": 1797442075488,
+        "level": "ok",
+        "appId": "joolay-dicom-server",
+        "message": "umbrelOS now sees DICOM Server 1.7.0"
+      },
+      {
+        "t": 1797442075487,
+        "level": "ok",
+        "appId": "joolay-bds-database",
+        "message": "umbrelOS now sees BDS Database 0.18.0"
+      },
       {
         "t": 1797441954672,
         "level": "warn",
@@ -1194,36 +1213,6 @@
         "level": "info",
         "appId": "anything-llm",
         "message": "Update available: AnythingLLM 1.20.0 → 1.21.0"
-      },
-      {
-        "t": 1797037344667,
-        "level": "info",
-        "appId": null,
-        "message": "Status feed sent after updating Home Assistant (0 s)"
-      },
-      {
-        "t": 1797037343577,
-        "level": "ok",
-        "appId": "home-assistant",
-        "message": "Home Assistant updated to 2026.12.2 (state: ready)"
-      },
-      {
-        "t": 1797037240057,
-        "level": "info",
-        "appId": "home-assistant",
-        "message": "Updating Home Assistant (nightly window)…"
-      },
-      {
-        "t": 1797003331722,
-        "level": "info",
-        "appId": null,
-        "message": "Status feed sent after updating Newsroom (2 s)"
-      },
-      {
-        "t": 1797003329250,
-        "level": "ok",
-        "appId": "joolay-newsroom",
-        "message": "Newsroom updated to 1.0.6 (state: ready)"
       }
     ],
     "diagnose": [
