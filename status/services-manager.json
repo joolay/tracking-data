@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-12-17T15:12:12.574Z",
-  "changedAt": "2026-12-17T15:12:12.574Z",
-  "rev": 34390,
-  "sig": "5becdab04bfe632b3759d16ac492a90b350825c4087b98793272d50265fea43a",
+  "at": "2026-12-17T15:13:12.578Z",
+  "changedAt": "2026-12-17T15:13:12.578Z",
+  "rev": 34391,
+  "sig": "3cac1f3808c845cb244826b24bb2680fff35a9407d009911fd5606b30dc9f781",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1797520317757,
+      "at": 1797520377761,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,6 +37,51 @@
         "created": ""
       },
       "proxies": [
+        {
+          "name": "shutterworth",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "jolly-grocer",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "bds-database",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "listify",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "tv-remote",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "portaladmin",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "paperclip",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "anything-llm",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "joolztv",
+          "status": "Running",
+          "paused": false
+        },
         {
           "name": "jab",
           "status": "Running",
@@ -191,51 +236,6 @@
           "name": "openclaw",
           "status": "Running",
           "paused": false
-        },
-        {
-          "name": "shutterworth",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "jolly-grocer",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "bds-database",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "listify",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "tv-remote",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "portaladmin",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "paperclip",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "anything-llm",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "joolztv",
-          "status": "Running",
-          "paused": false
         }
       ],
       "wanted": [],
@@ -388,11 +388,11 @@
         "protected": false,
         "containers": [
           {
-            "id": "1870a9d1aae4",
+            "id": "c4485c50c103",
             "name": "joolay-bds-database_web_1",
-            "image": "ghcr.io/joolay/bds-database:0.20.0",
+            "image": "ghcr.io/joolay/bds-database:0.20.1",
             "state": "running",
-            "status": "Up 9 hours (healthy)",
+            "status": "Up 19 seconds (healthy)",
             "policy": "on-failure",
             "self": false
           }
@@ -1292,6 +1292,22 @@
     ],
     "containers": [
       {
+        "id": "c4485c50c103",
+        "name": "joolay-bds-database_web_1",
+        "image": "ghcr.io/joolay/bds-database:0.20.1",
+        "state": "running",
+        "status": "Up 19 seconds (healthy)",
+        "restartPolicy": "on-failure",
+        "restarts": 0,
+        "exitCode": 0,
+        "oomKilled": false,
+        "health": "healthy",
+        "startedAt": "2026-12-17T15:12:53.208848894Z",
+        "finishedAt": "0001-01-01T00:00:00Z",
+        "error": "",
+        "problem": false
+      },
+      {
         "id": "6be2f040989f",
         "name": "pocketbase_app_1",
         "image": "ghcr.io/muchobien/pocketbase:0.40.6@sha256:[hidden]",
@@ -1302,22 +1318,6 @@
         "exitCode": 0,
         "oomKilled": false,
         "startedAt": "2026-12-17T06:11:45.118806422Z",
-        "finishedAt": "0001-01-01T00:00:00Z",
-        "error": "",
-        "problem": false
-      },
-      {
-        "id": "1870a9d1aae4",
-        "name": "joolay-bds-database_web_1",
-        "image": "ghcr.io/joolay/bds-database:0.20.0",
-        "state": "running",
-        "status": "Up 9 hours (healthy)",
-        "restartPolicy": "on-failure",
-        "restarts": 0,
-        "exitCode": 0,
-        "oomKilled": false,
-        "health": "healthy",
-        "startedAt": "2026-12-17T06:07:29.174341867Z",
         "finishedAt": "0001-01-01T00:00:00Z",
         "error": "",
         "problem": false
