@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-12-17T06:11:11.668Z",
-  "changedAt": "2026-12-17T06:11:11.668Z",
-  "rev": 33864,
-  "sig": "c194575fa8966b5e0204cfabaae3f5c2de2f43cd9bb313c5dd2a06cccc388740",
+  "at": "2026-12-17T06:12:11.628Z",
+  "changedAt": "2026-12-17T06:12:11.628Z",
+  "rev": 33865,
+  "sig": "657bf66a0d96f7f3283a9fa6c95a7e067f4e43959169f03b381e93a2d151211d",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1797487867274,
+      "at": 1797487927286,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,6 +37,61 @@
         "created": ""
       },
       "proxies": [
+        {
+          "name": "neighbourhood-watch",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "open-webui",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "wallos",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "joolzjamz",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "whatsapp-triage",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "murmur",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "port-master",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "cctv",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "webcheck",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "home-assistant",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "bds-payroll",
+          "status": "Running",
+          "paused": false
+        },
         {
           "name": "gatekeeper",
           "status": "Running",
@@ -179,61 +234,6 @@
         },
         {
           "name": "gym-guru",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "neighbourhood-watch",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "open-webui",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "wallos",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "joolzjamz",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "whatsapp-triage",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "murmur",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "port-master",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "cctv",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "webcheck",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "home-assistant",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "bds-payroll",
           "status": "Running",
           "paused": false
         }
@@ -392,7 +392,7 @@
             "name": "joolay-bds-database_web_1",
             "image": "ghcr.io/joolay/bds-database:0.20.0",
             "state": "running",
-            "status": "Up 3 minutes (healthy)",
+            "status": "Up 4 minutes (healthy)",
             "policy": "on-failure",
             "self": false
           }
@@ -1135,11 +1135,11 @@
         "protected": false,
         "containers": [
           {
-            "id": "b0073b9cc391",
+            "id": "6be2f040989f",
             "name": "pocketbase_app_1",
             "image": "ghcr.io/muchobien/pocketbase:0.40.6@sha256:[hidden]",
             "state": "running",
-            "status": "Up 36 hours",
+            "status": "Up 26 seconds",
             "policy": "on-failure",
             "self": false
           }
@@ -1292,11 +1292,26 @@
     ],
     "containers": [
       {
+        "id": "6be2f040989f",
+        "name": "pocketbase_app_1",
+        "image": "ghcr.io/muchobien/pocketbase:0.40.6@sha256:[hidden]",
+        "state": "running",
+        "status": "Up 26 seconds",
+        "restartPolicy": "on-failure",
+        "restarts": 0,
+        "exitCode": 0,
+        "oomKilled": false,
+        "startedAt": "2026-12-17T06:11:45.118806422Z",
+        "finishedAt": "0001-01-01T00:00:00Z",
+        "error": "",
+        "problem": false
+      },
+      {
         "id": "1870a9d1aae4",
         "name": "joolay-bds-database_web_1",
         "image": "ghcr.io/joolay/bds-database:0.20.0",
         "state": "running",
-        "status": "Up 3 minutes (healthy)",
+        "status": "Up 4 minutes (healthy)",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
@@ -1734,21 +1749,6 @@
         "oomKilled": false,
         "health": "healthy",
         "startedAt": "2026-12-15T18:03:58.128230272Z",
-        "finishedAt": "0001-01-01T00:00:00Z",
-        "error": "",
-        "problem": false
-      },
-      {
-        "id": "b0073b9cc391",
-        "name": "pocketbase_app_1",
-        "image": "ghcr.io/muchobien/pocketbase:0.40.6@sha256:[hidden]",
-        "state": "running",
-        "status": "Up 36 hours",
-        "restartPolicy": "on-failure",
-        "restarts": 0,
-        "exitCode": 0,
-        "oomKilled": false,
-        "startedAt": "2026-12-15T18:04:05.029222668Z",
         "finishedAt": "0001-01-01T00:00:00Z",
         "error": "",
         "problem": false
