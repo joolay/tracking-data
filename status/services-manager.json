@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-12-17T22:03:13.531Z",
-  "changedAt": "2026-12-17T22:03:13.531Z",
-  "rev": 34784,
-  "sig": "ef275ebdf22c8b7b12264e1b414a6dd1d18a8182dbc30a45d48cefef9f2cd9a8",
+  "at": "2026-12-17T22:04:13.538Z",
+  "changedAt": "2026-12-17T22:04:13.538Z",
+  "rev": 34785,
+  "sig": "dc624df3d318f95d283f5ae09f62364d84c5dd0acca5354d7c404f614205fd9d",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1797544979562,
+      "at": 1797545039570,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,6 +37,16 @@
         "created": ""
       },
       "proxies": [
+        {
+          "name": "tailscale",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "dicom-server",
+          "status": "Running",
+          "paused": false
+        },
         {
           "name": "theme-editor",
           "status": "Running",
@@ -226,16 +236,6 @@
           "name": "newsroom",
           "status": "Running",
           "paused": false
-        },
-        {
-          "name": "tailscale",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "dicom-server",
-          "status": "Running",
-          "paused": false
         }
       ],
       "wanted": [],
@@ -392,7 +392,7 @@
             "name": "joolay-bds-database_web_1",
             "image": "ghcr.io/joolay/bds-database:0.21.0",
             "state": "running",
-            "status": "Up 5 hours (healthy)",
+            "status": "Up 6 hours (healthy)",
             "policy": "on-failure",
             "self": false
           }
@@ -1296,7 +1296,7 @@
         "name": "joolay-bds-database_web_1",
         "image": "ghcr.io/joolay/bds-database:0.21.0",
         "state": "running",
-        "status": "Up 5 hours (healthy)",
+        "status": "Up 6 hours (healthy)",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
