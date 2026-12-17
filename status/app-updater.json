@@ -1,9 +1,9 @@
 {
   "app": "app-updater",
-  "at": "2026-12-17T03:15:10.387Z",
-  "changedAt": "2026-12-17T02:15:09.478Z",
-  "rev": 11104,
-  "sig": "cd8c72affec93b6798f98f25db773e03c2325fe25656792b562ba6b270aaea79",
+  "at": "2026-12-17T03:43:10.337Z",
+  "changedAt": "2026-12-17T03:43:10.337Z",
+  "rev": 11105,
+  "sig": "d08e76f2459bca80a1d573d5cadee989824cfbf45ee1c9db8bd1c3ef23465965",
   "seenClaude": 0,
   "data": {
     "version": "1.11.0",
@@ -46,6 +46,25 @@
       "retryAt": null
     },
     "apps": [
+      {
+        "id": "pocketbase",
+        "name": "PocketBase",
+        "version": "0.40.6",
+        "latest": "0.40.6-patch.1",
+        "update": true,
+        "state": "ready",
+        "store": {
+          "id": "umbrel",
+          "name": "Umbrel"
+        },
+        "mode": "nightly",
+        "hidden": false,
+        "busy": false,
+        "progress": null,
+        "detectedAt": 1797478974792,
+        "result": null,
+        "waiting": true
+      },
       {
         "id": "adguard-home",
         "name": "AdGuard Home",
@@ -588,25 +607,6 @@
         "waiting": false
       },
       {
-        "id": "pocketbase",
-        "name": "PocketBase",
-        "version": "0.40.6",
-        "latest": "0.40.6",
-        "update": false,
-        "state": "ready",
-        "store": {
-          "id": "umbrel",
-          "name": "Umbrel"
-        },
-        "mode": "nightly",
-        "hidden": false,
-        "busy": false,
-        "progress": null,
-        "detectedAt": null,
-        "result": null,
-        "waiting": false
-      },
-      {
         "id": "joolay-routing-reporter",
         "name": "Port Master",
         "version": "1.10.4",
@@ -829,16 +829,16 @@
       "waiting": {},
       "last": [],
       "error": null,
-      "at": 1797477279128
+      "at": 1797478990071
     },
     "check": {
-      "at": 1797477279243,
+      "at": 1797478990183,
       "error": null,
       "registryProc": "appStore.registry",
       "registryCount": 464
     },
     "repo": {
-      "at": 1797477218790,
+      "at": 1797478914461,
       "error": null,
       "pending": []
     },
@@ -850,6 +850,12 @@
       "removed": false
     },
     "log": [
+      {
+        "t": 1797478974793,
+        "level": "info",
+        "appId": "pocketbase",
+        "message": "Update available: PocketBase 0.40.6 → 0.40.6-patch.1"
+      },
       {
         "t": 1797445670388,
         "level": "info",
@@ -1203,12 +1209,6 @@
         "level": "info",
         "appId": null,
         "message": "Status feed sent after updating Wallos (3 s)"
-      },
-      {
-        "t": 1797296428283,
-        "level": "ok",
-        "appId": "wallos",
-        "message": "Wallos updated to 6.1.1 (state: ready)"
       }
     ],
     "diagnose": [
