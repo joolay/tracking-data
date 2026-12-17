@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-12-17T15:13:12.578Z",
-  "changedAt": "2026-12-17T15:13:12.578Z",
-  "rev": 34391,
-  "sig": "3cac1f3808c845cb244826b24bb2680fff35a9407d009911fd5606b30dc9f781",
+  "at": "2026-12-17T15:14:12.584Z",
+  "changedAt": "2026-12-17T15:14:12.584Z",
+  "rev": 34392,
+  "sig": "8e0404fad1dc53f2c1d6389e29c1d42f1d724f1889d9a5b049d932690c2c10c3",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1797520377761,
+      "at": 1797520437766,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,6 +37,16 @@
         "created": ""
       },
       "proxies": [
+        {
+          "name": "kiosk-manager",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "openclaw",
+          "status": "Running",
+          "paused": false
+        },
         {
           "name": "shutterworth",
           "status": "Running",
@@ -226,16 +236,6 @@
           "name": "kokoro",
           "status": "Running",
           "paused": false
-        },
-        {
-          "name": "kiosk-manager",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "openclaw",
-          "status": "Running",
-          "paused": false
         }
       ],
       "wanted": [],
@@ -392,7 +392,7 @@
             "name": "joolay-bds-database_web_1",
             "image": "ghcr.io/joolay/bds-database:0.20.1",
             "state": "running",
-            "status": "Up 19 seconds (healthy)",
+            "status": "Up About a minute (healthy)",
             "policy": "on-failure",
             "self": false
           }
@@ -1296,7 +1296,7 @@
         "name": "joolay-bds-database_web_1",
         "image": "ghcr.io/joolay/bds-database:0.20.1",
         "state": "running",
-        "status": "Up 19 seconds (healthy)",
+        "status": "Up About a minute (healthy)",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
