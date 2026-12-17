@@ -1,9 +1,9 @@
 {
   "app": "app-updater",
-  "at": "2026-12-17T16:32:16.110Z",
-  "changedAt": "2026-12-17T16:32:16.110Z",
-  "rev": 11112,
-  "sig": "15ea25067820546226f22a71c6ea1f39dece7155dcdd74d785f3c816c2e7212f",
+  "at": "2026-12-17T16:33:16.103Z",
+  "changedAt": "2026-12-17T16:33:16.103Z",
+  "rev": 11113,
+  "sig": "261ba4ecb1f6ad7726728cdaeff6ac315a855f9d63bfc280103741258547b199",
   "seenClaude": 0,
   "data": {
     "version": "1.11.0",
@@ -46,6 +46,35 @@
       "retryAt": null
     },
     "apps": [
+      {
+        "id": "joolay-bds-database",
+        "name": "BDS Database",
+        "version": "0.20.1",
+        "latest": "0.21.0",
+        "update": true,
+        "state": "ready",
+        "store": {
+          "id": "joolzapp",
+          "name": "JoolzApp",
+          "raw": "joolay"
+        },
+        "mode": "immediate",
+        "hidden": false,
+        "busy": true,
+        "progress": {
+          "phase": "finishing",
+          "since": 1797525163060,
+          "pct": 99
+        },
+        "detectedAt": 1797525163058,
+        "result": {
+          "ok": true,
+          "at": 1797525196039,
+          "from": "0.20.1",
+          "to": "0.21.0"
+        },
+        "waiting": false
+      },
       {
         "id": "openclaw",
         "name": "OpenClaw",
@@ -121,31 +150,6 @@
         "progress": null,
         "detectedAt": null,
         "result": null,
-        "waiting": false
-      },
-      {
-        "id": "joolay-bds-database",
-        "name": "BDS Database",
-        "version": "0.20.1",
-        "latest": "0.20.1",
-        "update": false,
-        "state": "ready",
-        "store": {
-          "id": "joolzapp",
-          "name": "JoolzApp",
-          "raw": "joolay"
-        },
-        "mode": "immediate",
-        "hidden": false,
-        "busy": false,
-        "progress": null,
-        "detectedAt": null,
-        "result": {
-          "ok": true,
-          "at": 1797520375172,
-          "from": "0.20.0",
-          "to": "0.20.1"
-        },
         "waiting": false
       },
       {
@@ -832,7 +836,7 @@
       "at": 1797525102747
     },
     "check": {
-      "at": 1797525102884,
+      "at": 1797525163059,
       "error": null,
       "registryProc": "appStore.registry",
       "registryCount": 464
@@ -840,24 +844,40 @@
     "repo": {
       "at": 1797525102732,
       "error": null,
-      "pending": [
-        {
-          "id": "joolay-bds-database",
-          "name": "BDS Database",
-          "repo": "0.21.0",
-          "umbrel": "0.20.1",
-          "kind": "update"
-        }
-      ]
+      "pending": []
     },
     "storeRefresh": {
-      "ask": true,
+      "ask": false,
       "phase": "idle",
       "running": false,
       "result": null,
       "removed": false
     },
     "log": [
+      {
+        "t": 1797525196039,
+        "level": "ok",
+        "appId": "joolay-bds-database",
+        "message": "BDS Database updated to 0.21.0 (state: ready)"
+      },
+      {
+        "t": 1797525163060,
+        "level": "info",
+        "appId": "joolay-bds-database",
+        "message": "Updating BDS Database (detected, updating straight away)…"
+      },
+      {
+        "t": 1797525163059,
+        "level": "info",
+        "appId": "joolay-bds-database",
+        "message": "Update available: BDS Database 0.20.1 → 0.21.0"
+      },
+      {
+        "t": 1797525163058,
+        "level": "ok",
+        "appId": "joolay-bds-database",
+        "message": "umbrelOS now sees BDS Database 0.21.0"
+      },
       {
         "t": 1797525102733,
         "level": "warn",
@@ -1193,30 +1213,6 @@
         "level": "info",
         "appId": "joolay-dicom-server",
         "message": "Update available: DICOM Server 1.2.0 → 1.3.0"
-      },
-      {
-        "t": 1797412385467,
-        "level": "info",
-        "appId": "wallos",
-        "message": "Update available: Wallos 6.1.1 → 6.2.0"
-      },
-      {
-        "t": 1797412385466,
-        "level": "info",
-        "appId": "tailscale",
-        "message": "Update available: Tailscale v1.106.6 → v1.106.6-patch.1"
-      },
-      {
-        "t": 1797399485343,
-        "level": "info",
-        "appId": "joolay-dicom-server",
-        "message": "Update available: DICOM Server 1.1.0 → 1.2.0"
-      },
-      {
-        "t": 1797357854932,
-        "level": "warn",
-        "appId": null,
-        "message": "Status feed: fetch failed"
       }
     ],
     "diagnose": [
