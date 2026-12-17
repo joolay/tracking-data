@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-12-17T15:54:12.653Z",
-  "changedAt": "2026-12-17T15:54:12.653Z",
-  "rev": 34432,
-  "sig": "7ca5a67a7724b9ffb98868cd8ae1449849005b1eb96de2cb541cc25923c1d69f",
+  "at": "2026-12-17T15:55:12.643Z",
+  "changedAt": "2026-12-17T15:55:12.643Z",
+  "rev": 34433,
+  "sig": "8b292069b9b1c2617bc155a5ccca33df511b565bd3e635b39980750a953d9373",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1797522837975,
+      "at": 1797522897982,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,6 +37,26 @@
         "created": ""
       },
       "proxies": [
+        {
+          "name": "tailscale",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "dicom-server",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "theme-editor",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "project-tracker",
+          "status": "Running",
+          "paused": false
+        },
         {
           "name": "adguard-home",
           "status": "Running",
@@ -216,26 +236,6 @@
           "name": "newsroom",
           "status": "Running",
           "paused": false
-        },
-        {
-          "name": "tailscale",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "dicom-server",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "theme-editor",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "project-tracker",
-          "status": "Running",
-          "paused": false
         }
       ],
       "wanted": [],
@@ -392,7 +392,7 @@
             "name": "joolay-bds-database_web_1",
             "image": "ghcr.io/joolay/bds-database:0.20.1",
             "state": "running",
-            "status": "Up 41 minutes (healthy)",
+            "status": "Up 42 minutes (healthy)",
             "policy": "on-failure",
             "self": false
           }
@@ -1296,7 +1296,7 @@
         "name": "joolay-bds-database_web_1",
         "image": "ghcr.io/joolay/bds-database:0.20.1",
         "state": "running",
-        "status": "Up 41 minutes (healthy)",
+        "status": "Up 42 minutes (healthy)",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
