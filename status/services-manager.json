@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-12-18T15:12:50.991Z",
-  "changedAt": "2026-12-18T15:12:50.991Z",
-  "rev": 35786,
-  "sig": "d24159b6f8d9a7ea32d03d637e471651da40f2dd016f7d4e186700c3b86a6252",
+  "at": "2026-12-18T15:13:51.016Z",
+  "changedAt": "2026-12-18T15:13:51.016Z",
+  "rev": 35787,
+  "sig": "36892596906927c3620f9b24ba1f46f5a5af6ae814ad6f4d49bf57384e993e83",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1797606758910,
+      "at": 1797606818918,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,76 +37,6 @@
         "created": ""
       },
       "proxies": [
-        {
-          "name": "port-master",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "cctv",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "webcheck",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "home-assistant",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "bds-payroll",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "gatekeeper",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "yuvomi",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "pocketbase",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "joolzapp",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "diner-bell",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "newsroom",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "tailscale",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "dicom-server",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "bds-whatsapp-gateway",
-          "status": "Running",
-          "paused": false
-        },
         {
           "name": "theme-editor",
           "status": "Running",
@@ -239,6 +169,76 @@
         },
         {
           "name": "murmur",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "port-master",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "cctv",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "webcheck",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "home-assistant",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "bds-payroll",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "gatekeeper",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "yuvomi",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "pocketbase",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "joolzapp",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "diner-bell",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "newsroom",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "tailscale",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "dicom-server",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "bds-whatsapp-gateway",
           "status": "Running",
           "paused": false
         }
@@ -393,11 +393,11 @@
         "protected": false,
         "containers": [
           {
-            "id": "201fa2dcc3f9",
+            "id": "7b5445de956e",
             "name": "joolay-bds-database_web_1",
-            "image": "ghcr.io/joolay/bds-database:0.25.1",
+            "image": "ghcr.io/joolay/bds-database:0.27.2",
             "state": "running",
-            "status": "Up 4 hours (healthy)",
+            "status": "Up 25 seconds (healthy)",
             "policy": "on-failure",
             "self": false
           }
@@ -1321,6 +1321,22 @@
     ],
     "containers": [
       {
+        "id": "7b5445de956e",
+        "name": "joolay-bds-database_web_1",
+        "image": "ghcr.io/joolay/bds-database:0.27.2",
+        "state": "running",
+        "status": "Up 25 seconds (healthy)",
+        "restartPolicy": "on-failure",
+        "restarts": 0,
+        "exitCode": 0,
+        "oomKilled": false,
+        "health": "healthy",
+        "startedAt": "2026-12-18T15:13:25.199802813Z",
+        "finishedAt": "0001-01-01T00:00:00Z",
+        "error": "",
+        "problem": false
+      },
+      {
         "id": "b7ed6aa0682a",
         "name": "murmur_hermes_1",
         "image": "ghcr.io/getumbrel/hermes-agent-umbrel:v1.0.2-1@sha256:[hidden]",
@@ -1363,22 +1379,6 @@
         "oomKilled": false,
         "health": "healthy",
         "startedAt": "2026-12-18T14:05:21.051651087Z",
-        "finishedAt": "0001-01-01T00:00:00Z",
-        "error": "",
-        "problem": false
-      },
-      {
-        "id": "201fa2dcc3f9",
-        "name": "joolay-bds-database_web_1",
-        "image": "ghcr.io/joolay/bds-database:0.25.1",
-        "state": "running",
-        "status": "Up 4 hours (healthy)",
-        "restartPolicy": "on-failure",
-        "restarts": 0,
-        "exitCode": 0,
-        "oomKilled": false,
-        "health": "healthy",
-        "startedAt": "2026-12-18T11:03:23.0178599Z",
         "finishedAt": "0001-01-01T00:00:00Z",
         "error": "",
         "problem": false
