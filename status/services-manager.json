@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-12-18T01:00:13.888Z",
-  "changedAt": "2026-12-18T01:00:13.888Z",
-  "rev": 34956,
-  "sig": "3e2d46841a9fec8946eee56bf7f3bbe58daddbb19e1f368f4514215f463d5a71",
+  "at": "2026-12-18T01:01:13.914Z",
+  "changedAt": "2026-12-18T01:01:13.914Z",
+  "rev": 34957,
+  "sig": "a0a48450e6bf3b5056d88e81662f8bbe5575d8b9105d096af7e384c0290ac0af",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1797555600231,
+      "at": 1797555660238,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,6 +37,96 @@
         "created": ""
       },
       "proxies": [
+        {
+          "name": "theme-editor",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "project-tracker",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "adguard-home",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "app-updater",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "services-manager",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "atvloadly",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "ollama",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "kokoro",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "kiosk-manager",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "openclaw",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "shutterworth",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "jolly-grocer",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "bds-database",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "listify",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "tv-remote",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "portaladmin",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "paperclip",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "anything-llm",
+          "status": "Running",
+          "paused": false
+        },
         {
           "name": "joolztv",
           "status": "Running",
@@ -146,96 +236,6 @@
           "name": "dicom-server",
           "status": "Running",
           "paused": false
-        },
-        {
-          "name": "theme-editor",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "project-tracker",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "adguard-home",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "app-updater",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "services-manager",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "atvloadly",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "ollama",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "kokoro",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "kiosk-manager",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "openclaw",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "shutterworth",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "jolly-grocer",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "bds-database",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "listify",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "tv-remote",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "portaladmin",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "paperclip",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "anything-llm",
-          "status": "Running",
-          "paused": false
         }
       ],
       "wanted": [],
@@ -249,8 +249,8 @@
       }
     },
     "summary": {
-      "containers": 45,
-      "running": 45,
+      "containers": 44,
+      "running": 44,
       "problems": []
     },
     "services": [
@@ -1026,30 +1026,6 @@
         ]
       },
       {
-        "key": "docker:ollama",
-        "kind": "docker",
-        "id": "ollama",
-        "name": "ollama",
-        "state": "running",
-        "busy": false,
-        "on": true,
-        "autoStart": null,
-        "policy": "on-failure",
-        "pinned": null,
-        "protected": false,
-        "containers": [
-          {
-            "id": "1d880931c1bb",
-            "name": "ollama_ollama_1",
-            "image": "ollama/ollama:0.40.22@sha256:[hidden]",
-            "state": "running",
-            "status": "Up 2 days",
-            "policy": "on-failure",
-            "self": false
-          }
-        ]
-      },
-      {
         "key": "docker:open-webui",
         "kind": "docker",
         "id": "open-webui",
@@ -1067,7 +1043,7 @@
             "name": "open-webui_web_1",
             "image": "ghcr.io/open-webui/open-webui:v0.14.1@sha256:[hidden]",
             "state": "running",
-            "status": "Up 39 minutes (healthy)",
+            "status": "Up 40 minutes (healthy)",
             "policy": "on-failure",
             "self": false
           }
@@ -1296,7 +1272,7 @@
         "name": "open-webui_web_1",
         "image": "ghcr.io/open-webui/open-webui:v0.14.1@sha256:[hidden]",
         "state": "running",
-        "status": "Up 39 minutes (healthy)",
+        "status": "Up 40 minutes (healthy)",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
@@ -1718,21 +1694,6 @@
         "exitCode": 0,
         "oomKilled": false,
         "startedAt": "2026-12-15T18:03:54.104930094Z",
-        "finishedAt": "0001-01-01T00:00:00Z",
-        "error": "",
-        "problem": false
-      },
-      {
-        "id": "1d880931c1bb",
-        "name": "ollama_ollama_1",
-        "image": "ollama/ollama:0.40.22@sha256:[hidden]",
-        "state": "running",
-        "status": "Up 2 days",
-        "restartPolicy": "on-failure",
-        "restarts": 0,
-        "exitCode": 0,
-        "oomKilled": false,
-        "startedAt": "2026-12-15T18:04:04.775044285Z",
         "finishedAt": "0001-01-01T00:00:00Z",
         "error": "",
         "problem": false
