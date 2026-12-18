@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-12-18T07:20:50.130Z",
-  "changedAt": "2026-12-18T07:20:50.130Z",
-  "rev": 35322,
-  "sig": "3906cdac921eed3c970b7b6eddb5deb9b5e2dca81af338d81fe42d62d49015d9",
+  "at": "2026-12-18T07:21:50.125Z",
+  "changedAt": "2026-12-18T07:21:50.125Z",
+  "rev": 35323,
+  "sig": "8d8cef4726bd3df2aa078933078fded29a839eba221e18694318218aebef88b4",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1797578436062,
+      "at": 1797578496068,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,6 +37,21 @@
         "created": ""
       },
       "proxies": [
+        {
+          "name": "port-master",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "cctv",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "webcheck",
+          "status": "Running",
+          "paused": false
+        },
         {
           "name": "home-assistant",
           "status": "Running",
@@ -219,21 +234,6 @@
         },
         {
           "name": "murmur",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "port-master",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "cctv",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "webcheck",
           "status": "Running",
           "paused": false
         }
@@ -1163,7 +1163,7 @@
             "name": "tailscale_web_1",
             "image": "tailscale/tailscale:v1.106.6@sha256:[hidden]",
             "state": "running",
-            "status": "Up 43 hours",
+            "status": "Up 44 hours",
             "policy": "on-failure",
             "self": false
           }
@@ -1235,7 +1235,7 @@
             "name": "wallos_server_1",
             "image": "bellamy/wallos:6.2.0@sha256:[hidden]",
             "state": "running",
-            "status": "Up 43 hours (healthy)",
+            "status": "Up 44 hours (healthy)",
             "policy": "on-failure",
             "self": false
           }
@@ -1404,7 +1404,7 @@
         "name": "wallos_server_1",
         "image": "bellamy/wallos:6.2.0@sha256:[hidden]",
         "state": "running",
-        "status": "Up 43 hours (healthy)",
+        "status": "Up 44 hours (healthy)",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
@@ -1420,7 +1420,7 @@
         "name": "tailscale_web_1",
         "image": "tailscale/tailscale:v1.106.6@sha256:[hidden]",
         "state": "running",
-        "status": "Up 43 hours",
+        "status": "Up 44 hours",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
