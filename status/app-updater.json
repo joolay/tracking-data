@@ -1,9 +1,9 @@
 {
   "app": "app-updater",
-  "at": "2026-12-18T01:07:05.454Z",
-  "changedAt": "2026-12-18T01:07:05.454Z",
-  "rev": 11127,
-  "sig": "baf79acea7b092191cdd6bbf6b16f6bf00ae20b66a129917061ab6662db5dc33",
+  "at": "2026-12-18T01:07:43.783Z",
+  "changedAt": "2026-12-18T01:07:43.783Z",
+  "rev": 11128,
+  "sig": "48f7680a0bca7b98c963ae9e8687efba1ee4f061474e1ffd2c63e98a478deadc",
   "seenClaude": 0,
   "data": {
     "version": "1.11.0",
@@ -59,8 +59,12 @@
         },
         "mode": "nightly",
         "hidden": false,
-        "busy": false,
-        "progress": null,
+        "busy": true,
+        "progress": {
+          "phase": "updating",
+          "since": 1797556025451,
+          "pct": 99
+        },
         "detectedAt": 1797489168337,
         "result": null,
         "waiting": false
@@ -523,12 +527,8 @@
         },
         "mode": "nightly",
         "hidden": false,
-        "busy": true,
-        "progress": {
-          "phase": "finishing",
-          "since": 1797555625428,
-          "pct": 99
-        },
+        "busy": false,
+        "progress": null,
         "detectedAt": null,
         "result": {
           "ok": true,
@@ -864,6 +864,18 @@
       "removed": false
     },
     "log": [
+      {
+        "t": 1797556028776,
+        "level": "info",
+        "appId": null,
+        "message": "Status feed sent after updating Ollama (3 s)"
+      },
+      {
+        "t": 1797556025451,
+        "level": "info",
+        "appId": "openclaw",
+        "message": "Updating OpenClaw (nightly window)…"
+      },
       {
         "t": 1797556023928,
         "level": "ok",
@@ -1211,18 +1223,6 @@
         "level": "info",
         "appId": null,
         "message": "Status feed sent after updating DICOM Server (0 s)"
-      },
-      {
-        "t": 1797419326083,
-        "level": "ok",
-        "appId": "joolay-dicom-server",
-        "message": "DICOM Server updated to 1.4.0 (state: ready)"
-      },
-      {
-        "t": 1797419286405,
-        "level": "info",
-        "appId": null,
-        "message": "Status feed sent after updating BDS Database (0 s)"
       }
     ],
     "diagnose": [
