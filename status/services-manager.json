@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-12-18T06:05:49.903Z",
-  "changedAt": "2026-12-18T06:05:49.903Z",
-  "rev": 35250,
-  "sig": "30caa155b35427abbf80947e917a921e88c691e5831b899c2ec6214dfb0dfe97",
+  "at": "2026-12-18T06:07:49.905Z",
+  "changedAt": "2026-12-18T06:07:49.905Z",
+  "rev": 35251,
+  "sig": "61a6066f546f70f748cb40859e313bfbe4490296a39b2c7653a179fe7f81d108",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1797573935632,
+      "at": 1797574055646,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,6 +37,16 @@
         "created": ""
       },
       "proxies": [
+        {
+          "name": "theme-editor",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "project-tracker",
+          "status": "Running",
+          "paused": false
+        },
         {
           "name": "adguard-home",
           "status": "Running",
@@ -226,21 +236,11 @@
           "name": "dicom-server",
           "status": "Running",
           "paused": false
-        },
-        {
-          "name": "theme-editor",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "project-tracker",
-          "status": "Running",
-          "paused": false
         }
       ],
       "wanted": [],
       "update": {
-        "checkedAt": 1797530746654,
+        "checkedAt": 1797573953097,
         "latestImage": "33631a10f74b",
         "latestVersion": "2.3.4",
         "available": false,
@@ -388,11 +388,11 @@
         "protected": false,
         "containers": [
           {
-            "id": "b719fd1a2233",
+            "id": "b9130a651a21",
             "name": "joolay-bds-database_web_1",
-            "image": "ghcr.io/joolay/bds-database:0.21.0",
+            "image": "ghcr.io/joolay/bds-database:0.22.0",
             "state": "running",
-            "status": "Up 14 hours (healthy)",
+            "status": "Up 12 seconds (healthy)",
             "policy": "on-failure",
             "self": false
           }
@@ -1292,6 +1292,22 @@
     ],
     "containers": [
       {
+        "id": "b9130a651a21",
+        "name": "joolay-bds-database_web_1",
+        "image": "ghcr.io/joolay/bds-database:0.22.0",
+        "state": "running",
+        "status": "Up 12 seconds (healthy)",
+        "restartPolicy": "on-failure",
+        "restarts": 0,
+        "exitCode": 0,
+        "oomKilled": false,
+        "health": "healthy",
+        "startedAt": "2026-12-18T06:07:37.167745882Z",
+        "finishedAt": "0001-01-01T00:00:00Z",
+        "error": "",
+        "problem": false
+      },
+      {
         "id": "b9809710b223",
         "name": "openclaw_gateway_1",
         "image": "ghcr.io/getumbrel/openclaw-umbrel:2026.12.13@sha256:[hidden]",
@@ -1333,22 +1349,6 @@
         "oomKilled": false,
         "health": "healthy",
         "startedAt": "2026-12-18T00:20:59.206829905Z",
-        "finishedAt": "0001-01-01T00:00:00Z",
-        "error": "",
-        "problem": false
-      },
-      {
-        "id": "b719fd1a2233",
-        "name": "joolay-bds-database_web_1",
-        "image": "ghcr.io/joolay/bds-database:0.21.0",
-        "state": "running",
-        "status": "Up 14 hours (healthy)",
-        "restartPolicy": "on-failure",
-        "restarts": 0,
-        "exitCode": 0,
-        "oomKilled": false,
-        "health": "healthy",
-        "startedAt": "2026-12-17T16:33:15.380336714Z",
         "finishedAt": "0001-01-01T00:00:00Z",
         "error": "",
         "problem": false
