@@ -1,9 +1,9 @@
 {
   "app": "app-updater",
-  "at": "2026-12-18T14:04:25.141Z",
-  "changedAt": "2026-12-18T11:04:01.586Z",
-  "rev": 11146,
-  "sig": "15d7631c866794bcbe9faf4221a810fa98133e8fa082d8d82cb93a10ac18ba82",
+  "at": "2026-12-18T14:05:25.146Z",
+  "changedAt": "2026-12-18T14:05:25.146Z",
+  "rev": 11147,
+  "sig": "26cd8a054705be7766ee258f8adcfa5896e8a5f54070dc6f0aed307db908a1f9",
   "seenClaude": 0,
   "data": {
     "version": "1.11.0",
@@ -46,45 +46,6 @@
       "retryAt": null
     },
     "apps": [
-      {
-        "id": "joolay-bds-whatsapp-gateway",
-        "name": "BDS WhatsApp Gateway",
-        "version": "1.0.0",
-        "latest": "1.1.0",
-        "update": true,
-        "state": "ready",
-        "store": {
-          "id": "joolzapp",
-          "name": "JoolzApp",
-          "raw": "joolay"
-        },
-        "mode": "off",
-        "hidden": false,
-        "busy": false,
-        "progress": null,
-        "detectedAt": 1797579772189,
-        "result": null,
-        "waiting": false
-      },
-      {
-        "id": "murmur",
-        "name": "Murmur",
-        "version": "0.22.0",
-        "latest": "0.22.1",
-        "update": true,
-        "state": "ready",
-        "store": {
-          "id": "umbrel",
-          "name": "Umbrel"
-        },
-        "mode": "off",
-        "hidden": false,
-        "busy": false,
-        "progress": null,
-        "detectedAt": 1797579772190,
-        "result": null,
-        "waiting": false
-      },
       {
         "id": "adguard-home",
         "name": "AdGuard Home",
@@ -166,6 +127,30 @@
           "from": "0.25.0",
           "to": "0.25.1"
         },
+        "waiting": false
+      },
+      {
+        "id": "joolay-bds-whatsapp-gateway",
+        "name": "BDS WhatsApp Gateway",
+        "version": "1.1.0",
+        "latest": "1.1.0",
+        "update": false,
+        "state": "updating",
+        "store": {
+          "id": "joolzapp",
+          "name": "JoolzApp",
+          "raw": "joolay"
+        },
+        "mode": "immediate",
+        "hidden": false,
+        "busy": true,
+        "progress": {
+          "phase": "updating",
+          "since": 1797602715509,
+          "pct": null
+        },
+        "detectedAt": null,
+        "result": null,
         "waiting": false
       },
       {
@@ -467,6 +452,29 @@
         "hidden": false,
         "busy": false,
         "progress": null,
+        "detectedAt": null,
+        "result": null,
+        "waiting": false
+      },
+      {
+        "id": "murmur",
+        "name": "Murmur",
+        "version": "0.22.1",
+        "latest": "0.22.1",
+        "update": false,
+        "state": "updating",
+        "store": {
+          "id": "umbrel",
+          "name": "Umbrel"
+        },
+        "mode": "off",
+        "hidden": false,
+        "busy": true,
+        "progress": {
+          "phase": "updating",
+          "since": 1797602715509,
+          "pct": null
+        },
         "detectedAt": null,
         "result": null,
         "waiting": false
@@ -881,10 +889,10 @@
         }
       ],
       "error": null,
-      "at": 1797602653631
+      "at": 1797602715590
     },
     "check": {
-      "at": 1797602654002,
+      "at": 1797602715722,
       "error": null,
       "registryProc": "appStore.registry",
       "registryCount": 466
