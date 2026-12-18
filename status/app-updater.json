@@ -1,9 +1,9 @@
 {
   "app": "app-updater",
-  "at": "2026-12-18T07:36:22.860Z",
-  "changedAt": "2026-12-18T07:36:22.860Z",
-  "rev": 11136,
-  "sig": "f12257209e3a3703775c1279fc58d5ac97b45a3db330b1ffeee3d4c850cc1be4",
+  "at": "2026-12-18T07:43:09.189Z",
+  "changedAt": "2026-12-18T07:43:09.189Z",
+  "rev": 11137,
+  "sig": "e7d8846d83ac582d2d17065c7c2149f6ae16614d7b3ceeb538e74ee352cfef5e",
   "seenClaude": 0,
   "data": {
     "version": "1.11.0",
@@ -46,6 +46,45 @@
       "retryAt": null
     },
     "apps": [
+      {
+        "id": "joolay-bds-whatsapp-gateway",
+        "name": "BDS WhatsApp Gateway",
+        "version": "1.0.0",
+        "latest": "1.1.0",
+        "update": true,
+        "state": "ready",
+        "store": {
+          "id": "joolzapp",
+          "name": "JoolzApp",
+          "raw": "joolay"
+        },
+        "mode": "off",
+        "hidden": false,
+        "busy": false,
+        "progress": null,
+        "detectedAt": 1797579772189,
+        "result": null,
+        "waiting": false
+      },
+      {
+        "id": "murmur",
+        "name": "Murmur",
+        "version": "0.22.0",
+        "latest": "0.22.1",
+        "update": true,
+        "state": "ready",
+        "store": {
+          "id": "umbrel",
+          "name": "Umbrel"
+        },
+        "mode": "off",
+        "hidden": false,
+        "busy": false,
+        "progress": null,
+        "detectedAt": 1797579772190,
+        "result": null,
+        "waiting": false
+      },
       {
         "id": "adguard-home",
         "name": "AdGuard Home",
@@ -107,8 +146,8 @@
       {
         "id": "joolay-bds-database",
         "name": "BDS Database",
-        "version": "0.22.0",
-        "latest": "0.22.0",
+        "version": "0.23.0",
+        "latest": "0.23.0",
         "update": false,
         "state": "ready",
         "store": {
@@ -118,35 +157,19 @@
         },
         "mode": "immediate",
         "hidden": false,
-        "busy": false,
-        "progress": null,
+        "busy": true,
+        "progress": {
+          "phase": "finishing",
+          "since": 1797579772192,
+          "pct": 99
+        },
         "detectedAt": null,
         "result": {
           "ok": true,
-          "at": 1797574057906,
-          "from": "0.21.0",
-          "to": "0.22.0"
+          "at": 1797579789047,
+          "from": "0.22.0",
+          "to": "0.23.0"
         },
-        "waiting": false
-      },
-      {
-        "id": "joolay-bds-whatsapp-gateway",
-        "name": "BDS WhatsApp Gateway",
-        "version": "1.0.0",
-        "latest": "1.0.0",
-        "update": false,
-        "state": "ready",
-        "store": {
-          "id": "joolzapp",
-          "name": "JoolzApp",
-          "raw": "joolay"
-        },
-        "mode": "off",
-        "hidden": false,
-        "busy": false,
-        "progress": null,
-        "detectedAt": null,
-        "result": null,
         "waiting": false
       },
       {
@@ -445,25 +468,6 @@
           "raw": "joolay"
         },
         "mode": "immediate",
-        "hidden": false,
-        "busy": false,
-        "progress": null,
-        "detectedAt": null,
-        "result": null,
-        "waiting": false
-      },
-      {
-        "id": "murmur",
-        "name": "Murmur",
-        "version": "0.22.0",
-        "latest": "0.22.0",
-        "update": false,
-        "state": "ready",
-        "store": {
-          "id": "umbrel",
-          "name": "Umbrel"
-        },
-        "mode": "off",
         "hidden": false,
         "busy": false,
         "progress": null,
@@ -881,16 +885,16 @@
         }
       ],
       "error": null,
-      "at": 1797579347358
+      "at": 1797579710724
     },
     "check": {
-      "at": 1797579347505,
+      "at": 1797579789185,
       "error": null,
       "registryProc": "appStore.registry",
       "registryCount": 465
     },
     "repo": {
-      "at": 1797579286994,
+      "at": 1797579772188,
       "error": null,
       "pending": []
     },
@@ -902,6 +906,36 @@
       "removed": false
     },
     "log": [
+      {
+        "t": 1797579789047,
+        "level": "ok",
+        "appId": "joolay-bds-database",
+        "message": "BDS Database updated to 0.23.0 (state: ready)"
+      },
+      {
+        "t": 1797579772192,
+        "level": "info",
+        "appId": "joolay-bds-database",
+        "message": "Updating BDS Database (detected, updating straight away)…"
+      },
+      {
+        "t": 1797579772191,
+        "level": "info",
+        "appId": "murmur",
+        "message": "Update available: Murmur 0.22.0 → 0.22.1"
+      },
+      {
+        "t": 1797579772190,
+        "level": "info",
+        "appId": "joolay-bds-whatsapp-gateway",
+        "message": "Update available: BDS WhatsApp Gateway 1.0.0 → 1.1.0"
+      },
+      {
+        "t": 1797579772189,
+        "level": "info",
+        "appId": "joolay-bds-database",
+        "message": "Update available: BDS Database 0.22.0 → 0.23.0"
+      },
       {
         "t": 1797578860254,
         "level": "info",
@@ -1231,36 +1265,6 @@
         "level": "info",
         "appId": null,
         "message": "Status feed sent after updating BDS Database (3 s)"
-      },
-      {
-        "t": 1797430659709,
-        "level": "info",
-        "appId": "joolay-dicom-server",
-        "message": "Updating DICOM Server (detected, updating straight away)…"
-      },
-      {
-        "t": 1797430659493,
-        "level": "ok",
-        "appId": "joolay-bds-database",
-        "message": "BDS Database updated to 0.17.0 (state: ready)"
-      },
-      {
-        "t": 1797430643385,
-        "level": "info",
-        "appId": "joolay-bds-database",
-        "message": "Updating BDS Database (detected, updating straight away)…"
-      },
-      {
-        "t": 1797430643382,
-        "level": "info",
-        "appId": "joolay-dicom-server",
-        "message": "Update available: DICOM Server 1.5.0 → 1.6.0"
-      },
-      {
-        "t": 1797430643381,
-        "level": "info",
-        "appId": "joolay-bds-database",
-        "message": "Update available: BDS Database 0.16.0 → 0.17.0"
       }
     ],
     "diagnose": [
