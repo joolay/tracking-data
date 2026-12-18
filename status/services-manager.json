@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-12-18T07:28:50.124Z",
-  "changedAt": "2026-12-18T07:28:50.124Z",
-  "rev": 35330,
-  "sig": "237ffc837000121183d12c1972977ecaf4d8b1a130ee56b7227ae90c9ac41c1c",
+  "at": "2026-12-18T07:29:50.126Z",
+  "changedAt": "2026-12-18T07:29:50.126Z",
+  "rev": 35331,
+  "sig": "3448780fd728ae6393b6db171d9c20e9f1cc84ff710daa109153593129b24858",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1797578916113,
+      "at": 1797578976117,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,46 +37,6 @@
         "created": ""
       },
       "proxies": [
-        {
-          "name": "dicom-server",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "bds-whatsapp-gateway",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "theme-editor",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "project-tracker",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "adguard-home",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "app-updater",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "services-manager",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "atvloadly",
-          "status": "Running",
-          "paused": false
-        },
         {
           "name": "ollama",
           "status": "Running",
@@ -241,6 +201,46 @@
           "name": "tailscale",
           "status": "Running",
           "paused": false
+        },
+        {
+          "name": "dicom-server",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "bds-whatsapp-gateway",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "theme-editor",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "project-tracker",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "adguard-home",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "app-updater",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "services-manager",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "atvloadly",
+          "status": "Running",
+          "paused": false
         }
       ],
       "wanted": [],
@@ -256,7 +256,9 @@
     "summary": {
       "containers": 46,
       "running": 46,
-      "problems": []
+      "problems": [
+        "joolay-bds-whatsapp-gateway_web_1"
+      ]
     },
     "services": [
       {
@@ -445,7 +447,7 @@
             "name": "joolay-bds-whatsapp-gateway_web_1",
             "image": "ghcr.io/joolay/bds-whatsapp-gateway:1.0.0",
             "state": "running",
-            "status": "Up About a minute (health: starting)",
+            "status": "Up 2 minutes (unhealthy)",
             "policy": "on-failure",
             "self": false
           }
@@ -1325,16 +1327,19 @@
         "name": "joolay-bds-whatsapp-gateway_web_1",
         "image": "ghcr.io/joolay/bds-whatsapp-gateway:1.0.0",
         "state": "running",
-        "status": "Up About a minute (health: starting)",
+        "status": "Up 2 minutes (unhealthy)",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
         "oomKilled": false,
-        "health": "starting",
+        "health": "unhealthy",
         "startedAt": "2026-12-18T07:27:34.835419713Z",
         "finishedAt": "0001-01-01T00:00:00Z",
         "error": "",
-        "problem": false
+        "problem": true,
+        "logTail": [
+          "BDS WhatsApp Gateway running"
+        ]
       },
       {
         "id": "b9130a651a21",
