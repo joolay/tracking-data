@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-12-18T21:40:51.782Z",
-  "changedAt": "2026-12-18T21:40:51.782Z",
-  "rev": 36164,
-  "sig": "4d38e2521c41e87fe98bd658a0b93b328ca413272e4c9ba4c7eeb9bfffff026f",
+  "at": "2026-12-18T21:41:51.795Z",
+  "changedAt": "2026-12-18T21:41:51.795Z",
+  "rev": 36165,
+  "sig": "39b9c4a62c2b43d087e0b61d21ba4a8ccc6ce9931fec264b443bda4b7c52298e",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1797630041742,
+      "at": 1797630101750,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,6 +37,11 @@
         "created": ""
       },
       "proxies": [
+        {
+          "name": "tailscale",
+          "status": "Running",
+          "paused": false
+        },
         {
           "name": "dicom-server",
           "status": "Running",
@@ -234,11 +239,6 @@
         },
         {
           "name": "newsroom",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "tailscale",
           "status": "Running",
           "paused": false
         }
@@ -1168,7 +1168,7 @@
             "name": "pocketbase_app_1",
             "image": "ghcr.io/muchobien/pocketbase:0.40.6@sha256:[hidden]",
             "state": "running",
-            "status": "Up 39 hours",
+            "status": "Up 40 hours",
             "policy": "on-failure",
             "self": false
           }
@@ -1465,7 +1465,7 @@
         "name": "pocketbase_app_1",
         "image": "ghcr.io/muchobien/pocketbase:0.40.6@sha256:[hidden]",
         "state": "running",
-        "status": "Up 39 hours",
+        "status": "Up 40 hours",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
