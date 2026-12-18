@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-12-18T01:45:49.187Z",
-  "changedAt": "2026-12-18T01:45:49.187Z",
-  "rev": 35001,
-  "sig": "f5661ec8bcfe45bf3d365190ce0b35fd3cc033f543e1c33fd6aa9a5c15628850",
+  "at": "2026-12-18T01:46:49.191Z",
+  "changedAt": "2026-12-18T01:46:49.191Z",
+  "rev": 35002,
+  "sig": "e25ec8290a9da1d9552d58c0d640ade845a2ed9e1a544fba76a83c8760ba340e",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1797558334291,
+      "at": 1797558394298,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,6 +37,21 @@
         "created": ""
       },
       "proxies": [
+        {
+          "name": "atvloadly",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "ollama",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "kokoro",
+          "status": "Running",
+          "paused": false
+        },
         {
           "name": "kiosk-manager",
           "status": "Running",
@@ -219,21 +234,6 @@
         },
         {
           "name": "services-manager",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "atvloadly",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "ollama",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "kokoro",
           "status": "Running",
           "paused": false
         }
@@ -1043,7 +1043,7 @@
             "name": "ollama_ollama_1",
             "image": "ollama/ollama:0.40.23@sha256:[hidden]",
             "state": "running",
-            "status": "Up 38 minutes",
+            "status": "Up 39 minutes",
             "policy": "on-failure",
             "self": false
           }
@@ -1091,7 +1091,7 @@
             "name": "openclaw_gateway_1",
             "image": "ghcr.io/getumbrel/openclaw-umbrel:2026.12.13@sha256:[hidden]",
             "state": "running",
-            "status": "Up 35 minutes",
+            "status": "Up 36 minutes",
             "policy": "on-failure",
             "self": false
           }
@@ -1296,7 +1296,7 @@
         "name": "openclaw_gateway_1",
         "image": "ghcr.io/getumbrel/openclaw-umbrel:2026.12.13@sha256:[hidden]",
         "state": "running",
-        "status": "Up 35 minutes",
+        "status": "Up 36 minutes",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
@@ -1311,7 +1311,7 @@
         "name": "ollama_ollama_1",
         "image": "ollama/ollama:0.40.23@sha256:[hidden]",
         "state": "running",
-        "status": "Up 38 minutes",
+        "status": "Up 39 minutes",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
