@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-12-18T10:48:53.889Z",
-  "changedAt": "2026-12-18T10:48:53.889Z",
-  "rev": 35526,
-  "sig": "284f4496c2e37c966d4756b11c82687c597303b580ca6cc06d721326c25cb55e",
+  "at": "2026-12-18T10:49:50.496Z",
+  "changedAt": "2026-12-18T10:49:50.496Z",
+  "rev": 35527,
+  "sig": "c22d84a52bfa963e081022b94fa606cce7a657338d86982202e6bdd6513aca96",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1797590932259,
+      "at": 1797590977266,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,76 +37,6 @@
         "created": ""
       },
       "proxies": [
-        {
-          "name": "gatekeeper",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "yuvomi",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "pocketbase",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "joolzapp",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "diner-bell",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "newsroom",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "tailscale",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "dicom-server",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "bds-whatsapp-gateway",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "theme-editor",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "project-tracker",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "adguard-home",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "app-updater",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "services-manager",
-          "status": "Running",
-          "paused": false
-        },
         {
           "name": "atvloadly",
           "status": "Running",
@@ -241,6 +171,76 @@
           "name": "bds-payroll",
           "status": "Running",
           "paused": false
+        },
+        {
+          "name": "gatekeeper",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "yuvomi",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "pocketbase",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "joolzapp",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "diner-bell",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "newsroom",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "tailscale",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "dicom-server",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "bds-whatsapp-gateway",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "theme-editor",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "project-tracker",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "adguard-home",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "app-updater",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "services-manager",
+          "status": "Running",
+          "paused": false
         }
       ],
       "wanted": [],
@@ -255,7 +255,7 @@
     },
     "summary": {
       "containers": 46,
-      "running": 45,
+      "running": 46,
       "problems": []
     },
     "services": [
@@ -397,7 +397,7 @@
             "name": "joolay-bds-database_web_1",
             "image": "ghcr.io/joolay/bds-database:0.25.0",
             "state": "running",
-            "status": "Up 34 seconds (healthy)",
+            "status": "Up About a minute (healthy)",
             "policy": "on-failure",
             "self": false
           }
@@ -480,9 +480,9 @@
         "kind": "docker",
         "id": "joolay-dicom-server",
         "name": "joolay-dicom-server",
-        "state": "stopped",
+        "state": "running",
         "busy": false,
-        "on": false,
+        "on": true,
         "autoStart": null,
         "policy": "on-failure",
         "pinned": null,
@@ -492,8 +492,8 @@
             "id": "8e8383bd45a7",
             "name": "joolay-dicom-server_web_1",
             "image": "ghcr.io/joolay/dicom-server:1.8.0",
-            "state": "created",
-            "status": "Created",
+            "state": "running",
+            "status": "Up 57 seconds (healthy)",
             "policy": "on-failure",
             "self": false
           },
@@ -501,8 +501,8 @@
             "id": "17dcf7a5fa73",
             "name": "joolay-dicom-server_orthanc_1",
             "image": "orthancteam/orthanc:26.11.1",
-            "state": "created",
-            "status": "Created",
+            "state": "running",
+            "status": "Up About a minute",
             "policy": "on-failure",
             "self": false
           }
@@ -1324,13 +1324,13 @@
         "id": "8e8383bd45a7",
         "name": "joolay-dicom-server_web_1",
         "image": "ghcr.io/joolay/dicom-server:1.8.0",
-        "state": "created",
-        "status": "Created",
+        "state": "running",
+        "status": "Up 58 seconds (healthy)",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
         "oomKilled": false,
-        "health": "starting",
+        "health": "healthy",
         "startedAt": "2026-12-18T10:48:52.472413967Z",
         "finishedAt": "0001-01-01T00:00:00Z",
         "error": "",
@@ -1341,7 +1341,7 @@
         "name": "joolay-dicom-server_orthanc_1",
         "image": "orthancteam/orthanc:26.11.1",
         "state": "running",
-        "status": "Up 1 second",
+        "status": "Up About a minute",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
@@ -1356,7 +1356,7 @@
         "name": "joolay-bds-database_web_1",
         "image": "ghcr.io/joolay/bds-database:0.25.0",
         "state": "running",
-        "status": "Up 36 seconds (healthy)",
+        "status": "Up About a minute (healthy)",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
