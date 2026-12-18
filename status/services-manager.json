@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-12-18T11:09:50.534Z",
-  "changedAt": "2026-12-18T11:09:50.534Z",
-  "rev": 35547,
-  "sig": "aafe20ca45516386f9c77db2a4bc78c26c34871bafa5a5130539a19e8daf9d0b",
+  "at": "2026-12-18T11:10:50.548Z",
+  "changedAt": "2026-12-18T11:10:50.548Z",
+  "rev": 35548,
+  "sig": "1de5fc1ab40ed0fd19df4737f6ffb36d419548a743eeb69c2e89279f1cd6c036",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1797592177442,
+      "at": 1797592237450,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,21 +37,6 @@
         "created": ""
       },
       "proxies": [
-        {
-          "name": "webcheck",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "home-assistant",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "bds-payroll",
-          "status": "Running",
-          "paused": false
-        },
         {
           "name": "gatekeeper",
           "status": "Running",
@@ -241,6 +226,21 @@
           "name": "cctv",
           "status": "Running",
           "paused": false
+        },
+        {
+          "name": "webcheck",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "home-assistant",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "bds-payroll",
+          "status": "Running",
+          "paused": false
         }
       ],
       "wanted": [],
@@ -397,7 +397,7 @@
             "name": "joolay-bds-database_web_1",
             "image": "ghcr.io/joolay/bds-database:0.25.1",
             "state": "running",
-            "status": "Up 6 minutes (healthy)",
+            "status": "Up 7 minutes (healthy)",
             "policy": "on-failure",
             "self": false
           }
@@ -493,7 +493,7 @@
             "name": "joolay-dicom-server_web_1",
             "image": "ghcr.io/joolay/dicom-server:1.8.0",
             "state": "running",
-            "status": "Up 20 minutes (healthy)",
+            "status": "Up 21 minutes (healthy)",
             "policy": "on-failure",
             "self": false
           },
@@ -502,7 +502,7 @@
             "name": "joolay-dicom-server_orthanc_1",
             "image": "orthancteam/orthanc:26.11.1",
             "state": "running",
-            "status": "Up 21 minutes",
+            "status": "Up 22 minutes",
             "policy": "on-failure",
             "self": false
           }
@@ -1325,7 +1325,7 @@
         "name": "joolay-bds-database_web_1",
         "image": "ghcr.io/joolay/bds-database:0.25.1",
         "state": "running",
-        "status": "Up 6 minutes (healthy)",
+        "status": "Up 7 minutes (healthy)",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
@@ -1341,7 +1341,7 @@
         "name": "joolay-dicom-server_web_1",
         "image": "ghcr.io/joolay/dicom-server:1.8.0",
         "state": "running",
-        "status": "Up 20 minutes (healthy)",
+        "status": "Up 21 minutes (healthy)",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
@@ -1357,7 +1357,7 @@
         "name": "joolay-dicom-server_orthanc_1",
         "image": "orthancteam/orthanc:26.11.1",
         "state": "running",
-        "status": "Up 21 minutes",
+        "status": "Up 22 minutes",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
