@@ -1,9 +1,9 @@
 {
   "app": "app-updater",
-  "at": "2026-12-18T10:48:54.085Z",
-  "changedAt": "2026-12-18T10:48:54.085Z",
-  "rev": 11141,
-  "sig": "fa269b9818f63f9b79080baca86e2708a912cad3bc1fab9a3b1d4eae28844300",
+  "at": "2026-12-18T10:49:24.087Z",
+  "changedAt": "2026-12-18T10:49:24.087Z",
+  "rev": 11142,
+  "sig": "d7c24ba3be1db007a72e17acf4b006782b54eb88cbf70fa46c070bf4ea48f316",
   "seenClaude": 0,
   "data": {
     "version": "1.11.0",
@@ -64,35 +64,6 @@
         "progress": null,
         "detectedAt": 1797579772189,
         "result": null,
-        "waiting": false
-      },
-      {
-        "id": "joolay-dicom-server",
-        "name": "DICOM Server",
-        "version": "1.7.0",
-        "latest": "1.8.0",
-        "update": true,
-        "state": "ready",
-        "store": {
-          "id": "joolzapp",
-          "name": "JoolzApp",
-          "raw": "joolay"
-        },
-        "mode": "immediate",
-        "hidden": false,
-        "busy": true,
-        "progress": {
-          "phase": "updating",
-          "since": 1797590896584,
-          "pct": 99
-        },
-        "detectedAt": 1797590878449,
-        "result": {
-          "ok": true,
-          "at": 1797442135704,
-          "from": "1.6.0",
-          "to": "1.7.0"
-        },
         "waiting": false
       },
       {
@@ -215,6 +186,31 @@
         "progress": null,
         "detectedAt": null,
         "result": null,
+        "waiting": false
+      },
+      {
+        "id": "joolay-dicom-server",
+        "name": "DICOM Server",
+        "version": "1.8.0",
+        "latest": "1.8.0",
+        "update": false,
+        "state": "ready",
+        "store": {
+          "id": "joolzapp",
+          "name": "JoolzApp",
+          "raw": "joolay"
+        },
+        "mode": "immediate",
+        "hidden": false,
+        "busy": false,
+        "progress": null,
+        "detectedAt": null,
+        "result": {
+          "ok": true,
+          "at": 1797590934394,
+          "from": "1.7.0",
+          "to": "1.8.0"
+        },
         "waiting": false
       },
       {
@@ -885,16 +881,16 @@
         }
       ],
       "error": null,
-      "at": 1797590818112
+      "at": 1797590950395
     },
     "check": {
-      "at": 1797590896583,
+      "at": 1797590950539,
       "error": null,
       "registryProc": "appStore.registry",
       "registryCount": 466
     },
     "repo": {
-      "at": 1797590818099,
+      "at": 1797590950386,
       "error": null,
       "pending": []
     },
@@ -906,6 +902,12 @@
       "removed": false
     },
     "log": [
+      {
+        "t": 1797590934394,
+        "level": "ok",
+        "appId": "joolay-dicom-server",
+        "message": "DICOM Server updated to 1.8.0 (state: ready)"
+      },
       {
         "t": 1797590899076,
         "level": "info",
@@ -1259,12 +1261,6 @@
         "level": "info",
         "appId": "joolay-dicom-server",
         "message": "Updating DICOM Server (detected, updating straight away)…"
-      },
-      {
-        "t": 1797442100005,
-        "level": "ok",
-        "appId": "joolay-bds-database",
-        "message": "BDS Database updated to 0.18.0 (state: ready)"
       }
     ],
     "diagnose": [
