@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-12-18T00:17:13.821Z",
-  "changedAt": "2026-12-18T00:17:13.821Z",
-  "rev": 34913,
-  "sig": "30ee2e0de2925966745bbe529687dd2e79f5bf0d7e5737e9e65f7a613bcca437",
+  "at": "2026-12-18T00:18:13.846Z",
+  "changedAt": "2026-12-18T00:18:13.846Z",
+  "rev": 34914,
+  "sig": "129074c4c1eb9e9366a1cbce3ca457e0da02afc76fe6300ad96e8590d7addb4c",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1797553019973,
+      "at": 1797553079978,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,6 +37,66 @@
         "created": ""
       },
       "proxies": [
+        {
+          "name": "portaladmin",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "paperclip",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "anything-llm",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "joolztv",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "jab",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "gym-guru",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "neighbourhood-watch",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "open-webui",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "wallos",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "joolzjamz",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "whatsapp-triage",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "murmur",
+          "status": "Running",
+          "paused": false
+        },
         {
           "name": "port-master",
           "status": "Running",
@@ -176,66 +236,6 @@
           "name": "tv-remote",
           "status": "Running",
           "paused": false
-        },
-        {
-          "name": "portaladmin",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "paperclip",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "anything-llm",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "joolztv",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "jab",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "gym-guru",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "neighbourhood-watch",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "open-webui",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "wallos",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "joolzjamz",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "whatsapp-triage",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "murmur",
-          "status": "Running",
-          "paused": false
         }
       ],
       "wanted": [],
@@ -249,8 +249,8 @@
       }
     },
     "summary": {
-      "containers": 45,
-      "running": 45,
+      "containers": 44,
+      "running": 44,
       "problems": []
     },
     "services": [
@@ -1050,30 +1050,6 @@
         ]
       },
       {
-        "key": "docker:open-webui",
-        "kind": "docker",
-        "id": "open-webui",
-        "name": "open-webui",
-        "state": "running",
-        "busy": false,
-        "on": true,
-        "autoStart": null,
-        "policy": "on-failure",
-        "pinned": null,
-        "protected": false,
-        "containers": [
-          {
-            "id": "fe1045709e37",
-            "name": "open-webui_web_1",
-            "image": "ghcr.io/open-webui/open-webui:v0.14.0@sha256:[hidden]",
-            "state": "running",
-            "status": "Up 2 days (healthy)",
-            "policy": "on-failure",
-            "self": false
-          }
-        ]
-      },
-      {
         "key": "docker:openclaw",
         "kind": "docker",
         "id": "openclaw",
@@ -1411,22 +1387,6 @@
         "oomKilled": false,
         "health": "healthy",
         "startedAt": "2026-12-15T20:10:27.074518625Z",
-        "finishedAt": "0001-01-01T00:00:00Z",
-        "error": "",
-        "problem": false
-      },
-      {
-        "id": "fe1045709e37",
-        "name": "open-webui_web_1",
-        "image": "ghcr.io/open-webui/open-webui:v0.14.0@sha256:[hidden]",
-        "state": "running",
-        "status": "Up 2 days (healthy)",
-        "restartPolicy": "on-failure",
-        "restarts": 0,
-        "exitCode": 0,
-        "oomKilled": false,
-        "health": "healthy",
-        "startedAt": "2026-12-15T18:04:24.266303184Z",
         "finishedAt": "0001-01-01T00:00:00Z",
         "error": "",
         "problem": false
