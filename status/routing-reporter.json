@@ -1,9 +1,9 @@
 {
   "app": "routing-reporter",
-  "at": "2026-12-18T01:11:49.017Z",
-  "changedAt": "2026-12-18T01:11:49.017Z",
-  "rev": 34009,
-  "sig": "8aea4eac5e35abb843c4b7834f29d2c8aabe95864708067e9970eecbfbbc1144",
+  "at": "2026-12-18T01:12:49.017Z",
+  "changedAt": "2026-12-18T01:12:49.017Z",
+  "rev": 34010,
+  "sig": "ef21df43d3b0dfdfa346adf22038a5377bda484b61c77c92a258e3f8f2e74285",
   "seenClaude": 0,
   "data": {
     "tsdproxy": {
@@ -17,6 +17,62 @@
       "pausedByPortMaster": [],
       "writeError": "",
       "proxies": [
+        {
+          "name": "listify",
+          "status": "Running"
+        },
+        {
+          "name": "tv-remote",
+          "status": "Running"
+        },
+        {
+          "name": "portaladmin",
+          "status": "Running"
+        },
+        {
+          "name": "paperclip",
+          "status": "Running"
+        },
+        {
+          "name": "anything-llm",
+          "status": "Running"
+        },
+        {
+          "name": "joolztv",
+          "status": "Running"
+        },
+        {
+          "name": "jab",
+          "status": "Running"
+        },
+        {
+          "name": "gym-guru",
+          "status": "Running"
+        },
+        {
+          "name": "neighbourhood-watch",
+          "status": "Running"
+        },
+        {
+          "name": "open-webui",
+          "status": "Running"
+        },
+        {
+          "name": "wallos",
+          "status": "Running"
+        },
+        {
+          "name": "joolzjamz",
+          "status": "Running"
+        },
+        {
+          "name": "whatsapp-triage",
+          "status": "Running"
+        },
+        {
+          "name": "murmur",
+          "status": "Running"
+        },
         {
           "name": "port-master",
           "status": "Running"
@@ -119,62 +175,6 @@
         },
         {
           "name": "bds-database",
-          "status": "Running"
-        },
-        {
-          "name": "listify",
-          "status": "Running"
-        },
-        {
-          "name": "tv-remote",
-          "status": "Running"
-        },
-        {
-          "name": "portaladmin",
-          "status": "Running"
-        },
-        {
-          "name": "paperclip",
-          "status": "Running"
-        },
-        {
-          "name": "anything-llm",
-          "status": "Running"
-        },
-        {
-          "name": "joolztv",
-          "status": "Running"
-        },
-        {
-          "name": "jab",
-          "status": "Running"
-        },
-        {
-          "name": "gym-guru",
-          "status": "Running"
-        },
-        {
-          "name": "neighbourhood-watch",
-          "status": "Running"
-        },
-        {
-          "name": "open-webui",
-          "status": "Running"
-        },
-        {
-          "name": "wallos",
-          "status": "Running"
-        },
-        {
-          "name": "joolzjamz",
-          "status": "Running"
-        },
-        {
-          "name": "whatsapp-triage",
-          "status": "Running"
-        },
-        {
-          "name": "murmur",
           "status": "Running"
         }
       ]
@@ -417,31 +417,10 @@
       },
       {
         "app": "ollama",
-        "route": "lan",
-        "url": "http://host.docker.internal:11434/",
-        "error": "connection refused (nothing listening)",
-        "since": 1797556024879
-      },
-      {
-        "app": "ollama",
         "route": "local",
         "url": "http://umbrel.local:11434/",
         "error": "the .local name did not resolve (mDNS/Avahi), the IP address may still work",
         "since": 1797358251821
-      },
-      {
-        "app": "ollama",
-        "route": "tailscale",
-        "url": "http://100.118.10.62:11434/",
-        "error": "connection refused (nothing listening)",
-        "since": 1797556025137
-      },
-      {
-        "app": "ollama",
-        "route": "name",
-        "url": "https://ollama.macaw-chroma.ts.net/",
-        "error": "the app behind it is not answering (502)",
-        "since": 1797556025473
       },
       {
         "app": "open-webui",
@@ -2544,11 +2523,11 @@
           {
             "key": "lan",
             "url": "http://host.docker.internal:11434/",
-            "state": "down",
+            "state": "up",
             "ignored": false,
-            "status": 0,
-            "error": "connection refused (nothing listening)",
-            "since": 1797556024879
+            "status": 200,
+            "error": "",
+            "since": 1797556347165
           },
           {
             "key": "local",
@@ -2562,20 +2541,20 @@
           {
             "key": "tailscale",
             "url": "http://100.118.10.62:11434/",
-            "state": "down",
+            "state": "up",
             "ignored": false,
-            "status": 0,
-            "error": "connection refused (nothing listening)",
-            "since": 1797556025137
+            "status": 200,
+            "error": "",
+            "since": 1797556347399
           },
           {
             "key": "name",
             "url": "https://ollama.macaw-chroma.ts.net/",
-            "state": "down",
+            "state": "up",
             "ignored": false,
-            "status": 502,
-            "error": "the app behind it is not answering (502)",
-            "since": 1797556025473
+            "status": 200,
+            "error": "",
+            "since": 1797556347736
           }
         ]
       },
@@ -2630,7 +2609,7 @@
       {
         "id": "openclaw",
         "name": "OpenClaw",
-        "version": "2026.12.7",
+        "version": "2026.12.13",
         "joolzapp": false,
         "portal": "off",
         "port": 18789,
