@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-12-18T14:07:50.885Z",
-  "changedAt": "2026-12-18T14:07:50.885Z",
-  "rev": 35722,
-  "sig": "843a5dbf20274b007deb2639eeb5fba4055e6867e725c9c1bfd9519539e4dd11",
+  "at": "2026-12-18T14:08:50.902Z",
+  "changedAt": "2026-12-18T14:08:50.902Z",
+  "rev": 35723,
+  "sig": "db71ab64f26dfc1e4c02fe724b564eec103827d26d4f5cf9049019fc7be55fe1",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1797602858326,
+      "at": 1797602918336,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,6 +37,81 @@
         "created": ""
       },
       "proxies": [
+        {
+          "name": "cctv",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "webcheck",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "home-assistant",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "bds-payroll",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "gatekeeper",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "yuvomi",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "pocketbase",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "joolzapp",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "diner-bell",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "newsroom",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "tailscale",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "dicom-server",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "bds-whatsapp-gateway",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "theme-editor",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "project-tracker",
+          "status": "Running",
+          "paused": false
+        },
         {
           "name": "adguard-home",
           "status": "Running",
@@ -164,81 +239,6 @@
         },
         {
           "name": "port-master",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "cctv",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "webcheck",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "home-assistant",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "bds-payroll",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "gatekeeper",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "yuvomi",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "pocketbase",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "joolzapp",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "diner-bell",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "newsroom",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "tailscale",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "dicom-server",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "bds-whatsapp-gateway",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "theme-editor",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "project-tracker",
           "status": "Running",
           "paused": false
         }
@@ -445,7 +445,7 @@
             "name": "joolay-bds-whatsapp-gateway_web_1",
             "image": "ghcr.io/joolay/bds-whatsapp-gateway:1.1.0",
             "state": "running",
-            "status": "Up 2 minutes (healthy)",
+            "status": "Up 3 minutes (healthy)",
             "policy": "on-failure",
             "self": false
           }
@@ -1039,7 +1039,7 @@
             "name": "murmur_hermes_1",
             "image": "ghcr.io/getumbrel/hermes-agent-umbrel:v1.0.2-1@sha256:[hidden]",
             "state": "running",
-            "status": "Up 2 minutes",
+            "status": "Up 3 minutes",
             "policy": "on-failure",
             "self": false
           },
@@ -1048,7 +1048,7 @@
             "name": "murmur_web_1",
             "image": "ghcr.io/getumbrel/murmur:v0.22.1@sha256:[hidden]",
             "state": "running",
-            "status": "Up 2 minutes (healthy)",
+            "status": "Up 3 minutes (healthy)",
             "policy": "on-failure",
             "self": false
           }
@@ -1325,7 +1325,7 @@
         "name": "murmur_hermes_1",
         "image": "ghcr.io/getumbrel/hermes-agent-umbrel:v1.0.2-1@sha256:[hidden]",
         "state": "running",
-        "status": "Up 2 minutes",
+        "status": "Up 3 minutes",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
@@ -1340,7 +1340,7 @@
         "name": "murmur_web_1",
         "image": "ghcr.io/getumbrel/murmur:v0.22.1@sha256:[hidden]",
         "state": "running",
-        "status": "Up 2 minutes (healthy)",
+        "status": "Up 3 minutes (healthy)",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
@@ -1356,7 +1356,7 @@
         "name": "joolay-bds-whatsapp-gateway_web_1",
         "image": "ghcr.io/joolay/bds-whatsapp-gateway:1.1.0",
         "state": "running",
-        "status": "Up 2 minutes (healthy)",
+        "status": "Up 3 minutes (healthy)",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
