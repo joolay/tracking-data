@@ -1,9 +1,9 @@
 {
   "app": "app-updater",
-  "at": "2026-12-18T01:00:19.889Z",
-  "changedAt": "2026-12-18T01:00:19.889Z",
-  "rev": 11121,
-  "sig": "b8e296f195629ddf6c2fcd51125634a119cd0c171433092c8474225d6b7a34ba",
+  "at": "2026-12-18T01:01:19.889Z",
+  "changedAt": "2026-12-18T01:01:19.889Z",
+  "rev": 11122,
+  "sig": "b4358c3a2d1fe93e98932fa3759b46cd9557c3200bffe88541bcf85feea743bc",
   "seenClaude": 0,
   "data": {
     "version": "1.11.0",
@@ -59,8 +59,12 @@
         },
         "mode": "nightly",
         "hidden": false,
-        "busy": false,
-        "progress": null,
+        "busy": true,
+        "progress": {
+          "phase": "updating",
+          "since": 1797555625428,
+          "pct": 78
+        },
         "detectedAt": 1797553062659,
         "result": null,
         "waiting": false
@@ -837,7 +841,7 @@
       "at": 1797555565119
     },
     "check": {
-      "at": 1797555565248,
+      "at": 1797555625426,
       "error": null,
       "registryProc": "appStore.registry",
       "registryCount": 464
@@ -855,6 +859,12 @@
       "removed": false
     },
     "log": [
+      {
+        "t": 1797555625428,
+        "level": "info",
+        "appId": "ollama",
+        "message": "Updating Ollama (nightly window)…"
+      },
       {
         "t": 1797553263519,
         "level": "info",
@@ -1208,12 +1218,6 @@
         "level": "ok",
         "appId": "joolay-bds-database",
         "message": "BDS Database updated to 0.15.0 (state: ready)"
-      },
-      {
-        "t": 1797419274106,
-        "level": "info",
-        "appId": "joolay-bds-database",
-        "message": "Updating BDS Database (detected, updating straight away)…"
       }
     ],
     "diagnose": [
