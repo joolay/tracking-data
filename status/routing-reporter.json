@@ -1,9 +1,9 @@
 {
   "app": "routing-reporter",
-  "at": "2026-12-18T07:27:52.152Z",
-  "changedAt": "2026-12-18T07:27:52.152Z",
-  "rev": 34365,
-  "sig": "94da8d8bdc71db02cccdafc11bac034da3f3881501b7bb4d3d2df44463c50b57",
+  "at": "2026-12-18T07:28:52.171Z",
+  "changedAt": "2026-12-18T07:28:52.171Z",
+  "rev": 34366,
+  "sig": "46154bfeff2a84e14a0a303f90b8c32348ecee3e9258c48fab26e827181c9a63",
   "seenClaude": 0,
   "data": {
     "tsdproxy": {
@@ -17,6 +17,10 @@
       "pausedByPortMaster": [],
       "writeError": "",
       "proxies": [
+        {
+          "name": "bds-payroll",
+          "status": "Running"
+        },
         {
           "name": "gatekeeper",
           "status": "Running"
@@ -47,6 +51,10 @@
         },
         {
           "name": "dicom-server",
+          "status": "Running"
+        },
+        {
+          "name": "bds-whatsapp-gateway",
           "status": "Running"
         },
         {
@@ -172,17 +180,13 @@
         {
           "name": "home-assistant",
           "status": "Running"
-        },
-        {
-          "name": "bds-payroll",
-          "status": "Running"
         }
       ]
     },
     "names": {
       "auto": true,
       "keptByPortMaster": 40,
-      "withoutName": 1,
+      "withoutName": 0,
       "problems": [],
       "lastError": "",
       "note": "",
@@ -246,6 +250,13 @@
         "url": "http://umbrel.local:3937/",
         "error": "the .local name did not resolve (mDNS/Avahi), the IP address may still work",
         "since": 1797358241252
+      },
+      {
+        "app": "joolay-bds-whatsapp-gateway",
+        "route": "local",
+        "url": "http://umbrel.local:3949/",
+        "error": "the .local name did not resolve (mDNS/Avahi), the IP address may still work",
+        "since": 1797578877086
       },
       {
         "app": "joolay-cctv",
@@ -883,7 +894,7 @@
         "app": "joolay-bds-whatsapp-gateway",
         "name": "BDS WhatsApp Gateway",
         "kind": "app",
-        "state": "checking"
+        "state": "down"
       },
       {
         "port": 4242,
@@ -1333,34 +1344,43 @@
         "portal": "locked",
         "port": 3949,
         "hostPorts": [],
-        "published": "",
+        "published": "tailnet",
         "routes": [
           {
             "key": "lan",
             "url": "http://host.docker.internal:3949/",
-            "state": "checking",
+            "state": "up",
             "ignored": false,
-            "status": 0,
-            "error": "connection refused (nothing listening)",
-            "since": 1797578852983
+            "status": 302,
+            "error": "",
+            "since": 1797578874581
           },
           {
             "key": "local",
             "url": "http://umbrel.local:3949/",
-            "state": "checking",
+            "state": "down",
             "ignored": false,
             "status": 0,
             "error": "the .local name did not resolve (mDNS/Avahi), the IP address may still work",
-            "since": 1797578855485
+            "since": 1797578877086
           },
           {
             "key": "tailscale",
             "url": "http://100.118.10.62:3949/",
+            "state": "up",
+            "ignored": false,
+            "status": 302,
+            "error": "",
+            "since": 1797578874586
+          },
+          {
+            "key": "name",
+            "url": "https://bds-whatsapp-gateway.macaw-chroma.ts.net/",
             "state": "checking",
             "ignored": false,
             "status": 0,
-            "error": "connection refused (nothing listening)",
-            "since": 1797578852986
+            "error": "timed out",
+            "since": 1797578895899
           }
         ]
       },
