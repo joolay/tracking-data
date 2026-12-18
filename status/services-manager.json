@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-12-18T17:39:51.273Z",
-  "changedAt": "2026-12-18T17:39:51.273Z",
-  "rev": 35929,
-  "sig": "d25669a204f221e06f4beb75b88b40adc0280b841aa981a1d80ca46bddca6335",
+  "at": "2026-12-18T17:40:51.277Z",
+  "changedAt": "2026-12-18T17:40:51.277Z",
+  "rev": 35930,
+  "sig": "be33456367e03acf69b0d760a6ed07fe7369e073986a13829036548fa7e710c5",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1797615579901,
+      "at": 1797615639906,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,6 +37,21 @@
         "created": ""
       },
       "proxies": [
+        {
+          "name": "tailscale",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "dicom-server",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "bds-whatsapp-gateway",
+          "status": "Running",
+          "paused": false
+        },
         {
           "name": "theme-editor",
           "status": "Running",
@@ -224,21 +239,6 @@
         },
         {
           "name": "newsroom",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "tailscale",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "dicom-server",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "bds-whatsapp-gateway",
           "status": "Running",
           "paused": false
         }
@@ -1120,7 +1120,7 @@
             "name": "openclaw_gateway_1",
             "image": "ghcr.io/getumbrel/openclaw-umbrel:2026.12.13@sha256:[hidden]",
             "state": "running",
-            "status": "Up 16 hours",
+            "status": "Up 17 hours",
             "policy": "on-failure",
             "self": false
           }
@@ -1419,7 +1419,7 @@
         "name": "openclaw_gateway_1",
         "image": "ghcr.io/getumbrel/openclaw-umbrel:2026.12.13@sha256:[hidden]",
         "state": "running",
-        "status": "Up 16 hours",
+        "status": "Up 17 hours",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
