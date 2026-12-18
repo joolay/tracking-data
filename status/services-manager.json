@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-12-18T01:06:49.215Z",
-  "changedAt": "2026-12-18T01:06:49.215Z",
-  "rev": 34962,
-  "sig": "911520f684f81ff63b3c953247823d24ac58a806c57670723c94fd64bb9153e2",
+  "at": "2026-12-18T01:07:49.054Z",
+  "changedAt": "2026-12-18T01:07:49.054Z",
+  "rev": 34963,
+  "sig": "d96402e5572763f5a3539676ea15e9e240e08abcf53e04e3f08bf2a7b96781e0",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1797556008973,
+      "at": 1797556068982,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,51 +37,6 @@
         "created": ""
       },
       "proxies": [
-        {
-          "name": "bds-payroll",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "gatekeeper",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "yuvomi",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "pocketbase",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "joolzapp",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "diner-bell",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "newsroom",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "tailscale",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "dicom-server",
-          "status": "Running",
-          "paused": false
-        },
         {
           "name": "theme-editor",
           "status": "Running",
@@ -236,6 +191,51 @@
           "name": "home-assistant",
           "status": "Running",
           "paused": false
+        },
+        {
+          "name": "bds-payroll",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "gatekeeper",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "yuvomi",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "pocketbase",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "joolzapp",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "diner-bell",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "newsroom",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "tailscale",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "dicom-server",
+          "status": "Running",
+          "paused": false
         }
       ],
       "wanted": [],
@@ -249,8 +249,8 @@
       }
     },
     "summary": {
-      "containers": 44,
-      "running": 44,
+      "containers": 45,
+      "running": 45,
       "problems": []
     },
     "services": [
@@ -1026,6 +1026,30 @@
         ]
       },
       {
+        "key": "docker:ollama",
+        "kind": "docker",
+        "id": "ollama",
+        "name": "ollama",
+        "state": "running",
+        "busy": false,
+        "on": true,
+        "autoStart": null,
+        "policy": "on-failure",
+        "pinned": null,
+        "protected": false,
+        "containers": [
+          {
+            "id": "f5e263956874",
+            "name": "ollama_ollama_1",
+            "image": "ollama/ollama:0.40.23@sha256:[hidden]",
+            "state": "running",
+            "status": "Up 46 seconds",
+            "policy": "on-failure",
+            "self": false
+          }
+        ]
+      },
+      {
         "key": "docker:open-webui",
         "kind": "docker",
         "id": "open-webui",
@@ -1043,7 +1067,7 @@
             "name": "open-webui_web_1",
             "image": "ghcr.io/open-webui/open-webui:v0.14.1@sha256:[hidden]",
             "state": "running",
-            "status": "Up 45 minutes (healthy)",
+            "status": "Up 46 minutes (healthy)",
             "policy": "on-failure",
             "self": false
           }
@@ -1268,11 +1292,26 @@
     ],
     "containers": [
       {
+        "id": "f5e263956874",
+        "name": "ollama_ollama_1",
+        "image": "ollama/ollama:0.40.23@sha256:[hidden]",
+        "state": "running",
+        "status": "Up 46 seconds",
+        "restartPolicy": "on-failure",
+        "restarts": 0,
+        "exitCode": 0,
+        "oomKilled": false,
+        "startedAt": "2026-12-18T01:07:02.693459715Z",
+        "finishedAt": "0001-01-01T00:00:00Z",
+        "error": "",
+        "problem": false
+      },
+      {
         "id": "cafe9ccde7f1",
         "name": "open-webui_web_1",
         "image": "ghcr.io/open-webui/open-webui:v0.14.1@sha256:[hidden]",
         "state": "running",
-        "status": "Up 45 minutes (healthy)",
+        "status": "Up 46 minutes (healthy)",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
