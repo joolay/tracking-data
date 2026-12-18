@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-12-18T02:39:49.395Z",
-  "changedAt": "2026-12-18T02:39:49.395Z",
-  "rev": 35050,
-  "sig": "ea335d6f21948ab44d462b7431a11a4eb18187909126ef78626bafc4d5b55481",
+  "at": "2026-12-18T02:40:49.401Z",
+  "changedAt": "2026-12-18T02:40:49.401Z",
+  "rev": 35051,
+  "sig": "26db025c68cb12f71e07d932974cdfb68ebc4d42c5b46cdecf24ba085c4d3ed8",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1797561574616,
+      "at": 1797561634619,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,6 +37,11 @@
         "created": ""
       },
       "proxies": [
+        {
+          "name": "port-master",
+          "status": "Running",
+          "paused": false
+        },
         {
           "name": "cctv",
           "status": "Running",
@@ -229,11 +234,6 @@
         },
         {
           "name": "murmur",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "port-master",
           "status": "Running",
           "paused": false
         }
@@ -1091,7 +1091,7 @@
             "name": "openclaw_gateway_1",
             "image": "ghcr.io/getumbrel/openclaw-umbrel:2026.12.13@sha256:[hidden]",
             "state": "running",
-            "status": "Up About an hour",
+            "status": "Up 2 hours",
             "policy": "on-failure",
             "self": false
           }
@@ -1296,7 +1296,7 @@
         "name": "openclaw_gateway_1",
         "image": "ghcr.io/getumbrel/openclaw-umbrel:2026.12.13@sha256:[hidden]",
         "state": "running",
-        "status": "Up About an hour",
+        "status": "Up 2 hours",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
