@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-12-18T07:42:50.149Z",
-  "changedAt": "2026-12-18T07:42:50.149Z",
-  "rev": 35344,
-  "sig": "2dbd6a88bcf6bcf16096b4eee283c06f596766569572a00c2a8c6959930fe131",
+  "at": "2026-12-18T07:43:50.163Z",
+  "changedAt": "2026-12-18T07:43:50.163Z",
+  "rev": 35345,
+  "sig": "d181a820e0f8a4b1dd76060c52d310a160d3c030604cbbde44faa5e9f85d1868",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1797579756187,
+      "at": 1797579816193,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,6 +37,56 @@
         "created": ""
       },
       "proxies": [
+        {
+          "name": "gatekeeper",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "yuvomi",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "pocketbase",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "joolzapp",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "diner-bell",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "newsroom",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "tailscale",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "dicom-server",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "bds-whatsapp-gateway",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "theme-editor",
+          "status": "Running",
+          "paused": false
+        },
         {
           "name": "project-tracker",
           "status": "Running",
@@ -191,56 +241,6 @@
           "name": "bds-payroll",
           "status": "Running",
           "paused": false
-        },
-        {
-          "name": "gatekeeper",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "yuvomi",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "pocketbase",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "joolzapp",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "diner-bell",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "newsroom",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "tailscale",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "dicom-server",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "bds-whatsapp-gateway",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "theme-editor",
-          "status": "Running",
-          "paused": false
         }
       ],
       "wanted": [],
@@ -393,11 +393,11 @@
         "protected": false,
         "containers": [
           {
-            "id": "b9130a651a21",
+            "id": "803ea0324b69",
             "name": "joolay-bds-database_web_1",
-            "image": "ghcr.io/joolay/bds-database:0.22.0",
+            "image": "ghcr.io/joolay/bds-database:0.23.0",
             "state": "running",
-            "status": "Up 2 hours (healthy)",
+            "status": "Up 41 seconds (healthy)",
             "policy": "on-failure",
             "self": false
           }
@@ -445,7 +445,7 @@
             "name": "joolay-bds-whatsapp-gateway_web_1",
             "image": "ghcr.io/joolay/bds-whatsapp-gateway:1.0.0",
             "state": "running",
-            "status": "Up 15 minutes (healthy)",
+            "status": "Up 16 minutes (healthy)",
             "policy": "on-failure",
             "self": false
           }
@@ -1321,33 +1321,33 @@
     ],
     "containers": [
       {
+        "id": "803ea0324b69",
+        "name": "joolay-bds-database_web_1",
+        "image": "ghcr.io/joolay/bds-database:0.23.0",
+        "state": "running",
+        "status": "Up 41 seconds (healthy)",
+        "restartPolicy": "on-failure",
+        "restarts": 0,
+        "exitCode": 0,
+        "oomKilled": false,
+        "health": "healthy",
+        "startedAt": "2026-12-18T07:43:08.222321999Z",
+        "finishedAt": "0001-01-01T00:00:00Z",
+        "error": "",
+        "problem": false
+      },
+      {
         "id": "28d9bde797d6",
         "name": "joolay-bds-whatsapp-gateway_web_1",
         "image": "ghcr.io/joolay/bds-whatsapp-gateway:1.0.0",
         "state": "running",
-        "status": "Up 15 minutes (healthy)",
+        "status": "Up 16 minutes (healthy)",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
         "oomKilled": false,
         "health": "healthy",
         "startedAt": "2026-12-18T07:27:34.835419713Z",
-        "finishedAt": "0001-01-01T00:00:00Z",
-        "error": "",
-        "problem": false
-      },
-      {
-        "id": "b9130a651a21",
-        "name": "joolay-bds-database_web_1",
-        "image": "ghcr.io/joolay/bds-database:0.22.0",
-        "state": "running",
-        "status": "Up 2 hours (healthy)",
-        "restartPolicy": "on-failure",
-        "restarts": 0,
-        "exitCode": 0,
-        "oomKilled": false,
-        "health": "healthy",
-        "startedAt": "2026-12-18T06:07:37.167745882Z",
         "finishedAt": "0001-01-01T00:00:00Z",
         "error": "",
         "problem": false
