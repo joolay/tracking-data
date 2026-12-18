@@ -1,9 +1,9 @@
 {
   "app": "app-updater",
-  "at": "2026-12-18T00:04:19.352Z",
-  "changedAt": "2026-12-17T16:33:56.043Z",
-  "rev": 11115,
-  "sig": "061c66330a6a866e9a6fcc72255315fa45dc700db8c5cb99a34f3e0e014506bf",
+  "at": "2026-12-18T00:18:19.612Z",
+  "changedAt": "2026-12-18T00:18:19.612Z",
+  "rev": 11116,
+  "sig": "7a3d8fe17527dd2103dd84ac6bde7048ab7d2a08adc1e80d07072296e9b93931",
   "seenClaude": 0,
   "data": {
     "version": "1.11.0",
@@ -46,6 +46,48 @@
       "retryAt": null
     },
     "apps": [
+      {
+        "id": "ollama",
+        "name": "Ollama",
+        "version": "0.40.22-patch.1",
+        "latest": "0.40.23",
+        "update": true,
+        "state": "ready",
+        "store": {
+          "id": "umbrel",
+          "name": "Umbrel"
+        },
+        "mode": "nightly",
+        "hidden": false,
+        "busy": false,
+        "progress": null,
+        "detectedAt": 1797553062659,
+        "result": null,
+        "waiting": true
+      },
+      {
+        "id": "open-webui",
+        "name": "Open WebUI",
+        "version": "0.14.0",
+        "latest": "0.14.1",
+        "update": true,
+        "state": "ready",
+        "store": {
+          "id": "umbrel",
+          "name": "Umbrel"
+        },
+        "mode": "immediate",
+        "hidden": false,
+        "busy": true,
+        "progress": {
+          "phase": "updating",
+          "since": 1797553062673,
+          "pct": 55
+        },
+        "detectedAt": 1797553062662,
+        "result": null,
+        "waiting": false
+      },
       {
         "id": "openclaw",
         "name": "OpenClaw",
@@ -511,44 +553,6 @@
         "waiting": false
       },
       {
-        "id": "ollama",
-        "name": "Ollama",
-        "version": "0.40.22-patch.1",
-        "latest": "0.40.22-patch.1",
-        "update": false,
-        "state": "ready",
-        "store": {
-          "id": "umbrel",
-          "name": "Umbrel"
-        },
-        "mode": "nightly",
-        "hidden": false,
-        "busy": false,
-        "progress": null,
-        "detectedAt": null,
-        "result": null,
-        "waiting": false
-      },
-      {
-        "id": "open-webui",
-        "name": "Open WebUI",
-        "version": "0.14.0",
-        "latest": "0.14.0",
-        "update": false,
-        "state": "ready",
-        "store": {
-          "id": "umbrel",
-          "name": "Umbrel"
-        },
-        "mode": "immediate",
-        "hidden": false,
-        "busy": false,
-        "progress": null,
-        "detectedAt": null,
-        "result": null,
-        "waiting": false
-      },
-      {
         "id": "paperclip",
         "name": "Paperclip",
         "version": "2026.1106.0",
@@ -829,16 +833,16 @@
       "waiting": {},
       "last": [],
       "error": null,
-      "at": 1797552214513
+      "at": 1797553002313
     },
     "check": {
-      "at": 1797552214631,
+      "at": 1797553062664,
       "error": null,
       "registryProc": "appStore.registry",
       "registryCount": 464
     },
     "repo": {
-      "at": 1797552154155,
+      "at": 1797553002299,
       "error": null,
       "pending": []
     },
@@ -850,6 +854,24 @@
       "removed": false
     },
     "log": [
+      {
+        "t": 1797553062673,
+        "level": "info",
+        "appId": "open-webui",
+        "message": "Updating Open WebUI (detected, updating straight away)…"
+      },
+      {
+        "t": 1797553062662,
+        "level": "info",
+        "appId": "open-webui",
+        "message": "Update available: Open WebUI 0.14.0 → 0.14.1"
+      },
+      {
+        "t": 1797553062660,
+        "level": "info",
+        "appId": "ollama",
+        "message": "Update available: Ollama 0.40.22-patch.1 → 0.40.23"
+      },
       {
         "t": 1797525201034,
         "level": "info",
@@ -1191,24 +1213,6 @@
         "level": "info",
         "appId": "joolay-bds-database",
         "message": "Update available: BDS Database 0.14.6 → 0.15.0"
-      },
-      {
-        "t": 1797415093373,
-        "level": "info",
-        "appId": null,
-        "message": "Status feed sent after updating DICOM Server (0 s)"
-      },
-      {
-        "t": 1797415093183,
-        "level": "ok",
-        "appId": "joolay-dicom-server",
-        "message": "DICOM Server updated to 1.3.0 (state: ready)"
-      },
-      {
-        "t": 1797415052290,
-        "level": "info",
-        "appId": "joolay-dicom-server",
-        "message": "Updating DICOM Server (detected, updating straight away)…"
       }
     ],
     "diagnose": [
