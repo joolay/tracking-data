@@ -1,9 +1,9 @@
 {
   "app": "app-updater",
-  "at": "2026-12-18T01:05:20.083Z",
-  "changedAt": "2026-12-18T01:05:20.083Z",
-  "rev": 11126,
-  "sig": "a23a94b9dcb9ef98f12fd2f24d15b997c5e16052c5172839d0c75a2850b052ec",
+  "at": "2026-12-18T01:07:05.454Z",
+  "changedAt": "2026-12-18T01:07:05.454Z",
+  "rev": 11127,
+  "sig": "baf79acea7b092191cdd6bbf6b16f6bf00ae20b66a129917061ab6662db5dc33",
   "seenClaude": 0,
   "data": {
     "version": "1.11.0",
@@ -46,29 +46,6 @@
       "retryAt": null
     },
     "apps": [
-      {
-        "id": "ollama",
-        "name": "Ollama",
-        "version": "0.40.22-patch.1",
-        "latest": "0.40.23",
-        "update": true,
-        "state": "ready",
-        "store": {
-          "id": "umbrel",
-          "name": "Umbrel"
-        },
-        "mode": "nightly",
-        "hidden": false,
-        "busy": true,
-        "progress": {
-          "phase": "updating",
-          "since": 1797555625428,
-          "pct": 99
-        },
-        "detectedAt": 1797553062659,
-        "result": null,
-        "waiting": false
-      },
       {
         "id": "openclaw",
         "name": "OpenClaw",
@@ -534,6 +511,34 @@
         "waiting": false
       },
       {
+        "id": "ollama",
+        "name": "Ollama",
+        "version": "0.40.23",
+        "latest": "0.40.23",
+        "update": false,
+        "state": "ready",
+        "store": {
+          "id": "umbrel",
+          "name": "Umbrel"
+        },
+        "mode": "nightly",
+        "hidden": false,
+        "busy": true,
+        "progress": {
+          "phase": "finishing",
+          "since": 1797555625428,
+          "pct": 99
+        },
+        "detectedAt": null,
+        "result": {
+          "ok": true,
+          "at": 1797556023928,
+          "from": "0.40.22-patch.1",
+          "to": "0.40.23"
+        },
+        "waiting": false
+      },
+      {
         "id": "open-webui",
         "name": "Open WebUI",
         "version": "0.14.1",
@@ -841,13 +846,13 @@
       "at": 1797555565119
     },
     "check": {
-      "at": 1797555625426,
+      "at": 1797556025449,
       "error": null,
       "registryProc": "appStore.registry",
       "registryCount": 464
     },
     "repo": {
-      "at": 1797555565106,
+      "at": 1797556025449,
       "error": null,
       "pending": []
     },
@@ -859,6 +864,18 @@
       "removed": false
     },
     "log": [
+      {
+        "t": 1797556023928,
+        "level": "ok",
+        "appId": "ollama",
+        "message": "Ollama updated to 0.40.23 (state: ready)"
+      },
+      {
+        "t": 1797556000102,
+        "level": "warn",
+        "appId": null,
+        "message": "Status feed: The operation was aborted due to timeout"
+      },
       {
         "t": 1797555625428,
         "level": "info",
@@ -1206,18 +1223,6 @@
         "level": "info",
         "appId": null,
         "message": "Status feed sent after updating BDS Database (0 s)"
-      },
-      {
-        "t": 1797419286400,
-        "level": "info",
-        "appId": "joolay-dicom-server",
-        "message": "Updating DICOM Server (detected, updating straight away)…"
-      },
-      {
-        "t": 1797419286246,
-        "level": "ok",
-        "appId": "joolay-bds-database",
-        "message": "BDS Database updated to 0.15.0 (state: ready)"
       }
     ],
     "diagnose": [
