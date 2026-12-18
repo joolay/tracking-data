@@ -1,9 +1,9 @@
 {
   "app": "routing-reporter",
-  "at": "2026-12-18T01:00:38.873Z",
-  "changedAt": "2026-12-18T01:00:38.873Z",
-  "rev": 33998,
-  "sig": "04113b1a2f36403560ba97dec0a2190611bfa569e0d3f223edd0a9caa8957873",
+  "at": "2026-12-18T01:01:38.867Z",
+  "changedAt": "2026-12-18T01:01:38.867Z",
+  "rev": 33999,
+  "sig": "fdd533a37dab02498521b9c098bed24ea33ae02e344fe5a4baaf30230ff057be",
   "seenClaude": 0,
   "data": {
     "tsdproxy": {
@@ -17,6 +17,30 @@
       "pausedByPortMaster": [],
       "writeError": "",
       "proxies": [
+        {
+          "name": "tv-remote",
+          "status": "Running"
+        },
+        {
+          "name": "portaladmin",
+          "status": "Running"
+        },
+        {
+          "name": "paperclip",
+          "status": "Running"
+        },
+        {
+          "name": "anything-llm",
+          "status": "Running"
+        },
+        {
+          "name": "joolztv",
+          "status": "Running"
+        },
+        {
+          "name": "jab",
+          "status": "Running"
+        },
         {
           "name": "gym-guru",
           "status": "Running"
@@ -151,30 +175,6 @@
         },
         {
           "name": "listify",
-          "status": "Running"
-        },
-        {
-          "name": "tv-remote",
-          "status": "Running"
-        },
-        {
-          "name": "portaladmin",
-          "status": "Running"
-        },
-        {
-          "name": "paperclip",
-          "status": "Running"
-        },
-        {
-          "name": "anything-llm",
-          "status": "Running"
-        },
-        {
-          "name": "joolztv",
-          "status": "Running"
-        },
-        {
-          "name": "jab",
           "status": "Running"
         }
       ]
@@ -2513,7 +2513,7 @@
       {
         "id": "ollama",
         "name": "Ollama",
-        "version": "0.40.22-patch.1",
+        "version": "0.40.23",
         "joolzapp": false,
         "portal": "off",
         "port": 11434,
@@ -2525,8 +2525,8 @@
             "url": "http://host.docker.internal:11434/",
             "state": "up",
             "ignored": false,
-            "status": 200,
-            "error": "",
+            "status": 0,
+            "error": "connection refused (nothing listening)",
             "since": 1797357952289
           },
           {
@@ -2543,8 +2543,8 @@
             "url": "http://100.118.10.62:11434/",
             "state": "up",
             "ignored": false,
-            "status": 200,
-            "error": "",
+            "status": 0,
+            "error": "connection refused (nothing listening)",
             "since": 1797357952524
           },
           {
@@ -2552,8 +2552,8 @@
             "url": "https://ollama.macaw-chroma.ts.net/",
             "state": "up",
             "ignored": false,
-            "status": 200,
-            "error": "",
+            "status": 502,
+            "error": "the app behind it is not answering (502)",
             "since": 1797357952754
           }
         ]
