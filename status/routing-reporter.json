@@ -1,9 +1,9 @@
 {
   "app": "routing-reporter",
-  "at": "2026-12-18T07:26:52.151Z",
-  "changedAt": "2026-12-18T07:26:52.151Z",
-  "rev": 34364,
-  "sig": "96f64429a8a7d126a8e725b26fc32dff9867ab2b8d59f95dc865c2596009d020",
+  "at": "2026-12-18T07:27:52.152Z",
+  "changedAt": "2026-12-18T07:27:52.152Z",
+  "rev": 34365,
+  "sig": "94da8d8bdc71db02cccdafc11bac034da3f3881501b7bb4d3d2df44463c50b57",
   "seenClaude": 0,
   "data": {
     "tsdproxy": {
@@ -17,26 +17,6 @@
       "pausedByPortMaster": [],
       "writeError": "",
       "proxies": [
-        {
-          "name": "port-master",
-          "status": "Running"
-        },
-        {
-          "name": "cctv",
-          "status": "Running"
-        },
-        {
-          "name": "webcheck",
-          "status": "Running"
-        },
-        {
-          "name": "home-assistant",
-          "status": "Running"
-        },
-        {
-          "name": "bds-payroll",
-          "status": "Running"
-        },
         {
           "name": "gatekeeper",
           "status": "Running"
@@ -176,13 +156,33 @@
         {
           "name": "murmur",
           "status": "Running"
+        },
+        {
+          "name": "port-master",
+          "status": "Running"
+        },
+        {
+          "name": "cctv",
+          "status": "Running"
+        },
+        {
+          "name": "webcheck",
+          "status": "Running"
+        },
+        {
+          "name": "home-assistant",
+          "status": "Running"
+        },
+        {
+          "name": "bds-payroll",
+          "status": "Running"
         }
       ]
     },
     "names": {
       "auto": true,
-      "keptByPortMaster": 39,
-      "withoutName": 0,
+      "keptByPortMaster": 40,
+      "withoutName": 1,
       "problems": [],
       "lastError": "",
       "note": "",
@@ -513,7 +513,7 @@
             "id": "joolay-dicom-server",
             "source": "joolzapp",
             "kind": "app",
-            "suggestedPort": 3949
+            "suggestedPort": 3950
           }
         ]
       },
@@ -877,6 +877,13 @@
         "name": "DICOM Server",
         "kind": "app",
         "state": "down"
+      },
+      {
+        "port": 3949,
+        "app": "joolay-bds-whatsapp-gateway",
+        "name": "BDS WhatsApp Gateway",
+        "kind": "app",
+        "state": "checking"
       },
       {
         "port": 4242,
@@ -1315,6 +1322,45 @@
             "status": 200,
             "error": "",
             "since": 1797357939392
+          }
+        ]
+      },
+      {
+        "id": "joolay-bds-whatsapp-gateway",
+        "name": "BDS WhatsApp Gateway",
+        "version": "1.0.0",
+        "joolzapp": true,
+        "portal": "locked",
+        "port": 3949,
+        "hostPorts": [],
+        "published": "",
+        "routes": [
+          {
+            "key": "lan",
+            "url": "http://host.docker.internal:3949/",
+            "state": "checking",
+            "ignored": false,
+            "status": 0,
+            "error": "connection refused (nothing listening)",
+            "since": 1797578852983
+          },
+          {
+            "key": "local",
+            "url": "http://umbrel.local:3949/",
+            "state": "checking",
+            "ignored": false,
+            "status": 0,
+            "error": "the .local name did not resolve (mDNS/Avahi), the IP address may still work",
+            "since": 1797578855485
+          },
+          {
+            "key": "tailscale",
+            "url": "http://100.118.10.62:3949/",
+            "state": "checking",
+            "ignored": false,
+            "status": 0,
+            "error": "connection refused (nothing listening)",
+            "since": 1797578852986
           }
         ]
       },
