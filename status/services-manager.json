@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-12-18T00:27:13.852Z",
-  "changedAt": "2026-12-18T00:27:13.852Z",
-  "rev": 34923,
-  "sig": "228ea742e79b0853c267bcabb80baf5ccfca2e2261760e61c1c53bd832dc2f5b",
+  "at": "2026-12-18T00:28:13.881Z",
+  "changedAt": "2026-12-18T00:28:13.881Z",
+  "rev": 34924,
+  "sig": "6680334478c46e5827013da3424cb0ae31729d0e2b58ebc691f5104a83d16375",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1797553620030,
+      "at": 1797553680039,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,6 +37,11 @@
         "created": ""
       },
       "proxies": [
+        {
+          "name": "app-updater",
+          "status": "Running",
+          "paused": false
+        },
         {
           "name": "services-manager",
           "status": "Running",
@@ -229,11 +234,6 @@
         },
         {
           "name": "adguard-home",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "app-updater",
           "status": "Running",
           "paused": false
         }
@@ -1067,7 +1067,7 @@
             "name": "open-webui_web_1",
             "image": "ghcr.io/open-webui/open-webui:v0.14.1@sha256:[hidden]",
             "state": "running",
-            "status": "Up 6 minutes (healthy)",
+            "status": "Up 7 minutes (healthy)",
             "policy": "on-failure",
             "self": false
           }
@@ -1296,7 +1296,7 @@
         "name": "open-webui_web_1",
         "image": "ghcr.io/open-webui/open-webui:v0.14.1@sha256:[hidden]",
         "state": "running",
-        "status": "Up 6 minutes (healthy)",
+        "status": "Up 7 minutes (healthy)",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
