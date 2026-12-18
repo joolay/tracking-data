@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-12-18T07:26:50.125Z",
-  "changedAt": "2026-12-18T07:26:50.125Z",
-  "rev": 35328,
-  "sig": "fda0b9e6081447aab7ba4a25a69f73239200f54d3a433458450cc72197a5792a",
+  "at": "2026-12-18T07:27:50.123Z",
+  "changedAt": "2026-12-18T07:27:50.123Z",
+  "rev": 35329,
+  "sig": "6635c40d52c43b29c0170bbc3bbf3c566f1bfaf985d1c07b15105f610bbd907d",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1797578796100,
+      "at": 1797578856106,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,46 +37,6 @@
         "created": ""
       },
       "proxies": [
-        {
-          "name": "theme-editor",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "project-tracker",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "adguard-home",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "app-updater",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "services-manager",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "atvloadly",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "ollama",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "kokoro",
-          "status": "Running",
-          "paused": false
-        },
         {
           "name": "kiosk-manager",
           "status": "Running",
@@ -236,6 +196,46 @@
           "name": "dicom-server",
           "status": "Running",
           "paused": false
+        },
+        {
+          "name": "theme-editor",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "project-tracker",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "adguard-home",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "app-updater",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "services-manager",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "atvloadly",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "ollama",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "kokoro",
+          "status": "Running",
+          "paused": false
         }
       ],
       "wanted": [],
@@ -249,8 +249,8 @@
       }
     },
     "summary": {
-      "containers": 45,
-      "running": 45,
+      "containers": 46,
+      "running": 46,
       "problems": []
     },
     "services": [
@@ -417,6 +417,30 @@
             "image": "ghcr.io/joolay/bds-payroll:1.2.0",
             "state": "running",
             "status": "Up 2 days (healthy)",
+            "policy": "on-failure",
+            "self": false
+          }
+        ]
+      },
+      {
+        "key": "docker:joolay-bds-whatsapp-gateway",
+        "kind": "docker",
+        "id": "joolay-bds-whatsapp-gateway",
+        "name": "joolay-bds-whatsapp-gateway",
+        "state": "running",
+        "busy": false,
+        "on": true,
+        "autoStart": null,
+        "policy": "on-failure",
+        "pinned": null,
+        "protected": false,
+        "containers": [
+          {
+            "id": "28d9bde797d6",
+            "name": "joolay-bds-whatsapp-gateway_web_1",
+            "image": "ghcr.io/joolay/bds-whatsapp-gateway:1.0.0",
+            "state": "running",
+            "status": "Up 15 seconds (health: starting)",
             "policy": "on-failure",
             "self": false
           }
@@ -1291,6 +1315,22 @@
       }
     ],
     "containers": [
+      {
+        "id": "28d9bde797d6",
+        "name": "joolay-bds-whatsapp-gateway_web_1",
+        "image": "ghcr.io/joolay/bds-whatsapp-gateway:1.0.0",
+        "state": "running",
+        "status": "Up 15 seconds (health: starting)",
+        "restartPolicy": "on-failure",
+        "restarts": 0,
+        "exitCode": 0,
+        "oomKilled": false,
+        "health": "starting",
+        "startedAt": "2026-12-18T07:27:34.835419713Z",
+        "finishedAt": "0001-01-01T00:00:00Z",
+        "error": "",
+        "problem": false
+      },
       {
         "id": "b9130a651a21",
         "name": "joolay-bds-database_web_1",
