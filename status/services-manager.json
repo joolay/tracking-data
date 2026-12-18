@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-12-18T14:04:50.876Z",
-  "changedAt": "2026-12-18T14:04:50.876Z",
-  "rev": 35719,
-  "sig": "9e1d08a591e4d465605bee382e77d6c6bb7b04881e4ce22aa390ced6f0aee28a",
+  "at": "2026-12-18T14:05:50.908Z",
+  "changedAt": "2026-12-18T14:05:50.908Z",
+  "rev": 35720,
+  "sig": "1ae88e8c749e0c0d40ab82f234482a83b6cf2b10627ab0ce8e999f66217571ef",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1797602678293,
+      "at": 1797602738302,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,61 +37,6 @@
         "created": ""
       },
       "proxies": [
-        {
-          "name": "app-updater",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "services-manager",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "atvloadly",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "ollama",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "kokoro",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "kiosk-manager",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "openclaw",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "shutterworth",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "jolly-grocer",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "bds-database",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "listify",
-          "status": "Running",
-          "paused": false
-        },
         {
           "name": "tv-remote",
           "status": "Running",
@@ -239,6 +184,61 @@
         },
         {
           "name": "adguard-home",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "app-updater",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "services-manager",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "atvloadly",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "ollama",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "kokoro",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "kiosk-manager",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "openclaw",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "shutterworth",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "jolly-grocer",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "bds-database",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "listify",
           "status": "Running",
           "paused": false
         }
@@ -441,11 +441,11 @@
         "protected": false,
         "containers": [
           {
-            "id": "28d9bde797d6",
+            "id": "26ce17d9be64",
             "name": "joolay-bds-whatsapp-gateway_web_1",
-            "image": "ghcr.io/joolay/bds-whatsapp-gateway:1.0.0",
+            "image": "ghcr.io/joolay/bds-whatsapp-gateway:1.1.0",
             "state": "running",
-            "status": "Up 7 hours (healthy)",
+            "status": "Up 29 seconds (healthy)",
             "policy": "on-failure",
             "self": false
           }
@@ -1035,20 +1035,20 @@
         "protected": false,
         "containers": [
           {
-            "id": "157fb3c165af",
+            "id": "b7ed6aa0682a",
             "name": "murmur_hermes_1",
             "image": "ghcr.io/getumbrel/hermes-agent-umbrel:v1.0.2-1@sha256:[hidden]",
             "state": "running",
-            "status": "Up 2 days",
+            "status": "Up 18 seconds",
             "policy": "on-failure",
             "self": false
           },
           {
-            "id": "a7f221e14ffa",
+            "id": "e8abf44bab7a",
             "name": "murmur_web_1",
-            "image": "ghcr.io/getumbrel/murmur:v0.22.0@sha256:[hidden]",
+            "image": "ghcr.io/getumbrel/murmur:v0.22.1@sha256:[hidden]",
             "state": "running",
-            "status": "Up 2 days (healthy)",
+            "status": "Up 18 seconds (healthy)",
             "policy": "on-failure",
             "self": false
           }
@@ -1321,6 +1321,53 @@
     ],
     "containers": [
       {
+        "id": "b7ed6aa0682a",
+        "name": "murmur_hermes_1",
+        "image": "ghcr.io/getumbrel/hermes-agent-umbrel:v1.0.2-1@sha256:[hidden]",
+        "state": "running",
+        "status": "Up 18 seconds",
+        "restartPolicy": "on-failure",
+        "restarts": 0,
+        "exitCode": 0,
+        "oomKilled": false,
+        "startedAt": "2026-12-18T14:05:32.666951353Z",
+        "finishedAt": "0001-01-01T00:00:00Z",
+        "error": "",
+        "problem": false
+      },
+      {
+        "id": "e8abf44bab7a",
+        "name": "murmur_web_1",
+        "image": "ghcr.io/getumbrel/murmur:v0.22.1@sha256:[hidden]",
+        "state": "running",
+        "status": "Up 18 seconds (healthy)",
+        "restartPolicy": "on-failure",
+        "restarts": 0,
+        "exitCode": 0,
+        "oomKilled": false,
+        "health": "healthy",
+        "startedAt": "2026-12-18T14:05:32.199289407Z",
+        "finishedAt": "0001-01-01T00:00:00Z",
+        "error": "",
+        "problem": false
+      },
+      {
+        "id": "26ce17d9be64",
+        "name": "joolay-bds-whatsapp-gateway_web_1",
+        "image": "ghcr.io/joolay/bds-whatsapp-gateway:1.1.0",
+        "state": "running",
+        "status": "Up 29 seconds (healthy)",
+        "restartPolicy": "on-failure",
+        "restarts": 0,
+        "exitCode": 0,
+        "oomKilled": false,
+        "health": "healthy",
+        "startedAt": "2026-12-18T14:05:21.051651087Z",
+        "finishedAt": "0001-01-01T00:00:00Z",
+        "error": "",
+        "problem": false
+      },
+      {
         "id": "201fa2dcc3f9",
         "name": "joolay-bds-database_web_1",
         "image": "ghcr.io/joolay/bds-database:0.25.1",
@@ -1363,22 +1410,6 @@
         "exitCode": 0,
         "oomKilled": false,
         "startedAt": "2026-12-18T10:48:50.051467317Z",
-        "finishedAt": "0001-01-01T00:00:00Z",
-        "error": "",
-        "problem": false
-      },
-      {
-        "id": "28d9bde797d6",
-        "name": "joolay-bds-whatsapp-gateway_web_1",
-        "image": "ghcr.io/joolay/bds-whatsapp-gateway:1.0.0",
-        "state": "running",
-        "status": "Up 7 hours (healthy)",
-        "restartPolicy": "on-failure",
-        "restarts": 0,
-        "exitCode": 0,
-        "oomKilled": false,
-        "health": "healthy",
-        "startedAt": "2026-12-18T07:27:34.835419713Z",
         "finishedAt": "0001-01-01T00:00:00Z",
         "error": "",
         "problem": false
@@ -1471,37 +1502,6 @@
         "exitCode": 0,
         "oomKilled": false,
         "startedAt": "2026-12-16T11:50:51.819948429Z",
-        "finishedAt": "0001-01-01T00:00:00Z",
-        "error": "",
-        "problem": false
-      },
-      {
-        "id": "157fb3c165af",
-        "name": "murmur_hermes_1",
-        "image": "ghcr.io/getumbrel/hermes-agent-umbrel:v1.0.2-1@sha256:[hidden]",
-        "state": "running",
-        "status": "Up 2 days",
-        "restartPolicy": "on-failure",
-        "restarts": 0,
-        "exitCode": 0,
-        "oomKilled": false,
-        "startedAt": "2026-12-15T20:10:28.441046028Z",
-        "finishedAt": "0001-01-01T00:00:00Z",
-        "error": "",
-        "problem": false
-      },
-      {
-        "id": "a7f221e14ffa",
-        "name": "murmur_web_1",
-        "image": "ghcr.io/getumbrel/murmur:v0.22.0@sha256:[hidden]",
-        "state": "running",
-        "status": "Up 2 days (healthy)",
-        "restartPolicy": "on-failure",
-        "restarts": 0,
-        "exitCode": 0,
-        "oomKilled": false,
-        "health": "healthy",
-        "startedAt": "2026-12-15T20:10:27.074518625Z",
         "finishedAt": "0001-01-01T00:00:00Z",
         "error": "",
         "problem": false
