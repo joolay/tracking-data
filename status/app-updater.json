@@ -1,9 +1,9 @@
 {
   "app": "app-updater",
-  "at": "2026-12-18T10:48:16.588Z",
-  "changedAt": "2026-12-18T10:48:16.588Z",
-  "rev": 11140,
-  "sig": "55285353829a24fc7e6e11d390a08e2c459994d3a1a574d008ce6f850f475ad2",
+  "at": "2026-12-18T10:48:54.085Z",
+  "changedAt": "2026-12-18T10:48:54.085Z",
+  "rev": 11141,
+  "sig": "fa269b9818f63f9b79080baca86e2708a912cad3bc1fab9a3b1d4eae28844300",
   "seenClaude": 0,
   "data": {
     "version": "1.11.0",
@@ -80,8 +80,12 @@
         },
         "mode": "immediate",
         "hidden": false,
-        "busy": false,
-        "progress": null,
+        "busy": true,
+        "progress": {
+          "phase": "updating",
+          "since": 1797590896584,
+          "pct": 99
+        },
         "detectedAt": 1797590878449,
         "result": {
           "ok": true,
@@ -182,12 +186,8 @@
         },
         "mode": "immediate",
         "hidden": false,
-        "busy": true,
-        "progress": {
-          "phase": "finishing",
-          "since": 1797590878450,
-          "pct": 99
-        },
+        "busy": false,
+        "progress": null,
         "detectedAt": null,
         "result": {
           "ok": true,
@@ -907,6 +907,18 @@
     },
     "log": [
       {
+        "t": 1797590899076,
+        "level": "info",
+        "appId": null,
+        "message": "Status feed sent after updating BDS Database (2 s)"
+      },
+      {
+        "t": 1797590896584,
+        "level": "info",
+        "appId": "joolay-dicom-server",
+        "message": "Updating DICOM Server (detected, updating straight away)…"
+      },
+      {
         "t": 1797590896386,
         "level": "ok",
         "appId": "joolay-bds-database",
@@ -1253,18 +1265,6 @@
         "level": "ok",
         "appId": "joolay-bds-database",
         "message": "BDS Database updated to 0.18.0 (state: ready)"
-      },
-      {
-        "t": 1797442075490,
-        "level": "info",
-        "appId": "joolay-bds-database",
-        "message": "Updating BDS Database (detected, updating straight away)…"
-      },
-      {
-        "t": 1797442075489,
-        "level": "info",
-        "appId": "joolay-dicom-server",
-        "message": "Update available: DICOM Server 1.6.0 → 1.7.0"
       }
     ],
     "diagnose": [
