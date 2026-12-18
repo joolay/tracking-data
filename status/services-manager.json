@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-12-18T06:16:49.935Z",
-  "changedAt": "2026-12-18T06:16:49.935Z",
-  "rev": 35260,
-  "sig": "02bb6adb336ff8f194488b9d2731195187675ab8c23dc9c7d2e8346f3f037866",
+  "at": "2026-12-18T06:17:49.932Z",
+  "changedAt": "2026-12-18T06:17:49.932Z",
+  "rev": 35261,
+  "sig": "7725c2339e97a966eea114e4255a90fe9be328ae8849e2261fddb36c680514dd",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1797574595718,
+      "at": 1797574655725,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,6 +37,31 @@
         "created": ""
       },
       "proxies": [
+        {
+          "name": "port-master",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "cctv",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "webcheck",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "home-assistant",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "bds-payroll",
+          "status": "Running",
+          "paused": false
+        },
         {
           "name": "gatekeeper",
           "status": "Running",
@@ -211,31 +236,6 @@
           "name": "murmur",
           "status": "Running",
           "paused": false
-        },
-        {
-          "name": "port-master",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "cctv",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "webcheck",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "home-assistant",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "bds-payroll",
-          "status": "Running",
-          "paused": false
         }
       ],
       "wanted": [],
@@ -392,7 +392,7 @@
             "name": "joolay-bds-database_web_1",
             "image": "ghcr.io/joolay/bds-database:0.22.0",
             "state": "running",
-            "status": "Up 9 minutes (healthy)",
+            "status": "Up 10 minutes (healthy)",
             "policy": "on-failure",
             "self": false
           }
@@ -1296,7 +1296,7 @@
         "name": "joolay-bds-database_web_1",
         "image": "ghcr.io/joolay/bds-database:0.22.0",
         "state": "running",
-        "status": "Up 9 minutes (healthy)",
+        "status": "Up 10 minutes (healthy)",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
