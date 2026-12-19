@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-12-19T19:54:35.026Z",
-  "changedAt": "2026-12-19T19:54:35.026Z",
-  "rev": 37452,
-  "sig": "47d98cde536855aaa74a0426eb126bc48829d0d887ab0585172a8dd56132bba3",
+  "at": "2026-12-19T19:55:35.034Z",
+  "changedAt": "2026-12-19T19:55:35.034Z",
+  "rev": 37453,
+  "sig": "5ecb6c0b53fee11e9625ddc5d5840205972c9132af99f79804dbb676fba6a083",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1797710060486,
+      "at": 1797710120488,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,21 +37,6 @@
         "created": ""
       },
       "proxies": [
-        {
-          "name": "jab",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "dicom-server",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "project-tracker",
-          "status": "Running",
-          "paused": false
-        },
         {
           "name": "webcheck",
           "status": "Running",
@@ -244,6 +229,21 @@
         },
         {
           "name": "open-webui",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "jab",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "dicom-server",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "project-tracker",
           "status": "Running",
           "paused": false
         }
@@ -1245,7 +1245,7 @@
             "name": "tsdproxy-tsdproxy-1",
             "image": "almeidapaulopt/tsdproxy:2",
             "state": "running",
-            "status": "Up 57 seconds (health: starting)",
+            "status": "Up About a minute (healthy)",
             "policy": "unless-stopped",
             "self": false
           }
@@ -2064,12 +2064,12 @@
         "name": "tsdproxy-tsdproxy-1",
         "image": "almeidapaulopt/tsdproxy:2",
         "state": "running",
-        "status": "Up 57 seconds (health: starting)",
+        "status": "Up About a minute (healthy)",
         "restartPolicy": "unless-stopped",
         "restarts": 0,
         "exitCode": 0,
         "oomKilled": false,
-        "health": "starting",
+        "health": "healthy",
         "startedAt": "2026-12-19T19:53:37.577509719Z",
         "finishedAt": "2026-12-19T19:53:36.987530316Z",
         "error": "",
