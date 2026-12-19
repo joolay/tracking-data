@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-12-19T22:23:35.284Z",
-  "changedAt": "2026-12-19T22:23:35.284Z",
-  "rev": 37597,
-  "sig": "86f28bf6082fe31c24afeca6482899e52597717c7db911a6068786804e133da3",
+  "at": "2026-12-19T22:24:35.275Z",
+  "changedAt": "2026-12-19T22:24:35.275Z",
+  "rev": 37598,
+  "sig": "5690daa85438780c6792e8fa876363870693ecf78d1ec2e754e3feebf110aa0e",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1797719001136,
+      "at": 1797719061145,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,6 +37,26 @@
         "created": ""
       },
       "proxies": [
+        {
+          "name": "app-updater",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "shutterworth",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "home-assistant",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "newsroom",
+          "status": "Running",
+          "paused": false
+        },
         {
           "name": "bds-whatsapp-gateway",
           "status": "Running",
@@ -224,26 +244,6 @@
         },
         {
           "name": "bds-payroll",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "app-updater",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "shutterworth",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "home-assistant",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "newsroom",
           "status": "Running",
           "paused": false
         }
@@ -1245,7 +1245,7 @@
             "name": "tsdproxy-tsdproxy-1",
             "image": "almeidapaulopt/tsdproxy:2",
             "state": "running",
-            "status": "Up 2 hours (healthy)",
+            "status": "Up 3 hours (healthy)",
             "policy": "unless-stopped",
             "self": false
           }
@@ -2064,7 +2064,7 @@
         "name": "tsdproxy-tsdproxy-1",
         "image": "almeidapaulopt/tsdproxy:2",
         "state": "running",
-        "status": "Up 2 hours (healthy)",
+        "status": "Up 3 hours (healthy)",
         "restartPolicy": "unless-stopped",
         "restarts": 0,
         "exitCode": 0,
