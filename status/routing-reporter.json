@@ -1,9 +1,9 @@
 {
   "app": "routing-reporter",
-  "at": "2026-12-19T05:53:59.671Z",
-  "changedAt": "2026-12-19T05:53:59.671Z",
-  "rev": 35641,
-  "sig": "5c71fcc1226e065cc7925e75b45da3ad5382805906ab030a31aa14023174da42",
+  "at": "2026-12-19T05:54:59.660Z",
+  "changedAt": "2026-12-19T05:54:59.660Z",
+  "rev": 35642,
+  "sig": "964eb322e0aeafe8c84e9252370dbdcb90bc432d68b373ca4566292bd5130ca9",
   "seenClaude": 0,
   "data": {
     "tsdproxy": {
@@ -17,22 +17,6 @@
       "pausedByPortMaster": [],
       "writeError": "",
       "proxies": [
-        {
-          "name": "bds-database",
-          "status": "Running"
-        },
-        {
-          "name": "listify",
-          "status": "Running"
-        },
-        {
-          "name": "tv-remote",
-          "status": "Running"
-        },
-        {
-          "name": "portaladmin",
-          "status": "Running"
-        },
         {
           "name": "paperclip",
           "status": "Running"
@@ -134,6 +118,10 @@
           "status": "Running"
         },
         {
+          "name": "bds-benefit-guide",
+          "status": "Running"
+        },
+        {
           "name": "theme-editor",
           "status": "Running"
         },
@@ -180,13 +168,29 @@
         {
           "name": "jolly-grocer",
           "status": "Running"
+        },
+        {
+          "name": "bds-database",
+          "status": "Running"
+        },
+        {
+          "name": "listify",
+          "status": "Running"
+        },
+        {
+          "name": "tv-remote",
+          "status": "Running"
+        },
+        {
+          "name": "portaladmin",
+          "status": "Running"
         }
       ]
     },
     "names": {
       "auto": true,
-      "keptByPortMaster": 40,
-      "withoutName": 0,
+      "keptByPortMaster": 41,
+      "withoutName": 1,
       "problems": [],
       "lastError": "",
       "note": "",
@@ -897,6 +901,13 @@
         "state": "down"
       },
       {
+        "port": 3952,
+        "app": "joolay-bds-benefit-guide",
+        "name": "BDS Benefit Guide",
+        "kind": "app",
+        "state": "checking"
+      },
+      {
         "port": 4242,
         "app": "joolay-dicom-server",
         "name": "DICOM Server",
@@ -1233,6 +1244,45 @@
             "status": 302,
             "error": "",
             "since": 1797357936954
+          }
+        ]
+      },
+      {
+        "id": "joolay-bds-benefit-guide",
+        "name": "BDS Benefit Guide",
+        "version": "1.0.0",
+        "joolzapp": true,
+        "portal": "locked",
+        "port": 3952,
+        "hostPorts": [],
+        "published": "",
+        "routes": [
+          {
+            "key": "lan",
+            "url": "http://host.docker.internal:3952/",
+            "state": "up",
+            "ignored": false,
+            "status": 302,
+            "error": "",
+            "since": 1797659662267
+          },
+          {
+            "key": "local",
+            "url": "http://umbrel.local:3952/",
+            "state": "checking",
+            "ignored": false,
+            "status": 0,
+            "error": "the .local name did not resolve (mDNS/Avahi), the IP address may still work",
+            "since": 1797659664771
+          },
+          {
+            "key": "tailscale",
+            "url": "http://100.118.10.62:3952/",
+            "state": "up",
+            "ignored": false,
+            "status": 302,
+            "error": "",
+            "since": 1797659664121
           }
         ]
       },
