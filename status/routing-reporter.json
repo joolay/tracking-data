@@ -1,9 +1,9 @@
 {
   "app": "routing-reporter",
-  "at": "2026-12-19T05:54:59.660Z",
-  "changedAt": "2026-12-19T05:54:59.660Z",
-  "rev": 35642,
-  "sig": "964eb322e0aeafe8c84e9252370dbdcb90bc432d68b373ca4566292bd5130ca9",
+  "at": "2026-12-19T05:55:59.668Z",
+  "changedAt": "2026-12-19T05:55:59.668Z",
+  "rev": 35643,
+  "sig": "4994c173b482d537abea9c0b18c6c4a851b62059de9667413876e473ffe953cb",
   "seenClaude": 0,
   "data": {
     "tsdproxy": {
@@ -17,6 +17,22 @@
       "pausedByPortMaster": [],
       "writeError": "",
       "proxies": [
+        {
+          "name": "bds-database",
+          "status": "Running"
+        },
+        {
+          "name": "listify",
+          "status": "Running"
+        },
+        {
+          "name": "tv-remote",
+          "status": "Running"
+        },
+        {
+          "name": "portaladmin",
+          "status": "Running"
+        },
         {
           "name": "paperclip",
           "status": "Running"
@@ -168,29 +184,13 @@
         {
           "name": "jolly-grocer",
           "status": "Running"
-        },
-        {
-          "name": "bds-database",
-          "status": "Running"
-        },
-        {
-          "name": "listify",
-          "status": "Running"
-        },
-        {
-          "name": "tv-remote",
-          "status": "Running"
-        },
-        {
-          "name": "portaladmin",
-          "status": "Running"
         }
       ]
     },
     "names": {
       "auto": true,
       "keptByPortMaster": 41,
-      "withoutName": 1,
+      "withoutName": 0,
       "problems": [],
       "lastError": "",
       "note": "",
@@ -240,6 +240,13 @@
         "url": "http://umbrel.local:5533/",
         "error": "the .local name did not resolve (mDNS/Avahi), the IP address may still work",
         "since": 1797358238977
+      },
+      {
+        "app": "joolay-bds-benefit-guide",
+        "route": "local",
+        "url": "http://umbrel.local:3952/",
+        "error": "the .local name did not resolve (mDNS/Avahi), the IP address may still work",
+        "since": 1797659686203
       },
       {
         "app": "joolay-bds-database",
@@ -905,7 +912,7 @@
         "app": "joolay-bds-benefit-guide",
         "name": "BDS Benefit Guide",
         "kind": "app",
-        "state": "checking"
+        "state": "down"
       },
       {
         "port": 4242,
@@ -1255,7 +1262,7 @@
         "portal": "locked",
         "port": 3952,
         "hostPorts": [],
-        "published": "",
+        "published": "tailnet",
         "routes": [
           {
             "key": "lan",
@@ -1269,11 +1276,11 @@
           {
             "key": "local",
             "url": "http://umbrel.local:3952/",
-            "state": "checking",
+            "state": "down",
             "ignored": false,
             "status": 0,
             "error": "the .local name did not resolve (mDNS/Avahi), the IP address may still work",
-            "since": 1797659664771
+            "since": 1797659686203
           },
           {
             "key": "tailscale",
@@ -1283,6 +1290,15 @@
             "status": 302,
             "error": "",
             "since": 1797659664121
+          },
+          {
+            "key": "name",
+            "url": "https://bds-benefit-guide.macaw-chroma.ts.net/",
+            "state": "checking",
+            "ignored": false,
+            "status": 0,
+            "error": "timed out",
+            "since": 1797659707368
           }
         ]
       },
