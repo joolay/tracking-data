@@ -1,9 +1,9 @@
 {
   "app": "app-updater",
-  "at": "2026-12-19T15:36:53.987Z",
-  "changedAt": "2026-12-19T15:36:53.987Z",
-  "rev": 11160,
-  "sig": "5bb4c0e6a09ab6262497c87065a98cb7b975542d2bf420e899f2ea7ceffe5349",
+  "at": "2026-12-19T15:44:54.374Z",
+  "changedAt": "2026-12-19T15:44:54.374Z",
+  "rev": 11161,
+  "sig": "2a34ef35f46d5f530d23475440a2f6ae298ef2d21e71d3d9d99b9ef59dd787c3",
   "seenClaude": 0,
   "data": {
     "version": "1.11.0",
@@ -859,16 +859,16 @@
       "waiting": {},
       "last": [],
       "error": null,
-      "at": 1797694560848
+      "at": 1797695045480
     },
     "check": {
-      "at": 1797694561026,
+      "at": 1797695045611,
       "error": null,
       "registryProc": "appStore.registry",
       "registryCount": 467
     },
     "repo": {
-      "at": 1797694500008,
+      "at": 1797694985115,
       "error": null,
       "pending": []
     },
@@ -1244,13 +1244,28 @@
     "diagnose": [
       {
         "proc": "apps.list",
-        "ok": false,
-        "error": "connect ECONNREFUSED 172.17.0.1:80"
+        "ok": true,
+        "shape": "array(42)"
+      },
+      {
+        "proc": "apps.list item fields",
+        "ok": true,
+        "shape": "id, name, version, icon, port, path, state, progress, autoStart, credentials, hiddenService, dependencies, selectedDependencies, appProxyAuth, storage, environment, requiresHttps"
       },
       {
         "proc": "appStore.registry",
-        "ok": false,
-        "error": "connect ECONNREFUSED 172.17.0.1:80"
+        "ok": true,
+        "shape": "array(2)"
+      },
+      {
+        "proc": "registry top-level fields",
+        "ok": true,
+        "shape": "meta, apps"
+      },
+      {
+        "proc": "versions found in registry",
+        "ok": true,
+        "shape": "467"
       }
     ]
   }
