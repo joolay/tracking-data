@@ -1,9 +1,9 @@
 {
   "app": "app-updater",
-  "at": "2026-12-19T07:26:33.382Z",
-  "changedAt": "2026-12-19T05:56:32.696Z",
-  "rev": 11154,
-  "sig": "1670c59495fcaa895be99702d43a37ce53817549747b1b806fc8b5b5bbb1fdfa",
+  "at": "2026-12-19T07:28:33.218Z",
+  "changedAt": "2026-12-19T07:28:33.218Z",
+  "rev": 11155,
+  "sig": "ceb53a5b224153f74e5a78fbd3edea87c1a4959ae649c18397b3a6e18bc7150b",
   "seenClaude": 0,
   "data": {
     "version": "1.11.0",
@@ -880,13 +880,15 @@
     ],
     "install": {
       "enabled": true,
-      "queue": [
-        "joolay-jab-admin"
-      ],
-      "waiting": {
-        "joolay-jab-admin": 1797578844829
-      },
+      "queue": [],
+      "waiting": {},
       "last": [
+        {
+          "id": "joolay-jab-admin",
+          "ok": false,
+          "note": "Not listed in the app store after 24 hours",
+          "at": 1797665278026
+        },
         {
           "id": "joolay-bds-whatsapp-gateway",
           "ok": true,
@@ -901,16 +903,16 @@
         }
       ],
       "error": null,
-      "at": 1797665156858
+      "at": 1797665308590
     },
     "check": {
-      "at": 1797665157013,
+      "at": 1797665308712,
       "error": null,
       "registryProc": "appStore.registry",
       "registryCount": 467
     },
     "repo": {
-      "at": 1797665096492,
+      "at": 1797665217627,
       "error": null,
       "pending": []
     },
@@ -922,6 +924,12 @@
       "removed": false
     },
     "log": [
+      {
+        "t": 1797665278026,
+        "level": "error",
+        "appId": "joolay-jab-admin",
+        "message": "joolay-jab-admin: Not listed in the app store after 24 hours"
+      },
       {
         "t": 1797606810763,
         "level": "info",
@@ -1275,12 +1283,6 @@
         "level": "info",
         "appId": "pocketbase",
         "message": "Update available: PocketBase 0.40.6 → 0.40.6-patch.1"
-      },
-      {
-        "t": 1797445670388,
-        "level": "info",
-        "appId": null,
-        "message": "Status feed sent after updating BDS Database (2 s)"
       }
     ],
     "diagnose": [
