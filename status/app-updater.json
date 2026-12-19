@@ -1,9 +1,9 @@
 {
   "app": "app-updater",
-  "at": "2026-12-19T08:58:33.934Z",
-  "changedAt": "2026-12-19T07:28:33.218Z",
-  "rev": 11155,
-  "sig": "ceb53a5b224153f74e5a78fbd3edea87c1a4959ae649c18397b3a6e18bc7150b",
+  "at": "2026-12-19T09:28:20.199Z",
+  "changedAt": "2026-12-19T09:28:20.199Z",
+  "rev": 11156,
+  "sig": "a2aa9877d49d9fb124eb9b30846a975570c78586a954c80586ba838ecacaf8d4",
   "seenClaude": 0,
   "data": {
     "version": "1.11.0",
@@ -152,8 +152,8 @@
       {
         "id": "joolay-bds-whatsapp-gateway",
         "name": "BDS WhatsApp Gateway",
-        "version": "1.1.0",
-        "latest": "1.1.0",
+        "version": "1.1.1",
+        "latest": "1.1.1",
         "update": false,
         "state": "ready",
         "store": {
@@ -163,10 +163,19 @@
         },
         "mode": "immediate",
         "hidden": false,
-        "busy": false,
-        "progress": null,
+        "busy": true,
+        "progress": {
+          "phase": "finishing",
+          "since": 1797672488512,
+          "pct": 99
+        },
         "detectedAt": null,
-        "result": null,
+        "result": {
+          "ok": true,
+          "at": 1797672499909,
+          "from": "1.1.0",
+          "to": "1.1.1"
+        },
         "waiting": false
       },
       {
@@ -903,16 +912,16 @@
         }
       ],
       "error": null,
-      "at": 1797670670782
+      "at": 1797672427693
     },
     "check": {
-      "at": 1797670670937,
+      "at": 1797672500194,
       "error": null,
       "registryProc": "appStore.registry",
       "registryCount": 467
     },
     "repo": {
-      "at": 1797670670773,
+      "at": 1797672488510,
       "error": null,
       "pending": []
     },
@@ -924,6 +933,24 @@
       "removed": false
     },
     "log": [
+      {
+        "t": 1797672499909,
+        "level": "ok",
+        "appId": "joolay-bds-whatsapp-gateway",
+        "message": "BDS WhatsApp Gateway updated to 1.1.1 (state: ready)"
+      },
+      {
+        "t": 1797672488512,
+        "level": "info",
+        "appId": "joolay-bds-whatsapp-gateway",
+        "message": "Updating BDS WhatsApp Gateway (detected, updating straight away)…"
+      },
+      {
+        "t": 1797672488510,
+        "level": "info",
+        "appId": "joolay-bds-whatsapp-gateway",
+        "message": "Update available: BDS WhatsApp Gateway 1.1.0 → 1.1.1"
+      },
       {
         "t": 1797665278026,
         "level": "error",
@@ -1265,24 +1292,6 @@
         "level": "ok",
         "appId": "joolay-bds-database",
         "message": "BDS Database updated to 0.20.0 (state: ready)"
-      },
-      {
-        "t": 1797487638585,
-        "level": "info",
-        "appId": "joolay-bds-database",
-        "message": "Updating BDS Database (detected, updating straight away)…"
-      },
-      {
-        "t": 1797487638582,
-        "level": "info",
-        "appId": "joolay-bds-database",
-        "message": "Update available: BDS Database 0.19.0 → 0.20.0"
-      },
-      {
-        "t": 1797478974793,
-        "level": "info",
-        "appId": "pocketbase",
-        "message": "Update available: PocketBase 0.40.6 → 0.40.6-patch.1"
       }
     ],
     "diagnose": [
