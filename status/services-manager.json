@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-12-19T05:49:52.888Z",
-  "changedAt": "2026-12-19T05:49:52.888Z",
-  "rev": 36631,
-  "sig": "f4fbddd477c6c5b4b9eb8eeb373a63fa482a5445d9ea9b4802c2cf0961cec095",
+  "at": "2026-12-19T05:50:52.881Z",
+  "changedAt": "2026-12-19T05:50:52.881Z",
+  "rev": 36632,
+  "sig": "0a73b5778282c47953cac7d931d3214994430a2d35ba662dda812e77a2f46146",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1797659384521,
+      "at": 1797659444523,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,6 +37,11 @@
         "created": ""
       },
       "proxies": [
+        {
+          "name": "ollama",
+          "status": "Running",
+          "paused": false
+        },
         {
           "name": "kokoro",
           "status": "Running",
@@ -236,11 +241,6 @@
           "name": "atvloadly",
           "status": "Running",
           "paused": false
-        },
-        {
-          "name": "ollama",
-          "status": "Running",
-          "paused": false
         }
       ],
       "wanted": [],
@@ -254,8 +254,8 @@
       }
     },
     "summary": {
-      "containers": 46,
-      "running": 46,
+      "containers": 47,
+      "running": 47,
       "problems": []
     },
     "services": [
@@ -374,6 +374,30 @@
             "image": "bitxeno/atvloadly:v0.3.7",
             "state": "running",
             "status": "Up 3 days",
+            "policy": "on-failure",
+            "self": false
+          }
+        ]
+      },
+      {
+        "key": "docker:joolay-bds-benefit-guide",
+        "kind": "docker",
+        "id": "joolay-bds-benefit-guide",
+        "name": "joolay-bds-benefit-guide",
+        "state": "running",
+        "busy": false,
+        "on": true,
+        "autoStart": null,
+        "policy": "on-failure",
+        "pinned": null,
+        "protected": false,
+        "containers": [
+          {
+            "id": "a0d060c25145",
+            "name": "joolay-bds-benefit-guide_web_1",
+            "image": "ghcr.io/joolay/bds-benefit-guide:1.0.0",
+            "state": "running",
+            "status": "Up 28 seconds (healthy)",
             "policy": "on-failure",
             "self": false
           }
@@ -1320,6 +1344,22 @@
       }
     ],
     "containers": [
+      {
+        "id": "a0d060c25145",
+        "name": "joolay-bds-benefit-guide_web_1",
+        "image": "ghcr.io/joolay/bds-benefit-guide:1.0.0",
+        "state": "running",
+        "status": "Up 28 seconds (healthy)",
+        "restartPolicy": "on-failure",
+        "restarts": 0,
+        "exitCode": 0,
+        "oomKilled": false,
+        "health": "healthy",
+        "startedAt": "2026-12-19T05:50:24.302509682Z",
+        "finishedAt": "0001-01-01T00:00:00Z",
+        "error": "",
+        "problem": false
+      },
       {
         "id": "7b5445de956e",
         "name": "joolay-bds-database_web_1",
