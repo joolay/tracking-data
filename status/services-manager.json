@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-12-19T09:33:53.350Z",
-  "changedAt": "2026-12-19T09:33:53.350Z",
-  "rev": 36853,
-  "sig": "9380aaf34101cadfcef852c30d260fa3aca3653dc2fdb4398e02e138f063b375",
+  "at": "2026-12-19T09:34:53.336Z",
+  "changedAt": "2026-12-19T09:34:53.336Z",
+  "rev": 36854,
+  "sig": "b26841212620328216753c9a3c157a17204889719f62d50df0d2381a3737985e",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1797672826144,
+      "at": 1797672886151,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,6 +37,16 @@
         "created": ""
       },
       "proxies": [
+        {
+          "name": "murmur",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "port-master",
+          "status": "Running",
+          "paused": false
+        },
         {
           "name": "cctv",
           "status": "Running",
@@ -234,16 +244,6 @@
         },
         {
           "name": "whatsapp-triage",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "murmur",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "port-master",
           "status": "Running",
           "paused": false
         }
@@ -474,7 +474,7 @@
             "name": "joolay-bds-whatsapp-gateway_web_1",
             "image": "ghcr.io/joolay/bds-whatsapp-gateway:1.1.1",
             "state": "running",
-            "status": "Up 5 minutes (healthy)",
+            "status": "Up 6 minutes (healthy)",
             "policy": "on-failure",
             "self": false
           }
@@ -1354,7 +1354,7 @@
         "name": "joolay-bds-whatsapp-gateway_web_1",
         "image": "ghcr.io/joolay/bds-whatsapp-gateway:1.1.1",
         "state": "running",
-        "status": "Up 5 minutes (healthy)",
+        "status": "Up 6 minutes (healthy)",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
