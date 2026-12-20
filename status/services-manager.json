@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-12-20T21:22:38.371Z",
-  "changedAt": "2026-12-20T21:22:38.371Z",
-  "rev": 38916,
-  "sig": "5a70b9fd65364703aeee24e7c7df9399c8297c265335bc43fb32f5c3c56cff72",
+  "at": "2026-12-20T21:23:38.370Z",
+  "changedAt": "2026-12-20T21:23:38.370Z",
+  "rev": 38917,
+  "sig": "fd9e484461e6f0a616125831579e7a972d5b5e5b94e1f84e60333df033204eb6",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1797801749955,
+      "at": 1797801809963,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,6 +37,31 @@
         "created": ""
       },
       "proxies": [
+        {
+          "name": "jolly-grocer",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "tailscale",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "kiosk-manager",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "atvloadly",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "bds-database",
+          "status": "Running",
+          "paused": false
+        },
         {
           "name": "joolzapp",
           "status": "Running",
@@ -221,31 +246,6 @@
           "name": "neighbourhood-watch",
           "status": "Running",
           "paused": false
-        },
-        {
-          "name": "jolly-grocer",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "tailscale",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "kiosk-manager",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "atvloadly",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "bds-database",
-          "status": "Running",
-          "paused": false
         }
       ],
       "wanted": [],
@@ -330,7 +330,7 @@
             "name": "home-assistant_server_1",
             "image": "homeassistant/home-assistant:2026.12.2@sha256:[hidden]",
             "state": "running",
-            "status": "Up 27 hours",
+            "status": "Up 28 hours",
             "policy": "no",
             "self": false
           }
@@ -1173,7 +1173,7 @@
             "name": "paperclip_server_1",
             "image": "ghcr.io/paperclipai/paperclip:2026.1106.0@sha256:[hidden]",
             "state": "running",
-            "status": "Up 27 hours",
+            "status": "Up 28 hours",
             "policy": "on-failure",
             "self": false
           }
@@ -1245,7 +1245,7 @@
             "name": "tsdproxy-tsdproxy-1",
             "image": "almeidapaulopt/tsdproxy:2",
             "state": "running",
-            "status": "Up 25 hours (healthy)",
+            "status": "Up 26 hours (healthy)",
             "policy": "unless-stopped",
             "self": false
           }
@@ -1354,7 +1354,7 @@
         "name": "paperclip_server_1",
         "image": "ghcr.io/paperclipai/paperclip:2026.1106.0@sha256:[hidden]",
         "state": "running",
-        "status": "Up 27 hours",
+        "status": "Up 28 hours",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
@@ -1632,7 +1632,7 @@
         "name": "home-assistant_server_1",
         "image": "homeassistant/home-assistant:2026.12.2@sha256:[hidden]",
         "state": "running",
-        "status": "Up 27 hours",
+        "status": "Up 28 hours",
         "restartPolicy": "no",
         "restarts": 0,
         "exitCode": 0,
@@ -2064,7 +2064,7 @@
         "name": "tsdproxy-tsdproxy-1",
         "image": "almeidapaulopt/tsdproxy:2",
         "state": "running",
-        "status": "Up 25 hours (healthy)",
+        "status": "Up 26 hours (healthy)",
         "restartPolicy": "unless-stopped",
         "restarts": 0,
         "exitCode": 0,
