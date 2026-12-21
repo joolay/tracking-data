@@ -1,9 +1,9 @@
 {
   "app": "app-updater",
-  "at": "2026-12-21T01:15:02.677Z",
-  "changedAt": "2026-12-21T01:15:02.677Z",
-  "rev": 11183,
-  "sig": "9dc087f52a798c32e8f618e2399fde91e0c06d206c4409f1cbfa0666426c32bb",
+  "at": "2026-12-21T01:15:39.903Z",
+  "changedAt": "2026-12-21T01:15:39.903Z",
+  "rev": 11184,
+  "sig": "71f6c24507762320ade1a8ca9d77bff3d9885c68c914fd5e5535554e1d42b0a7",
   "seenClaude": 0,
   "data": {
     "version": "1.11.0",
@@ -59,8 +59,12 @@
         },
         "mode": "nightly",
         "hidden": false,
-        "busy": false,
-        "progress": null,
+        "busy": true,
+        "progress": {
+          "phase": "updating",
+          "since": 1797815702671,
+          "pct": 54
+        },
         "detectedAt": 1797766685525,
         "result": null,
         "waiting": false
@@ -563,12 +567,8 @@
         },
         "mode": "nightly",
         "hidden": false,
-        "busy": true,
-        "progress": {
-          "phase": "finishing",
-          "since": 1797815247087,
-          "pct": 99
-        },
+        "busy": false,
+        "progress": null,
         "detectedAt": null,
         "result": {
           "ok": true,
@@ -899,6 +899,18 @@
       "removed": false
     },
     "log": [
+      {
+        "t": 1797815704896,
+        "level": "info",
+        "appId": null,
+        "message": "Status feed sent after updating Ollama (2 s)"
+      },
+      {
+        "t": 1797815702671,
+        "level": "info",
+        "appId": "open-webui",
+        "message": "Updating Open WebUI (nightly window)…"
+      },
       {
         "t": 1797815701741,
         "level": "ok",
@@ -1246,18 +1258,6 @@
         "level": "info",
         "appId": null,
         "message": "Status feed sent after updating Open WebUI (3 s)"
-      },
-      {
-        "t": 1797553259951,
-        "level": "ok",
-        "appId": "open-webui",
-        "message": "Open WebUI updated to 0.14.1 (state: ready)"
-      },
-      {
-        "t": 1797553062673,
-        "level": "info",
-        "appId": "open-webui",
-        "message": "Updating Open WebUI (detected, updating straight away)…"
       }
     ],
     "diagnose": [
