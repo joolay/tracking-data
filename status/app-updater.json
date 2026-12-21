@@ -1,9 +1,9 @@
 {
   "app": "app-updater",
-  "at": "2026-12-21T01:02:01.118Z",
-  "changedAt": "2026-12-21T01:02:01.118Z",
-  "rev": 11170,
-  "sig": "a06cdcf9e3bb293766a1d16e7191dcf00d47fea9e3666a14b3e327dbe1ba0bfd",
+  "at": "2026-12-21T01:02:51.598Z",
+  "changedAt": "2026-12-21T01:02:51.598Z",
+  "rev": 11171,
+  "sig": "e51fedb73d760faa3e51d2d2a50ddadf2bf4b6f3f83549cfbf4f8b0c60e0d667",
   "seenClaude": 0,
   "data": {
     "version": "1.11.0",
@@ -47,29 +47,6 @@
     },
     "apps": [
       {
-        "id": "home-assistant",
-        "name": "Home Assistant",
-        "version": "2026.12.2",
-        "latest": "2026.12.3",
-        "update": true,
-        "state": "ready",
-        "store": {
-          "id": "umbrel",
-          "name": "Umbrel"
-        },
-        "mode": "nightly",
-        "hidden": false,
-        "busy": true,
-        "progress": {
-          "phase": "updating",
-          "since": 1797814808470,
-          "pct": 85
-        },
-        "detectedAt": 1797743021826,
-        "result": null,
-        "waiting": false
-      },
-      {
         "id": "murmur",
         "name": "Murmur",
         "version": "0.22.1",
@@ -82,8 +59,12 @@
         },
         "mode": "nightly",
         "hidden": false,
-        "busy": false,
-        "progress": null,
+        "busy": true,
+        "progress": {
+          "phase": "starting",
+          "since": 1797814936584,
+          "pct": null
+        },
         "detectedAt": 1797781997010,
         "result": null,
         "waiting": false
@@ -342,6 +323,30 @@
         "progress": null,
         "detectedAt": null,
         "result": null,
+        "waiting": false
+      },
+      {
+        "id": "home-assistant",
+        "name": "Home Assistant",
+        "version": "2026.12.3",
+        "latest": "2026.12.3",
+        "update": false,
+        "state": "ready",
+        "store": {
+          "id": "umbrel",
+          "name": "Umbrel"
+        },
+        "mode": "nightly",
+        "hidden": false,
+        "busy": false,
+        "progress": null,
+        "detectedAt": null,
+        "result": {
+          "ok": true,
+          "at": 1797814935905,
+          "from": "2026.12.2",
+          "to": "2026.12.3"
+        },
         "waiting": false
       },
       {
@@ -866,13 +871,13 @@
       "at": 1797814748156
     },
     "check": {
-      "at": 1797814808468,
+      "at": 1797814936582,
       "error": null,
       "registryProc": "appStore.registry",
       "registryCount": 467
     },
     "repo": {
-      "at": 1797814748144,
+      "at": 1797814936582,
       "error": null,
       "pending": []
     },
@@ -884,6 +889,24 @@
       "removed": false
     },
     "log": [
+      {
+        "t": 1797814936590,
+        "level": "info",
+        "appId": null,
+        "message": "Status feed sent after updating Home Assistant (0 s)"
+      },
+      {
+        "t": 1797814936584,
+        "level": "info",
+        "appId": "murmur",
+        "message": "Updating Murmur (nightly window)…"
+      },
+      {
+        "t": 1797814935905,
+        "level": "ok",
+        "appId": "home-assistant",
+        "message": "Home Assistant updated to 2026.12.3 (state: ready)"
+      },
       {
         "t": 1797814808471,
         "level": "info",
@@ -1225,24 +1248,6 @@
         "level": "ok",
         "appId": "joolay-bds-database",
         "message": "BDS Database updated to 0.21.0 (state: ready)"
-      },
-      {
-        "t": 1797525163060,
-        "level": "info",
-        "appId": "joolay-bds-database",
-        "message": "Updating BDS Database (detected, updating straight away)…"
-      },
-      {
-        "t": 1797525163059,
-        "level": "info",
-        "appId": "joolay-bds-database",
-        "message": "Update available: BDS Database 0.20.1 → 0.21.0"
-      },
-      {
-        "t": 1797525163058,
-        "level": "ok",
-        "appId": "joolay-bds-database",
-        "message": "umbrelOS now sees BDS Database 0.21.0"
       }
     ],
     "diagnose": [
