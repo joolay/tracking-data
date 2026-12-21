@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-12-21T01:06:38.710Z",
-  "changedAt": "2026-12-21T01:06:38.710Z",
-  "rev": 39131,
-  "sig": "2f600619b5d97395d997ecf61cb55c6712f5ee9863bf0239eaaeabffd6572d0c",
+  "at": "2026-12-21T01:07:38.728Z",
+  "changedAt": "2026-12-21T01:07:38.728Z",
+  "rev": 39132,
+  "sig": "27624194d6ada31fcb33c14ef4d33350049e26b62d6ff42582680e68a4a72e79",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1797815191385,
+      "at": 1797815251389,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,46 +37,6 @@
         "created": ""
       },
       "proxies": [
-        {
-          "name": "atvloadly",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "bds-database",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "joolzapp",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "paperclip",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "adguard-home",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "gatekeeper",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "cctv",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "murmur",
-          "status": "Running",
-          "paused": false
-        },
         {
           "name": "theme-editor",
           "status": "Running",
@@ -246,6 +206,46 @@
           "name": "kiosk-manager",
           "status": "Running",
           "paused": false
+        },
+        {
+          "name": "atvloadly",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "bds-database",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "joolzapp",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "paperclip",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "adguard-home",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "gatekeeper",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "cctv",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "murmur",
+          "status": "Running",
+          "paused": false
         }
       ],
       "wanted": [],
@@ -259,8 +259,8 @@
       }
     },
     "summary": {
-      "containers": 45,
-      "running": 45,
+      "containers": 47,
+      "running": 47,
       "problems": []
     },
     "services": [
@@ -330,7 +330,7 @@
             "name": "home-assistant_server_1",
             "image": "homeassistant/home-assistant:2026.12.3@sha256:[hidden]",
             "state": "running",
-            "status": "Up 4 minutes",
+            "status": "Up 5 minutes",
             "policy": "no",
             "self": false
           }
@@ -1051,6 +1051,39 @@
         ]
       },
       {
+        "key": "docker:murmur",
+        "kind": "docker",
+        "id": "murmur",
+        "name": "murmur",
+        "state": "running",
+        "busy": false,
+        "on": true,
+        "autoStart": null,
+        "policy": "on-failure",
+        "pinned": null,
+        "protected": false,
+        "containers": [
+          {
+            "id": "34499c44e383",
+            "name": "murmur_hermes_1",
+            "image": "ghcr.io/getumbrel/hermes-agent-umbrel:v1.0.8-1@sha256:[hidden]",
+            "state": "running",
+            "status": "Up 14 seconds",
+            "policy": "on-failure",
+            "self": false
+          },
+          {
+            "id": "800f499089d4",
+            "name": "murmur_web_1",
+            "image": "ghcr.io/getumbrel/murmur:v0.23.0@sha256:[hidden]",
+            "state": "running",
+            "status": "Up 13 seconds (healthy)",
+            "policy": "on-failure",
+            "self": false
+          }
+        ]
+      },
+      {
         "key": "docker:ollama",
         "kind": "docker",
         "id": "ollama",
@@ -1317,11 +1350,42 @@
     ],
     "containers": [
       {
+        "id": "34499c44e383",
+        "name": "murmur_hermes_1",
+        "image": "ghcr.io/getumbrel/hermes-agent-umbrel:v1.0.8-1@sha256:[hidden]",
+        "state": "running",
+        "status": "Up 14 seconds",
+        "restartPolicy": "on-failure",
+        "restarts": 0,
+        "exitCode": 0,
+        "oomKilled": false,
+        "startedAt": "2026-12-21T01:07:24.407746234Z",
+        "finishedAt": "0001-01-01T00:00:00Z",
+        "error": "",
+        "problem": false
+      },
+      {
+        "id": "800f499089d4",
+        "name": "murmur_web_1",
+        "image": "ghcr.io/getumbrel/murmur:v0.23.0@sha256:[hidden]",
+        "state": "running",
+        "status": "Up 13 seconds (healthy)",
+        "restartPolicy": "on-failure",
+        "restarts": 0,
+        "exitCode": 0,
+        "oomKilled": false,
+        "health": "healthy",
+        "startedAt": "2026-12-21T01:07:25.085582133Z",
+        "finishedAt": "0001-01-01T00:00:00Z",
+        "error": "",
+        "problem": false
+      },
+      {
         "id": "affda7c3dab0",
         "name": "home-assistant_server_1",
         "image": "homeassistant/home-assistant:2026.12.3@sha256:[hidden]",
         "state": "running",
-        "status": "Up 4 minutes",
+        "status": "Up 5 minutes",
         "restartPolicy": "no",
         "restarts": 0,
         "exitCode": 0,
