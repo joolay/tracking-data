@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-12-21T01:01:38.705Z",
-  "changedAt": "2026-12-21T01:01:38.705Z",
-  "rev": 39126,
-  "sig": "5220d67dc650d3b8451d033c1868af3a47c24b1b838799fb2ef24c18f21eb025",
+  "at": "2026-12-21T01:02:38.705Z",
+  "changedAt": "2026-12-21T01:02:38.705Z",
+  "rev": 39127,
+  "sig": "55f3c7b0986168593a91a1e0c224c1ce93c1602aded70c43810db8972057358a",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1797814891353,
+      "at": 1797814951357,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -259,8 +259,8 @@
       }
     },
     "summary": {
-      "containers": 46,
-      "running": 46,
+      "containers": 47,
+      "running": 47,
       "problems": []
     },
     "services": [
@@ -308,6 +308,30 @@
             "state": "running",
             "status": "Up 31 hours (healthy)",
             "policy": "on-failure",
+            "self": false
+          }
+        ]
+      },
+      {
+        "key": "docker:home-assistant",
+        "kind": "docker",
+        "id": "home-assistant",
+        "name": "home-assistant",
+        "state": "running",
+        "busy": false,
+        "on": true,
+        "autoStart": null,
+        "policy": "no",
+        "pinned": null,
+        "protected": false,
+        "containers": [
+          {
+            "id": "affda7c3dab0",
+            "name": "home-assistant_server_1",
+            "image": "homeassistant/home-assistant:2026.12.3@sha256:[hidden]",
+            "state": "running",
+            "status": "Up 24 seconds",
+            "policy": "no",
             "self": false
           }
         ]
@@ -1325,6 +1349,21 @@
       }
     ],
     "containers": [
+      {
+        "id": "affda7c3dab0",
+        "name": "home-assistant_server_1",
+        "image": "homeassistant/home-assistant:2026.12.3@sha256:[hidden]",
+        "state": "running",
+        "status": "Up 24 seconds",
+        "restartPolicy": "no",
+        "restarts": 0,
+        "exitCode": 0,
+        "oomKilled": false,
+        "startedAt": "2026-12-21T01:02:14.243519003Z",
+        "finishedAt": "0001-01-01T00:00:00Z",
+        "error": "",
+        "problem": false
+      },
       {
         "id": "01a937905295",
         "name": "paperclip_server_1",
