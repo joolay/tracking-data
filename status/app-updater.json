@@ -1,9 +1,9 @@
 {
   "app": "app-updater",
-  "at": "2026-12-21T06:19:03.237Z",
-  "changedAt": "2026-12-21T01:18:53.806Z",
-  "rev": 11187,
-  "sig": "b4f5935841652d6a07ff93cc55632dc3418267bd79679e370e44450f922417f1",
+  "at": "2026-12-21T06:24:03.242Z",
+  "changedAt": "2026-12-21T06:24:03.242Z",
+  "rev": 11188,
+  "sig": "f602a72646f8c1c1ba3e9fa3a2de8f808791407df569884c99f89a7cdd915474",
   "seenClaude": 0,
   "data": {
     "version": "1.11.0",
@@ -46,6 +46,54 @@
       "retryAt": null
     },
     "apps": [
+      {
+        "id": "ollama",
+        "name": "Ollama",
+        "version": "0.40.24",
+        "latest": "0.40.25",
+        "update": true,
+        "state": "ready",
+        "store": {
+          "id": "umbrel",
+          "name": "Umbrel"
+        },
+        "mode": "nightly",
+        "hidden": false,
+        "busy": false,
+        "progress": null,
+        "detectedAt": 1797834222989,
+        "result": {
+          "ok": true,
+          "at": 1797815701741,
+          "from": "0.40.23",
+          "to": "0.40.24"
+        },
+        "waiting": true
+      },
+      {
+        "id": "open-webui",
+        "name": "Open WebUI",
+        "version": "0.14.2",
+        "latest": "0.14.3",
+        "update": true,
+        "state": "ready",
+        "store": {
+          "id": "umbrel",
+          "name": "Umbrel"
+        },
+        "mode": "nightly",
+        "hidden": false,
+        "busy": false,
+        "progress": null,
+        "detectedAt": 1797834222993,
+        "result": {
+          "ok": true,
+          "at": 1797815898078,
+          "from": "0.14.1",
+          "to": "0.14.2"
+        },
+        "waiting": true
+      },
       {
         "id": "adguard-home",
         "name": "AdGuard Home",
@@ -532,54 +580,6 @@
         "waiting": false
       },
       {
-        "id": "ollama",
-        "name": "Ollama",
-        "version": "0.40.24",
-        "latest": "0.40.24",
-        "update": false,
-        "state": "ready",
-        "store": {
-          "id": "umbrel",
-          "name": "Umbrel"
-        },
-        "mode": "nightly",
-        "hidden": false,
-        "busy": false,
-        "progress": null,
-        "detectedAt": null,
-        "result": {
-          "ok": true,
-          "at": 1797815701741,
-          "from": "0.40.23",
-          "to": "0.40.24"
-        },
-        "waiting": false
-      },
-      {
-        "id": "open-webui",
-        "name": "Open WebUI",
-        "version": "0.14.2",
-        "latest": "0.14.2",
-        "update": false,
-        "state": "ready",
-        "store": {
-          "id": "umbrel",
-          "name": "Umbrel"
-        },
-        "mode": "nightly",
-        "hidden": false,
-        "busy": false,
-        "progress": null,
-        "detectedAt": null,
-        "result": {
-          "ok": true,
-          "at": 1797815898078,
-          "from": "0.14.1",
-          "to": "0.14.2"
-        },
-        "waiting": false
-      },
-      {
         "id": "openclaw",
         "name": "OpenClaw",
         "version": "2026.12.13",
@@ -879,16 +879,16 @@
       "waiting": {},
       "last": [],
       "error": null,
-      "at": 1797833920601
+      "at": 1797834238337
     },
     "check": {
-      "at": 1797833920733,
+      "at": 1797834238457,
       "error": null,
       "registryProc": "appStore.registry",
       "registryCount": 467
     },
     "repo": {
-      "at": 1797833920595,
+      "at": 1797834162661,
       "error": null,
       "pending": []
     },
@@ -900,6 +900,18 @@
       "removed": false
     },
     "log": [
+      {
+        "t": 1797834222993,
+        "level": "info",
+        "appId": "open-webui",
+        "message": "Update available: Open WebUI 0.14.2 → 0.14.3"
+      },
+      {
+        "t": 1797834222991,
+        "level": "info",
+        "appId": "ollama",
+        "message": "Update available: Ollama 0.40.24 → 0.40.25"
+      },
       {
         "t": 1797815898802,
         "level": "info",
@@ -1247,18 +1259,6 @@
         "level": "info",
         "appId": "openclaw",
         "message": "Updating OpenClaw (nightly window)…"
-      },
-      {
-        "t": 1797556023928,
-        "level": "ok",
-        "appId": "ollama",
-        "message": "Ollama updated to 0.40.23 (state: ready)"
-      },
-      {
-        "t": 1797556000102,
-        "level": "warn",
-        "appId": null,
-        "message": "Status feed: The operation was aborted due to timeout"
       }
     ],
     "diagnose": [
