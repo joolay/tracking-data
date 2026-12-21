@@ -1,9 +1,9 @@
 {
   "app": "app-updater",
-  "at": "2026-12-21T01:14:01.189Z",
-  "changedAt": "2026-12-21T01:14:01.189Z",
-  "rev": 11182,
-  "sig": "4ee6d139e339ff96f7c47e93d48c5d66b9d1bb4d51adc2cca11e7ec4530d94c9",
+  "at": "2026-12-21T01:15:02.677Z",
+  "changedAt": "2026-12-21T01:15:02.677Z",
+  "rev": 11183,
+  "sig": "9dc087f52a798c32e8f618e2399fde91e0c06d206c4409f1cbfa0666426c32bb",
   "seenClaude": 0,
   "data": {
     "version": "1.11.0",
@@ -46,29 +46,6 @@
       "retryAt": null
     },
     "apps": [
-      {
-        "id": "ollama",
-        "name": "Ollama",
-        "version": "0.40.23",
-        "latest": "0.40.24",
-        "update": true,
-        "state": "ready",
-        "store": {
-          "id": "umbrel",
-          "name": "Umbrel"
-        },
-        "mode": "nightly",
-        "hidden": false,
-        "busy": true,
-        "progress": {
-          "phase": "updating",
-          "since": 1797815247087,
-          "pct": 99
-        },
-        "detectedAt": 1797766685522,
-        "result": null,
-        "waiting": false
-      },
       {
         "id": "open-webui",
         "name": "Open WebUI",
@@ -574,6 +551,34 @@
         "waiting": false
       },
       {
+        "id": "ollama",
+        "name": "Ollama",
+        "version": "0.40.24",
+        "latest": "0.40.24",
+        "update": false,
+        "state": "ready",
+        "store": {
+          "id": "umbrel",
+          "name": "Umbrel"
+        },
+        "mode": "nightly",
+        "hidden": false,
+        "busy": true,
+        "progress": {
+          "phase": "finishing",
+          "since": 1797815247087,
+          "pct": 99
+        },
+        "detectedAt": null,
+        "result": {
+          "ok": true,
+          "at": 1797815701741,
+          "from": "0.40.23",
+          "to": "0.40.24"
+        },
+        "waiting": false
+      },
+      {
         "id": "openclaw",
         "name": "OpenClaw",
         "version": "2026.12.13",
@@ -876,13 +881,13 @@
       "at": 1797814748156
     },
     "check": {
-      "at": 1797815247086,
+      "at": 1797815702670,
       "error": null,
       "registryProc": "appStore.registry",
       "registryCount": 467
     },
     "repo": {
-      "at": 1797815247085,
+      "at": 1797815702669,
       "error": null,
       "pending": []
     },
@@ -894,6 +899,12 @@
       "removed": false
     },
     "log": [
+      {
+        "t": 1797815701741,
+        "level": "ok",
+        "appId": "ollama",
+        "message": "Ollama updated to 0.40.24 (state: ready)"
+      },
       {
         "t": 1797815247094,
         "level": "info",
@@ -1247,12 +1258,6 @@
         "level": "info",
         "appId": "open-webui",
         "message": "Updating Open WebUI (detected, updating straight away)…"
-      },
-      {
-        "t": 1797553062662,
-        "level": "info",
-        "appId": "open-webui",
-        "message": "Update available: Open WebUI 0.14.0 → 0.14.1"
       }
     ],
     "diagnose": [
