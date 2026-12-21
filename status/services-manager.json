@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-12-21T01:14:42.734Z",
-  "changedAt": "2026-12-21T01:14:42.734Z",
-  "rev": 39139,
-  "sig": "3fd7d9b51a358bac6f167b712bec409484d92e13e1431a974e4cac7639730ada",
+  "at": "2026-12-21T01:15:42.301Z",
+  "changedAt": "2026-12-21T01:15:42.301Z",
+  "rev": 39140,
+  "sig": "c79b6693231152e8df05de0a11f774a63ee7615c43693486e5adab8dbb7233d1",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1797815682238,
+      "at": 1797815742254,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,56 +37,6 @@
         "created": ""
       },
       "proxies": [
-        {
-          "name": "bds-whatsapp-gateway",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "gym-guru",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "listify",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "joolzjamz",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "yuvomi",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "pocketbase",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "whatsapp-triage",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "openclaw",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "tv-remote",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "bds-benefit-guide",
-          "status": "Running",
-          "paused": false
-        },
         {
           "name": "joolztv",
           "status": "Running",
@@ -246,6 +196,56 @@
           "name": "newsroom",
           "status": "Running",
           "paused": false
+        },
+        {
+          "name": "bds-whatsapp-gateway",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "gym-guru",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "listify",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "joolzjamz",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "yuvomi",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "pocketbase",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "whatsapp-triage",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "openclaw",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "tv-remote",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "bds-benefit-guide",
+          "status": "Running",
+          "paused": false
         }
       ],
       "wanted": [],
@@ -330,7 +330,7 @@
             "name": "home-assistant_server_1",
             "image": "homeassistant/home-assistant:2026.12.3@sha256:[hidden]",
             "state": "running",
-            "status": "Up 12 minutes",
+            "status": "Up 13 minutes",
             "policy": "no",
             "self": false
           }
@@ -1068,7 +1068,7 @@
             "name": "murmur_hermes_1",
             "image": "ghcr.io/getumbrel/hermes-agent-umbrel:v1.0.8-1@sha256:[hidden]",
             "state": "running",
-            "status": "Up 7 minutes",
+            "status": "Up 8 minutes",
             "policy": "on-failure",
             "self": false
           },
@@ -1077,17 +1077,17 @@
             "name": "murmur_web_1",
             "image": "ghcr.io/getumbrel/murmur:v0.23.0@sha256:[hidden]",
             "state": "running",
-            "status": "Up 7 minutes (healthy)",
+            "status": "Up 8 minutes (healthy)",
             "policy": "on-failure",
             "self": false
           }
         ]
       },
       {
-        "key": "docker:open-webui",
+        "key": "docker:ollama",
         "kind": "docker",
-        "id": "open-webui",
-        "name": "open-webui",
+        "id": "ollama",
+        "name": "ollama",
         "state": "running",
         "busy": false,
         "on": true,
@@ -1097,11 +1097,11 @@
         "protected": false,
         "containers": [
           {
-            "id": "cafe9ccde7f1",
-            "name": "open-webui_web_1",
-            "image": "ghcr.io/open-webui/open-webui:v0.14.1@sha256:[hidden]",
+            "id": "907952959cde",
+            "name": "ollama_ollama_1",
+            "image": "ollama/ollama:0.40.24@sha256:[hidden]",
             "state": "running",
-            "status": "Up 31 hours (healthy)",
+            "status": "Up 41 seconds",
             "policy": "on-failure",
             "self": false
           }
@@ -1326,11 +1326,26 @@
     ],
     "containers": [
       {
+        "id": "907952959cde",
+        "name": "ollama_ollama_1",
+        "image": "ollama/ollama:0.40.24@sha256:[hidden]",
+        "state": "running",
+        "status": "Up 41 seconds",
+        "restartPolicy": "on-failure",
+        "restarts": 0,
+        "exitCode": 0,
+        "oomKilled": false,
+        "startedAt": "2026-12-21T01:15:00.618524021Z",
+        "finishedAt": "0001-01-01T00:00:00Z",
+        "error": "",
+        "problem": false
+      },
+      {
         "id": "34499c44e383",
         "name": "murmur_hermes_1",
         "image": "ghcr.io/getumbrel/hermes-agent-umbrel:v1.0.8-1@sha256:[hidden]",
         "state": "running",
-        "status": "Up 7 minutes",
+        "status": "Up 8 minutes",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
@@ -1345,7 +1360,7 @@
         "name": "murmur_web_1",
         "image": "ghcr.io/getumbrel/murmur:v0.23.0@sha256:[hidden]",
         "state": "running",
-        "status": "Up 7 minutes (healthy)",
+        "status": "Up 8 minutes (healthy)",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
@@ -1361,7 +1376,7 @@
         "name": "home-assistant_server_1",
         "image": "homeassistant/home-assistant:2026.12.3@sha256:[hidden]",
         "state": "running",
-        "status": "Up 12 minutes",
+        "status": "Up 13 minutes",
         "restartPolicy": "no",
         "restarts": 0,
         "exitCode": 0,
@@ -1477,22 +1492,6 @@
         "oomKilled": false,
         "startedAt": "2026-12-19T17:51:50.27981191Z",
         "finishedAt": "2026-12-19T17:51:09.192346844Z",
-        "error": "",
-        "problem": false
-      },
-      {
-        "id": "cafe9ccde7f1",
-        "name": "open-webui_web_1",
-        "image": "ghcr.io/open-webui/open-webui:v0.14.1@sha256:[hidden]",
-        "state": "running",
-        "status": "Up 31 hours (healthy)",
-        "restartPolicy": "on-failure",
-        "restarts": 0,
-        "exitCode": 0,
-        "oomKilled": false,
-        "health": "healthy",
-        "startedAt": "2026-12-19T17:51:35.467234977Z",
-        "finishedAt": "2026-12-19T17:51:09.184003123Z",
         "error": "",
         "problem": false
       },
