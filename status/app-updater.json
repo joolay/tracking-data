@@ -1,9 +1,9 @@
 {
   "app": "app-updater",
-  "at": "2026-12-21T01:07:01.120Z",
-  "changedAt": "2026-12-21T01:07:01.120Z",
-  "rev": 11175,
-  "sig": "114d01baf32321ee0f63022cf46fdb01edaa36bb44ec31f6b6f8e1ab9670e975",
+  "at": "2026-12-21T01:08:01.121Z",
+  "changedAt": "2026-12-21T01:08:01.121Z",
+  "rev": 11176,
+  "sig": "b7709c6a6097d6a19f6254aa8049d57f4fd3c4f7ca0dc3f086ed58a6ba535318",
   "seenClaude": 0,
   "data": {
     "version": "1.11.0",
@@ -47,29 +47,6 @@
     },
     "apps": [
       {
-        "id": "murmur",
-        "name": "Murmur",
-        "version": "0.22.1",
-        "latest": "0.23.0",
-        "update": true,
-        "state": "ready",
-        "store": {
-          "id": "umbrel",
-          "name": "Umbrel"
-        },
-        "mode": "nightly",
-        "hidden": false,
-        "busy": true,
-        "progress": {
-          "phase": "updating",
-          "since": 1797814936584,
-          "pct": 90
-        },
-        "detectedAt": 1797781997010,
-        "result": null,
-        "waiting": false
-      },
-      {
         "id": "ollama",
         "name": "Ollama",
         "version": "0.40.23",
@@ -82,8 +59,12 @@
         },
         "mode": "nightly",
         "hidden": false,
-        "busy": false,
-        "progress": null,
+        "busy": true,
+        "progress": {
+          "phase": "starting",
+          "since": 1797815247087,
+          "pct": null
+        },
         "detectedAt": 1797766685522,
         "result": null,
         "waiting": false
@@ -529,6 +510,30 @@
         "waiting": false
       },
       {
+        "id": "murmur",
+        "name": "Murmur",
+        "version": "0.23.0",
+        "latest": "0.23.0",
+        "update": false,
+        "state": "ready",
+        "store": {
+          "id": "umbrel",
+          "name": "Umbrel"
+        },
+        "mode": "nightly",
+        "hidden": false,
+        "busy": false,
+        "progress": null,
+        "detectedAt": null,
+        "result": {
+          "ok": true,
+          "at": 1797815246136,
+          "from": "0.22.1",
+          "to": "0.23.0"
+        },
+        "waiting": false
+      },
+      {
         "id": "joolay-neighbourhood-watch",
         "name": "Neighbourly",
         "version": "1.5.1",
@@ -871,13 +876,13 @@
       "at": 1797814748156
     },
     "check": {
-      "at": 1797814936582,
+      "at": 1797815247086,
       "error": null,
       "registryProc": "appStore.registry",
       "registryCount": 467
     },
     "repo": {
-      "at": 1797814936582,
+      "at": 1797815247085,
       "error": null,
       "pending": []
     },
@@ -889,6 +894,24 @@
       "removed": false
     },
     "log": [
+      {
+        "t": 1797815247094,
+        "level": "info",
+        "appId": null,
+        "message": "Status feed sent after updating Murmur (0 s)"
+      },
+      {
+        "t": 1797815247087,
+        "level": "info",
+        "appId": "ollama",
+        "message": "Updating Ollama (nightly window)…"
+      },
+      {
+        "t": 1797815246136,
+        "level": "ok",
+        "appId": "murmur",
+        "message": "Murmur updated to 0.23.0 (state: ready)"
+      },
       {
         "t": 1797814936590,
         "level": "info",
@@ -1230,24 +1253,6 @@
         "level": "info",
         "appId": "open-webui",
         "message": "Update available: Open WebUI 0.14.0 → 0.14.1"
-      },
-      {
-        "t": 1797553062660,
-        "level": "info",
-        "appId": "ollama",
-        "message": "Update available: Ollama 0.40.22-patch.1 → 0.40.23"
-      },
-      {
-        "t": 1797525201034,
-        "level": "info",
-        "appId": null,
-        "message": "Status feed sent after updating BDS Database (5 s)"
-      },
-      {
-        "t": 1797525196039,
-        "level": "ok",
-        "appId": "joolay-bds-database",
-        "message": "BDS Database updated to 0.21.0 (state: ready)"
       }
     ],
     "diagnose": [
