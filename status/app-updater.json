@@ -1,9 +1,9 @@
 {
   "app": "app-updater",
-  "at": "2026-12-21T01:00:01.123Z",
-  "changedAt": "2026-12-21T01:00:01.123Z",
-  "rev": 11168,
-  "sig": "d5a7e869af8ee9ad9b210cac257ed646f89bfe1c82cd69ce47e689fa9ea3129c",
+  "at": "2026-12-21T01:01:01.114Z",
+  "changedAt": "2026-12-21T01:01:01.114Z",
+  "rev": 11169,
+  "sig": "73f3593b9f1cccbe39613affcd437b56bf399a72da45d370d7cad9addc89934e",
   "seenClaude": 0,
   "data": {
     "version": "1.11.0",
@@ -59,8 +59,12 @@
         },
         "mode": "nightly",
         "hidden": false,
-        "busy": false,
-        "progress": null,
+        "busy": true,
+        "progress": {
+          "phase": "updating",
+          "since": 1797814808470,
+          "pct": 80
+        },
         "detectedAt": 1797743021826,
         "result": null,
         "waiting": false
@@ -862,7 +866,7 @@
       "at": 1797814748156
     },
     "check": {
-      "at": 1797814748302,
+      "at": 1797814808468,
       "error": null,
       "registryProc": "appStore.registry",
       "registryCount": 467
@@ -880,6 +884,12 @@
       "removed": false
     },
     "log": [
+      {
+        "t": 1797814808471,
+        "level": "info",
+        "appId": "home-assistant",
+        "message": "Updating Home Assistant (nightly window)…"
+      },
       {
         "t": 1797781997011,
         "level": "info",
@@ -1233,12 +1243,6 @@
         "level": "ok",
         "appId": "joolay-bds-database",
         "message": "umbrelOS now sees BDS Database 0.21.0"
-      },
-      {
-        "t": 1797525102733,
-        "level": "warn",
-        "appId": "joolay-bds-database",
-        "message": "New version on the repo, umbrelOS has not seen it yet: BDS Database 0.21.0 (umbrelOS lists 0.20.1)"
       }
     ],
     "diagnose": [
