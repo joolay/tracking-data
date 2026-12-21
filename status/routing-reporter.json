@@ -1,9 +1,9 @@
 {
   "app": "routing-reporter",
-  "at": "2026-12-21T01:12:08.860Z",
-  "changedAt": "2026-12-21T01:12:08.860Z",
-  "rev": 38133,
-  "sig": "e934b0a194fc9825325bdeaf753db07ac6728ed7df4277ebab6d1663f6796389",
+  "at": "2026-12-21T01:13:08.856Z",
+  "changedAt": "2026-12-21T01:13:08.856Z",
+  "rev": 38134,
+  "sig": "18a905de7d0eef64d18d835cf1a84ac36c3be568612699954d872bc0526e3f02",
   "seenClaude": 0,
   "data": {
     "tsdproxy": {
@@ -17,22 +17,6 @@
       "pausedByPortMaster": [],
       "writeError": "",
       "proxies": [
-        {
-          "name": "tailscale",
-          "status": "Running"
-        },
-        {
-          "name": "kiosk-manager",
-          "status": "Running"
-        },
-        {
-          "name": "atvloadly",
-          "status": "Running"
-        },
-        {
-          "name": "bds-database",
-          "status": "Running"
-        },
         {
           "name": "joolzapp",
           "status": "Running"
@@ -183,6 +167,22 @@
         },
         {
           "name": "jolly-grocer",
+          "status": "Running"
+        },
+        {
+          "name": "tailscale",
+          "status": "Running"
+        },
+        {
+          "name": "kiosk-manager",
+          "status": "Running"
+        },
+        {
+          "name": "atvloadly",
+          "status": "Running"
+        },
+        {
+          "name": "bds-database",
           "status": "Running"
         }
       ]
@@ -2609,8 +2609,8 @@
             "url": "http://host.docker.internal:18793/",
             "state": "up",
             "ignored": false,
-            "status": 0,
-            "error": "connection refused (nothing listening)",
+            "status": 302,
+            "error": "",
             "since": 1797702781750
           },
           {
@@ -2627,8 +2627,8 @@
             "url": "http://100.118.10.62:18793/",
             "state": "up",
             "ignored": false,
-            "status": 0,
-            "error": "connection refused (nothing listening)",
+            "status": 302,
+            "error": "",
             "since": 1797702781754
           },
           {
@@ -2636,8 +2636,8 @@
             "url": "https://murmur.macaw-chroma.ts.net/",
             "state": "up",
             "ignored": false,
-            "status": 502,
-            "error": "the app behind it is not answering (502)",
+            "status": 302,
+            "error": "",
             "since": 1797702782825
           }
         ]
@@ -2645,7 +2645,7 @@
       {
         "id": "ollama",
         "name": "Ollama",
-        "version": "0.40.23",
+        "version": "0.40.24",
         "joolzapp": false,
         "portal": "off",
         "port": 11434,
@@ -2657,8 +2657,8 @@
             "url": "http://host.docker.internal:11434/",
             "state": "up",
             "ignored": false,
-            "status": 200,
-            "error": "",
+            "status": 0,
+            "error": "connection refused (nothing listening)",
             "since": 1797702781963
           },
           {
@@ -2675,8 +2675,8 @@
             "url": "http://100.118.10.62:11434/",
             "state": "up",
             "ignored": false,
-            "status": 200,
-            "error": "",
+            "status": 0,
+            "error": "connection refused (nothing listening)",
             "since": 1797702782839
           },
           {
@@ -2684,8 +2684,8 @@
             "url": "https://ollama.macaw-chroma.ts.net/",
             "state": "up",
             "ignored": false,
-            "status": 200,
-            "error": "",
+            "status": 502,
+            "error": "the app behind it is not answering (502)",
             "since": 1797702784671
           }
         ]
