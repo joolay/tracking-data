@@ -1,9 +1,9 @@
 {
   "app": "app-updater",
-  "at": "2026-12-22T01:07:33.705Z",
-  "changedAt": "2026-12-22T01:07:33.705Z",
-  "rev": 11197,
-  "sig": "cd315e06961d60f4fed65538957706e15451c6e95e1e7a05a0c847a48e88e384",
+  "at": "2026-12-22T01:08:09.499Z",
+  "changedAt": "2026-12-22T01:08:09.499Z",
+  "rev": 11198,
+  "sig": "d1010c205d7d2d8e194f43dfaaa2a034ba60396eacbcb3a7606579b94a70cf94",
   "seenClaude": 0,
   "data": {
     "version": "1.11.0",
@@ -59,8 +59,12 @@
         },
         "mode": "nightly",
         "hidden": false,
-        "busy": false,
-        "progress": null,
+        "busy": true,
+        "progress": {
+          "phase": "updating",
+          "since": 1797901653701,
+          "pct": 66
+        },
         "detectedAt": 1797834222993,
         "result": {
           "ok": true,
@@ -568,12 +572,8 @@
         },
         "mode": "nightly",
         "hidden": false,
-        "busy": true,
-        "progress": {
-          "phase": "finishing",
-          "since": 1797901260690,
-          "pct": 99
-        },
+        "busy": false,
+        "progress": null,
         "detectedAt": null,
         "result": {
           "ok": true,
@@ -904,6 +904,18 @@
       "removed": false
     },
     "log": [
+      {
+        "t": 1797901656485,
+        "level": "info",
+        "appId": null,
+        "message": "Status feed sent after updating Ollama (3 s)"
+      },
+      {
+        "t": 1797901653701,
+        "level": "info",
+        "appId": "open-webui",
+        "message": "Updating Open WebUI (nightly window)…"
+      },
       {
         "t": 1797901652737,
         "level": "ok",
@@ -1251,18 +1263,6 @@
         "level": "info",
         "appId": "joolay-bds-database",
         "message": "Updating BDS Database (detected, updating straight away)…"
-      },
-      {
-        "t": 1797574037798,
-        "level": "info",
-        "appId": "joolay-bds-database",
-        "message": "Update available: BDS Database 0.21.0 → 0.22.0"
-      },
-      {
-        "t": 1797556243648,
-        "level": "info",
-        "appId": null,
-        "message": "Status feed sent after updating OpenClaw (0 s)"
       }
     ],
     "diagnose": [
