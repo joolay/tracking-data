@@ -1,9 +1,9 @@
 {
   "app": "app-updater",
-  "at": "2026-12-22T01:10:09.500Z",
-  "changedAt": "2026-12-22T01:10:09.500Z",
-  "rev": 11201,
-  "sig": "9d024868a999ac27d6524622393ba852959b80b3ac2b5c986841670fde3d8e3d",
+  "at": "2026-12-22T01:10:41.834Z",
+  "changedAt": "2026-12-22T01:10:41.834Z",
+  "rev": 11202,
+  "sig": "408b9d1f16de8fdcef40b14841670f3222c3d4f9996d4c849cbef79371067ce0",
   "seenClaude": 0,
   "data": {
     "version": "1.11.0",
@@ -46,34 +46,6 @@
       "retryAt": null
     },
     "apps": [
-      {
-        "id": "open-webui",
-        "name": "Open WebUI",
-        "version": "0.14.2",
-        "latest": "0.14.3",
-        "update": true,
-        "state": "ready",
-        "store": {
-          "id": "umbrel",
-          "name": "Umbrel"
-        },
-        "mode": "nightly",
-        "hidden": false,
-        "busy": true,
-        "progress": {
-          "phase": "updating",
-          "since": 1797901653701,
-          "pct": 77
-        },
-        "detectedAt": 1797834222993,
-        "result": {
-          "ok": true,
-          "at": 1797815898078,
-          "from": "0.14.1",
-          "to": "0.14.2"
-        },
-        "waiting": false
-      },
       {
         "id": "adguard-home",
         "name": "AdGuard Home",
@@ -584,6 +556,34 @@
         "waiting": false
       },
       {
+        "id": "open-webui",
+        "name": "Open WebUI",
+        "version": "0.14.3",
+        "latest": "0.14.3",
+        "update": false,
+        "state": "ready",
+        "store": {
+          "id": "umbrel",
+          "name": "Umbrel"
+        },
+        "mode": "nightly",
+        "hidden": false,
+        "busy": true,
+        "progress": {
+          "phase": "finishing",
+          "since": 1797901653701,
+          "pct": 99
+        },
+        "detectedAt": null,
+        "result": {
+          "ok": true,
+          "at": 1797901841439,
+          "from": "0.14.2",
+          "to": "0.14.3"
+        },
+        "waiting": false
+      },
+      {
         "id": "openclaw",
         "name": "OpenClaw",
         "version": "2026.12.13",
@@ -886,13 +886,13 @@
       "at": 1797901199924
     },
     "check": {
-      "at": 1797901653699,
+      "at": 1797901841826,
       "error": null,
       "registryProc": "appStore.registry",
       "registryCount": 467
     },
     "repo": {
-      "at": 1797901653699,
+      "at": 1797901841826,
       "error": null,
       "pending": []
     },
@@ -904,6 +904,12 @@
       "removed": false
     },
     "log": [
+      {
+        "t": 1797901841439,
+        "level": "ok",
+        "appId": "open-webui",
+        "message": "Open WebUI updated to 0.14.3 (state: ready)"
+      },
       {
         "t": 1797901656485,
         "level": "info",
@@ -1257,12 +1263,6 @@
         "level": "ok",
         "appId": "joolay-bds-database",
         "message": "BDS Database updated to 0.22.0 (state: ready)"
-      },
-      {
-        "t": 1797574037802,
-        "level": "info",
-        "appId": "joolay-bds-database",
-        "message": "Updating BDS Database (detected, updating straight away)…"
       }
     ],
     "diagnose": [
