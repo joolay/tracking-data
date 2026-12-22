@@ -1,9 +1,9 @@
 {
   "app": "app-updater",
-  "at": "2026-12-22T10:12:11.474Z",
-  "changedAt": "2026-12-22T01:11:19.321Z",
-  "rev": 11203,
-  "sig": "97c9e2e4f20e3e3316c96b12f11309fafa476a193e25631f43e9341cea3ccb1f",
+  "at": "2026-12-22T10:28:11.521Z",
+  "changedAt": "2026-12-22T10:28:11.521Z",
+  "rev": 11204,
+  "sig": "1b6976a18de46a75b8b588bf6d2b76e13eff97925e814e2f6501bd29fc545ee0",
   "seenClaude": 0,
   "data": {
     "version": "1.11.0",
@@ -147,10 +147,10 @@
       {
         "id": "joolay-bds-whatsapp-gateway",
         "name": "BDS WhatsApp Gateway",
-        "version": "1.1.1",
-        "latest": "1.1.1",
+        "version": "1.1.2",
+        "latest": "1.1.2",
         "update": false,
-        "state": "ready",
+        "state": "unknown",
         "store": {
           "id": "joolzapp",
           "name": "JoolzApp",
@@ -161,7 +161,11 @@
         "busy": false,
         "progress": null,
         "detectedAt": null,
-        "result": null,
+        "result": {
+          "ok": false,
+          "at": 1797935288763,
+          "error": "(HTTP code 404) unexpected - manifest unknown "
+        },
         "waiting": false
       },
       {
@@ -879,16 +883,16 @@
       "waiting": {},
       "last": [],
       "error": null,
-      "at": 1797934318474
+      "at": 1797935288773
     },
     "check": {
-      "at": 1797934318602,
+      "at": 1797935288907,
       "error": null,
       "registryProc": "appStore.registry",
       "registryCount": 467
     },
     "repo": {
-      "at": 1797934258170,
+      "at": 1797935225653,
       "error": null,
       "pending": []
     },
@@ -900,6 +904,24 @@
       "removed": false
     },
     "log": [
+      {
+        "t": 1797935288763,
+        "level": "error",
+        "appId": "joolay-bds-whatsapp-gateway",
+        "message": "BDS WhatsApp Gateway update failed: (HTTP code 404) unexpected - manifest unknown "
+      },
+      {
+        "t": 1797935286005,
+        "level": "info",
+        "appId": "joolay-bds-whatsapp-gateway",
+        "message": "Updating BDS WhatsApp Gateway (detected, updating straight away)…"
+      },
+      {
+        "t": 1797935286004,
+        "level": "info",
+        "appId": "joolay-bds-whatsapp-gateway",
+        "message": "Update available: BDS WhatsApp Gateway 1.1.1 → 1.1.2"
+      },
       {
         "t": 1797901844312,
         "level": "info",
@@ -1241,24 +1263,6 @@
         "level": "info",
         "appId": "joolay-bds-whatsapp-gateway",
         "message": "Install started for joolay-bds-whatsapp-gateway"
-      },
-      {
-        "t": 1797578844829,
-        "level": "info",
-        "appId": "joolay-jab-admin",
-        "message": "joolay-jab-admin is queued; waiting for umbrelOS to list it in the app store"
-      },
-      {
-        "t": 1797578844829,
-        "level": "info",
-        "appId": "joolay-jab",
-        "message": "Installed joolay-jab"
-      },
-      {
-        "t": 1797574058101,
-        "level": "info",
-        "appId": null,
-        "message": "Status feed sent after updating BDS Database (0 s)"
       }
     ],
     "diagnose": [
