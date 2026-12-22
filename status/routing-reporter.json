@@ -1,9 +1,9 @@
 {
   "app": "routing-reporter",
-  "at": "2026-12-22T10:36:09.815Z",
-  "changedAt": "2026-12-22T10:36:09.815Z",
-  "rev": 40063,
-  "sig": "f164e87b536f825d80339eb2eb84a4c1c347fd3e8c903f2d6691335df25a93f7",
+  "at": "2026-12-22T10:37:09.817Z",
+  "changedAt": "2026-12-22T10:37:09.817Z",
+  "rev": 40064,
+  "sig": "eabd461fa2d3c665b821a5b78abba5e4684fec335ac7f55c9e590d9d652baa3c",
   "seenClaude": 0,
   "data": {
     "tsdproxy": {
@@ -17,6 +17,82 @@
       "pausedByPortMaster": [],
       "writeError": "",
       "proxies": [
+        {
+          "name": "services-manager",
+          "status": "Running"
+        },
+        {
+          "name": "neighbourhood-watch",
+          "status": "Running"
+        },
+        {
+          "name": "jolly-grocer",
+          "status": "Running"
+        },
+        {
+          "name": "tailscale",
+          "status": "Running"
+        },
+        {
+          "name": "kiosk-manager",
+          "status": "Running"
+        },
+        {
+          "name": "atvloadly",
+          "status": "Running"
+        },
+        {
+          "name": "bds-database",
+          "status": "Running"
+        },
+        {
+          "name": "joolzapp",
+          "status": "Running"
+        },
+        {
+          "name": "paperclip",
+          "status": "Running"
+        },
+        {
+          "name": "adguard-home",
+          "status": "Running"
+        },
+        {
+          "name": "gatekeeper",
+          "status": "Running"
+        },
+        {
+          "name": "cctv",
+          "status": "Running"
+        },
+        {
+          "name": "murmur",
+          "status": "Running"
+        },
+        {
+          "name": "theme-editor",
+          "status": "Running"
+        },
+        {
+          "name": "kokoro",
+          "status": "Running"
+        },
+        {
+          "name": "anything-llm",
+          "status": "Running"
+        },
+        {
+          "name": "ollama",
+          "status": "Running"
+        },
+        {
+          "name": "port-master",
+          "status": "Running"
+        },
+        {
+          "name": "bds-payroll",
+          "status": "Running"
+        },
         {
           "name": "app-updater",
           "status": "Running"
@@ -108,82 +184,6 @@
         {
           "name": "diner-bell",
           "status": "Running"
-        },
-        {
-          "name": "services-manager",
-          "status": "Running"
-        },
-        {
-          "name": "neighbourhood-watch",
-          "status": "Running"
-        },
-        {
-          "name": "jolly-grocer",
-          "status": "Running"
-        },
-        {
-          "name": "tailscale",
-          "status": "Running"
-        },
-        {
-          "name": "kiosk-manager",
-          "status": "Running"
-        },
-        {
-          "name": "atvloadly",
-          "status": "Running"
-        },
-        {
-          "name": "bds-database",
-          "status": "Running"
-        },
-        {
-          "name": "joolzapp",
-          "status": "Running"
-        },
-        {
-          "name": "paperclip",
-          "status": "Running"
-        },
-        {
-          "name": "adguard-home",
-          "status": "Running"
-        },
-        {
-          "name": "gatekeeper",
-          "status": "Running"
-        },
-        {
-          "name": "cctv",
-          "status": "Running"
-        },
-        {
-          "name": "murmur",
-          "status": "Running"
-        },
-        {
-          "name": "theme-editor",
-          "status": "Running"
-        },
-        {
-          "name": "kokoro",
-          "status": "Running"
-        },
-        {
-          "name": "anything-llm",
-          "status": "Running"
-        },
-        {
-          "name": "ollama",
-          "status": "Running"
-        },
-        {
-          "name": "port-master",
-          "status": "Running"
-        },
-        {
-          "name": "bds-payroll",
-          "status": "Running"
         }
       ]
     },
@@ -264,10 +264,31 @@
       },
       {
         "app": "joolay-bds-whatsapp-gateway",
+        "route": "lan",
+        "url": "http://host.docker.internal:3949/",
+        "error": "connection refused (nothing listening)",
+        "since": 1797935757769
+      },
+      {
+        "app": "joolay-bds-whatsapp-gateway",
         "route": "local",
         "url": "http://umbrel.local:3949/",
         "error": "the .local name did not resolve (mDNS/Avahi), the IP address may still work",
         "since": 1797703031995
+      },
+      {
+        "app": "joolay-bds-whatsapp-gateway",
+        "route": "tailscale",
+        "url": "http://100.118.10.62:3949/",
+        "error": "connection refused (nothing listening)",
+        "since": 1797935757786
+      },
+      {
+        "app": "joolay-bds-whatsapp-gateway",
+        "route": "name",
+        "url": "https://bds-whatsapp-gateway.macaw-chroma.ts.net/",
+        "error": "the app behind it is not answering (502)",
+        "since": 1797935757995
       },
       {
         "app": "joolay-cctv",
@@ -1415,11 +1436,11 @@
           {
             "key": "lan",
             "url": "http://host.docker.internal:3949/",
-            "state": "up",
+            "state": "down",
             "ignored": false,
             "status": 0,
             "error": "connection refused (nothing listening)",
-            "since": 1797703029491
+            "since": 1797935757769
           },
           {
             "key": "local",
@@ -1433,20 +1454,20 @@
           {
             "key": "tailscale",
             "url": "http://100.118.10.62:3949/",
-            "state": "up",
+            "state": "down",
             "ignored": false,
             "status": 0,
             "error": "connection refused (nothing listening)",
-            "since": 1797703029495
+            "since": 1797935757786
           },
           {
             "key": "name",
             "url": "https://bds-whatsapp-gateway.macaw-chroma.ts.net/",
-            "state": "up",
+            "state": "down",
             "ignored": false,
             "status": 502,
             "error": "the app behind it is not answering (502)",
-            "since": 1797703029524
+            "since": 1797935757995
           }
         ]
       },
