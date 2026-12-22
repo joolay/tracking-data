@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-12-22T01:00:45.508Z",
-  "changedAt": "2026-12-22T01:00:45.508Z",
-  "rev": 40524,
-  "sig": "e8e609f40903d36ac3ab2249b37c567d1afad73eff90f580a6cf86999f2de24b",
+  "at": "2026-12-22T01:01:45.493Z",
+  "changedAt": "2026-12-22T01:01:45.493Z",
+  "rev": 40525,
+  "sig": "7bbc6965ef1ae30d82b54bdc6a6f22f4ffb10a61d535d9b8698a9d5d4c52fb57",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1797901233938,
+      "at": 1797901293939,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,6 +37,86 @@
         "created": ""
       },
       "proxies": [
+        {
+          "name": "anything-llm",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "ollama",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "port-master",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "bds-payroll",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "app-updater",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "shutterworth",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "home-assistant",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "newsroom",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "bds-whatsapp-gateway",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "gym-guru",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "listify",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "joolzjamz",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "yuvomi",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "pocketbase",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "whatsapp-triage",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "openclaw",
+          "status": "Running",
+          "paused": false
+        },
         {
           "name": "tv-remote",
           "status": "Running",
@@ -166,86 +246,6 @@
           "name": "kokoro",
           "status": "Running",
           "paused": false
-        },
-        {
-          "name": "anything-llm",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "ollama",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "port-master",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "bds-payroll",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "app-updater",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "shutterworth",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "home-assistant",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "newsroom",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "bds-whatsapp-gateway",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "gym-guru",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "listify",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "joolzjamz",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "yuvomi",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "pocketbase",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "whatsapp-triage",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "openclaw",
-          "status": "Running",
-          "paused": false
         }
       ],
       "wanted": [],
@@ -259,8 +259,8 @@
       }
     },
     "summary": {
-      "containers": 47,
-      "running": 47,
+      "containers": 46,
+      "running": 46,
       "problems": []
     },
     "services": [
@@ -1084,30 +1084,6 @@
         ]
       },
       {
-        "key": "docker:ollama",
-        "kind": "docker",
-        "id": "ollama",
-        "name": "ollama",
-        "state": "running",
-        "busy": false,
-        "on": true,
-        "autoStart": null,
-        "policy": "on-failure",
-        "pinned": null,
-        "protected": false,
-        "containers": [
-          {
-            "id": "907952959cde",
-            "name": "ollama_ollama_1",
-            "image": "ollama/ollama:0.40.24@sha256:[hidden]",
-            "state": "running",
-            "status": "Up 24 hours",
-            "policy": "on-failure",
-            "self": false
-          }
-        ]
-      },
-      {
         "key": "docker:open-webui",
         "kind": "docker",
         "id": "open-webui",
@@ -1361,21 +1337,6 @@
         "oomKilled": false,
         "health": "healthy",
         "startedAt": "2026-12-21T01:18:17.367743442Z",
-        "finishedAt": "0001-01-01T00:00:00Z",
-        "error": "",
-        "problem": false
-      },
-      {
-        "id": "907952959cde",
-        "name": "ollama_ollama_1",
-        "image": "ollama/ollama:0.40.24@sha256:[hidden]",
-        "state": "running",
-        "status": "Up 24 hours",
-        "restartPolicy": "on-failure",
-        "restarts": 0,
-        "exitCode": 0,
-        "oomKilled": false,
-        "startedAt": "2026-12-21T01:15:00.618524021Z",
         "finishedAt": "0001-01-01T00:00:00Z",
         "error": "",
         "problem": false
