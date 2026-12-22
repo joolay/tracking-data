@@ -1,9 +1,9 @@
 {
   "app": "app-updater",
-  "at": "2026-12-22T01:06:09.608Z",
-  "changedAt": "2026-12-22T01:06:09.608Z",
-  "rev": 11196,
-  "sig": "4025c0da4b5b0b17de9eb5747d54244b8a3e79c832b398b66a1122087ecc6673",
+  "at": "2026-12-22T01:07:33.705Z",
+  "changedAt": "2026-12-22T01:07:33.705Z",
+  "rev": 11197,
+  "sig": "cd315e06961d60f4fed65538957706e15451c6e95e1e7a05a0c847a48e88e384",
   "seenClaude": 0,
   "data": {
     "version": "1.11.0",
@@ -46,34 +46,6 @@
       "retryAt": null
     },
     "apps": [
-      {
-        "id": "ollama",
-        "name": "Ollama",
-        "version": "0.40.24",
-        "latest": "0.40.25",
-        "update": true,
-        "state": "ready",
-        "store": {
-          "id": "umbrel",
-          "name": "Umbrel"
-        },
-        "mode": "nightly",
-        "hidden": false,
-        "busy": true,
-        "progress": {
-          "phase": "updating",
-          "since": 1797901260690,
-          "pct": 99
-        },
-        "detectedAt": 1797834222989,
-        "result": {
-          "ok": true,
-          "at": 1797815701741,
-          "from": "0.40.23",
-          "to": "0.40.24"
-        },
-        "waiting": false
-      },
       {
         "id": "open-webui",
         "name": "Open WebUI",
@@ -584,6 +556,34 @@
         "waiting": false
       },
       {
+        "id": "ollama",
+        "name": "Ollama",
+        "version": "0.40.25",
+        "latest": "0.40.25",
+        "update": false,
+        "state": "ready",
+        "store": {
+          "id": "umbrel",
+          "name": "Umbrel"
+        },
+        "mode": "nightly",
+        "hidden": false,
+        "busy": true,
+        "progress": {
+          "phase": "finishing",
+          "since": 1797901260690,
+          "pct": 99
+        },
+        "detectedAt": null,
+        "result": {
+          "ok": true,
+          "at": 1797901652736,
+          "from": "0.40.24",
+          "to": "0.40.25"
+        },
+        "waiting": false
+      },
+      {
         "id": "openclaw",
         "name": "OpenClaw",
         "version": "2026.12.13",
@@ -886,13 +886,13 @@
       "at": 1797901199924
     },
     "check": {
-      "at": 1797901260687,
+      "at": 1797901653699,
       "error": null,
       "registryProc": "appStore.registry",
       "registryCount": 467
     },
     "repo": {
-      "at": 1797901260687,
+      "at": 1797901653699,
       "error": null,
       "pending": []
     },
@@ -904,6 +904,12 @@
       "removed": false
     },
     "log": [
+      {
+        "t": 1797901652737,
+        "level": "ok",
+        "appId": "ollama",
+        "message": "Ollama updated to 0.40.25 (state: ready)"
+      },
       {
         "t": 1797901260691,
         "level": "info",
@@ -1257,12 +1263,6 @@
         "level": "info",
         "appId": null,
         "message": "Status feed sent after updating OpenClaw (0 s)"
-      },
-      {
-        "t": 1797556242883,
-        "level": "ok",
-        "appId": "openclaw",
-        "message": "OpenClaw updated to 2026.12.13 (state: ready)"
       }
     ],
     "diagnose": [
