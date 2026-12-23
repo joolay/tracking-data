@@ -1,9 +1,9 @@
 {
   "app": "app-updater",
-  "at": "2026-12-23T15:30:31.967Z",
-  "changedAt": "2026-12-23T15:30:31.967Z",
-  "rev": 11218,
-  "sig": "4d19f12cf331d2eaeca6de424080e9a82408fab5f8ef61c3768f8d065a651d32",
+  "at": "2026-12-23T15:31:10.076Z",
+  "changedAt": "2026-12-23T15:31:10.076Z",
+  "rev": 11219,
+  "sig": "5a8e536a2854559628492e2badeba989d295e6c78c2d8eedc14b800fbf86b7ab",
   "seenClaude": 0,
   "data": {
     "version": "1.11.0",
@@ -176,12 +176,8 @@
         },
         "mode": "immediate",
         "hidden": false,
-        "busy": true,
-        "progress": {
-          "phase": "finishing",
-          "since": 1798039799816,
-          "pct": 99
-        },
+        "busy": false,
+        "progress": null,
         "detectedAt": null,
         "result": {
           "ok": true,
@@ -892,10 +888,10 @@
       },
       "last": [],
       "error": null,
-      "at": 1798039738474
+      "at": 1798039862769
     },
     "check": {
-      "at": 1798039831957,
+      "at": 1798039862931,
       "error": null,
       "registryProc": "appStore.registry",
       "registryCount": 466
@@ -913,6 +909,12 @@
       "removed": false
     },
     "log": [
+      {
+        "t": 1798039835065,
+        "level": "info",
+        "appId": null,
+        "message": "Status feed sent after updating BDS Database (3 s)"
+      },
       {
         "t": 1798039831741,
         "level": "ok",
@@ -1266,12 +1268,6 @@
         "level": "info",
         "appId": "joolay-dicom-server",
         "message": "Updating DICOM Server (detected, updating straight away)…"
-      },
-      {
-        "t": 1797590896386,
-        "level": "ok",
-        "appId": "joolay-bds-database",
-        "message": "BDS Database updated to 0.25.0 (state: ready)"
       }
     ],
     "diagnose": [
