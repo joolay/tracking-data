@@ -1,9 +1,9 @@
 {
   "app": "app-updater",
-  "at": "2026-12-23T14:53:20.646Z",
-  "changedAt": "2026-12-23T14:53:20.646Z",
-  "rev": 11214,
-  "sig": "1d7137b8c0d383bf9802fe2994ffd96f63db288820409b3b0c8a93a09cb40f73",
+  "at": "2026-12-23T15:07:36.864Z",
+  "changedAt": "2026-12-23T15:07:36.864Z",
+  "rev": 11215,
+  "sig": "0e04323e9e84b0cede4f1429880c85b215135f1a5d2a86bd2310ffdfa584632a",
   "seenClaude": 0,
   "data": {
     "version": "1.11.0",
@@ -61,13 +61,8 @@
         "hidden": false,
         "busy": false,
         "progress": null,
-        "detectedAt": 1798031009919,
-        "result": {
-          "ok": true,
-          "at": 1797815246136,
-          "from": "0.22.1",
-          "to": "0.23.0"
-        },
+        "detectedAt": 1798038341013,
+        "result": null,
         "waiting": true
       },
       {
@@ -85,7 +80,7 @@
         "hidden": false,
         "busy": false,
         "progress": null,
-        "detectedAt": 1798022290716,
+        "detectedAt": 1798038341013,
         "result": null,
         "waiting": true
       },
@@ -105,12 +100,7 @@
         "busy": false,
         "progress": null,
         "detectedAt": null,
-        "result": {
-          "ok": true,
-          "at": 1797987629202,
-          "from": "1.0.2",
-          "to": "1.0.3"
-        },
+        "result": null,
         "waiting": false
       },
       {
@@ -198,7 +188,7 @@
         "version": "1.1.2",
         "latest": "1.1.2",
         "update": false,
-        "state": "unknown",
+        "state": "ready",
         "store": {
           "id": "joolzapp",
           "name": "JoolzApp",
@@ -209,11 +199,7 @@
         "busy": false,
         "progress": null,
         "detectedAt": null,
-        "result": {
-          "ok": false,
-          "at": 1797935288763,
-          "error": "(HTTP code 404) unexpected - manifest unknown "
-        },
+        "result": null,
         "waiting": false
       },
       {
@@ -352,12 +338,7 @@
         "busy": false,
         "progress": null,
         "detectedAt": null,
-        "result": {
-          "ok": true,
-          "at": 1797814935905,
-          "from": "2026.12.2",
-          "to": "2026.12.3"
-        },
+        "result": null,
         "waiting": false
       },
       {
@@ -595,12 +576,7 @@
         "busy": false,
         "progress": null,
         "detectedAt": null,
-        "result": {
-          "ok": true,
-          "at": 1797901652736,
-          "from": "0.40.24",
-          "to": "0.40.25"
-        },
+        "result": null,
         "waiting": false
       },
       {
@@ -619,12 +595,7 @@
         "busy": false,
         "progress": null,
         "detectedAt": null,
-        "result": {
-          "ok": true,
-          "at": 1797901841439,
-          "from": "0.14.2",
-          "to": "0.14.3"
-        },
+        "result": null,
         "waiting": false
       },
       {
@@ -908,27 +879,20 @@
         "joolay-jab-admin"
       ],
       "waiting": {
-        "joolay-jab-admin": 1798037547900
+        "joolay-jab-admin": 1798038418735
       },
-      "last": [
-        {
-          "id": "joolay-jab",
-          "ok": true,
-          "note": "Installed",
-          "at": 1798037547900
-        }
-      ],
+      "last": [],
       "error": null,
-      "at": 1798037593779
+      "at": 1798038449703
     },
     "check": {
-      "at": 1798037593923,
+      "at": 1798038449894,
       "error": null,
       "registryProc": "appStore.registry",
       "registryCount": 466
     },
     "repo": {
-      "at": 1798037487550,
+      "at": 1798038341012,
       "error": null,
       "pending": []
     },
@@ -940,6 +904,18 @@
       "removed": false
     },
     "log": [
+      {
+        "t": 1798038418735,
+        "level": "info",
+        "appId": "joolay-jab-admin",
+        "message": "joolay-jab-admin is queued; waiting for umbrelOS to list it in the app store"
+      },
+      {
+        "t": 1798038357009,
+        "level": "warn",
+        "appId": null,
+        "message": "Status feed: Can't reach PocketBase (ECONNREFUSED)"
+      },
       {
         "t": 1798037547900,
         "level": "info",
@@ -1287,18 +1263,6 @@
         "level": "info",
         "appId": "joolay-bds-database",
         "message": "Update available: BDS Database 0.23.0 → 0.25.0"
-      },
-      {
-        "t": 1797590878447,
-        "level": "ok",
-        "appId": "joolay-bds-database",
-        "message": "umbrelOS now sees BDS Database 0.25.0"
-      },
-      {
-        "t": 1797590818099,
-        "level": "warn",
-        "appId": "joolay-bds-database",
-        "message": "New version on the repo, umbrelOS has not seen it yet: BDS Database 0.25.0 (umbrelOS lists 0.23.0)"
       }
     ],
     "diagnose": [
