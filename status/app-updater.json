@@ -1,9 +1,9 @@
 {
   "app": "app-updater",
-  "at": "2026-12-23T01:00:14.360Z",
-  "changedAt": "2026-12-23T01:00:14.360Z",
-  "rev": 11206,
-  "sig": "ab56684902b71d702510492b224f2e4865402334f0a265e2ecd02ca4fd05ff9c",
+  "at": "2026-12-23T01:01:04.386Z",
+  "changedAt": "2026-12-23T01:01:04.386Z",
+  "rev": 11207,
+  "sig": "14246db5e25701a4e86cdcf23d90a4936cb74d94179b4194017dd83dc1f73475",
   "seenClaude": 0,
   "data": {
     "version": "1.11.0",
@@ -49,9 +49,9 @@
       {
         "id": "adguard-home",
         "name": "AdGuard Home",
-        "version": "1.0.2",
+        "version": "1.0.3",
         "latest": "1.0.3",
-        "update": true,
+        "update": false,
         "state": "ready",
         "store": {
           "id": "umbrel",
@@ -61,8 +61,13 @@
         "hidden": false,
         "busy": false,
         "progress": null,
-        "detectedAt": 1797938617135,
-        "result": null,
+        "detectedAt": null,
+        "result": {
+          "ok": true,
+          "at": 1797987629202,
+          "from": "1.0.2",
+          "to": "1.0.3"
+        },
         "waiting": false
       },
       {
@@ -883,16 +888,16 @@
       "waiting": {},
       "last": [],
       "error": null,
-      "at": 1797987559133
+      "at": 1797987660012
     },
     "check": {
-      "at": 1797987559253,
+      "at": 1797987660138,
       "error": null,
       "registryProc": "appStore.registry",
       "registryCount": 467
     },
     "repo": {
-      "at": 1797987498809,
+      "at": 1797987620351,
       "error": null,
       "pending": []
     },
@@ -904,6 +909,24 @@
       "removed": false
     },
     "log": [
+      {
+        "t": 1797987629376,
+        "level": "info",
+        "appId": null,
+        "message": "Status feed sent after updating AdGuard Home (0 s)"
+      },
+      {
+        "t": 1797987629202,
+        "level": "ok",
+        "appId": "adguard-home",
+        "message": "AdGuard Home updated to 1.0.3 (state: ready)"
+      },
+      {
+        "t": 1797987620353,
+        "level": "info",
+        "appId": "adguard-home",
+        "message": "Updating AdGuard Home (nightly window)…"
+      },
       {
         "t": 1797938617135,
         "level": "info",
@@ -1245,24 +1268,6 @@
         "level": "info",
         "appId": "murmur",
         "message": "Update available: Murmur 0.22.0 → 0.22.1"
-      },
-      {
-        "t": 1797579772190,
-        "level": "info",
-        "appId": "joolay-bds-whatsapp-gateway",
-        "message": "Update available: BDS WhatsApp Gateway 1.0.0 → 1.1.0"
-      },
-      {
-        "t": 1797579772189,
-        "level": "info",
-        "appId": "joolay-bds-database",
-        "message": "Update available: BDS Database 0.22.0 → 0.23.0"
-      },
-      {
-        "t": 1797578860254,
-        "level": "info",
-        "appId": "joolay-bds-whatsapp-gateway",
-        "message": "Installed joolay-bds-whatsapp-gateway"
       }
     ],
     "diagnose": [
