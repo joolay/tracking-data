@@ -1,9 +1,9 @@
 {
   "app": "routing-reporter",
-  "at": "2026-12-23T14:53:12.466Z",
-  "changedAt": "2026-12-23T14:53:12.466Z",
-  "rev": 41706,
-  "sig": "6c2f98d7b737855e6e8422f1f4020abfe3a5bdaaefdb88580d22456b8d7d2c2e",
+  "at": "2026-12-23T14:54:12.466Z",
+  "changedAt": "2026-12-23T14:54:12.466Z",
+  "rev": 41707,
+  "sig": "669276cee1927497b1f8d60f8646c0dcd93f85b08b5540e386282ff92c116727",
   "seenClaude": 0,
   "data": {
     "tsdproxy": {
@@ -17,74 +17,6 @@
       "pausedByPortMaster": [],
       "writeError": "",
       "proxies": [
-        {
-          "name": "bds-whatsapp-gateway",
-          "status": "Running"
-        },
-        {
-          "name": "gym-guru",
-          "status": "Running"
-        },
-        {
-          "name": "listify",
-          "status": "Running"
-        },
-        {
-          "name": "joolzjamz",
-          "status": "Running"
-        },
-        {
-          "name": "yuvomi",
-          "status": "Running"
-        },
-        {
-          "name": "pocketbase",
-          "status": "Running"
-        },
-        {
-          "name": "whatsapp-triage",
-          "status": "Running"
-        },
-        {
-          "name": "openclaw",
-          "status": "Running"
-        },
-        {
-          "name": "tv-remote",
-          "status": "Running"
-        },
-        {
-          "name": "bds-benefit-guide",
-          "status": "Running"
-        },
-        {
-          "name": "joolztv",
-          "status": "Running"
-        },
-        {
-          "name": "portaladmin",
-          "status": "Running"
-        },
-        {
-          "name": "wallos",
-          "status": "Running"
-        },
-        {
-          "name": "open-webui",
-          "status": "Running"
-        },
-        {
-          "name": "jab",
-          "status": "Running"
-        },
-        {
-          "name": "dicom-server",
-          "status": "Running"
-        },
-        {
-          "name": "project-tracker",
-          "status": "Running"
-        },
         {
           "name": "webcheck",
           "status": "Running"
@@ -171,7 +103,7 @@
         },
         {
           "name": "bds-whatsapp-web",
-          "status": "Error"
+          "status": "Running"
         },
         {
           "name": "app-updater",
@@ -188,13 +120,81 @@
         {
           "name": "newsroom",
           "status": "Running"
+        },
+        {
+          "name": "bds-whatsapp-gateway",
+          "status": "Running"
+        },
+        {
+          "name": "gym-guru",
+          "status": "Running"
+        },
+        {
+          "name": "listify",
+          "status": "Running"
+        },
+        {
+          "name": "joolzjamz",
+          "status": "Running"
+        },
+        {
+          "name": "yuvomi",
+          "status": "Running"
+        },
+        {
+          "name": "pocketbase",
+          "status": "Running"
+        },
+        {
+          "name": "whatsapp-triage",
+          "status": "Running"
+        },
+        {
+          "name": "openclaw",
+          "status": "Running"
+        },
+        {
+          "name": "tv-remote",
+          "status": "Running"
+        },
+        {
+          "name": "bds-benefit-guide",
+          "status": "Running"
+        },
+        {
+          "name": "joolztv",
+          "status": "Running"
+        },
+        {
+          "name": "portaladmin",
+          "status": "Running"
+        },
+        {
+          "name": "wallos",
+          "status": "Running"
+        },
+        {
+          "name": "open-webui",
+          "status": "Running"
+        },
+        {
+          "name": "jab",
+          "status": "Running"
+        },
+        {
+          "name": "dicom-server",
+          "status": "Running"
+        },
+        {
+          "name": "project-tracker",
+          "status": "Running"
         }
       ]
     },
     "names": {
       "auto": true,
       "keptByPortMaster": 42,
-      "withoutName": 1,
+      "withoutName": 0,
       "problems": [],
       "lastError": "",
       "note": "",
@@ -293,6 +293,13 @@
         "url": "https://bds-whatsapp-gateway.macaw-chroma.ts.net/",
         "error": "the app behind it is not answering (502)",
         "since": 1797935757995
+      },
+      {
+        "app": "joolay-bds-whatsapp-web",
+        "route": "local",
+        "url": "http://umbrel.local:3951/",
+        "error": "the .local name did not resolve (mDNS/Avahi), the IP address may still work",
+        "since": 1798037594175
       },
       {
         "app": "joolay-cctv",
@@ -937,7 +944,7 @@
         "app": "joolay-bds-whatsapp-web",
         "name": "BDS WhatsApp Web",
         "kind": "app",
-        "state": "checking"
+        "state": "down"
       },
       {
         "port": 3952,
@@ -1490,7 +1497,7 @@
         "portal": "locked",
         "port": 3951,
         "hostPorts": [],
-        "published": "",
+        "published": "tailnet",
         "routes": [
           {
             "key": "lan",
@@ -1504,11 +1511,11 @@
           {
             "key": "local",
             "url": "http://umbrel.local:3951/",
-            "state": "checking",
+            "state": "down",
             "ignored": false,
             "status": 0,
             "error": "the .local name did not resolve (mDNS/Avahi), the IP address may still work",
-            "since": 1798037571810
+            "since": 1798037594175
           },
           {
             "key": "tailscale",
@@ -1518,6 +1525,15 @@
             "status": 302,
             "error": "",
             "since": 1798037569484
+          },
+          {
+            "key": "name",
+            "url": "https://bds-whatsapp-web.macaw-chroma.ts.net/",
+            "state": "checking",
+            "ignored": false,
+            "status": 0,
+            "error": "timed out",
+            "since": 1798037612961
           }
         ]
       },
