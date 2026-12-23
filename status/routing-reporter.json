@@ -1,9 +1,9 @@
 {
   "app": "routing-reporter",
-  "at": "2026-12-23T15:10:07.526Z",
-  "changedAt": "2026-12-23T15:10:07.526Z",
-  "rev": 41718,
-  "sig": "aca4829b60a94af7978c6b818cd8b5799b97eb1d539c0ca0f842151e4b742fa4",
+  "at": "2026-12-23T15:11:07.524Z",
+  "changedAt": "2026-12-23T15:11:07.524Z",
+  "rev": 41719,
+  "sig": "2e44600790e663a46c848f930d6909b3c2697d3db9ddc9b777186b7ad93e0464",
   "seenClaude": 0,
   "data": {
     "tsdproxy": {
@@ -17,6 +17,46 @@
       "pausedByPortMaster": [],
       "writeError": "",
       "proxies": [
+        {
+          "name": "port-master",
+          "status": "Running"
+        },
+        {
+          "name": "bds-whatsapp-gateway",
+          "status": "Running"
+        },
+        {
+          "name": "bds-whatsapp-web",
+          "status": "Running"
+        },
+        {
+          "name": "jab",
+          "status": "Running"
+        },
+        {
+          "name": "project-tracker",
+          "status": "Running"
+        },
+        {
+          "name": "cctv",
+          "status": "Running"
+        },
+        {
+          "name": "app-updater",
+          "status": "Running"
+        },
+        {
+          "name": "diner-bell",
+          "status": "Running"
+        },
+        {
+          "name": "wallos",
+          "status": "Running"
+        },
+        {
+          "name": "shutterworth",
+          "status": "Running"
+        },
         {
           "name": "dicom-server",
           "status": "Running"
@@ -148,46 +188,6 @@
         {
           "name": "webcheck",
           "status": "Running"
-        },
-        {
-          "name": "port-master",
-          "status": "Running"
-        },
-        {
-          "name": "bds-whatsapp-gateway",
-          "status": "Running"
-        },
-        {
-          "name": "bds-whatsapp-web",
-          "status": "Running"
-        },
-        {
-          "name": "jab",
-          "status": "Running"
-        },
-        {
-          "name": "project-tracker",
-          "status": "Running"
-        },
-        {
-          "name": "cctv",
-          "status": "Running"
-        },
-        {
-          "name": "app-updater",
-          "status": "Running"
-        },
-        {
-          "name": "diner-bell",
-          "status": "Running"
-        },
-        {
-          "name": "wallos",
-          "status": "Running"
-        },
-        {
-          "name": "shutterworth",
-          "status": "Running"
         }
       ]
     },
@@ -207,9 +207,311 @@
       "tailscaleIp": "100.118.10.62",
       "tailnet": "macaw-chroma.ts.net"
     },
-    "reportedToPortalAdmin": false,
-    "reportError": "fetch failed",
-    "routesDown": [],
+    "reportedToPortalAdmin": true,
+    "reportError": "",
+    "routesDown": [
+      {
+        "app": "adguard-home",
+        "route": "local",
+        "url": "http://umbrel.local:8095/",
+        "error": "the .local name did not resolve (mDNS/Avahi), the IP address may still work",
+        "since": 1798038615025
+      },
+      {
+        "app": "anything-llm",
+        "route": "local",
+        "url": "http://umbrel.local:3031/",
+        "error": "the .local name did not resolve (mDNS/Avahi), the IP address may still work",
+        "since": 1798038615030
+      },
+      {
+        "app": "home-assistant",
+        "route": "local",
+        "url": "http://umbrel.local:8123/",
+        "error": "the .local name did not resolve (mDNS/Avahi), the IP address may still work",
+        "since": 1798038615044
+      },
+      {
+        "app": "joolay-app-updater",
+        "route": "local",
+        "url": "http://umbrel.local:3898/",
+        "error": "the .local name did not resolve (mDNS/Avahi), the IP address may still work",
+        "since": 1798038615084
+      },
+      {
+        "app": "joolay-atvloadly",
+        "route": "local",
+        "url": "http://umbrel.local:5533/",
+        "error": "the .local name did not resolve (mDNS/Avahi), the IP address may still work",
+        "since": 1798038615118
+      },
+      {
+        "app": "joolay-bds-benefit-guide",
+        "route": "local",
+        "url": "http://umbrel.local:3952/",
+        "error": "the .local name did not resolve (mDNS/Avahi), the IP address may still work",
+        "since": 1798038616103
+      },
+      {
+        "app": "joolay-bds-database",
+        "route": "local",
+        "url": "http://umbrel.local:3931/",
+        "error": "the .local name did not resolve (mDNS/Avahi), the IP address may still work",
+        "since": 1798038617542
+      },
+      {
+        "app": "joolay-bds-payroll",
+        "route": "local",
+        "url": "http://umbrel.local:3937/",
+        "error": "the .local name did not resolve (mDNS/Avahi), the IP address may still work",
+        "since": 1798038617587
+      },
+      {
+        "app": "joolay-bds-whatsapp-gateway",
+        "route": "local",
+        "url": "http://umbrel.local:3949/",
+        "error": "the .local name did not resolve (mDNS/Avahi), the IP address may still work",
+        "since": 1798038617611
+      },
+      {
+        "app": "joolay-bds-whatsapp-web",
+        "route": "local",
+        "url": "http://umbrel.local:3951/",
+        "error": "the .local name did not resolve (mDNS/Avahi), the IP address may still work",
+        "since": 1798038617640
+      },
+      {
+        "app": "joolay-cctv",
+        "route": "local",
+        "url": "http://umbrel.local:3902/",
+        "error": "the .local name did not resolve (mDNS/Avahi), the IP address may still work",
+        "since": 1798038617712
+      },
+      {
+        "app": "joolay-dicom-server",
+        "route": "local",
+        "url": "http://umbrel.local:3947/",
+        "error": "the .local name did not resolve (mDNS/Avahi), the IP address may still work",
+        "since": 1798038618664
+      },
+      {
+        "app": "joolay-diner-bell",
+        "route": "local",
+        "url": "http://umbrel.local:3893/",
+        "error": "the .local name did not resolve (mDNS/Avahi), the IP address may still work",
+        "since": 1798038620100
+      },
+      {
+        "app": "joolay-gatekeeper",
+        "route": "local",
+        "url": "http://umbrel.local:3921/",
+        "error": "the .local name did not resolve (mDNS/Avahi), the IP address may still work",
+        "since": 1798038620120
+      },
+      {
+        "app": "joolay-gym-guru",
+        "route": "local",
+        "url": "http://umbrel.local:3925/",
+        "error": "the .local name did not resolve (mDNS/Avahi), the IP address may still work",
+        "since": 1798038620225
+      },
+      {
+        "app": "joolay-jab",
+        "route": "local",
+        "url": "http://umbrel.local:3927/",
+        "error": "the .local name did not resolve (mDNS/Avahi), the IP address may still work",
+        "since": 1798038621170
+      },
+      {
+        "app": "joolay-jolly-grocer",
+        "route": "local",
+        "url": "http://umbrel.local:3897/",
+        "error": "the .local name did not resolve (mDNS/Avahi), the IP address may still work",
+        "since": 1798038621566
+      },
+      {
+        "app": "joolay-joolzjamz",
+        "route": "local",
+        "url": "http://umbrel.local:3945/",
+        "error": "the .local name did not resolve (mDNS/Avahi), the IP address may still work",
+        "since": 1798038622608
+      },
+      {
+        "app": "joolay-joolztv",
+        "route": "local",
+        "url": "http://umbrel.local:3900/",
+        "error": "the .local name did not resolve (mDNS/Avahi), the IP address may still work",
+        "since": 1798038622733
+      },
+      {
+        "app": "joolay-kiosk-manager",
+        "route": "local",
+        "url": "http://umbrel.local:3920/",
+        "error": "the .local name did not resolve (mDNS/Avahi), the IP address may still work",
+        "since": 1798038623198
+      },
+      {
+        "app": "joolay-listify",
+        "route": "local",
+        "url": "http://umbrel.local:3895/",
+        "error": "the .local name did not resolve (mDNS/Avahi), the IP address may still work",
+        "since": 1798038623896
+      },
+      {
+        "app": "joolay-neighbourhood-watch",
+        "route": "local",
+        "url": "http://umbrel.local:3935/",
+        "error": "the .local name did not resolve (mDNS/Avahi), the IP address may still work",
+        "since": 1798038624252
+      },
+      {
+        "app": "joolay-newsroom",
+        "route": "local",
+        "url": "http://umbrel.local:3941/",
+        "error": "the .local name did not resolve (mDNS/Avahi), the IP address may still work",
+        "since": 1798038625240
+      },
+      {
+        "app": "joolay-portal",
+        "route": "local",
+        "url": "http://umbrel.local:3885/",
+        "error": "the .local name did not resolve (mDNS/Avahi), the IP address may still work",
+        "since": 1798038625482
+      },
+      {
+        "app": "joolay-portal-admin",
+        "route": "local",
+        "url": "http://umbrel.local:3890/",
+        "error": "the .local name did not resolve (mDNS/Avahi), the IP address may still work",
+        "since": 1798038626405
+      },
+      {
+        "app": "joolay-project-tracker",
+        "route": "local",
+        "url": "http://umbrel.local:3915/",
+        "error": "the .local name did not resolve (mDNS/Avahi), the IP address may still work",
+        "since": 1798038626541
+      },
+      {
+        "app": "joolay-routing-reporter",
+        "route": "local",
+        "url": "http://umbrel.local:3906/",
+        "error": "the .local name did not resolve (mDNS/Avahi), the IP address may still work",
+        "since": 1798038627095
+      },
+      {
+        "app": "joolay-services-manager",
+        "route": "local",
+        "url": "http://umbrel.local:3891/",
+        "error": "the .local name did not resolve (mDNS/Avahi), the IP address may still work",
+        "since": 1798038627791
+      },
+      {
+        "app": "joolay-shutterworth",
+        "route": "local",
+        "url": "http://umbrel.local:3881/",
+        "error": "the .local name did not resolve (mDNS/Avahi), the IP address may still work",
+        "since": 1798038628041
+      },
+      {
+        "app": "joolay-theme-editor",
+        "route": "local",
+        "url": "http://umbrel.local:3908/",
+        "error": "the .local name did not resolve (mDNS/Avahi), the IP address may still work",
+        "since": 1798038628911
+      },
+      {
+        "app": "joolay-tv-remote",
+        "route": "local",
+        "url": "http://umbrel.local:3904/",
+        "error": "the .local name did not resolve (mDNS/Avahi), the IP address may still work",
+        "since": 1798038629084
+      },
+      {
+        "app": "joolay-whatsapp-triage",
+        "route": "local",
+        "url": "http://umbrel.local:3943/",
+        "error": "the .local name did not resolve (mDNS/Avahi), the IP address may still work",
+        "since": 1798038629752
+      },
+      {
+        "app": "kokoro",
+        "route": "local",
+        "url": "http://umbrel.local:8877/",
+        "error": "the .local name did not resolve (mDNS/Avahi), the IP address may still work",
+        "since": 1798038630298
+      },
+      {
+        "app": "murmur",
+        "route": "local",
+        "url": "http://umbrel.local:18793/",
+        "error": "the .local name did not resolve (mDNS/Avahi), the IP address may still work",
+        "since": 1798038630463
+      },
+      {
+        "app": "ollama",
+        "route": "local",
+        "url": "http://umbrel.local:11434/",
+        "error": "the .local name did not resolve (mDNS/Avahi), the IP address may still work",
+        "since": 1798038630588
+      },
+      {
+        "app": "open-webui",
+        "route": "local",
+        "url": "http://umbrel.local:2876/",
+        "error": "the .local name did not resolve (mDNS/Avahi), the IP address may still work",
+        "since": 1798038631599
+      },
+      {
+        "app": "openclaw",
+        "route": "local",
+        "url": "http://umbrel.local:18789/",
+        "error": "the .local name did not resolve (mDNS/Avahi), the IP address may still work",
+        "since": 1798038631876
+      },
+      {
+        "app": "paperclip",
+        "route": "local",
+        "url": "http://umbrel.local:8860/",
+        "error": "the .local name did not resolve (mDNS/Avahi), the IP address may still work",
+        "since": 1798038632319
+      },
+      {
+        "app": "pocketbase",
+        "route": "local",
+        "url": "http://umbrel.local:5400/",
+        "error": "the .local name did not resolve (mDNS/Avahi), the IP address may still work",
+        "since": 1798038632840
+      },
+      {
+        "app": "tailscale",
+        "route": "local",
+        "url": "http://umbrel.local:8240/",
+        "error": "the .local name did not resolve (mDNS/Avahi), the IP address may still work",
+        "since": 1798038633020
+      },
+      {
+        "app": "wallos",
+        "route": "local",
+        "url": "http://umbrel.local:8282/",
+        "error": "the .local name did not resolve (mDNS/Avahi), the IP address may still work",
+        "since": 1798038633139
+      },
+      {
+        "app": "webcheck",
+        "route": "local",
+        "url": "http://umbrel.local:3093/",
+        "error": "the .local name did not resolve (mDNS/Avahi), the IP address may still work",
+        "since": 1798038634149
+      },
+      {
+        "app": "yuvomi",
+        "route": "local",
+        "url": "http://umbrel.local:8180/",
+        "error": "the .local name did not resolve (mDNS/Avahi), the IP address may still work",
+        "since": 1798038634431
+      }
+    ],
     "portConflicts": [],
     "portClashes": [
       {
@@ -278,455 +580,455 @@
         "app": "open-webui",
         "name": "Open WebUI",
         "kind": "app",
-        "state": "checking"
+        "state": "down"
       },
       {
         "port": 3031,
         "app": "anything-llm",
         "name": "AnythingLLM",
         "kind": "app",
-        "state": "checking"
+        "state": "down"
       },
       {
         "port": 3093,
         "app": "webcheck",
         "name": "WebCheck",
         "kind": "app",
-        "state": "checking"
+        "state": "down"
       },
       {
         "port": 3881,
         "app": "joolay-shutterworth",
         "name": "ShutterWorth",
         "kind": "app",
-        "state": "checking"
+        "state": "down"
       },
       {
         "port": 3882,
         "app": "joolay-shutterworth",
         "name": "ShutterWorth",
         "kind": "published",
-        "state": "checking"
+        "state": "down"
       },
       {
         "port": 3885,
         "app": "joolay-portal",
         "name": "JoolzApp Dashboard",
         "kind": "app",
-        "state": "checking"
+        "state": "down"
       },
       {
         "port": 3886,
         "app": "joolay-portal",
         "name": "JoolzApp Dashboard",
         "kind": "published",
-        "state": "checking"
+        "state": "down"
       },
       {
         "port": 3887,
         "app": "joolay-listify",
         "name": "Listify",
         "kind": "published",
-        "state": "checking"
+        "state": "down"
       },
       {
         "port": 3890,
         "app": "joolay-portal-admin",
         "name": "Portal Admin",
         "kind": "app",
-        "state": "checking"
+        "state": "down"
       },
       {
         "port": 3891,
         "app": "joolay-services-manager",
         "name": "Services Manager",
         "kind": "app",
-        "state": "checking"
+        "state": "down"
       },
       {
         "port": 3893,
         "app": "joolay-diner-bell",
         "name": "Diner Bell",
         "kind": "app",
-        "state": "checking"
+        "state": "down"
       },
       {
         "port": 3894,
         "app": "joolay-diner-bell",
         "name": "Diner Bell",
         "kind": "published",
-        "state": "checking"
+        "state": "down"
       },
       {
         "port": 3895,
         "app": "joolay-listify",
         "name": "Listify",
         "kind": "app",
-        "state": "checking"
+        "state": "down"
       },
       {
         "port": 3896,
         "app": "joolay-jolly-grocer",
         "name": "Jolly Grocer",
         "kind": "published",
-        "state": "checking"
+        "state": "down"
       },
       {
         "port": 3897,
         "app": "joolay-jolly-grocer",
         "name": "Jolly Grocer",
         "kind": "app",
-        "state": "checking"
+        "state": "down"
       },
       {
         "port": 3898,
         "app": "joolay-app-updater",
         "name": "App Updater",
         "kind": "app",
-        "state": "checking"
+        "state": "down"
       },
       {
         "port": 3899,
         "app": "joolay-portal-admin",
         "name": "Portal Admin",
         "kind": "published",
-        "state": "checking"
+        "state": "down"
       },
       {
         "port": 3900,
         "app": "joolay-joolztv",
         "name": "JoolzTV",
         "kind": "app",
-        "state": "checking"
+        "state": "down"
       },
       {
         "port": 3901,
         "app": "joolay-joolztv",
         "name": "JoolzTV",
         "kind": "published",
-        "state": "checking"
+        "state": "down"
       },
       {
         "port": 3902,
         "app": "joolay-cctv",
         "name": "JoolzCCTV",
         "kind": "app",
-        "state": "checking"
+        "state": "down"
       },
       {
         "port": 3903,
         "app": "joolay-cctv",
         "name": "JoolzCCTV",
         "kind": "published",
-        "state": "checking"
+        "state": "down"
       },
       {
         "port": 3904,
         "app": "joolay-tv-remote",
         "name": "TV Remote",
         "kind": "app",
-        "state": "checking"
+        "state": "down"
       },
       {
         "port": 3905,
         "app": "joolay-tv-remote",
         "name": "TV Remote",
         "kind": "published",
-        "state": "checking"
+        "state": "down"
       },
       {
         "port": 3906,
         "app": "joolay-routing-reporter",
         "name": "Port Master",
         "kind": "app",
-        "state": "checking"
+        "state": "down"
       },
       {
         "port": 3907,
         "app": "joolay-routing-reporter",
         "name": "Port Master",
         "kind": "published",
-        "state": "checking"
+        "state": "down"
       },
       {
         "port": 3908,
         "app": "joolay-theme-editor",
         "name": "Theme Editor",
         "kind": "app",
-        "state": "checking"
+        "state": "down"
       },
       {
         "port": 3909,
         "app": "joolay-portal-admin",
         "name": "Portal Admin",
         "kind": "published",
-        "state": "checking"
+        "state": "down"
       },
       {
         "port": 3915,
         "app": "joolay-project-tracker",
         "name": "Project Pilot",
         "kind": "app",
-        "state": "checking"
+        "state": "down"
       },
       {
         "port": 3916,
         "app": "joolay-project-tracker",
         "name": "Project Pilot",
         "kind": "published",
-        "state": "checking"
+        "state": "down"
       },
       {
         "port": 3920,
         "app": "joolay-kiosk-manager",
         "name": "Kiosk Manager",
         "kind": "app",
-        "state": "checking"
+        "state": "down"
       },
       {
         "port": 3921,
         "app": "joolay-gatekeeper",
         "name": "Gatekeeper",
         "kind": "app",
-        "state": "checking"
+        "state": "down"
       },
       {
         "port": 3925,
         "app": "joolay-gym-guru",
         "name": "Gym Guru",
         "kind": "app",
-        "state": "checking"
+        "state": "down"
       },
       {
         "port": 3926,
         "app": "joolay-gym-guru",
         "name": "Gym Guru",
         "kind": "published",
-        "state": "checking"
+        "state": "down"
       },
       {
         "port": 3927,
         "app": "joolay-jab",
         "name": "JoolzApp Biz",
         "kind": "app",
-        "state": "checking"
+        "state": "down"
       },
       {
         "port": 3928,
         "app": "joolay-jab",
         "name": "JoolzApp Biz",
         "kind": "published",
-        "state": "checking"
+        "state": "down"
       },
       {
         "port": 3931,
         "app": "joolay-bds-database",
         "name": "BDS Database",
         "kind": "app",
-        "state": "checking"
+        "state": "down"
       },
       {
         "port": 3932,
         "app": "joolay-bds-database",
         "name": "BDS Database",
         "kind": "published",
-        "state": "checking"
+        "state": "down"
       },
       {
         "port": 3935,
         "app": "joolay-neighbourhood-watch",
         "name": "Neighbourly",
         "kind": "app",
-        "state": "checking"
+        "state": "down"
       },
       {
         "port": 3936,
         "app": "joolay-neighbourhood-watch",
         "name": "Neighbourly",
         "kind": "published",
-        "state": "checking"
+        "state": "down"
       },
       {
         "port": 3937,
         "app": "joolay-bds-payroll",
         "name": "Payroll & Leave",
         "kind": "app",
-        "state": "checking"
+        "state": "down"
       },
       {
         "port": 3938,
         "app": "joolay-bds-payroll",
         "name": "Payroll & Leave",
         "kind": "published",
-        "state": "checking"
+        "state": "down"
       },
       {
         "port": 3941,
         "app": "joolay-newsroom",
         "name": "Newsroom",
         "kind": "app",
-        "state": "checking"
+        "state": "down"
       },
       {
         "port": 3942,
         "app": "joolay-newsroom",
         "name": "Newsroom",
         "kind": "published",
-        "state": "checking"
+        "state": "down"
       },
       {
         "port": 3943,
         "app": "joolay-whatsapp-triage",
         "name": "Comms Triage",
         "kind": "app",
-        "state": "checking"
+        "state": "down"
       },
       {
         "port": 3944,
         "app": "joolay-whatsapp-triage",
         "name": "Comms Triage",
         "kind": "published",
-        "state": "checking"
+        "state": "down"
       },
       {
         "port": 3945,
         "app": "joolay-joolzjamz",
         "name": "JoolzJamz",
         "kind": "app",
-        "state": "checking"
+        "state": "down"
       },
       {
         "port": 3946,
         "app": "joolay-joolzjamz",
         "name": "JoolzJamz",
         "kind": "published",
-        "state": "checking"
+        "state": "down"
       },
       {
         "port": 3947,
         "app": "joolay-dicom-server",
         "name": "DICOM Server",
         "kind": "app",
-        "state": "checking"
+        "state": "down"
       },
       {
         "port": 3949,
         "app": "joolay-bds-whatsapp-gateway",
         "name": "BDS WhatsApp Gateway",
         "kind": "app",
-        "state": "checking"
+        "state": "down"
       },
       {
         "port": 3951,
         "app": "joolay-bds-whatsapp-web",
         "name": "BDS WhatsApp Web",
         "kind": "app",
-        "state": "checking"
+        "state": "down"
       },
       {
         "port": 3952,
         "app": "joolay-bds-benefit-guide",
         "name": "BDS Benefit Guide",
         "kind": "app",
-        "state": "checking"
+        "state": "down"
       },
       {
         "port": 4242,
         "app": "joolay-dicom-server",
         "name": "DICOM Server",
         "kind": "published",
-        "state": "checking"
+        "state": "down"
       },
       {
         "port": 5400,
         "app": "pocketbase",
         "name": "PocketBase",
         "kind": "app",
-        "state": "checking"
+        "state": "down"
       },
       {
         "port": 5533,
         "app": "joolay-atvloadly",
         "name": "atvloadly",
         "kind": "app",
-        "state": "checking"
+        "state": "down"
       },
       {
         "port": 7785,
         "app": "joolay-dicom-server",
         "name": "DICOM Server",
         "kind": "published",
-        "state": "checking"
+        "state": "down"
       },
       {
         "port": 8095,
         "app": "adguard-home",
         "name": "AdGuard Home",
         "kind": "app",
-        "state": "checking"
+        "state": "down"
       },
       {
         "port": 8123,
         "app": "home-assistant",
         "name": "Home Assistant",
         "kind": "app",
-        "state": "checking"
+        "state": "down"
       },
       {
         "port": 8180,
         "app": "yuvomi",
         "name": "Yuvomi",
         "kind": "app",
-        "state": "checking"
+        "state": "down"
       },
       {
         "port": 8240,
         "app": "tailscale",
         "name": "Tailscale",
         "kind": "app",
-        "state": "checking"
+        "state": "down"
       },
       {
         "port": 8282,
         "app": "wallos",
         "name": "Wallos",
         "kind": "app",
-        "state": "checking"
+        "state": "down"
       },
       {
         "port": 8860,
         "app": "paperclip",
         "name": "Paperclip",
         "kind": "app",
-        "state": "checking"
+        "state": "down"
       },
       {
         "port": 8877,
         "app": "kokoro",
         "name": "Kokoro",
         "kind": "app",
-        "state": "checking"
+        "state": "down"
       },
       {
         "port": 11434,
         "app": "ollama",
         "name": "Ollama",
         "kind": "app",
-        "state": "checking"
+        "state": "down"
       },
       {
         "port": 18789,
         "app": "openclaw",
         "name": "OpenClaw",
         "kind": "app",
-        "state": "checking"
+        "state": "down"
       },
       {
         "port": 18793,
         "app": "murmur",
         "name": "Murmur",
         "kind": "app",
-        "state": "checking"
+        "state": "down"
       }
     ],
     "apps": [
@@ -743,29 +1045,29 @@
           {
             "key": "lan",
             "url": "http://host.docker.internal:8095/",
-            "state": "checking",
+            "state": "up",
             "ignored": false,
-            "status": 0,
-            "error": "connection reset",
-            "since": 1798038312521
+            "status": 302,
+            "error": "",
+            "since": 1798038612522
           },
           {
             "key": "local",
             "url": "http://umbrel.local:8095/",
-            "state": "checking",
+            "state": "down",
             "ignored": false,
             "status": 0,
             "error": "the .local name did not resolve (mDNS/Avahi), the IP address may still work",
-            "since": 1798038315016
+            "since": 1798038615025
           },
           {
             "key": "tailscale",
             "url": "http://100.118.10.62:8095/",
-            "state": "checking",
+            "state": "up",
             "ignored": false,
-            "status": 0,
-            "error": "connection reset",
-            "since": 1798038312521
+            "status": 302,
+            "error": "",
+            "since": 1798038612521
           },
           {
             "key": "name",
@@ -791,38 +1093,38 @@
           {
             "key": "lan",
             "url": "http://host.docker.internal:3031/",
-            "state": "checking",
+            "state": "up",
             "ignored": false,
-            "status": 0,
-            "error": "connection refused (nothing listening)",
-            "since": 1798038312518
+            "status": 302,
+            "error": "",
+            "since": 1798038612528
           },
           {
             "key": "local",
             "url": "http://umbrel.local:3031/",
-            "state": "checking",
+            "state": "down",
             "ignored": false,
             "status": 0,
             "error": "the .local name did not resolve (mDNS/Avahi), the IP address may still work",
-            "since": 1798038315017
+            "since": 1798038615030
           },
           {
             "key": "tailscale",
             "url": "http://100.118.10.62:3031/",
-            "state": "checking",
+            "state": "up",
             "ignored": false,
-            "status": 0,
-            "error": "connection refused (nothing listening)",
-            "since": 1798038312522
+            "status": 302,
+            "error": "",
+            "since": 1798038612525
           },
           {
             "key": "name",
             "url": "https://anything-llm.macaw-chroma.ts.net/",
-            "state": "checking",
+            "state": "up",
             "ignored": false,
-            "status": 502,
-            "error": "the app behind it is not answering (502)",
-            "since": 1798038312752
+            "status": 302,
+            "error": "",
+            "since": 1798038612576
           }
         ]
       },
@@ -839,38 +1141,38 @@
           {
             "key": "lan",
             "url": "http://host.docker.internal:8123/",
-            "state": "checking",
+            "state": "up",
             "ignored": false,
-            "status": 0,
-            "error": "connection reset",
-            "since": 1798038312704
+            "status": 200,
+            "error": "",
+            "since": 1798038612532
           },
           {
             "key": "local",
             "url": "http://umbrel.local:8123/",
-            "state": "checking",
+            "state": "down",
             "ignored": false,
             "status": 0,
             "error": "the .local name did not resolve (mDNS/Avahi), the IP address may still work",
-            "since": 1798038315204
+            "since": 1798038615044
           },
           {
             "key": "tailscale",
             "url": "http://100.118.10.62:8123/",
-            "state": "checking",
+            "state": "up",
             "ignored": false,
-            "status": 0,
-            "error": "connection reset",
-            "since": 1798038312708
+            "status": 200,
+            "error": "",
+            "since": 1798038612534
           },
           {
             "key": "name",
             "url": "https://home-assistant.macaw-chroma.ts.net/",
-            "state": "checking",
+            "state": "up",
             "ignored": false,
-            "status": 502,
-            "error": "the app behind it is not answering (502)",
-            "since": 1798038312937
+            "status": 400,
+            "error": "",
+            "since": 1798038612581
           }
         ]
       },
@@ -887,38 +1189,38 @@
           {
             "key": "lan",
             "url": "http://host.docker.internal:3898/",
-            "state": "checking",
+            "state": "up",
             "ignored": false,
-            "status": 0,
-            "error": "connection refused (nothing listening)",
-            "since": 1798038312754
+            "status": 302,
+            "error": "",
+            "since": 1798038612579
           },
           {
             "key": "local",
             "url": "http://umbrel.local:3898/",
-            "state": "checking",
+            "state": "down",
             "ignored": false,
             "status": 0,
             "error": "the .local name did not resolve (mDNS/Avahi), the IP address may still work",
-            "since": 1798038315258
+            "since": 1798038615084
           },
           {
             "key": "tailscale",
             "url": "http://100.118.10.62:3898/",
-            "state": "checking",
+            "state": "up",
             "ignored": false,
-            "status": 0,
-            "error": "connection refused (nothing listening)",
-            "since": 1798038312939
+            "status": 302,
+            "error": "",
+            "since": 1798038612583
           },
           {
             "key": "name",
             "url": "https://app-updater.macaw-chroma.ts.net/",
-            "state": "checking",
+            "state": "up",
             "ignored": false,
-            "status": 502,
-            "error": "the app behind it is not answering (502)",
-            "since": 1798038313157
+            "status": 302,
+            "error": "",
+            "since": 1798038612614
           }
         ]
       },
@@ -944,11 +1246,11 @@
           {
             "key": "local",
             "url": "http://umbrel.local:5533/",
-            "state": "checking",
+            "state": "down",
             "ignored": false,
             "status": 0,
             "error": "the .local name did not resolve (mDNS/Avahi), the IP address may still work",
-            "since": 1798038315665
+            "since": 1798038615118
           },
           {
             "key": "tailscale",
@@ -992,11 +1294,11 @@
           {
             "key": "local",
             "url": "http://umbrel.local:3952/",
-            "state": "checking",
+            "state": "down",
             "ignored": false,
             "status": 0,
             "error": "the .local name did not resolve (mDNS/Avahi), the IP address may still work",
-            "since": 1798038316422
+            "since": 1798038616103
           },
           {
             "key": "tailscale",
@@ -1042,11 +1344,11 @@
           {
             "key": "local",
             "url": "http://umbrel.local:3931/",
-            "state": "checking",
+            "state": "down",
             "ignored": false,
             "status": 0,
             "error": "the .local name did not resolve (mDNS/Avahi), the IP address may still work",
-            "since": 1798038317536
+            "since": 1798038617542
           },
           {
             "key": "tailscale",
@@ -1092,11 +1394,11 @@
           {
             "key": "local",
             "url": "http://umbrel.local:3937/",
-            "state": "checking",
+            "state": "down",
             "ignored": false,
             "status": 0,
             "error": "the .local name did not resolve (mDNS/Avahi), the IP address may still work",
-            "since": 1798038317759
+            "since": 1798038617587
           },
           {
             "key": "tailscale",
@@ -1131,38 +1433,38 @@
           {
             "key": "lan",
             "url": "http://host.docker.internal:3949/",
-            "state": "checking",
+            "state": "up",
             "ignored": false,
-            "status": 0,
-            "error": "connection refused (nothing listening)",
-            "since": 1798038315434
+            "status": 302,
+            "error": "",
+            "since": 1798038615107
           },
           {
             "key": "local",
             "url": "http://umbrel.local:3949/",
-            "state": "checking",
+            "state": "down",
             "ignored": false,
             "status": 0,
             "error": "the .local name did not resolve (mDNS/Avahi), the IP address may still work",
-            "since": 1798038317936
+            "since": 1798038617611
           },
           {
             "key": "tailscale",
             "url": "http://100.118.10.62:3949/",
-            "state": "checking",
+            "state": "up",
             "ignored": false,
-            "status": 0,
-            "error": "connection refused (nothing listening)",
-            "since": 1798038315477
+            "status": 302,
+            "error": "",
+            "since": 1798038615121
           },
           {
             "key": "name",
             "url": "https://bds-whatsapp-gateway.macaw-chroma.ts.net/",
-            "state": "checking",
+            "state": "up",
             "ignored": false,
-            "status": 502,
-            "error": "the app behind it is not answering (502)",
-            "since": 1798038315706
+            "status": 302,
+            "error": "",
+            "since": 1798038615164
           }
         ]
       },
@@ -1179,38 +1481,38 @@
           {
             "key": "lan",
             "url": "http://host.docker.internal:3951/",
-            "state": "checking",
+            "state": "up",
             "ignored": false,
-            "status": 0,
-            "error": "connection refused (nothing listening)",
-            "since": 1798038315666
+            "status": 302,
+            "error": "",
+            "since": 1798038615137
           },
           {
             "key": "local",
             "url": "http://umbrel.local:3951/",
-            "state": "checking",
+            "state": "down",
             "ignored": false,
             "status": 0,
             "error": "the .local name did not resolve (mDNS/Avahi), the IP address may still work",
-            "since": 1798038318170
+            "since": 1798038617640
           },
           {
             "key": "tailscale",
             "url": "http://100.118.10.62:3951/",
-            "state": "checking",
+            "state": "up",
             "ignored": false,
-            "status": 0,
-            "error": "connection refused (nothing listening)",
-            "since": 1798038315708
+            "status": 302,
+            "error": "",
+            "since": 1798038615167
           },
           {
             "key": "name",
             "url": "https://bds-whatsapp-web.macaw-chroma.ts.net/",
-            "state": "checking",
+            "state": "up",
             "ignored": false,
-            "status": 502,
-            "error": "the app behind it is not answering (502)",
-            "since": 1798038315916
+            "status": 302,
+            "error": "",
+            "since": 1798038615203
           }
         ]
       },
@@ -1238,11 +1540,11 @@
           {
             "key": "local",
             "url": "http://umbrel.local:3902/",
-            "state": "checking",
+            "state": "down",
             "ignored": false,
             "status": 0,
             "error": "the .local name did not resolve (mDNS/Avahi), the IP address may still work",
-            "since": 1798038318425
+            "since": 1798038617712
           },
           {
             "key": "tailscale",
@@ -1280,38 +1582,38 @@
           {
             "key": "lan",
             "url": "http://host.docker.internal:3947/",
-            "state": "checking",
+            "state": "up",
             "ignored": false,
-            "status": 0,
-            "error": "connection refused (nothing listening)",
-            "since": 1798038316660
+            "status": 302,
+            "error": "",
+            "since": 1798038616158
           },
           {
             "key": "local",
             "url": "http://umbrel.local:3947/",
-            "state": "checking",
+            "state": "down",
             "ignored": false,
             "status": 0,
             "error": "the .local name did not resolve (mDNS/Avahi), the IP address may still work",
-            "since": 1798038319164
+            "since": 1798038618664
           },
           {
             "key": "tailscale",
             "url": "http://100.118.10.62:3947/",
-            "state": "checking",
+            "state": "up",
             "ignored": false,
-            "status": 0,
-            "error": "connection refused (nothing listening)",
-            "since": 1798038317537
+            "status": 302,
+            "error": "",
+            "since": 1798038617545
           },
           {
             "key": "name",
             "url": "https://dicom-server.macaw-chroma.ts.net/",
-            "state": "checking",
+            "state": "up",
             "ignored": false,
-            "status": 502,
-            "error": "the app behind it is not answering (502)",
-            "since": 1798038317761
+            "status": 302,
+            "error": "",
+            "since": 1798038617597
           }
         ]
       },
@@ -1339,11 +1641,11 @@
           {
             "key": "local",
             "url": "http://umbrel.local:3893/",
-            "state": "checking",
+            "state": "down",
             "ignored": false,
             "status": 0,
             "error": "the .local name did not resolve (mDNS/Avahi), the IP address may still work",
-            "since": 1798038320264
+            "since": 1798038620100
           },
           {
             "key": "tailscale",
@@ -1389,11 +1691,11 @@
           {
             "key": "local",
             "url": "http://umbrel.local:3921/",
-            "state": "checking",
+            "state": "down",
             "ignored": false,
             "status": 0,
             "error": "the .local name did not resolve (mDNS/Avahi), the IP address may still work",
-            "since": 1798038320478
+            "since": 1798038620120
           },
           {
             "key": "tailscale",
@@ -1430,38 +1732,38 @@
           {
             "key": "lan",
             "url": "http://host.docker.internal:3925/",
-            "state": "checking",
+            "state": "up",
             "ignored": false,
-            "status": 0,
-            "error": "connection refused (nothing listening)",
-            "since": 1798038318400
+            "status": 200,
+            "error": "",
+            "since": 1798038617721
           },
           {
             "key": "local",
             "url": "http://umbrel.local:3925/",
-            "state": "checking",
+            "state": "down",
             "ignored": false,
             "status": 0,
             "error": "the .local name did not resolve (mDNS/Avahi), the IP address may still work",
-            "since": 1798038320904
+            "since": 1798038620225
           },
           {
             "key": "tailscale",
             "url": "http://100.118.10.62:3925/",
-            "state": "checking",
+            "state": "up",
             "ignored": false,
-            "status": 0,
-            "error": "connection refused (nothing listening)",
-            "since": 1798038318426
+            "status": 200,
+            "error": "",
+            "since": 1798038617868
           },
           {
             "key": "public",
             "url": "https://gym-guru.macaw-chroma.ts.net/",
-            "state": "checking",
+            "state": "up",
             "ignored": false,
-            "status": 502,
-            "error": "the app behind it is not answering (502)",
-            "since": 1798038319972
+            "status": 200,
+            "error": "",
+            "since": 1798038619309
           }
         ]
       },
@@ -1489,11 +1791,11 @@
           {
             "key": "local",
             "url": "http://umbrel.local:3927/",
-            "state": "checking",
+            "state": "down",
             "ignored": false,
             "status": 0,
             "error": "the .local name did not resolve (mDNS/Avahi), the IP address may still work",
-            "since": 1798038321850
+            "since": 1798038621170
           },
           {
             "key": "tailscale",
@@ -1539,11 +1841,11 @@
           {
             "key": "local",
             "url": "http://umbrel.local:3897/",
-            "state": "checking",
+            "state": "down",
             "ignored": false,
             "status": 0,
             "error": "the .local name did not resolve (mDNS/Avahi), the IP address may still work",
-            "since": 1798038322097
+            "since": 1798038621566
           },
           {
             "key": "tailscale",
@@ -1580,38 +1882,38 @@
           {
             "key": "lan",
             "url": "http://host.docker.internal:3945/",
-            "state": "checking",
+            "state": "up",
             "ignored": false,
-            "status": 0,
-            "error": "connection refused (nothing listening)",
-            "since": 1798038320265
+            "status": 200,
+            "error": "",
+            "since": 1798038620104
           },
           {
             "key": "local",
             "url": "http://umbrel.local:3945/",
-            "state": "checking",
+            "state": "down",
             "ignored": false,
             "status": 0,
             "error": "the .local name did not resolve (mDNS/Avahi), the IP address may still work",
-            "since": 1798038322769
+            "since": 1798038622608
           },
           {
             "key": "tailscale",
             "url": "http://100.118.10.62:3945/",
-            "state": "checking",
+            "state": "up",
             "ignored": false,
-            "status": 0,
-            "error": "connection refused (nothing listening)",
-            "since": 1798038320479
+            "status": 200,
+            "error": "",
+            "since": 1798038620123
           },
           {
             "key": "name",
             "url": "https://joolzjamz.macaw-chroma.ts.net/",
-            "state": "checking",
+            "state": "up",
             "ignored": false,
-            "status": 502,
-            "error": "the app behind it is not answering (502)",
-            "since": 1798038320710
+            "status": 200,
+            "error": "",
+            "since": 1798038620334
           }
         ]
       },
@@ -1630,38 +1932,38 @@
           {
             "key": "lan",
             "url": "http://host.docker.internal:3900/",
-            "state": "checking",
+            "state": "up",
             "ignored": false,
-            "status": 0,
-            "error": "connection refused (nothing listening)",
-            "since": 1798038320711
+            "status": 200,
+            "error": "",
+            "since": 1798038620228
           },
           {
             "key": "local",
             "url": "http://umbrel.local:3900/",
-            "state": "checking",
+            "state": "down",
             "ignored": false,
             "status": 0,
             "error": "the .local name did not resolve (mDNS/Avahi), the IP address may still work",
-            "since": 1798038323215
+            "since": 1798038622733
           },
           {
             "key": "tailscale",
             "url": "http://100.118.10.62:3900/",
-            "state": "checking",
+            "state": "up",
             "ignored": false,
-            "status": 0,
-            "error": "connection refused (nothing listening)",
-            "since": 1798038320905
+            "status": 200,
+            "error": "",
+            "since": 1798038620337
           },
           {
             "key": "public",
             "url": "https://joolztv.macaw-chroma.ts.net/",
-            "state": "checking",
+            "state": "up",
             "ignored": false,
-            "status": 502,
-            "error": "the app behind it is not answering (502)",
-            "since": 1798038322476
+            "status": 200,
+            "error": "",
+            "since": 1798038621745
           }
         ]
       },
@@ -1687,11 +1989,11 @@
           {
             "key": "local",
             "url": "http://umbrel.local:3920/",
-            "state": "checking",
+            "state": "down",
             "ignored": false,
             "status": 0,
             "error": "the .local name did not resolve (mDNS/Avahi), the IP address may still work",
-            "since": 1798038324052
+            "since": 1798038623198
           },
           {
             "key": "tailscale",
@@ -1728,38 +2030,38 @@
           {
             "key": "lan",
             "url": "http://host.docker.internal:3895/",
-            "state": "checking",
+            "state": "up",
             "ignored": false,
-            "status": 0,
-            "error": "connection refused (nothing listening)",
-            "since": 1798038322083
+            "status": 200,
+            "error": "",
+            "since": 1798038621388
           },
           {
             "key": "local",
             "url": "http://umbrel.local:3895/",
-            "state": "checking",
+            "state": "down",
             "ignored": false,
             "status": 0,
             "error": "the .local name did not resolve (mDNS/Avahi), the IP address may still work",
-            "since": 1798038324588
+            "since": 1798038623896
           },
           {
             "key": "tailscale",
             "url": "http://100.118.10.62:3895/",
-            "state": "checking",
+            "state": "up",
             "ignored": false,
-            "status": 0,
-            "error": "connection refused (nothing listening)",
-            "since": 1798038322098
+            "status": 200,
+            "error": "",
+            "since": 1798038621573
           },
           {
             "key": "public",
             "url": "https://listify.macaw-chroma.ts.net/",
-            "state": "checking",
+            "state": "up",
             "ignored": false,
-            "status": 502,
-            "error": "the app behind it is not answering (502)",
-            "since": 1798038323680
+            "status": 200,
+            "error": "",
+            "since": 1798038622937
           }
         ]
       },
@@ -1787,11 +2089,11 @@
           {
             "key": "local",
             "url": "http://umbrel.local:3935/",
-            "state": "checking",
+            "state": "down",
             "ignored": false,
             "status": 0,
             "error": "the .local name did not resolve (mDNS/Avahi), the IP address may still work",
-            "since": 1798038324999
+            "since": 1798038624252
           },
           {
             "key": "tailscale",
@@ -1837,11 +2139,11 @@
           {
             "key": "local",
             "url": "http://umbrel.local:3941/",
-            "state": "checking",
+            "state": "down",
             "ignored": false,
             "status": 0,
             "error": "the .local name did not resolve (mDNS/Avahi), the IP address may still work",
-            "since": 1798038326184
+            "since": 1798038625240
           },
           {
             "key": "tailscale",
@@ -1878,38 +2180,38 @@
           {
             "key": "lan",
             "url": "http://host.docker.internal:3885/",
-            "state": "checking",
+            "state": "up",
             "ignored": false,
-            "status": 0,
-            "error": "connection refused (nothing listening)",
-            "since": 1798038324203
+            "status": 200,
+            "error": "",
+            "since": 1798038622979
           },
           {
             "key": "local",
             "url": "http://umbrel.local:3885/",
-            "state": "checking",
+            "state": "down",
             "ignored": false,
             "status": 0,
             "error": "the .local name did not resolve (mDNS/Avahi), the IP address may still work",
-            "since": 1798038326706
+            "since": 1798038625482
           },
           {
             "key": "tailscale",
             "url": "http://100.118.10.62:3885/",
-            "state": "checking",
+            "state": "up",
             "ignored": false,
-            "status": 0,
-            "error": "connection refused (nothing listening)",
-            "since": 1798038324326
+            "status": 200,
+            "error": "",
+            "since": 1798038623201
           },
           {
             "key": "public",
             "url": "https://joolzapp.macaw-chroma.ts.net/",
-            "state": "checking",
+            "state": "up",
             "ignored": false,
-            "status": 502,
-            "error": "the app behind it is not answering (502)",
-            "since": 1798038325874
+            "status": 200,
+            "error": "",
+            "since": 1798038624586
           }
         ]
       },
@@ -1929,38 +2231,38 @@
           {
             "key": "lan",
             "url": "http://host.docker.internal:3890/",
-            "state": "checking",
+            "state": "up",
             "ignored": false,
-            "status": 0,
-            "error": "connection refused (nothing listening)",
-            "since": 1798038324426
+            "status": 302,
+            "error": "",
+            "since": 1798038623898
           },
           {
             "key": "local",
             "url": "http://umbrel.local:3890/",
-            "state": "checking",
+            "state": "down",
             "ignored": false,
             "status": 0,
             "error": "the .local name did not resolve (mDNS/Avahi), the IP address may still work",
-            "since": 1798038326930
+            "since": 1798038626405
           },
           {
             "key": "tailscale",
             "url": "http://100.118.10.62:3890/",
-            "state": "checking",
+            "state": "up",
             "ignored": false,
-            "status": 0,
-            "error": "connection refused (nothing listening)",
-            "since": 1798038324589
+            "status": 302,
+            "error": "",
+            "since": 1798038624003
           },
           {
             "key": "name",
             "url": "https://portaladmin.macaw-chroma.ts.net/",
-            "state": "checking",
+            "state": "up",
             "ignored": false,
-            "status": 502,
-            "error": "the app behind it is not answering (502)",
-            "since": 1798038324813
+            "status": 200,
+            "error": "",
+            "since": 1798038624034
           }
         ]
       },
@@ -1988,11 +2290,11 @@
           {
             "key": "local",
             "url": "http://umbrel.local:3915/",
-            "state": "checking",
+            "state": "down",
             "ignored": false,
             "status": 0,
             "error": "the .local name did not resolve (mDNS/Avahi), the IP address may still work",
-            "since": 1798038327335
+            "since": 1798038626541
           },
           {
             "key": "tailscale",
@@ -2038,11 +2340,11 @@
           {
             "key": "local",
             "url": "http://umbrel.local:3906/",
-            "state": "checking",
+            "state": "down",
             "ignored": false,
             "status": 0,
             "error": "the .local name did not resolve (mDNS/Avahi), the IP address may still work",
-            "since": 1798038328387
+            "since": 1798038627095
           },
           {
             "key": "tailscale",
@@ -2077,38 +2379,38 @@
           {
             "key": "lan",
             "url": "http://host.docker.internal:3891/",
-            "state": "checking",
+            "state": "up",
             "ignored": false,
-            "status": 0,
-            "error": "connection refused (nothing listening)",
-            "since": 1798038326403
+            "status": 302,
+            "error": "",
+            "since": 1798038625285
           },
           {
             "key": "local",
             "url": "http://umbrel.local:3891/",
-            "state": "checking",
+            "state": "down",
             "ignored": false,
             "status": 0,
             "error": "the .local name did not resolve (mDNS/Avahi), the IP address may still work",
-            "since": 1798038328908
+            "since": 1798038627791
           },
           {
             "key": "tailscale",
             "url": "http://100.118.10.62:3891/",
-            "state": "checking",
+            "state": "up",
             "ignored": false,
-            "status": 0,
-            "error": "connection refused (nothing listening)",
-            "since": 1798038326584
+            "status": 302,
+            "error": "",
+            "since": 1798038625485
           },
           {
             "key": "name",
             "url": "https://services-manager.macaw-chroma.ts.net/",
-            "state": "checking",
+            "state": "up",
             "ignored": false,
-            "status": 502,
-            "error": "the app behind it is not answering (502)",
-            "since": 1798038326790
+            "status": 302,
+            "error": "",
+            "since": 1798038625530
           }
         ]
       },
@@ -2136,11 +2438,11 @@
           {
             "key": "local",
             "url": "http://umbrel.local:3881/",
-            "state": "checking",
+            "state": "down",
             "ignored": false,
             "status": 0,
             "error": "the .local name did not resolve (mDNS/Avahi), the IP address may still work",
-            "since": 1798038329216
+            "since": 1798038628041
           },
           {
             "key": "tailscale",
@@ -2184,11 +2486,11 @@
           {
             "key": "local",
             "url": "http://umbrel.local:3908/",
-            "state": "checking",
+            "state": "down",
             "ignored": false,
             "status": 0,
             "error": "the .local name did not resolve (mDNS/Avahi), the IP address may still work",
-            "since": 1798038329438
+            "since": 1798038628911
           },
           {
             "key": "tailscale",
@@ -2234,11 +2536,11 @@
           {
             "key": "local",
             "url": "http://umbrel.local:3904/",
-            "state": "checking",
+            "state": "down",
             "ignored": false,
             "status": 0,
             "error": "the .local name did not resolve (mDNS/Avahi), the IP address may still work",
-            "since": 1798038330442
+            "since": 1798038629084
           },
           {
             "key": "tailscale",
@@ -2284,11 +2586,11 @@
           {
             "key": "local",
             "url": "http://umbrel.local:3943/",
-            "state": "checking",
+            "state": "down",
             "ignored": false,
             "status": 0,
             "error": "the .local name did not resolve (mDNS/Avahi), the IP address may still work",
-            "since": 1798038330908
+            "since": 1798038629752
           },
           {
             "key": "tailscale",
@@ -2323,38 +2625,38 @@
           {
             "key": "lan",
             "url": "http://host.docker.internal:8877/",
-            "state": "checking",
+            "state": "up",
             "ignored": false,
-            "status": 0,
-            "error": "connection refused (nothing listening)",
-            "since": 1798038328909
+            "status": 404,
+            "error": "",
+            "since": 1798038627794
           },
           {
             "key": "local",
             "url": "http://umbrel.local:8877/",
-            "state": "checking",
+            "state": "down",
             "ignored": false,
             "status": 0,
             "error": "the .local name did not resolve (mDNS/Avahi), the IP address may still work",
-            "since": 1798038331412
+            "since": 1798038630298
           },
           {
             "key": "tailscale",
             "url": "http://100.118.10.62:8877/",
-            "state": "checking",
+            "state": "up",
             "ignored": false,
-            "status": 0,
-            "error": "connection refused (nothing listening)",
-            "since": 1798038329217
+            "status": 404,
+            "error": "",
+            "since": 1798038627918
           },
           {
             "key": "name",
             "url": "https://kokoro.macaw-chroma.ts.net/",
-            "state": "checking",
+            "state": "up",
             "ignored": false,
-            "status": 502,
-            "error": "the app behind it is not answering (502)",
-            "since": 1798038329440
+            "status": 404,
+            "error": "",
+            "since": 1798038627956
           }
         ]
       },
@@ -2371,38 +2673,38 @@
           {
             "key": "lan",
             "url": "http://host.docker.internal:18793/",
-            "state": "checking",
+            "state": "up",
             "ignored": false,
-            "status": 0,
-            "error": "connection refused (nothing listening)",
-            "since": 1798038329361
+            "status": 302,
+            "error": "",
+            "since": 1798038627960
           },
           {
             "key": "local",
             "url": "http://umbrel.local:18793/",
-            "state": "checking",
+            "state": "down",
             "ignored": false,
             "status": 0,
             "error": "the .local name did not resolve (mDNS/Avahi), the IP address may still work",
-            "since": 1798038331866
+            "since": 1798038630463
           },
           {
             "key": "tailscale",
             "url": "http://100.118.10.62:18793/",
-            "state": "checking",
+            "state": "up",
             "ignored": false,
-            "status": 0,
-            "error": "connection refused (nothing listening)",
-            "since": 1798038329439
+            "status": 302,
+            "error": "",
+            "since": 1798038628044
           },
           {
             "key": "name",
             "url": "https://murmur.macaw-chroma.ts.net/",
-            "state": "checking",
+            "state": "up",
             "ignored": false,
-            "status": 502,
-            "error": "the app behind it is not answering (502)",
-            "since": 1798038329669
+            "status": 302,
+            "error": "",
+            "since": 1798038628080
           }
         ]
       },
@@ -2428,11 +2730,11 @@
           {
             "key": "local",
             "url": "http://umbrel.local:11434/",
-            "state": "checking",
+            "state": "down",
             "ignored": false,
             "status": 0,
             "error": "the .local name did not resolve (mDNS/Avahi), the IP address may still work",
-            "since": 1798038331948
+            "since": 1798038630588
           },
           {
             "key": "tailscale",
@@ -2467,38 +2769,38 @@
           {
             "key": "lan",
             "url": "http://host.docker.internal:2876/",
-            "state": "checking",
+            "state": "up",
             "ignored": false,
-            "status": 0,
-            "error": "connection refused (nothing listening)",
-            "since": 1798038329897
+            "status": 200,
+            "error": "",
+            "since": 1798038629095
           },
           {
             "key": "local",
             "url": "http://umbrel.local:2876/",
-            "state": "checking",
+            "state": "down",
             "ignored": false,
             "status": 0,
             "error": "the .local name did not resolve (mDNS/Avahi), the IP address may still work",
-            "since": 1798038332401
+            "since": 1798038631599
           },
           {
             "key": "tailscale",
             "url": "http://100.118.10.62:2876/",
-            "state": "checking",
+            "state": "up",
             "ignored": false,
-            "status": 0,
-            "error": "connection refused (nothing listening)",
-            "since": 1798038330442
+            "status": 200,
+            "error": "",
+            "since": 1798038629148
           },
           {
             "key": "name",
             "url": "https://open-webui.macaw-chroma.ts.net/",
-            "state": "checking",
+            "state": "up",
             "ignored": false,
-            "status": 502,
-            "error": "the app behind it is not answering (502)",
-            "since": 1798038330649
+            "status": 200,
+            "error": "",
+            "since": 1798038629369
           }
         ]
       },
@@ -2515,38 +2817,38 @@
           {
             "key": "lan",
             "url": "http://host.docker.internal:18789/",
-            "state": "checking",
+            "state": "up",
             "ignored": false,
-            "status": 0,
-            "error": "connection refused (nothing listening)",
-            "since": 1798038330650
+            "status": 302,
+            "error": "",
+            "since": 1798038629373
           },
           {
             "key": "local",
             "url": "http://umbrel.local:18789/",
-            "state": "checking",
+            "state": "down",
             "ignored": false,
             "status": 0,
             "error": "the .local name did not resolve (mDNS/Avahi), the IP address may still work",
-            "since": 1798038333153
+            "since": 1798038631876
           },
           {
             "key": "tailscale",
             "url": "http://100.118.10.62:18789/",
-            "state": "checking",
+            "state": "up",
             "ignored": false,
-            "status": 0,
-            "error": "connection refused (nothing listening)",
-            "since": 1798038330909
+            "status": 302,
+            "error": "",
+            "since": 1798038629754
           },
           {
             "key": "name",
             "url": "https://openclaw.macaw-chroma.ts.net/",
-            "state": "checking",
+            "state": "up",
             "ignored": false,
-            "status": 502,
-            "error": "the app behind it is not answering (502)",
-            "since": 1798038331137
+            "status": 200,
+            "error": "",
+            "since": 1798038629807
           }
         ]
       },
@@ -2563,38 +2865,38 @@
           {
             "key": "lan",
             "url": "http://host.docker.internal:8860/",
-            "state": "checking",
+            "state": "up",
             "ignored": false,
-            "status": 0,
-            "error": "connection refused (nothing listening)",
-            "since": 1798038331138
+            "status": 403,
+            "error": "",
+            "since": 1798038629813
           },
           {
             "key": "local",
             "url": "http://umbrel.local:8860/",
-            "state": "checking",
+            "state": "down",
             "ignored": false,
             "status": 0,
             "error": "the .local name did not resolve (mDNS/Avahi), the IP address may still work",
-            "since": 1798038333642
+            "since": 1798038632319
           },
           {
             "key": "tailscale",
             "url": "http://100.118.10.62:8860/",
-            "state": "checking",
+            "state": "up",
             "ignored": false,
-            "status": 0,
-            "error": "connection refused (nothing listening)",
-            "since": 1798038331413
+            "status": 403,
+            "error": "",
+            "since": 1798038630301
           },
           {
             "key": "name",
             "url": "https://paperclip.macaw-chroma.ts.net/",
-            "state": "checking",
+            "state": "up",
             "ignored": false,
-            "status": 502,
-            "error": "the app behind it is not answering (502)",
-            "since": 1798038331635
+            "status": 403,
+            "error": "",
+            "since": 1798038630334
           }
         ]
       },
@@ -2611,38 +2913,38 @@
           {
             "key": "lan",
             "url": "http://host.docker.internal:5400/",
-            "state": "checking",
+            "state": "up",
             "ignored": false,
-            "status": 0,
-            "error": "connection refused (nothing listening)",
-            "since": 1798038331635
+            "status": 404,
+            "error": "",
+            "since": 1798038630337
           },
           {
             "key": "local",
             "url": "http://umbrel.local:5400/",
-            "state": "checking",
+            "state": "down",
             "ignored": false,
             "status": 0,
             "error": "the .local name did not resolve (mDNS/Avahi), the IP address may still work",
-            "since": 1798038334139
+            "since": 1798038632840
           },
           {
             "key": "tailscale",
             "url": "http://100.118.10.62:5400/",
-            "state": "checking",
+            "state": "up",
             "ignored": false,
-            "status": 0,
-            "error": "connection refused (nothing listening)",
-            "since": 1798038331867
+            "status": 404,
+            "error": "",
+            "since": 1798038630467
           },
           {
             "key": "name",
             "url": "https://pocketbase.macaw-chroma.ts.net/",
-            "state": "checking",
+            "state": "up",
             "ignored": false,
-            "status": 502,
-            "error": "the app behind it is not answering (502)",
-            "since": 1798038332088
+            "status": 404,
+            "error": "",
+            "since": 1798038630511
           }
         ]
       },
@@ -2668,11 +2970,11 @@
           {
             "key": "local",
             "url": "http://umbrel.local:8240/",
-            "state": "checking",
+            "state": "down",
             "ignored": false,
             "status": 0,
             "error": "the .local name did not resolve (mDNS/Avahi), the IP address may still work",
-            "since": 1798038334456
+            "since": 1798038633020
           },
           {
             "key": "tailscale",
@@ -2707,38 +3009,38 @@
           {
             "key": "lan",
             "url": "http://host.docker.internal:8282/",
-            "state": "checking",
+            "state": "up",
             "ignored": false,
-            "status": 0,
-            "error": "connection refused (nothing listening)",
-            "since": 1798038332300
+            "status": 302,
+            "error": "",
+            "since": 1798038630636
           },
           {
             "key": "local",
             "url": "http://umbrel.local:8282/",
-            "state": "checking",
+            "state": "down",
             "ignored": false,
             "status": 0,
             "error": "the .local name did not resolve (mDNS/Avahi), the IP address may still work",
-            "since": 1798038334802
+            "since": 1798038633139
           },
           {
             "key": "tailscale",
             "url": "http://100.118.10.62:8282/",
-            "state": "checking",
+            "state": "up",
             "ignored": false,
-            "status": 0,
-            "error": "connection refused (nothing listening)",
-            "since": 1798038332403
+            "status": 302,
+            "error": "",
+            "since": 1798038631607
           },
           {
             "key": "name",
             "url": "https://wallos.macaw-chroma.ts.net/",
-            "state": "checking",
+            "state": "up",
             "ignored": false,
-            "status": 502,
-            "error": "the app behind it is not answering (502)",
-            "since": 1798038332625
+            "status": 302,
+            "error": "",
+            "since": 1798038631642
           }
         ]
       },
@@ -2755,38 +3057,38 @@
           {
             "key": "lan",
             "url": "http://host.docker.internal:3093/",
-            "state": "checking",
+            "state": "up",
             "ignored": false,
-            "status": 0,
-            "error": "connection refused (nothing listening)",
-            "since": 1798038332627
+            "status": 302,
+            "error": "",
+            "since": 1798038631645
           },
           {
             "key": "local",
             "url": "http://umbrel.local:3093/",
-            "state": "checking",
+            "state": "down",
             "ignored": false,
             "status": 0,
             "error": "the .local name did not resolve (mDNS/Avahi), the IP address may still work",
-            "since": 1798038335132
+            "since": 1798038634149
           },
           {
             "key": "tailscale",
             "url": "http://100.118.10.62:3093/",
-            "state": "checking",
+            "state": "up",
             "ignored": false,
-            "status": 0,
-            "error": "connection refused (nothing listening)",
-            "since": 1798038333154
+            "status": 302,
+            "error": "",
+            "since": 1798038631879
           },
           {
             "key": "name",
             "url": "https://webcheck.macaw-chroma.ts.net/",
-            "state": "checking",
+            "state": "up",
             "ignored": false,
-            "status": 502,
-            "error": "the app behind it is not answering (502)",
-            "since": 1798038333377
+            "status": 302,
+            "error": "",
+            "since": 1798038631924
           }
         ]
       },
@@ -2803,38 +3105,38 @@
           {
             "key": "lan",
             "url": "http://host.docker.internal:8180/",
-            "state": "checking",
+            "state": "up",
             "ignored": false,
-            "status": 0,
-            "error": "connection refused (nothing listening)",
-            "since": 1798038333379
+            "status": 302,
+            "error": "",
+            "since": 1798038631927
           },
           {
             "key": "local",
             "url": "http://umbrel.local:8180/",
-            "state": "checking",
+            "state": "down",
             "ignored": false,
             "status": 0,
             "error": "the .local name did not resolve (mDNS/Avahi), the IP address may still work",
-            "since": 1798038335883
+            "since": 1798038634431
           },
           {
             "key": "tailscale",
             "url": "http://100.118.10.62:8180/",
-            "state": "checking",
+            "state": "up",
             "ignored": false,
-            "status": 0,
-            "error": "connection refused (nothing listening)",
-            "since": 1798038333643
+            "status": 302,
+            "error": "",
+            "since": 1798038632322
           },
           {
             "key": "name",
             "url": "https://yuvomi.macaw-chroma.ts.net/",
-            "state": "checking",
+            "state": "up",
             "ignored": false,
-            "status": 502,
-            "error": "the app behind it is not answering (502)",
-            "since": 1798038333867
+            "status": 302,
+            "error": "",
+            "since": 1798038632357
           }
         ]
       }
