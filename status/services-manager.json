@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-12-23T01:42:57.094Z",
-  "changedAt": "2026-12-23T01:42:57.094Z",
-  "rev": 41957,
-  "sig": "f6d405ec02189652a1d82598ee383c5395ce9b524021e4d2e5d231b75734a01a",
+  "at": "2026-12-23T01:43:57.100Z",
+  "changedAt": "2026-12-23T01:43:57.100Z",
+  "rev": 41958,
+  "sig": "5c3a168ce215c95a5e1eb5ea217e7a10cc713f93ffdba4ac5d4e56233b06381a",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1797990168033,
+      "at": 1797990228037,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,6 +37,11 @@
         "created": ""
       },
       "proxies": [
+        {
+          "name": "app-updater",
+          "status": "Running",
+          "paused": false
+        },
         {
           "name": "shutterworth",
           "status": "Running",
@@ -241,11 +246,6 @@
           "name": "bds-payroll",
           "status": "Running",
           "paused": false
-        },
-        {
-          "name": "app-updater",
-          "status": "Running",
-          "paused": false
         }
       ],
       "wanted": [],
@@ -282,7 +282,7 @@
             "name": "adguard-home_server_1",
             "image": "adguard/adguardhome:v1.0.3@sha256:[hidden]",
             "state": "running",
-            "status": "Up 42 minutes",
+            "status": "Up 43 minutes",
             "policy": "on-failure",
             "self": false
           }
@@ -1330,7 +1330,7 @@
         "name": "adguard-home_server_1",
         "image": "adguard/adguardhome:v1.0.3@sha256:[hidden]",
         "state": "running",
-        "status": "Up 42 minutes",
+        "status": "Up 43 minutes",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
