@@ -1,9 +1,9 @@
 {
   "app": "routing-reporter",
-  "at": "2026-12-23T14:52:12.454Z",
-  "changedAt": "2026-12-23T14:52:12.454Z",
-  "rev": 41705,
-  "sig": "10923ac39ff89efeb7bd9f1b004ff2c496cea0a12cbb2799780becfc8ed41be2",
+  "at": "2026-12-23T14:53:12.466Z",
+  "changedAt": "2026-12-23T14:53:12.466Z",
+  "rev": 41706,
+  "sig": "6c2f98d7b737855e6e8422f1f4020abfe3a5bdaaefdb88580d22456b8d7d2c2e",
   "seenClaude": 0,
   "data": {
     "tsdproxy": {
@@ -17,6 +17,50 @@
       "pausedByPortMaster": [],
       "writeError": "",
       "proxies": [
+        {
+          "name": "bds-whatsapp-gateway",
+          "status": "Running"
+        },
+        {
+          "name": "gym-guru",
+          "status": "Running"
+        },
+        {
+          "name": "listify",
+          "status": "Running"
+        },
+        {
+          "name": "joolzjamz",
+          "status": "Running"
+        },
+        {
+          "name": "yuvomi",
+          "status": "Running"
+        },
+        {
+          "name": "pocketbase",
+          "status": "Running"
+        },
+        {
+          "name": "whatsapp-triage",
+          "status": "Running"
+        },
+        {
+          "name": "openclaw",
+          "status": "Running"
+        },
+        {
+          "name": "tv-remote",
+          "status": "Running"
+        },
+        {
+          "name": "bds-benefit-guide",
+          "status": "Running"
+        },
+        {
+          "name": "joolztv",
+          "status": "Running"
+        },
         {
           "name": "portaladmin",
           "status": "Running"
@@ -126,6 +170,10 @@
           "status": "Running"
         },
         {
+          "name": "bds-whatsapp-web",
+          "status": "Error"
+        },
+        {
           "name": "app-updater",
           "status": "Running"
         },
@@ -140,57 +188,13 @@
         {
           "name": "newsroom",
           "status": "Running"
-        },
-        {
-          "name": "bds-whatsapp-gateway",
-          "status": "Running"
-        },
-        {
-          "name": "gym-guru",
-          "status": "Running"
-        },
-        {
-          "name": "listify",
-          "status": "Running"
-        },
-        {
-          "name": "joolzjamz",
-          "status": "Running"
-        },
-        {
-          "name": "yuvomi",
-          "status": "Running"
-        },
-        {
-          "name": "pocketbase",
-          "status": "Running"
-        },
-        {
-          "name": "whatsapp-triage",
-          "status": "Running"
-        },
-        {
-          "name": "openclaw",
-          "status": "Running"
-        },
-        {
-          "name": "tv-remote",
-          "status": "Running"
-        },
-        {
-          "name": "bds-benefit-guide",
-          "status": "Running"
-        },
-        {
-          "name": "joolztv",
-          "status": "Running"
         }
       ]
     },
     "names": {
       "auto": true,
-      "keptByPortMaster": 41,
-      "withoutName": 0,
+      "keptByPortMaster": 42,
+      "withoutName": 1,
       "problems": [],
       "lastError": "",
       "note": "",
@@ -929,6 +933,13 @@
         "state": "down"
       },
       {
+        "port": 3951,
+        "app": "joolay-bds-whatsapp-web",
+        "name": "BDS WhatsApp Web",
+        "kind": "app",
+        "state": "checking"
+      },
+      {
         "port": 3952,
         "app": "joolay-bds-benefit-guide",
         "name": "BDS Benefit Guide",
@@ -1468,6 +1479,45 @@
             "status": 502,
             "error": "the app behind it is not answering (502)",
             "since": 1797935757995
+          }
+        ]
+      },
+      {
+        "id": "joolay-bds-whatsapp-web",
+        "name": "BDS WhatsApp Web",
+        "version": "1.0.0",
+        "joolzapp": true,
+        "portal": "locked",
+        "port": 3951,
+        "hostPorts": [],
+        "published": "",
+        "routes": [
+          {
+            "key": "lan",
+            "url": "http://host.docker.internal:3951/",
+            "state": "up",
+            "ignored": false,
+            "status": 302,
+            "error": "",
+            "since": 1798037569307
+          },
+          {
+            "key": "local",
+            "url": "http://umbrel.local:3951/",
+            "state": "checking",
+            "ignored": false,
+            "status": 0,
+            "error": "the .local name did not resolve (mDNS/Avahi), the IP address may still work",
+            "since": 1798037571810
+          },
+          {
+            "key": "tailscale",
+            "url": "http://100.118.10.62:3951/",
+            "state": "up",
+            "ignored": false,
+            "status": 302,
+            "error": "",
+            "since": 1798037569484
           }
         ]
       },
