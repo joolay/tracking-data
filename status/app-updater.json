@@ -1,9 +1,9 @@
 {
   "app": "app-updater",
-  "at": "2026-12-23T12:38:19.704Z",
-  "changedAt": "2026-12-23T10:38:18.345Z",
-  "rev": 11210,
-  "sig": "16d21570c5acd1a9ce41ca0f70c2fdfb77fd2bee22df1d77a6e3452085f09d18",
+  "at": "2026-12-23T13:04:19.950Z",
+  "changedAt": "2026-12-23T13:04:19.950Z",
+  "rev": 11211,
+  "sig": "429d5f33b6916848b0d5f459d5c5452b20741f1821727eacf4c8a194a6f74709",
   "seenClaude": 0,
   "data": {
     "version": "1.11.0",
@@ -46,6 +46,30 @@
       "retryAt": null
     },
     "apps": [
+      {
+        "id": "murmur",
+        "name": "Murmur",
+        "version": "0.23.0",
+        "latest": "0.24.0",
+        "update": true,
+        "state": "ready",
+        "store": {
+          "id": "umbrel",
+          "name": "Umbrel"
+        },
+        "mode": "nightly",
+        "hidden": false,
+        "busy": false,
+        "progress": null,
+        "detectedAt": 1798031009919,
+        "result": {
+          "ok": true,
+          "at": 1797815246136,
+          "from": "0.22.1",
+          "to": "0.23.0"
+        },
+        "waiting": true
+      },
       {
         "id": "yuvomi",
         "name": "Yuvomi",
@@ -496,30 +520,6 @@
         "waiting": false
       },
       {
-        "id": "murmur",
-        "name": "Murmur",
-        "version": "0.23.0",
-        "latest": "0.23.0",
-        "update": false,
-        "state": "ready",
-        "store": {
-          "id": "umbrel",
-          "name": "Umbrel"
-        },
-        "mode": "nightly",
-        "hidden": false,
-        "busy": false,
-        "progress": null,
-        "detectedAt": null,
-        "result": {
-          "ok": true,
-          "at": 1797815246136,
-          "from": "0.22.1",
-          "to": "0.23.0"
-        },
-        "waiting": false
-      },
-      {
         "id": "joolay-neighbourhood-watch",
         "name": "Neighbourly",
         "version": "1.5.1",
@@ -888,16 +888,16 @@
       "waiting": {},
       "last": [],
       "error": null,
-      "at": 1798029496069
+      "at": 1798031055755
     },
     "check": {
-      "at": 1798029496213,
+      "at": 1798031055868,
       "error": null,
       "registryProc": "appStore.registry",
       "registryCount": 466
     },
     "repo": {
-      "at": 1798029496057,
+      "at": 1798030949614,
       "error": null,
       "pending": []
     },
@@ -909,6 +909,12 @@
       "removed": false
     },
     "log": [
+      {
+        "t": 1798031009919,
+        "level": "info",
+        "appId": "murmur",
+        "message": "Update available: Murmur 0.23.0 → 0.24.0"
+      },
       {
         "t": 1798022290716,
         "level": "info",
@@ -1262,12 +1268,6 @@
         "level": "ok",
         "appId": "joolay-bds-database",
         "message": "BDS Database updated to 0.23.0 (state: ready)"
-      },
-      {
-        "t": 1797579772192,
-        "level": "info",
-        "appId": "joolay-bds-database",
-        "message": "Updating BDS Database (detected, updating straight away)…"
       }
     ],
     "diagnose": [
