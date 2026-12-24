@@ -1,9 +1,9 @@
 {
   "app": "app-updater",
-  "at": "2026-12-24T01:00:41.445Z",
-  "changedAt": "2026-12-24T01:00:41.445Z",
-  "rev": 11220,
-  "sig": "c4ea5a2874a77cc34166dbd4b2f131a5b787c1fc63f203883c93c1baa4417cfb",
+  "at": "2026-12-24T01:01:21.143Z",
+  "changedAt": "2026-12-24T01:01:21.143Z",
+  "rev": 11221,
+  "sig": "b765cc088ca152b70a61338f2a92e8cdf7bf598705851a6e4e2d2c3645cd274e",
   "seenClaude": 0,
   "data": {
     "version": "1.11.0",
@@ -47,29 +47,6 @@
     },
     "apps": [
       {
-        "id": "murmur",
-        "name": "Murmur",
-        "version": "0.23.0",
-        "latest": "0.24.0",
-        "update": true,
-        "state": "ready",
-        "store": {
-          "id": "umbrel",
-          "name": "Umbrel"
-        },
-        "mode": "nightly",
-        "hidden": false,
-        "busy": true,
-        "progress": {
-          "phase": "updating",
-          "since": 1798074032421,
-          "pct": 99
-        },
-        "detectedAt": 1798038341013,
-        "result": null,
-        "waiting": false
-      },
-      {
         "id": "yuvomi",
         "name": "Yuvomi",
         "version": "2.100.0",
@@ -82,8 +59,12 @@
         },
         "mode": "nightly",
         "hidden": false,
-        "busy": false,
-        "progress": null,
+        "busy": true,
+        "progress": {
+          "phase": "updating",
+          "since": 1798074046126,
+          "pct": 99
+        },
         "detectedAt": 1798038341013,
         "result": null,
         "waiting": false
@@ -530,6 +511,30 @@
         "waiting": false
       },
       {
+        "id": "murmur",
+        "name": "Murmur",
+        "version": "0.24.0",
+        "latest": "0.24.0",
+        "update": false,
+        "state": "ready",
+        "store": {
+          "id": "umbrel",
+          "name": "Umbrel"
+        },
+        "mode": "nightly",
+        "hidden": false,
+        "busy": false,
+        "progress": null,
+        "detectedAt": null,
+        "result": {
+          "ok": true,
+          "at": 1798074045863,
+          "from": "0.23.0",
+          "to": "0.24.0"
+        },
+        "waiting": false
+      },
+      {
         "id": "joolay-neighbourhood-watch",
         "name": "Neighbourly",
         "version": "1.5.1",
@@ -895,7 +900,7 @@
       "at": 1798073971508
     },
     "check": {
-      "at": 1798074032417,
+      "at": 1798074046125,
       "error": null,
       "registryProc": "appStore.registry",
       "registryCount": 466
@@ -913,6 +918,24 @@
       "removed": false
     },
     "log": [
+      {
+        "t": 1798074046132,
+        "level": "info",
+        "appId": null,
+        "message": "Status feed sent after updating Murmur (0 s)"
+      },
+      {
+        "t": 1798074046126,
+        "level": "info",
+        "appId": "yuvomi",
+        "message": "Updating Yuvomi (nightly window)…"
+      },
+      {
+        "t": 1798074045863,
+        "level": "ok",
+        "appId": "murmur",
+        "message": "Murmur updated to 0.24.0 (state: ready)"
+      },
       {
         "t": 1798074032421,
         "level": "info",
@@ -1254,24 +1277,6 @@
         "level": "info",
         "appId": "joolay-bds-database",
         "message": "Updating BDS Database (detected, updating straight away)…"
-      },
-      {
-        "t": 1797591785493,
-        "level": "info",
-        "appId": "joolay-bds-database",
-        "message": "Update available: BDS Database 0.25.0 → 0.25.1"
-      },
-      {
-        "t": 1797590934394,
-        "level": "ok",
-        "appId": "joolay-dicom-server",
-        "message": "DICOM Server updated to 1.8.0 (state: ready)"
-      },
-      {
-        "t": 1797590899076,
-        "level": "info",
-        "appId": null,
-        "message": "Status feed sent after updating BDS Database (2 s)"
       }
     ],
     "diagnose": [
