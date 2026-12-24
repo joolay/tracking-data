@@ -1,9 +1,9 @@
 {
   "app": "app-updater",
-  "at": "2026-12-24T14:57:48.115Z",
-  "changedAt": "2026-12-24T10:57:46.092Z",
-  "rev": 11232,
-  "sig": "27879ce6d2d1edf2469a67167f4729ae888b9da83709b6226663ab7796dbc4b7",
+  "at": "2026-12-24T15:07:48.199Z",
+  "changedAt": "2026-12-24T15:07:48.199Z",
+  "rev": 11233,
+  "sig": "1c84f6aa8ebb78af77bb15f04201388ecb49ca84141423588a50e9616ce12312",
   "seenClaude": 0,
   "data": {
     "version": "1.11.0",
@@ -890,24 +890,27 @@
     ],
     "install": {
       "enabled": true,
-      "queue": [
-        "joolay-jab-admin"
+      "queue": [],
+      "waiting": {},
+      "last": [
+        {
+          "id": "joolay-jab-admin",
+          "ok": false,
+          "note": "Not listed in the app store after 24 hours",
+          "at": 1798124841916
+        }
       ],
-      "waiting": {
-        "joolay-jab-admin": 1798038418735
-      },
-      "last": [],
       "error": null,
-      "at": 1798124235586
+      "at": 1798124857273
     },
     "check": {
-      "at": 1798124235749,
+      "at": 1798124857394,
       "error": null,
       "registryProc": "appStore.registry",
       "registryCount": 466
     },
     "repo": {
-      "at": 1798124235580,
+      "at": 1798124841846,
       "error": null,
       "pending": []
     },
@@ -919,6 +922,12 @@
       "removed": false
     },
     "log": [
+      {
+        "t": 1798124841916,
+        "level": "error",
+        "appId": "joolay-jab-admin",
+        "message": "joolay-jab-admin: Not listed in the app store after 24 hours"
+      },
       {
         "t": 1798101169102,
         "level": "warn",
@@ -1272,12 +1281,6 @@
         "level": "info",
         "appId": "joolay-bds-database",
         "message": "Update available: BDS Database 0.25.1 → 0.27.2"
-      },
-      {
-        "t": 1797591806574,
-        "level": "info",
-        "appId": null,
-        "message": "Status feed sent after updating BDS Database (3 s)"
       }
     ],
     "diagnose": [
