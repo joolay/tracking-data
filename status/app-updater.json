@@ -1,9 +1,9 @@
 {
   "app": "app-updater",
-  "at": "2026-12-24T17:09:49.165Z",
-  "changedAt": "2026-12-24T17:09:49.165Z",
-  "rev": 11236,
-  "sig": "b3d0b49b4cafc815f06f0cde5edd05fc90c1ace54c4e95741cfd8f38dd72a9b1",
+  "at": "2026-12-24T17:10:49.168Z",
+  "changedAt": "2026-12-24T17:10:49.168Z",
+  "rev": 11237,
+  "sig": "aeaca5e8954ebb5225ab20124f3b7df37db9569e290e85b2d24d446d226c48e6",
   "seenClaude": 0,
   "data": {
     "version": "1.11.0",
@@ -46,6 +46,55 @@
       "retryAt": null
     },
     "apps": [
+      {
+        "id": "joolay-bds-benefit-guide",
+        "name": "BDS Benefit Guide",
+        "version": "1.0.0",
+        "latest": "2.0.0",
+        "update": true,
+        "state": "ready",
+        "store": {
+          "id": "joolzapp",
+          "name": "JoolzApp",
+          "raw": "joolay"
+        },
+        "mode": "off",
+        "hidden": false,
+        "busy": false,
+        "progress": null,
+        "detectedAt": 1798132218585,
+        "result": null,
+        "waiting": false
+      },
+      {
+        "id": "joolay-bds-database",
+        "name": "BDS Database",
+        "version": "0.27.4",
+        "latest": "0.28.0",
+        "update": true,
+        "state": "ready",
+        "store": {
+          "id": "joolzapp",
+          "name": "JoolzApp",
+          "raw": "joolay"
+        },
+        "mode": "immediate",
+        "hidden": false,
+        "busy": true,
+        "progress": {
+          "phase": "updating",
+          "since": 1798132218587,
+          "pct": 99
+        },
+        "detectedAt": 1798132218586,
+        "result": {
+          "ok": true,
+          "at": 1798129853648,
+          "from": "0.27.3",
+          "to": "0.27.4"
+        },
+        "waiting": false
+      },
       {
         "id": "adguard-home",
         "name": "AdGuard Home",
@@ -102,51 +151,6 @@
         "progress": null,
         "detectedAt": null,
         "result": null,
-        "waiting": false
-      },
-      {
-        "id": "joolay-bds-benefit-guide",
-        "name": "BDS Benefit Guide",
-        "version": "1.0.0",
-        "latest": "1.0.0",
-        "update": false,
-        "state": "ready",
-        "store": {
-          "id": "joolzapp",
-          "name": "JoolzApp",
-          "raw": "joolay"
-        },
-        "mode": "off",
-        "hidden": false,
-        "busy": false,
-        "progress": null,
-        "detectedAt": null,
-        "result": null,
-        "waiting": false
-      },
-      {
-        "id": "joolay-bds-database",
-        "name": "BDS Database",
-        "version": "0.27.4",
-        "latest": "0.27.4",
-        "update": false,
-        "state": "ready",
-        "store": {
-          "id": "joolzapp",
-          "name": "JoolzApp",
-          "raw": "joolay"
-        },
-        "mode": "immediate",
-        "hidden": false,
-        "busy": false,
-        "progress": null,
-        "detectedAt": null,
-        "result": {
-          "ok": true,
-          "at": 1798129853648,
-          "from": "0.27.3",
-          "to": "0.27.4"
-        },
         "waiting": false
       },
       {
@@ -904,7 +908,7 @@
       "at": 1798132158223
     },
     "check": {
-      "at": 1798132158368,
+      "at": 1798132218587,
       "error": null,
       "registryProc": "appStore.registry",
       "registryCount": 466
@@ -912,24 +916,40 @@
     "repo": {
       "at": 1798132158209,
       "error": null,
-      "pending": [
-        {
-          "id": "joolay-bds-database",
-          "name": "BDS Database",
-          "repo": "0.28.0",
-          "umbrel": "0.27.4",
-          "kind": "update"
-        }
-      ]
+      "pending": []
     },
     "storeRefresh": {
-      "ask": true,
+      "ask": false,
       "phase": "idle",
       "running": false,
       "result": null,
       "removed": false
     },
     "log": [
+      {
+        "t": 1798132218587,
+        "level": "info",
+        "appId": "joolay-bds-database",
+        "message": "Updating BDS Database (detected, updating straight away)…"
+      },
+      {
+        "t": 1798132218586,
+        "level": "info",
+        "appId": "joolay-bds-database",
+        "message": "Update available: BDS Database 0.27.4 → 0.28.0"
+      },
+      {
+        "t": 1798132218586,
+        "level": "info",
+        "appId": "joolay-bds-benefit-guide",
+        "message": "Update available: BDS Benefit Guide 1.0.0 → 2.0.0"
+      },
+      {
+        "t": 1798132218585,
+        "level": "ok",
+        "appId": "joolay-bds-database",
+        "message": "umbrelOS now sees BDS Database 0.28.0"
+      },
       {
         "t": 1798132158210,
         "level": "warn",
@@ -1265,30 +1285,6 @@
         "level": "warn",
         "appId": null,
         "message": "Status feed: Can't reach PocketBase (ECONNREFUSED)"
-      },
-      {
-        "t": 1797672502640,
-        "level": "info",
-        "appId": null,
-        "message": "Status feed sent after updating BDS WhatsApp Gateway (2 s)"
-      },
-      {
-        "t": 1797672499909,
-        "level": "ok",
-        "appId": "joolay-bds-whatsapp-gateway",
-        "message": "BDS WhatsApp Gateway updated to 1.1.1 (state: ready)"
-      },
-      {
-        "t": 1797672488512,
-        "level": "info",
-        "appId": "joolay-bds-whatsapp-gateway",
-        "message": "Updating BDS WhatsApp Gateway (detected, updating straight away)…"
-      },
-      {
-        "t": 1797672488510,
-        "level": "info",
-        "appId": "joolay-bds-whatsapp-gateway",
-        "message": "Update available: BDS WhatsApp Gateway 1.1.0 → 1.1.1"
       }
     ],
     "diagnose": [
