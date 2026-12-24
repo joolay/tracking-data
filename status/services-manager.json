@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-12-24T18:01:33.532Z",
-  "changedAt": "2026-12-24T18:01:33.532Z",
-  "rev": 44309,
-  "sig": "48515d4cfd1d992640651ba8c7752a50187f86f06e145638e9ef4452e695cbff",
+  "at": "2026-12-24T18:02:33.547Z",
+  "changedAt": "2026-12-24T18:02:33.547Z",
+  "rev": 44310,
+  "sig": "112c55f85de580123861695a2148fe24567105ff9be08386ecfcf21ee7fb70c2",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1798135284740,
+      "at": 1798135344749,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,6 +37,11 @@
         "created": ""
       },
       "proxies": [
+        {
+          "name": "ollama",
+          "status": "Running",
+          "paused": false
+        },
         {
           "name": "neighbourhood-watch",
           "status": "Running",
@@ -246,11 +251,6 @@
           "name": "kokoro",
           "status": "Running",
           "paused": false
-        },
-        {
-          "name": "ollama",
-          "status": "Running",
-          "paused": false
         }
       ],
       "wanted": [],
@@ -431,7 +431,7 @@
             "name": "joolay-bds-database_web_1",
             "image": "ghcr.io/joolay/bds-database:0.28.0",
             "state": "running",
-            "status": "Up 50 minutes (healthy)",
+            "status": "Up 51 minutes (healthy)",
             "policy": "on-failure",
             "self": false
           }
@@ -1383,7 +1383,7 @@
         "name": "joolay-bds-database_web_1",
         "image": "ghcr.io/joolay/bds-database:0.28.0",
         "state": "running",
-        "status": "Up 50 minutes (healthy)",
+        "status": "Up 51 minutes (healthy)",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
