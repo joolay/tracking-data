@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-12-24T16:50:33.392Z",
-  "changedAt": "2026-12-24T16:50:33.392Z",
-  "rev": 44238,
-  "sig": "758fcf99c6c0c117ae98fe8e35e159eb5ed3166922dcd433c4110983e8123ae1",
+  "at": "2026-12-24T16:51:33.390Z",
+  "changedAt": "2026-12-24T16:51:33.390Z",
+  "rev": 44239,
+  "sig": "66b84b2fa079312f4dd934c557729b687f3d2e0b2ba18c5cb6e6944baa5796df",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1798131024314,
+      "at": 1798131084320,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,6 +37,16 @@
         "created": ""
       },
       "proxies": [
+        {
+          "name": "cctv",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "app-updater",
+          "status": "Running",
+          "paused": false
+        },
         {
           "name": "diner-bell",
           "status": "Running",
@@ -241,16 +251,6 @@
           "name": "project-tracker",
           "status": "Running",
           "paused": false
-        },
-        {
-          "name": "cctv",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "app-updater",
-          "status": "Running",
-          "paused": false
         }
       ],
       "wanted": [],
@@ -431,7 +431,7 @@
             "name": "joolay-bds-database_web_1",
             "image": "ghcr.io/joolay/bds-database:0.27.4",
             "state": "running",
-            "status": "Up 19 minutes (healthy)",
+            "status": "Up 20 minutes (healthy)",
             "policy": "on-failure",
             "self": false
           }
@@ -1383,7 +1383,7 @@
         "name": "joolay-bds-database_web_1",
         "image": "ghcr.io/joolay/bds-database:0.27.4",
         "state": "running",
-        "status": "Up 19 minutes (healthy)",
+        "status": "Up 20 minutes (healthy)",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
