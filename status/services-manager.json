@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-12-24T17:02:33.402Z",
-  "changedAt": "2026-12-24T17:02:33.402Z",
-  "rev": 44250,
-  "sig": "d9b629e9e1c2909b29105e11db13ad61f79a2dd32b3bce8ab92f01b1158f1d81",
+  "at": "2026-12-24T17:03:33.410Z",
+  "changedAt": "2026-12-24T17:03:33.410Z",
+  "rev": 44251,
+  "sig": "a768dfc5f7e2e4f4966b3abca96e051fe563dfb191b1c1ddcbeff0aa6246c3b2",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1798131744396,
+      "at": 1798131804404,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,6 +37,16 @@
         "created": ""
       },
       "proxies": [
+        {
+          "name": "ollama",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "neighbourhood-watch",
+          "status": "Running",
+          "paused": false
+        },
         {
           "name": "newsroom",
           "status": "Running",
@@ -241,16 +251,6 @@
           "name": "kokoro",
           "status": "Running",
           "paused": false
-        },
-        {
-          "name": "ollama",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "neighbourhood-watch",
-          "status": "Running",
-          "paused": false
         }
       ],
       "wanted": [],
@@ -431,7 +431,7 @@
             "name": "joolay-bds-database_web_1",
             "image": "ghcr.io/joolay/bds-database:0.27.4",
             "state": "running",
-            "status": "Up 31 minutes (healthy)",
+            "status": "Up 32 minutes (healthy)",
             "policy": "on-failure",
             "self": false
           }
@@ -1383,7 +1383,7 @@
         "name": "joolay-bds-database_web_1",
         "image": "ghcr.io/joolay/bds-database:0.27.4",
         "state": "running",
-        "status": "Up 31 minutes (healthy)",
+        "status": "Up 32 minutes (healthy)",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
