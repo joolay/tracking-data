@@ -1,9 +1,9 @@
 {
   "app": "app-updater",
-  "at": "2026-12-24T17:01:49.103Z",
-  "changedAt": "2026-12-24T16:31:28.830Z",
-  "rev": 11235,
-  "sig": "72d2858acc4629a38790031925dcdb430b6f1b99dded682406b5766764ae70c7",
+  "at": "2026-12-24T17:09:49.165Z",
+  "changedAt": "2026-12-24T17:09:49.165Z",
+  "rev": 11236,
+  "sig": "b3d0b49b4cafc815f06f0cde5edd05fc90c1ace54c4e95741cfd8f38dd72a9b1",
   "seenClaude": 0,
   "data": {
     "version": "1.11.0",
@@ -901,27 +901,41 @@
         }
       ],
       "error": null,
-      "at": 1798131673679
+      "at": 1798132158223
     },
     "check": {
-      "at": 1798131673834,
+      "at": 1798132158368,
       "error": null,
       "registryProc": "appStore.registry",
       "registryCount": 466
     },
     "repo": {
-      "at": 1798131673668,
+      "at": 1798132158209,
       "error": null,
-      "pending": []
+      "pending": [
+        {
+          "id": "joolay-bds-database",
+          "name": "BDS Database",
+          "repo": "0.28.0",
+          "umbrel": "0.27.4",
+          "kind": "update"
+        }
+      ]
     },
     "storeRefresh": {
-      "ask": false,
+      "ask": true,
       "phase": "idle",
       "running": false,
       "result": null,
       "removed": false
     },
     "log": [
+      {
+        "t": 1798132158210,
+        "level": "warn",
+        "appId": "joolay-bds-database",
+        "message": "New version on the repo, umbrelOS has not seen it yet: BDS Database 0.28.0 (umbrelOS lists 0.27.4)"
+      },
       {
         "t": 1798129853824,
         "level": "info",
@@ -1275,12 +1289,6 @@
         "level": "info",
         "appId": "joolay-bds-whatsapp-gateway",
         "message": "Update available: BDS WhatsApp Gateway 1.1.0 → 1.1.1"
-      },
-      {
-        "t": 1797665278026,
-        "level": "error",
-        "appId": "joolay-jab-admin",
-        "message": "joolay-jab-admin: Not listed in the app store after 24 hours"
       }
     ],
     "diagnose": [
