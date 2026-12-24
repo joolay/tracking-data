@@ -1,9 +1,9 @@
 {
   "app": "app-updater",
-  "at": "2026-12-24T17:10:49.168Z",
-  "changedAt": "2026-12-24T17:10:49.168Z",
-  "rev": 11237,
-  "sig": "aeaca5e8954ebb5225ab20124f3b7df37db9569e290e85b2d24d446d226c48e6",
+  "at": "2026-12-24T17:11:28.952Z",
+  "changedAt": "2026-12-24T17:11:28.952Z",
+  "rev": 11238,
+  "sig": "165291803527c49be591ecb6e8e3226dd35866de087d2a5bd8bdda2d9176b0ce",
   "seenClaude": 0,
   "data": {
     "version": "1.11.0",
@@ -67,35 +67,6 @@
         "waiting": false
       },
       {
-        "id": "joolay-bds-database",
-        "name": "BDS Database",
-        "version": "0.27.4",
-        "latest": "0.28.0",
-        "update": true,
-        "state": "ready",
-        "store": {
-          "id": "joolzapp",
-          "name": "JoolzApp",
-          "raw": "joolay"
-        },
-        "mode": "immediate",
-        "hidden": false,
-        "busy": true,
-        "progress": {
-          "phase": "updating",
-          "since": 1798132218587,
-          "pct": 99
-        },
-        "detectedAt": 1798132218586,
-        "result": {
-          "ok": true,
-          "at": 1798129853648,
-          "from": "0.27.3",
-          "to": "0.27.4"
-        },
-        "waiting": false
-      },
-      {
         "id": "adguard-home",
         "name": "AdGuard Home",
         "version": "1.0.3",
@@ -151,6 +122,31 @@
         "progress": null,
         "detectedAt": null,
         "result": null,
+        "waiting": false
+      },
+      {
+        "id": "joolay-bds-database",
+        "name": "BDS Database",
+        "version": "0.28.0",
+        "latest": "0.28.0",
+        "update": false,
+        "state": "ready",
+        "store": {
+          "id": "joolzapp",
+          "name": "JoolzApp",
+          "raw": "joolay"
+        },
+        "mode": "immediate",
+        "hidden": false,
+        "busy": false,
+        "progress": null,
+        "detectedAt": null,
+        "result": {
+          "ok": true,
+          "at": 1798132253727,
+          "from": "0.27.4",
+          "to": "0.28.0"
+        },
         "waiting": false
       },
       {
@@ -905,16 +901,16 @@
         }
       ],
       "error": null,
-      "at": 1798132158223
+      "at": 1798132284860
     },
     "check": {
-      "at": 1798132218587,
+      "at": 1798132285015,
       "error": null,
       "registryProc": "appStore.registry",
       "registryCount": 466
     },
     "repo": {
-      "at": 1798132158209,
+      "at": 1798132284852,
       "error": null,
       "pending": []
     },
@@ -926,6 +922,18 @@
       "removed": false
     },
     "log": [
+      {
+        "t": 1798132253944,
+        "level": "info",
+        "appId": null,
+        "message": "Status feed sent after updating BDS Database (0 s)"
+      },
+      {
+        "t": 1798132253727,
+        "level": "ok",
+        "appId": "joolay-bds-database",
+        "message": "BDS Database updated to 0.28.0 (state: ready)"
+      },
       {
         "t": 1798132218587,
         "level": "info",
@@ -1273,18 +1281,6 @@
         "level": "info",
         "appId": "home-assistant",
         "message": "Update available: Home Assistant 2026.12.2 → 2026.12.3"
-      },
-      {
-        "t": 1797702727102,
-        "level": "warn",
-        "appId": null,
-        "message": "Status feed: Can't reach PocketBase (ECONNREFUSED)"
-      },
-      {
-        "t": 1797694453985,
-        "level": "warn",
-        "appId": null,
-        "message": "Status feed: Can't reach PocketBase (ECONNREFUSED)"
       }
     ],
     "diagnose": [
