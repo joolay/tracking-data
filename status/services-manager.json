@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-12-25T08:27:35.014Z",
-  "changedAt": "2026-12-25T08:27:35.014Z",
-  "rev": 45145,
-  "sig": "f397699834bba6f068e5c754cfce03a744be830978fd9100073d10c0f356cd7f",
+  "at": "2026-12-25T08:28:35.021Z",
+  "changedAt": "2026-12-25T08:28:35.021Z",
+  "rev": 45146,
+  "sig": "b9457e4371daa27477a7600e7490ec9241d783fde37f8d00fe0248031aeeffd7",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1798187252132,
+      "at": 1798187312145,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,6 +37,26 @@
         "created": ""
       },
       "proxies": [
+        {
+          "name": "services-manager",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "kiosk-manager",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "home-assistant",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "openclaw",
+          "status": "Running",
+          "paused": false
+        },
         {
           "name": "bds-benefit-guide",
           "status": "Running",
@@ -231,26 +251,6 @@
           "name": "yuvomi",
           "status": "Running",
           "paused": false
-        },
-        {
-          "name": "services-manager",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "kiosk-manager",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "home-assistant",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "openclaw",
-          "status": "Running",
-          "paused": false
         }
       ],
       "wanted": [],
@@ -407,7 +407,7 @@
             "name": "joolay-bds-benefit-guide_web_1",
             "image": "ghcr.io/joolay/bds-benefit-guide:2.0.0",
             "state": "running",
-            "status": "Up 55 minutes (healthy)",
+            "status": "Up 56 minutes (healthy)",
             "policy": "on-failure",
             "self": false
           }
@@ -431,7 +431,7 @@
             "name": "joolay-bds-database_web_1",
             "image": "ghcr.io/joolay/bds-database:0.28.1",
             "state": "running",
-            "status": "Up 52 minutes (healthy)",
+            "status": "Up 53 minutes (healthy)",
             "policy": "on-failure",
             "self": false
           }
@@ -1383,7 +1383,7 @@
         "name": "joolay-bds-database_web_1",
         "image": "ghcr.io/joolay/bds-database:0.28.1",
         "state": "running",
-        "status": "Up 52 minutes (healthy)",
+        "status": "Up 53 minutes (healthy)",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
@@ -1399,7 +1399,7 @@
         "name": "joolay-bds-benefit-guide_web_1",
         "image": "ghcr.io/joolay/bds-benefit-guide:2.0.0",
         "state": "running",
-        "status": "Up 55 minutes (healthy)",
+        "status": "Up 56 minutes (healthy)",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
