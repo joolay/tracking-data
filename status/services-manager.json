@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-12-25T11:41:35.292Z",
-  "changedAt": "2026-12-25T11:41:35.292Z",
-  "rev": 45329,
-  "sig": "360a2fcc3e3570116fcb62675e3d22c3e52cbb5bd1a297163ed2d9b807d44668",
+  "at": "2026-12-25T11:42:35.281Z",
+  "changedAt": "2026-12-25T11:42:35.281Z",
+  "rev": 45330,
+  "sig": "e4e391d58047f876203f7b7f18ace64c5dd16b98a1dbeb2beaf22a136349a5fb",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1798198894536,
+      "at": 1798198954545,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,6 +37,11 @@
         "created": ""
       },
       "proxies": [
+        {
+          "name": "services-manager",
+          "status": "Running",
+          "paused": false
+        },
         {
           "name": "kiosk-manager",
           "status": "Running",
@@ -246,11 +251,6 @@
           "name": "yuvomi",
           "status": "Running",
           "paused": false
-        },
-        {
-          "name": "services-manager",
-          "status": "Running",
-          "paused": false
         }
       ],
       "wanted": [],
@@ -431,7 +431,7 @@
             "name": "joolay-bds-database_web_1",
             "image": "ghcr.io/joolay/bds-database:0.28.2",
             "state": "running",
-            "status": "Up 25 minutes (healthy)",
+            "status": "Up 26 minutes (healthy)",
             "policy": "on-failure",
             "self": false
           }
@@ -1383,7 +1383,7 @@
         "name": "joolay-bds-database_web_1",
         "image": "ghcr.io/joolay/bds-database:0.28.2",
         "state": "running",
-        "status": "Up 25 minutes (healthy)",
+        "status": "Up 26 minutes (healthy)",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
