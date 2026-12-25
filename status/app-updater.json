@@ -1,9 +1,9 @@
 {
   "app": "app-updater",
-  "at": "2026-12-25T23:01:02.192Z",
-  "changedAt": "2026-12-25T19:31:00.866Z",
-  "rev": 11245,
-  "sig": "84e78c1bc2e2213b97ecb3a4adb53be98dfffe59fe567e8d42b42870b15e1b9f",
+  "at": "2026-12-25T23:25:02.441Z",
+  "changedAt": "2026-12-25T23:25:02.441Z",
+  "rev": 11246,
+  "sig": "a4197d1e2e9d90f96fecff78aeda46c3a6593e575c6a1d279bae363ae25365d8",
   "seenClaude": 0,
   "data": {
     "version": "1.11.0",
@@ -47,6 +47,25 @@
     },
     "apps": [
       {
+        "id": "kokoro",
+        "name": "Kokoro",
+        "version": "0.10.0",
+        "latest": "0.11.0",
+        "update": true,
+        "state": "ready",
+        "store": {
+          "id": "umbrel",
+          "name": "Umbrel"
+        },
+        "mode": "nightly",
+        "hidden": false,
+        "busy": false,
+        "progress": null,
+        "detectedAt": 1798241075657,
+        "result": null,
+        "waiting": true
+      },
+      {
         "id": "murmur",
         "name": "Murmur",
         "version": "0.24.0",
@@ -68,6 +87,25 @@
           "from": "0.23.0",
           "to": "0.24.0"
         },
+        "waiting": true
+      },
+      {
+        "id": "ollama",
+        "name": "Ollama",
+        "version": "0.40.25",
+        "latest": "0.40.26",
+        "update": true,
+        "state": "ready",
+        "store": {
+          "id": "umbrel",
+          "name": "Umbrel"
+        },
+        "mode": "nightly",
+        "hidden": false,
+        "busy": false,
+        "progress": null,
+        "detectedAt": 1798241075657,
+        "result": null,
         "waiting": true
       },
       {
@@ -473,25 +511,6 @@
         "waiting": false
       },
       {
-        "id": "kokoro",
-        "name": "Kokoro",
-        "version": "0.10.0",
-        "latest": "0.10.0",
-        "update": false,
-        "state": "ready",
-        "store": {
-          "id": "umbrel",
-          "name": "Umbrel"
-        },
-        "mode": "nightly",
-        "hidden": false,
-        "busy": false,
-        "progress": null,
-        "detectedAt": null,
-        "result": null,
-        "waiting": false
-      },
-      {
         "id": "joolay-listify",
         "name": "Listify",
         "version": "1.2.0",
@@ -544,25 +563,6 @@
           "raw": "joolay"
         },
         "mode": "immediate",
-        "hidden": false,
-        "busy": false,
-        "progress": null,
-        "detectedAt": null,
-        "result": null,
-        "waiting": false
-      },
-      {
-        "id": "ollama",
-        "name": "Ollama",
-        "version": "0.40.25",
-        "latest": "0.40.25",
-        "update": false,
-        "state": "ready",
-        "store": {
-          "id": "umbrel",
-          "name": "Umbrel"
-        },
-        "mode": "nightly",
         "hidden": false,
         "busy": false,
         "progress": null,
@@ -901,16 +901,16 @@
         }
       ],
       "error": null,
-      "at": 1798239622373
+      "at": 1798241091034
     },
     "check": {
-      "at": 1798239622542,
+      "at": 1798241091172,
       "error": null,
       "registryProc": "appStore.registry",
       "registryCount": 466
     },
     "repo": {
-      "at": 1798239562022,
+      "at": 1798241015329,
       "error": null,
       "pending": []
     },
@@ -922,6 +922,18 @@
       "removed": false
     },
     "log": [
+      {
+        "t": 1798241075657,
+        "level": "info",
+        "appId": "ollama",
+        "message": "Update available: Ollama 0.40.25 → 0.40.26"
+      },
+      {
+        "t": 1798241075657,
+        "level": "info",
+        "appId": "kokoro",
+        "message": "Update available: Kokoro 0.10.0 → 0.11.0"
+      },
       {
         "t": 1798227023015,
         "level": "info",
@@ -1269,18 +1281,6 @@
         "level": "info",
         "appId": null,
         "message": "Status feed sent after updating Ollama (2 s)"
-      },
-      {
-        "t": 1797815702671,
-        "level": "info",
-        "appId": "open-webui",
-        "message": "Updating Open WebUI (nightly window)…"
-      },
-      {
-        "t": 1797815701741,
-        "level": "ok",
-        "appId": "ollama",
-        "message": "Ollama updated to 0.40.24 (state: ready)"
       }
     ],
     "diagnose": [
