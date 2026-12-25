@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-12-25T16:45:35.890Z",
-  "changedAt": "2026-12-25T16:45:35.890Z",
-  "rev": 45625,
-  "sig": "99e9e7e03bdfc1ad82d6f457365a0069112f64f18cd71269eda49ce31f5380f9",
+  "at": "2026-12-25T16:46:35.915Z",
+  "changedAt": "2026-12-25T16:46:35.915Z",
+  "rev": 45626,
+  "sig": "a2e91dc4d172a3895c2c26f56f6a769c30acb160ddb645e5a16aaab597f7dab9",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1798217121653,
+      "at": 1798217181657,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,6 +37,11 @@
         "created": ""
       },
       "proxies": [
+        {
+          "name": "bds-whatsapp-gateway",
+          "status": "Running",
+          "paused": false
+        },
         {
           "name": "bds-whatsapp-web",
           "status": "Running",
@@ -246,11 +251,6 @@
           "name": "port-master",
           "status": "Running",
           "paused": false
-        },
-        {
-          "name": "bds-whatsapp-gateway",
-          "status": "Running",
-          "paused": false
         }
       ],
       "wanted": [],
@@ -431,7 +431,7 @@
             "name": "joolay-bds-database_web_1",
             "image": "ghcr.io/joolay/bds-database:0.28.2",
             "state": "running",
-            "status": "Up 5 hours (healthy)",
+            "status": "Up 6 hours (healthy)",
             "policy": "on-failure",
             "self": false
           }
@@ -1383,7 +1383,7 @@
         "name": "joolay-bds-database_web_1",
         "image": "ghcr.io/joolay/bds-database:0.28.2",
         "state": "running",
-        "status": "Up 5 hours (healthy)",
+        "status": "Up 6 hours (healthy)",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
