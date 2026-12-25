@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-12-25T13:33:35.397Z",
-  "changedAt": "2026-12-25T13:33:35.397Z",
-  "rev": 45437,
-  "sig": "afbd4fc0674394f37f14b42b603a871c889ed1cfcd3d34e65467a6111fd8d517",
+  "at": "2026-12-25T13:34:35.401Z",
+  "changedAt": "2026-12-25T13:34:35.401Z",
+  "rev": 45438,
+  "sig": "e43d0c0c7080072a8d13648284bcb37119b3f70093b06f591ea12594c8d30185",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1798205600492,
+      "at": 1798205660498,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,6 +37,11 @@
         "created": ""
       },
       "proxies": [
+        {
+          "name": "pocketbase",
+          "status": "Running",
+          "paused": false
+        },
         {
           "name": "tailscale",
           "status": "Running",
@@ -244,11 +249,6 @@
         },
         {
           "name": "murmur",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "pocketbase",
           "status": "Running",
           "paused": false
         }
@@ -1274,7 +1274,7 @@
             "name": "tsdproxy-tsdproxy-1",
             "image": "almeidapaulopt/tsdproxy:2",
             "state": "running",
-            "status": "Up 46 hours (healthy)",
+            "status": "Up 47 hours (healthy)",
             "policy": "unless-stopped",
             "self": false
           }
@@ -1298,7 +1298,7 @@
             "name": "tor_proxy",
             "image": "ghcr.io/getumbrel/tor:0.4.9.14@sha256:[hidden]",
             "state": "running",
-            "status": "Up 46 hours",
+            "status": "Up 47 hours",
             "policy": "on-failure",
             "self": false
           }
@@ -2094,7 +2094,7 @@
         "name": "tor_proxy",
         "image": "ghcr.io/getumbrel/tor:0.4.9.14@sha256:[hidden]",
         "state": "running",
-        "status": "Up 46 hours",
+        "status": "Up 47 hours",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
@@ -2109,7 +2109,7 @@
         "name": "tsdproxy-tsdproxy-1",
         "image": "almeidapaulopt/tsdproxy:2",
         "state": "running",
-        "status": "Up 46 hours (healthy)",
+        "status": "Up 47 hours (healthy)",
         "restartPolicy": "unless-stopped",
         "restarts": 0,
         "exitCode": 0,
