@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-12-25T11:14:35.262Z",
-  "changedAt": "2026-12-25T11:14:35.262Z",
-  "rev": 45302,
-  "sig": "f1edb35f7c2e47795fc9c4b3927c32cd026ca9709a5993d5ffe57ce5a5a530d6",
+  "at": "2026-12-25T11:15:35.250Z",
+  "changedAt": "2026-12-25T11:15:35.250Z",
+  "rev": 45303,
+  "sig": "c6fc05c86ff97674fbaa75645f6992b062fca1b86547e3cc6ba89a516ebdef19",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1798197274196,
+      "at": 1798197334208,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,6 +37,81 @@
         "created": ""
       },
       "proxies": [
+        {
+          "name": "joolzjamz",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "yuvomi",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "services-manager",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "kiosk-manager",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "home-assistant",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "openclaw",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "bds-benefit-guide",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "atvloadly",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "joolzapp",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "adguard-home",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "theme-editor",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "gym-guru",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "bds-payroll",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "paperclip",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "kokoro",
+          "status": "Running",
+          "paused": false
+        },
         {
           "name": "ollama",
           "status": "Running",
@@ -176,81 +251,6 @@
           "name": "open-webui",
           "status": "Running",
           "paused": false
-        },
-        {
-          "name": "joolzjamz",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "yuvomi",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "services-manager",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "kiosk-manager",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "home-assistant",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "openclaw",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "bds-benefit-guide",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "atvloadly",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "joolzapp",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "adguard-home",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "theme-editor",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "gym-guru",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "bds-payroll",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "paperclip",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "kokoro",
-          "status": "Running",
-          "paused": false
         }
       ],
       "wanted": [],
@@ -264,8 +264,8 @@
       }
     },
     "summary": {
-      "containers": 48,
-      "running": 48,
+      "containers": 47,
+      "running": 47,
       "problems": []
     },
     "services": [
@@ -406,30 +406,6 @@
             "id": "6a12eecd7f18",
             "name": "joolay-bds-benefit-guide_web_1",
             "image": "ghcr.io/joolay/bds-benefit-guide:2.0.0",
-            "state": "running",
-            "status": "Up 4 hours (healthy)",
-            "policy": "on-failure",
-            "self": false
-          }
-        ]
-      },
-      {
-        "key": "docker:joolay-bds-database",
-        "kind": "docker",
-        "id": "joolay-bds-database",
-        "name": "joolay-bds-database",
-        "state": "running",
-        "busy": false,
-        "on": true,
-        "autoStart": null,
-        "policy": "on-failure",
-        "pinned": null,
-        "protected": false,
-        "containers": [
-          {
-            "id": "1882f91dbcf4",
-            "name": "joolay-bds-database_web_1",
-            "image": "ghcr.io/joolay/bds-database:0.28.1",
             "state": "running",
             "status": "Up 4 hours (healthy)",
             "policy": "on-failure",
@@ -1378,22 +1354,6 @@
       }
     ],
     "containers": [
-      {
-        "id": "1882f91dbcf4",
-        "name": "joolay-bds-database_web_1",
-        "image": "ghcr.io/joolay/bds-database:0.28.1",
-        "state": "running",
-        "status": "Up 4 hours (healthy)",
-        "restartPolicy": "on-failure",
-        "restarts": 0,
-        "exitCode": 0,
-        "oomKilled": false,
-        "health": "healthy",
-        "startedAt": "2026-12-25T07:35:15.97579432Z",
-        "finishedAt": "0001-01-01T00:00:00Z",
-        "error": "",
-        "problem": false
-      },
       {
         "id": "6a12eecd7f18",
         "name": "joolay-bds-benefit-guide_web_1",
