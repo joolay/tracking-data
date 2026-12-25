@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-12-25T12:01:35.297Z",
-  "changedAt": "2026-12-25T12:01:35.297Z",
-  "rev": 45349,
-  "sig": "f167b8c9bfcb66daacd6b05d62bec235dbed91a1abd5f47cc3cdd1811047600c",
+  "at": "2026-12-25T12:02:35.296Z",
+  "changedAt": "2026-12-25T12:02:35.296Z",
+  "rev": 45350,
+  "sig": "7a6c0187e8d5de582dc67592e6ce03b062a7aba99ad52cdfe9993f39e521c068",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1798200094716,
+      "at": 1798200154726,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,6 +37,26 @@
         "created": ""
       },
       "proxies": [
+        {
+          "name": "cctv",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "app-updater",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "diner-bell",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "wallos",
+          "status": "Running",
+          "paused": false
+        },
         {
           "name": "shutterworth",
           "status": "Running",
@@ -231,26 +251,6 @@
           "name": "project-tracker",
           "status": "Running",
           "paused": false
-        },
-        {
-          "name": "cctv",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "app-updater",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "diner-bell",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "wallos",
-          "status": "Running",
-          "paused": false
         }
       ],
       "wanted": [],
@@ -407,7 +407,7 @@
             "name": "joolay-bds-benefit-guide_web_1",
             "image": "ghcr.io/joolay/bds-benefit-guide:2.0.0",
             "state": "running",
-            "status": "Up 4 hours (healthy)",
+            "status": "Up 5 hours (healthy)",
             "policy": "on-failure",
             "self": false
           }
@@ -431,7 +431,7 @@
             "name": "joolay-bds-database_web_1",
             "image": "ghcr.io/joolay/bds-database:0.28.2",
             "state": "running",
-            "status": "Up 45 minutes (healthy)",
+            "status": "Up 46 minutes (healthy)",
             "policy": "on-failure",
             "self": false
           }
@@ -1383,7 +1383,7 @@
         "name": "joolay-bds-database_web_1",
         "image": "ghcr.io/joolay/bds-database:0.28.2",
         "state": "running",
-        "status": "Up 45 minutes (healthy)",
+        "status": "Up 46 minutes (healthy)",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
@@ -1399,7 +1399,7 @@
         "name": "joolay-bds-benefit-guide_web_1",
         "image": "ghcr.io/joolay/bds-benefit-guide:2.0.0",
         "state": "running",
-        "status": "Up 4 hours (healthy)",
+        "status": "Up 5 hours (healthy)",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
