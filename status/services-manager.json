@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-12-25T11:15:35.250Z",
-  "changedAt": "2026-12-25T11:15:35.250Z",
-  "rev": 45303,
-  "sig": "c6fc05c86ff97674fbaa75645f6992b062fca1b86547e3cc6ba89a516ebdef19",
+  "at": "2026-12-25T11:16:35.255Z",
+  "changedAt": "2026-12-25T11:16:35.255Z",
+  "rev": 45304,
+  "sig": "451d6189447f1a56357339dc78eb8a9f4329a107b48c9f872159e82c59a38d32",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1798197334208,
+      "at": 1798197394221,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,6 +37,16 @@
         "created": ""
       },
       "proxies": [
+        {
+          "name": "tv-remote",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "open-webui",
+          "status": "Running",
+          "paused": false
+        },
         {
           "name": "joolzjamz",
           "status": "Running",
@@ -241,16 +251,6 @@
           "name": "jolly-grocer",
           "status": "Running",
           "paused": false
-        },
-        {
-          "name": "tv-remote",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "open-webui",
-          "status": "Running",
-          "paused": false
         }
       ],
       "wanted": [],
@@ -264,8 +264,8 @@
       }
     },
     "summary": {
-      "containers": 47,
-      "running": 47,
+      "containers": 48,
+      "running": 48,
       "problems": []
     },
     "services": [
@@ -408,6 +408,30 @@
             "image": "ghcr.io/joolay/bds-benefit-guide:2.0.0",
             "state": "running",
             "status": "Up 4 hours (healthy)",
+            "policy": "on-failure",
+            "self": false
+          }
+        ]
+      },
+      {
+        "key": "docker:joolay-bds-database",
+        "kind": "docker",
+        "id": "joolay-bds-database",
+        "name": "joolay-bds-database",
+        "state": "running",
+        "busy": false,
+        "on": true,
+        "autoStart": null,
+        "policy": "on-failure",
+        "pinned": null,
+        "protected": false,
+        "containers": [
+          {
+            "id": "7d2f0c8c3245",
+            "name": "joolay-bds-database_web_1",
+            "image": "ghcr.io/joolay/bds-database:0.28.2",
+            "state": "running",
+            "status": "Up 51 seconds (healthy)",
             "policy": "on-failure",
             "self": false
           }
@@ -1354,6 +1378,22 @@
       }
     ],
     "containers": [
+      {
+        "id": "7d2f0c8c3245",
+        "name": "joolay-bds-database_web_1",
+        "image": "ghcr.io/joolay/bds-database:0.28.2",
+        "state": "running",
+        "status": "Up 51 seconds (healthy)",
+        "restartPolicy": "on-failure",
+        "restarts": 0,
+        "exitCode": 0,
+        "oomKilled": false,
+        "health": "healthy",
+        "startedAt": "2026-12-25T11:15:43.916820163Z",
+        "finishedAt": "0001-01-01T00:00:00Z",
+        "error": "",
+        "problem": false
+      },
       {
         "id": "6a12eecd7f18",
         "name": "joolay-bds-benefit-guide_web_1",
