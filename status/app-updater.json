@@ -1,9 +1,9 @@
 {
   "app": "app-updater",
-  "at": "2026-12-25T19:17:00.842Z",
-  "changedAt": "2026-12-25T11:16:22.158Z",
-  "rev": 11244,
-  "sig": "b38c02341f3062281f2c74452b382b9dc2e1a48d9271a5562b7ca70cfe978fbb",
+  "at": "2026-12-25T19:31:00.866Z",
+  "changedAt": "2026-12-25T19:31:00.866Z",
+  "rev": 11245,
+  "sig": "84e78c1bc2e2213b97ecb3a4adb53be98dfffe59fe567e8d42b42870b15e1b9f",
   "seenClaude": 0,
   "data": {
     "version": "1.11.0",
@@ -46,6 +46,30 @@
       "retryAt": null
     },
     "apps": [
+      {
+        "id": "murmur",
+        "name": "Murmur",
+        "version": "0.24.0",
+        "latest": "0.25.0",
+        "update": true,
+        "state": "ready",
+        "store": {
+          "id": "umbrel",
+          "name": "Umbrel"
+        },
+        "mode": "nightly",
+        "hidden": false,
+        "busy": false,
+        "progress": null,
+        "detectedAt": 1798227023014,
+        "result": {
+          "ok": true,
+          "at": 1798074045863,
+          "from": "0.23.0",
+          "to": "0.24.0"
+        },
+        "waiting": true
+      },
       {
         "id": "adguard-home",
         "name": "AdGuard Home",
@@ -488,30 +512,6 @@
         "waiting": false
       },
       {
-        "id": "murmur",
-        "name": "Murmur",
-        "version": "0.24.0",
-        "latest": "0.24.0",
-        "update": false,
-        "state": "ready",
-        "store": {
-          "id": "umbrel",
-          "name": "Umbrel"
-        },
-        "mode": "nightly",
-        "hidden": false,
-        "busy": false,
-        "progress": null,
-        "detectedAt": null,
-        "result": {
-          "ok": true,
-          "at": 1798074045863,
-          "from": "0.23.0",
-          "to": "0.24.0"
-        },
-        "waiting": false
-      },
-      {
         "id": "joolay-neighbourhood-watch",
         "name": "Neighbourly",
         "version": "1.5.1",
@@ -901,16 +901,16 @@
         }
       ],
       "error": null,
-      "at": 1798226175081
+      "at": 1798227053669
     },
     "check": {
-      "at": 1798226175257,
+      "at": 1798227053795,
       "error": null,
       "registryProc": "appStore.registry",
       "registryCount": 466
     },
     "repo": {
-      "at": 1798226114705,
+      "at": 1798226962570,
       "error": null,
       "pending": []
     },
@@ -922,6 +922,12 @@
       "removed": false
     },
     "log": [
+      {
+        "t": 1798227023015,
+        "level": "info",
+        "appId": "murmur",
+        "message": "Update available: Murmur 0.24.0 → 0.25.0"
+      },
       {
         "t": 1798197347149,
         "level": "info",
@@ -1275,12 +1281,6 @@
         "level": "ok",
         "appId": "ollama",
         "message": "Ollama updated to 0.40.24 (state: ready)"
-      },
-      {
-        "t": 1797815247094,
-        "level": "info",
-        "appId": null,
-        "message": "Status feed sent after updating Murmur (0 s)"
       }
     ],
     "diagnose": [
