@@ -1,9 +1,9 @@
 {
   "app": "app-updater",
-  "at": "2026-12-26T01:03:03.059Z",
-  "changedAt": "2026-12-26T01:03:03.059Z",
-  "rev": 11250,
-  "sig": "f56a7764dbb215bbc29295c8d4223e8c8e214e70c5011299a7fc1d76dc055ff0",
+  "at": "2026-12-26T01:03:39.183Z",
+  "changedAt": "2026-12-26T01:03:39.183Z",
+  "rev": 11251,
+  "sig": "3de654e8f6afa53f0787d041d5ffd78d4607435dc73fbd5a118b7e202cc8a18d",
   "seenClaude": 0,
   "data": {
     "version": "1.11.0",
@@ -46,29 +46,6 @@
       "retryAt": null
     },
     "apps": [
-      {
-        "id": "kokoro",
-        "name": "Kokoro",
-        "version": "0.10.0",
-        "latest": "0.11.0",
-        "update": true,
-        "state": "ready",
-        "store": {
-          "id": "umbrel",
-          "name": "Umbrel"
-        },
-        "mode": "nightly",
-        "hidden": false,
-        "busy": true,
-        "progress": {
-          "phase": "updating",
-          "since": 1798246832569,
-          "pct": 99
-        },
-        "detectedAt": 1798241075657,
-        "result": null,
-        "waiting": false
-      },
       {
         "id": "murmur",
         "name": "Murmur",
@@ -515,6 +492,34 @@
         "waiting": false
       },
       {
+        "id": "kokoro",
+        "name": "Kokoro",
+        "version": "0.11.0",
+        "latest": "0.11.0",
+        "update": false,
+        "state": "ready",
+        "store": {
+          "id": "umbrel",
+          "name": "Umbrel"
+        },
+        "mode": "nightly",
+        "hidden": false,
+        "busy": true,
+        "progress": {
+          "phase": "finishing",
+          "since": 1798246832569,
+          "pct": 99
+        },
+        "detectedAt": null,
+        "result": {
+          "ok": true,
+          "at": 1798247018157,
+          "from": "0.10.0",
+          "to": "0.11.0"
+        },
+        "waiting": false
+      },
+      {
         "id": "joolay-listify",
         "name": "Listify",
         "version": "1.2.0",
@@ -908,13 +913,13 @@
       "at": 1798246772019
     },
     "check": {
-      "at": 1798246832568,
+      "at": 1798247019177,
       "error": null,
       "registryProc": "appStore.registry",
       "registryCount": 466
     },
     "repo": {
-      "at": 1798246832568,
+      "at": 1798247019177,
       "error": null,
       "pending": []
     },
@@ -926,6 +931,12 @@
       "removed": false
     },
     "log": [
+      {
+        "t": 1798247018157,
+        "level": "ok",
+        "appId": "kokoro",
+        "message": "Kokoro updated to 0.11.0 (state: ready)"
+      },
       {
         "t": 1798246832569,
         "level": "info",
@@ -1279,12 +1290,6 @@
         "level": "info",
         "appId": null,
         "message": "Status feed sent after updating Open WebUI (0 s)"
-      },
-      {
-        "t": 1797815898078,
-        "level": "ok",
-        "appId": "open-webui",
-        "message": "Open WebUI updated to 0.14.2 (state: ready)"
       }
     ],
     "diagnose": [
