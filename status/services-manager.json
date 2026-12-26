@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-12-26T01:06:36.924Z",
-  "changedAt": "2026-12-26T01:06:36.924Z",
-  "rev": 46109,
-  "sig": "ec3c183a7851eb2fc79d6032a7485d41978807c8ca87ae7721aa5fc6a5af7d9e",
+  "at": "2026-12-26T01:07:36.941Z",
+  "changedAt": "2026-12-26T01:07:36.941Z",
+  "rev": 46110,
+  "sig": "9c786c1d65b99110bf8a4395c775b7c0015acbb7951087914db8b27370ef6f67",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1798247183539,
+      "at": 1798247243540,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,16 +37,6 @@
         "created": ""
       },
       "proxies": [
-        {
-          "name": "listify",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "joolztv",
-          "status": "Running",
-          "paused": false
-        },
         {
           "name": "anything-llm",
           "status": "Running",
@@ -251,6 +241,16 @@
           "name": "newsroom",
           "status": "Running",
           "paused": false
+        },
+        {
+          "name": "listify",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "joolztv",
+          "status": "Running",
+          "paused": false
         }
       ],
       "wanted": [],
@@ -264,8 +264,8 @@
       }
     },
     "summary": {
-      "containers": 46,
-      "running": 46,
+      "containers": 48,
+      "running": 48,
       "problems": []
     },
     "services": [
@@ -1073,7 +1073,40 @@
             "name": "kokoro_web_1",
             "image": "ghcr.io/remsky/kokoro-fastapi-cpu:v0.11.0@sha256:[hidden]",
             "state": "running",
-            "status": "Up 2 minutes",
+            "status": "Up 3 minutes",
+            "policy": "on-failure",
+            "self": false
+          }
+        ]
+      },
+      {
+        "key": "docker:murmur",
+        "kind": "docker",
+        "id": "murmur",
+        "name": "murmur",
+        "state": "running",
+        "busy": false,
+        "on": true,
+        "autoStart": null,
+        "policy": "on-failure",
+        "pinned": null,
+        "protected": false,
+        "containers": [
+          {
+            "id": "f29604923ac1",
+            "name": "murmur_hermes_1",
+            "image": "ghcr.io/getumbrel/hermes-agent-umbrel:v1.1.1-1@sha256:[hidden]",
+            "state": "running",
+            "status": "Up 8 seconds",
+            "policy": "on-failure",
+            "self": false
+          },
+          {
+            "id": "92edb969cebd",
+            "name": "murmur_web_1",
+            "image": "ghcr.io/getumbrel/murmur:v0.25.0@sha256:[hidden]",
+            "state": "running",
+            "status": "Up 8 seconds (healthy)",
             "policy": "on-failure",
             "self": false
           }
@@ -1346,11 +1379,42 @@
     ],
     "containers": [
       {
+        "id": "f29604923ac1",
+        "name": "murmur_hermes_1",
+        "image": "ghcr.io/getumbrel/hermes-agent-umbrel:v1.1.1-1@sha256:[hidden]",
+        "state": "running",
+        "status": "Up 8 seconds",
+        "restartPolicy": "on-failure",
+        "restarts": 0,
+        "exitCode": 0,
+        "oomKilled": false,
+        "startedAt": "2026-12-26T01:07:28.50663261Z",
+        "finishedAt": "0001-01-01T00:00:00Z",
+        "error": "",
+        "problem": false
+      },
+      {
+        "id": "92edb969cebd",
+        "name": "murmur_web_1",
+        "image": "ghcr.io/getumbrel/murmur:v0.25.0@sha256:[hidden]",
+        "state": "running",
+        "status": "Up 8 seconds (healthy)",
+        "restartPolicy": "on-failure",
+        "restarts": 0,
+        "exitCode": 0,
+        "oomKilled": false,
+        "health": "healthy",
+        "startedAt": "2026-12-26T01:07:28.049515602Z",
+        "finishedAt": "0001-01-01T00:00:00Z",
+        "error": "",
+        "problem": false
+      },
+      {
         "id": "cdc26a963726",
         "name": "kokoro_web_1",
         "image": "ghcr.io/remsky/kokoro-fastapi-cpu:v0.11.0@sha256:[hidden]",
         "state": "running",
-        "status": "Up 2 minutes",
+        "status": "Up 3 minutes",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
