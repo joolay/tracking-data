@@ -1,9 +1,9 @@
 {
   "app": "app-updater",
-  "at": "2026-12-26T01:00:02.996Z",
-  "changedAt": "2026-12-26T01:00:02.996Z",
-  "rev": 11247,
-  "sig": "ed75e380d7379f315350e46ccd05bc2c5bf59bbeccd4e2e57e154cf1cb60a6f3",
+  "at": "2026-12-26T01:01:03.002Z",
+  "changedAt": "2026-12-26T01:01:03.002Z",
+  "rev": 11248,
+  "sig": "0d757c1592420812375bf9240e529235191dcb45868da56fdbf9b790cbbd58b7",
   "seenClaude": 0,
   "data": {
     "version": "1.11.0",
@@ -59,8 +59,12 @@
         },
         "mode": "nightly",
         "hidden": false,
-        "busy": false,
-        "progress": null,
+        "busy": true,
+        "progress": {
+          "phase": "updating",
+          "since": 1798246832569,
+          "pct": 50
+        },
         "detectedAt": 1798241075657,
         "result": null,
         "waiting": false
@@ -904,13 +908,13 @@
       "at": 1798246772019
     },
     "check": {
-      "at": 1798246772140,
+      "at": 1798246832568,
       "error": null,
       "registryProc": "appStore.registry",
       "registryCount": 466
     },
     "repo": {
-      "at": 1798246711665,
+      "at": 1798246832568,
       "error": null,
       "pending": []
     },
@@ -922,6 +926,12 @@
       "removed": false
     },
     "log": [
+      {
+        "t": 1798246832569,
+        "level": "info",
+        "appId": "kokoro",
+        "message": "Updating Kokoro (nightly window)…"
+      },
       {
         "t": 1798241075657,
         "level": "info",
@@ -1275,12 +1285,6 @@
         "level": "ok",
         "appId": "open-webui",
         "message": "Open WebUI updated to 0.14.2 (state: ready)"
-      },
-      {
-        "t": 1797815704896,
-        "level": "info",
-        "appId": null,
-        "message": "Status feed sent after updating Ollama (2 s)"
       }
     ],
     "diagnose": [
