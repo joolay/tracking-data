@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-12-26T04:36:37.042Z",
-  "changedAt": "2026-12-26T04:36:37.042Z",
-  "rev": 46315,
-  "sig": "7c8525b85c7b63479d59eb857c7b178f8a3a4a35c5922ca66a2b4bb885b523d6",
+  "at": "2026-12-26T04:37:37.057Z",
+  "changedAt": "2026-12-26T04:37:37.057Z",
+  "rev": 46316,
+  "sig": "081703f9d0f6ad118a6d6f006a24abace84e625645143dddb8afe406f016d4aa",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1798259791832,
+      "at": 1798259851833,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,6 +37,21 @@
         "created": ""
       },
       "proxies": [
+        {
+          "name": "kokoro",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "ollama",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "neighbourhood-watch",
+          "status": "Running",
+          "paused": false
+        },
         {
           "name": "newsroom",
           "status": "Running",
@@ -234,21 +249,6 @@
         },
         {
           "name": "paperclip",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "kokoro",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "ollama",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "neighbourhood-watch",
           "status": "Running",
           "paused": false
         }
@@ -1097,7 +1097,7 @@
             "name": "murmur_hermes_1",
             "image": "ghcr.io/getumbrel/hermes-agent-umbrel:v1.1.1-1@sha256:[hidden]",
             "state": "running",
-            "status": "Up 3 hours",
+            "status": "Up 4 hours",
             "policy": "on-failure",
             "self": false
           },
@@ -1106,7 +1106,7 @@
             "name": "murmur_web_1",
             "image": "ghcr.io/getumbrel/murmur:v0.25.0@sha256:[hidden]",
             "state": "running",
-            "status": "Up 3 hours (healthy)",
+            "status": "Up 4 hours (healthy)",
             "policy": "on-failure",
             "self": false
           }
@@ -1398,7 +1398,7 @@
         "name": "murmur_hermes_1",
         "image": "ghcr.io/getumbrel/hermes-agent-umbrel:v1.1.1-1@sha256:[hidden]",
         "state": "running",
-        "status": "Up 3 hours",
+        "status": "Up 4 hours",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
@@ -1413,7 +1413,7 @@
         "name": "murmur_web_1",
         "image": "ghcr.io/getumbrel/murmur:v0.25.0@sha256:[hidden]",
         "state": "running",
-        "status": "Up 3 hours (healthy)",
+        "status": "Up 4 hours (healthy)",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
