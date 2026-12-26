@@ -1,9 +1,9 @@
 {
   "app": "routing-reporter",
-  "at": "2026-12-26T01:06:24.760Z",
-  "changedAt": "2026-12-26T01:06:24.760Z",
-  "rev": 45073,
-  "sig": "2da1628085ff7aef36ce7954f56ea8f6deb36631091bdb8c248ee76df6f862f9",
+  "at": "2026-12-26T01:07:24.758Z",
+  "changedAt": "2026-12-26T01:07:24.758Z",
+  "rev": 45074,
+  "sig": "dc9b09f6572e36e784fc109c3522f32475a8dc2d16ac85b54440f8f78618e501",
   "seenClaude": 0,
   "data": {
     "tsdproxy": {
@@ -17,14 +17,6 @@
       "pausedByPortMaster": [],
       "writeError": "",
       "proxies": [
-        {
-          "name": "listify",
-          "status": "Running"
-        },
-        {
-          "name": "joolztv",
-          "status": "Running"
-        },
         {
           "name": "anything-llm",
           "status": "Running"
@@ -187,6 +179,14 @@
         },
         {
           "name": "newsroom",
+          "status": "Running"
+        },
+        {
+          "name": "listify",
+          "status": "Running"
+        },
+        {
+          "name": "joolztv",
           "status": "Running"
         }
       ]
@@ -2627,8 +2627,8 @@
             "url": "http://host.docker.internal:8877/",
             "state": "up",
             "ignored": false,
-            "status": 0,
-            "error": "connection refused (nothing listening)",
+            "status": 404,
+            "error": "",
             "since": 1798038627794
           },
           {
@@ -2645,8 +2645,8 @@
             "url": "http://100.118.10.62:8877/",
             "state": "up",
             "ignored": false,
-            "status": 0,
-            "error": "connection refused (nothing listening)",
+            "status": 404,
+            "error": "",
             "since": 1798038627918
           },
           {
@@ -2654,8 +2654,8 @@
             "url": "https://kokoro.macaw-chroma.ts.net/",
             "state": "up",
             "ignored": false,
-            "status": 502,
-            "error": "the app behind it is not answering (502)",
+            "status": 404,
+            "error": "",
             "since": 1798038627956
           }
         ]
@@ -2663,7 +2663,7 @@
       {
         "id": "murmur",
         "name": "Murmur",
-        "version": "0.24.0",
+        "version": "0.25.0",
         "joolzapp": false,
         "portal": "off",
         "port": 18793,
@@ -2675,8 +2675,8 @@
             "url": "http://host.docker.internal:18793/",
             "state": "up",
             "ignored": false,
-            "status": 302,
-            "error": "",
+            "status": 0,
+            "error": "connection refused (nothing listening)",
             "since": 1798038627960
           },
           {
@@ -2693,8 +2693,8 @@
             "url": "http://100.118.10.62:18793/",
             "state": "up",
             "ignored": false,
-            "status": 302,
-            "error": "",
+            "status": 0,
+            "error": "connection refused (nothing listening)",
             "since": 1798038628044
           },
           {
@@ -2702,8 +2702,8 @@
             "url": "https://murmur.macaw-chroma.ts.net/",
             "state": "up",
             "ignored": false,
-            "status": 302,
-            "error": "",
+            "status": 502,
+            "error": "the app behind it is not answering (502)",
             "since": 1798038628080
           }
         ]
