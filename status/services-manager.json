@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-12-26T01:03:37.679Z",
-  "changedAt": "2026-12-26T01:03:37.679Z",
-  "rev": 46106,
-  "sig": "b131024d06c051e1aa43ec04bbdd14317dc96a3b42657dc02f37998f2d7f02bf",
+  "at": "2026-12-26T01:04:36.915Z",
+  "changedAt": "2026-12-26T01:04:36.915Z",
+  "rev": 46107,
+  "sig": "8e26f9cf81eea595db11ff71a46a8e9afe2b3beba186b0f9ade7abf717463598",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1798247003528,
+      "at": 1798247063532,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,6 +37,46 @@
         "created": ""
       },
       "proxies": [
+        {
+          "name": "bds-whatsapp-web",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "jab",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "project-tracker",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "cctv",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "app-updater",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "diner-bell",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "wallos",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "shutterworth",
+          "status": "Running",
+          "paused": false
+        },
         {
           "name": "dicom-server",
           "status": "Running",
@@ -211,46 +251,6 @@
           "name": "bds-whatsapp-gateway",
           "status": "Running",
           "paused": false
-        },
-        {
-          "name": "bds-whatsapp-web",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "jab",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "project-tracker",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "cctv",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "app-updater",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "diner-bell",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "wallos",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "shutterworth",
-          "status": "Running",
-          "paused": false
         }
       ],
       "wanted": [],
@@ -264,8 +264,8 @@
       }
     },
     "summary": {
-      "containers": 48,
-      "running": 48,
+      "containers": 46,
+      "running": 46,
       "problems": []
     },
     "services": [
@@ -1060,30 +1060,6 @@
         "kind": "docker",
         "id": "kokoro",
         "name": "kokoro",
-        "state": "stopped",
-        "busy": false,
-        "on": false,
-        "autoStart": null,
-        "policy": "on-failure",
-        "pinned": null,
-        "protected": false,
-        "containers": [
-          {
-            "id": "cdc26a963726",
-            "name": "kokoro_web_1",
-            "image": "ghcr.io/remsky/kokoro-fastapi-cpu:v0.11.0@sha256:[hidden]",
-            "state": "created",
-            "status": "Created",
-            "policy": "on-failure",
-            "self": false
-          }
-        ]
-      },
-      {
-        "key": "docker:murmur",
-        "kind": "docker",
-        "id": "murmur",
-        "name": "murmur",
         "state": "running",
         "busy": false,
         "on": true,
@@ -1093,20 +1069,11 @@
         "protected": false,
         "containers": [
           {
-            "id": "055a7a597b12",
-            "name": "murmur_hermes_1",
-            "image": "ghcr.io/getumbrel/hermes-agent-umbrel:v1.0.8-1@sha256:[hidden]",
+            "id": "cdc26a963726",
+            "name": "kokoro_web_1",
+            "image": "ghcr.io/remsky/kokoro-fastapi-cpu:v0.11.0@sha256:[hidden]",
             "state": "running",
-            "status": "Up 2 days",
-            "policy": "on-failure",
-            "self": false
-          },
-          {
-            "id": "126e1a5d4bb1",
-            "name": "murmur_web_1",
-            "image": "ghcr.io/getumbrel/murmur:v0.24.0@sha256:[hidden]",
-            "state": "running",
-            "status": "Up 2 days (healthy)",
+            "status": "Up 59 seconds",
             "policy": "on-failure",
             "self": false
           }
@@ -1383,7 +1350,7 @@
         "name": "kokoro_web_1",
         "image": "ghcr.io/remsky/kokoro-fastapi-cpu:v0.11.0@sha256:[hidden]",
         "state": "running",
-        "status": "Up Less than a second",
+        "status": "Up 59 seconds",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
@@ -1436,37 +1403,6 @@
         "exitCode": 0,
         "oomKilled": false,
         "startedAt": "2026-12-24T01:01:20.808441121Z",
-        "finishedAt": "0001-01-01T00:00:00Z",
-        "error": "",
-        "problem": false
-      },
-      {
-        "id": "055a7a597b12",
-        "name": "murmur_hermes_1",
-        "image": "ghcr.io/getumbrel/hermes-agent-umbrel:v1.0.8-1@sha256:[hidden]",
-        "state": "running",
-        "status": "Up 2 days",
-        "restartPolicy": "on-failure",
-        "restarts": 0,
-        "exitCode": 0,
-        "oomKilled": false,
-        "startedAt": "2026-12-24T01:00:43.679225992Z",
-        "finishedAt": "0001-01-01T00:00:00Z",
-        "error": "",
-        "problem": false
-      },
-      {
-        "id": "126e1a5d4bb1",
-        "name": "murmur_web_1",
-        "image": "ghcr.io/getumbrel/murmur:v0.24.0@sha256:[hidden]",
-        "state": "running",
-        "status": "Up 2 days (healthy)",
-        "restartPolicy": "on-failure",
-        "restarts": 0,
-        "exitCode": 0,
-        "oomKilled": false,
-        "health": "healthy",
-        "startedAt": "2026-12-24T01:00:44.861325468Z",
         "finishedAt": "0001-01-01T00:00:00Z",
         "error": "",
         "problem": false
