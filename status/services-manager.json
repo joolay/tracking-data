@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-12-26T12:32:38.163Z",
-  "changedAt": "2026-12-26T12:32:38.163Z",
-  "rev": 46779,
-  "sig": "b9372cbc6bb6631bb43abdfb445f0f1fb348726feb0774843d02499ad297d86f",
+  "at": "2026-12-26T12:33:38.161Z",
+  "changedAt": "2026-12-26T12:33:38.161Z",
+  "rev": 46780,
+  "sig": "8501d6ded2ed95ece54a7e8807af94a25f40adca30bd3200d9da980e27afc56f",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1798288354272,
+      "at": 1798288414276,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,6 +37,11 @@
         "created": ""
       },
       "proxies": [
+        {
+          "name": "project-tracker",
+          "status": "Running",
+          "paused": false
+        },
         {
           "name": "cctv",
           "status": "Running",
@@ -244,11 +249,6 @@
         },
         {
           "name": "jab",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "project-tracker",
           "status": "Running",
           "paused": false
         }
@@ -1073,7 +1073,7 @@
             "name": "kokoro_web_1",
             "image": "ghcr.io/remsky/kokoro-fastapi-cpu:v0.11.0@sha256:[hidden]",
             "state": "running",
-            "status": "Up 11 hours",
+            "status": "Up 12 hours",
             "policy": "on-failure",
             "self": false
           }
@@ -1445,7 +1445,7 @@
         "name": "kokoro_web_1",
         "image": "ghcr.io/remsky/kokoro-fastapi-cpu:v0.11.0@sha256:[hidden]",
         "state": "running",
-        "status": "Up 11 hours",
+        "status": "Up 12 hours",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
