@@ -1,9 +1,9 @@
 {
   "app": "app-updater",
-  "at": "2026-12-26T01:03:39.183Z",
-  "changedAt": "2026-12-26T01:03:39.183Z",
-  "rev": 11251,
-  "sig": "3de654e8f6afa53f0787d041d5ffd78d4607435dc73fbd5a118b7e202cc8a18d",
+  "at": "2026-12-26T01:04:17.652Z",
+  "changedAt": "2026-12-26T01:04:17.652Z",
+  "rev": 11252,
+  "sig": "3f80fab762cc48e66c297c08bc997e44a29147a637ac4ed54f7185fa8e879d6a",
   "seenClaude": 0,
   "data": {
     "version": "1.11.0",
@@ -59,8 +59,12 @@
         },
         "mode": "nightly",
         "hidden": false,
-        "busy": false,
-        "progress": null,
+        "busy": true,
+        "progress": {
+          "phase": "starting",
+          "since": 1798247019179,
+          "pct": null
+        },
         "detectedAt": 1798227023014,
         "result": {
           "ok": true,
@@ -504,12 +508,8 @@
         },
         "mode": "nightly",
         "hidden": false,
-        "busy": true,
-        "progress": {
-          "phase": "finishing",
-          "since": 1798246832569,
-          "pct": 99
-        },
+        "busy": false,
+        "progress": null,
         "detectedAt": null,
         "result": {
           "ok": true,
@@ -932,6 +932,18 @@
     },
     "log": [
       {
+        "t": 1798247022647,
+        "level": "info",
+        "appId": null,
+        "message": "Status feed sent after updating Kokoro (3 s)"
+      },
+      {
+        "t": 1798247019179,
+        "level": "info",
+        "appId": "murmur",
+        "message": "Updating Murmur (nightly window)…"
+      },
+      {
         "t": 1798247018157,
         "level": "ok",
         "appId": "kokoro",
@@ -1278,18 +1290,6 @@
         "level": "info",
         "appId": "open-webui",
         "message": "Update available: Open WebUI 0.14.2 → 0.14.3"
-      },
-      {
-        "t": 1797834222991,
-        "level": "info",
-        "appId": "ollama",
-        "message": "Update available: Ollama 0.40.24 → 0.40.25"
-      },
-      {
-        "t": 1797815898802,
-        "level": "info",
-        "appId": null,
-        "message": "Status feed sent after updating Open WebUI (0 s)"
       }
     ],
     "diagnose": [
