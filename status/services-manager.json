@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-12-26T01:02:36.909Z",
-  "changedAt": "2026-12-26T01:02:36.909Z",
-  "rev": 46105,
-  "sig": "2171c6f3f7cdeeddb3e5c630f0a6fb534af5669cd084300db35cdebc9b140e2c",
+  "at": "2026-12-26T01:03:37.679Z",
+  "changedAt": "2026-12-26T01:03:37.679Z",
+  "rev": 46106,
+  "sig": "b131024d06c051e1aa43ec04bbdd14317dc96a3b42657dc02f37998f2d7f02bf",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1798246943527,
+      "at": 1798247003528,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,6 +37,56 @@
         "created": ""
       },
       "proxies": [
+        {
+          "name": "dicom-server",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "whatsapp-triage",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "murmur",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "pocketbase",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "tailscale",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "portaladmin",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "gatekeeper",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "jolly-grocer",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "tv-remote",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "open-webui",
+          "status": "Running",
+          "paused": false
+        },
         {
           "name": "joolzjamz",
           "status": "Running",
@@ -201,56 +251,6 @@
           "name": "shutterworth",
           "status": "Running",
           "paused": false
-        },
-        {
-          "name": "dicom-server",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "whatsapp-triage",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "murmur",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "pocketbase",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "tailscale",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "portaladmin",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "gatekeeper",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "jolly-grocer",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "tv-remote",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "open-webui",
-          "status": "Running",
-          "paused": false
         }
       ],
       "wanted": [],
@@ -264,8 +264,8 @@
       }
     },
     "summary": {
-      "containers": 47,
-      "running": 47,
+      "containers": 48,
+      "running": 48,
       "problems": []
     },
     "services": [
@@ -1056,6 +1056,30 @@
         ]
       },
       {
+        "key": "docker:kokoro",
+        "kind": "docker",
+        "id": "kokoro",
+        "name": "kokoro",
+        "state": "stopped",
+        "busy": false,
+        "on": false,
+        "autoStart": null,
+        "policy": "on-failure",
+        "pinned": null,
+        "protected": false,
+        "containers": [
+          {
+            "id": "cdc26a963726",
+            "name": "kokoro_web_1",
+            "image": "ghcr.io/remsky/kokoro-fastapi-cpu:v0.11.0@sha256:[hidden]",
+            "state": "created",
+            "status": "Created",
+            "policy": "on-failure",
+            "self": false
+          }
+        ]
+      },
+      {
         "key": "docker:murmur",
         "kind": "docker",
         "id": "murmur",
@@ -1354,6 +1378,21 @@
       }
     ],
     "containers": [
+      {
+        "id": "cdc26a963726",
+        "name": "kokoro_web_1",
+        "image": "ghcr.io/remsky/kokoro-fastapi-cpu:v0.11.0@sha256:[hidden]",
+        "state": "running",
+        "status": "Up Less than a second",
+        "restartPolicy": "on-failure",
+        "restarts": 0,
+        "exitCode": 0,
+        "oomKilled": false,
+        "startedAt": "2026-12-26T01:03:37.24470665Z",
+        "finishedAt": "0001-01-01T00:00:00Z",
+        "error": "",
+        "problem": false
+      },
       {
         "id": "7d2f0c8c3245",
         "name": "joolay-bds-database_web_1",
