@@ -1,9 +1,9 @@
 {
   "app": "routing-reporter",
-  "at": "2026-12-26T01:01:24.750Z",
-  "changedAt": "2026-12-26T01:01:24.750Z",
-  "rev": 45068,
-  "sig": "37f8a9a2625dbbb40238d41c172df7e6f29afbf8578904e0dca9a300d7fae25e",
+  "at": "2026-12-26T01:02:24.773Z",
+  "changedAt": "2026-12-26T01:02:24.773Z",
+  "rev": 45069,
+  "sig": "95a6a314e2dc2dd3e30f9681f18ac25f784af3f5071ee8e6b756d08b14ed3612",
   "seenClaude": 0,
   "data": {
     "tsdproxy": {
@@ -17,18 +17,6 @@
       "pausedByPortMaster": [],
       "writeError": "",
       "proxies": [
-        {
-          "name": "jolly-grocer",
-          "status": "Running"
-        },
-        {
-          "name": "tv-remote",
-          "status": "Running"
-        },
-        {
-          "name": "open-webui",
-          "status": "Running"
-        },
         {
           "name": "joolzjamz",
           "status": "Running"
@@ -187,6 +175,18 @@
         },
         {
           "name": "gatekeeper",
+          "status": "Running"
+        },
+        {
+          "name": "jolly-grocer",
+          "status": "Running"
+        },
+        {
+          "name": "tv-remote",
+          "status": "Running"
+        },
+        {
+          "name": "open-webui",
           "status": "Running"
         }
       ]
@@ -2615,7 +2615,7 @@
       {
         "id": "kokoro",
         "name": "Kokoro",
-        "version": "0.10.0",
+        "version": "0.11.0",
         "joolzapp": false,
         "portal": "off",
         "port": 8877,
@@ -2627,8 +2627,8 @@
             "url": "http://host.docker.internal:8877/",
             "state": "up",
             "ignored": false,
-            "status": 404,
-            "error": "",
+            "status": 0,
+            "error": "connection refused (nothing listening)",
             "since": 1798038627794
           },
           {
@@ -2645,8 +2645,8 @@
             "url": "http://100.118.10.62:8877/",
             "state": "up",
             "ignored": false,
-            "status": 404,
-            "error": "",
+            "status": 0,
+            "error": "connection refused (nothing listening)",
             "since": 1798038627918
           },
           {
@@ -2654,8 +2654,8 @@
             "url": "https://kokoro.macaw-chroma.ts.net/",
             "state": "up",
             "ignored": false,
-            "status": 404,
-            "error": "",
+            "status": 502,
+            "error": "the app behind it is not answering (502)",
             "since": 1798038627956
           }
         ]
