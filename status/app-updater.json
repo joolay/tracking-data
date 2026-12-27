@@ -1,9 +1,9 @@
 {
   "app": "app-updater",
-  "at": "2026-12-27T06:32:15.948Z",
-  "changedAt": "2026-12-27T01:01:46.085Z",
-  "rev": 11270,
-  "sig": "6d64173444da937f12d707fc3107852996a69dc8e64b71549f7738776f12298d",
+  "at": "2026-12-27T06:55:16.024Z",
+  "changedAt": "2026-12-27T06:55:16.024Z",
+  "rev": 11271,
+  "sig": "1b12226b86f96fd36bcba12b5da8ea34b4818bd6053df9741107b446244e41ea",
   "seenClaude": 0,
   "data": {
     "version": "1.11.0",
@@ -46,6 +46,30 @@
       "retryAt": null
     },
     "apps": [
+      {
+        "id": "murmur",
+        "name": "Murmur",
+        "version": "0.25.0",
+        "latest": "0.25.1",
+        "update": true,
+        "state": "ready",
+        "store": {
+          "id": "umbrel",
+          "name": "Umbrel"
+        },
+        "mode": "nightly",
+        "hidden": false,
+        "busy": false,
+        "progress": null,
+        "detectedAt": 1798354514176,
+        "result": {
+          "ok": true,
+          "at": 1798247249389,
+          "from": "0.24.0",
+          "to": "0.25.0"
+        },
+        "waiting": true
+      },
       {
         "id": "adguard-home",
         "name": "AdGuard Home",
@@ -498,30 +522,6 @@
         "waiting": false
       },
       {
-        "id": "murmur",
-        "name": "Murmur",
-        "version": "0.25.0",
-        "latest": "0.25.0",
-        "update": false,
-        "state": "ready",
-        "store": {
-          "id": "umbrel",
-          "name": "Umbrel"
-        },
-        "mode": "nightly",
-        "hidden": false,
-        "busy": false,
-        "progress": null,
-        "detectedAt": null,
-        "result": {
-          "ok": true,
-          "at": 1798247249389,
-          "from": "0.24.0",
-          "to": "0.25.0"
-        },
-        "waiting": false
-      },
-      {
         "id": "joolay-neighbourhood-watch",
         "name": "Neighbourly",
         "version": "1.5.1",
@@ -921,16 +921,16 @@
         }
       ],
       "error": null,
-      "at": 1798353122340
+      "at": 1798354514188
     },
     "check": {
-      "at": 1798353122502,
+      "at": 1798354514381,
       "error": null,
       "registryProc": "appStore.registry",
       "registryCount": 466
     },
     "repo": {
-      "at": 1798353061980,
+      "at": 1798354514176,
       "error": null,
       "pending": []
     },
@@ -942,6 +942,12 @@
       "removed": false
     },
     "log": [
+      {
+        "t": 1798354514177,
+        "level": "info",
+        "appId": "murmur",
+        "message": "Update available: Murmur 0.25.0 → 0.25.1"
+      },
       {
         "t": 1798333271081,
         "level": "info",
@@ -1295,12 +1301,6 @@
         "level": "info",
         "appId": null,
         "message": "Status feed sent after updating AdGuard Home (0 s)"
-      },
-      {
-        "t": 1797987629202,
-        "level": "ok",
-        "appId": "adguard-home",
-        "message": "AdGuard Home updated to 1.0.3 (state: ready)"
       }
     ],
     "diagnose": [
