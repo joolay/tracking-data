@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-12-27T23:30:42.100Z",
-  "changedAt": "2026-12-27T23:30:42.100Z",
-  "rev": 48813,
-  "sig": "55806bee69f2704ca7f2d1c9a70ba78f8614d17b44ddda5117aa84c3dfb44d7b",
+  "at": "2026-12-27T23:31:42.095Z",
+  "changedAt": "2026-12-27T23:31:42.095Z",
+  "rev": 48814,
+  "sig": "232c4ebd24bd9c0ec887006a7bbad47f20c6f2e47edf06f81f80eee7ceba1576",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1798414229744,
+      "at": 1798414289754,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,6 +37,21 @@
         "created": ""
       },
       "proxies": [
+        {
+          "name": "wallos",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "shutterworth",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "dicom-server",
+          "status": "Running",
+          "paused": false
+        },
         {
           "name": "whatsapp-triage",
           "status": "Running",
@@ -234,21 +249,6 @@
         },
         {
           "name": "diner-bell",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "wallos",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "shutterworth",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "dicom-server",
           "status": "Running",
           "paused": false
         }
@@ -1322,7 +1322,7 @@
             "name": "wallos_server_1",
             "image": "bellamy/wallos:6.2.1@sha256:[hidden]",
             "state": "running",
-            "status": "Up 22 hours (healthy)",
+            "status": "Up 23 hours (healthy)",
             "policy": "on-failure",
             "self": false
           }
@@ -1383,7 +1383,7 @@
         "name": "wallos_server_1",
         "image": "bellamy/wallos:6.2.1@sha256:[hidden]",
         "state": "running",
-        "status": "Up 22 hours (healthy)",
+        "status": "Up 23 hours (healthy)",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
