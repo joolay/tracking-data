@@ -1,9 +1,9 @@
 {
   "app": "app-updater",
-  "at": "2026-12-27T01:00:13.107Z",
-  "changedAt": "2026-12-27T01:00:13.107Z",
-  "rev": 11268,
-  "sig": "2893a7e228d91f0a92ee144eead37bb2ad0dccdb6898a589137a319af31d5c61",
+  "at": "2026-12-27T01:01:08.926Z",
+  "changedAt": "2026-12-27T01:01:08.926Z",
+  "rev": 11269,
+  "sig": "74855c7fc0827cb4e754b191c9a7d536048d97cdcab36275e8d6393b80eb9a9e",
   "seenClaude": 0,
   "data": {
     "version": "1.11.0",
@@ -46,25 +46,6 @@
       "retryAt": null
     },
     "apps": [
-      {
-        "id": "wallos",
-        "name": "Wallos",
-        "version": "6.2.0",
-        "latest": "6.2.1",
-        "update": true,
-        "state": "ready",
-        "store": {
-          "id": "umbrel",
-          "name": "Umbrel"
-        },
-        "mode": "nightly",
-        "hidden": false,
-        "busy": false,
-        "progress": null,
-        "detectedAt": 1798323625520,
-        "result": null,
-        "waiting": false
-      },
       {
         "id": "adguard-home",
         "name": "AdGuard Home",
@@ -860,6 +841,34 @@
         "waiting": false
       },
       {
+        "id": "wallos",
+        "name": "Wallos",
+        "version": "6.2.1",
+        "latest": "6.2.1",
+        "update": false,
+        "state": "ready",
+        "store": {
+          "id": "umbrel",
+          "name": "Umbrel"
+        },
+        "mode": "nightly",
+        "hidden": false,
+        "busy": true,
+        "progress": {
+          "phase": "finishing",
+          "since": 1798333249680,
+          "pct": 99
+        },
+        "detectedAt": null,
+        "result": {
+          "ok": true,
+          "at": 1798333268741,
+          "from": "6.2.0",
+          "to": "6.2.1"
+        },
+        "waiting": false
+      },
+      {
         "id": "webcheck",
         "name": "WebCheck",
         "version": "2.4.0",
@@ -919,7 +928,7 @@
       "at": 1798333189286
     },
     "check": {
-      "at": 1798333189448,
+      "at": 1798333268923,
       "error": null,
       "registryProc": "appStore.registry",
       "registryCount": 466
@@ -937,6 +946,18 @@
       "removed": false
     },
     "log": [
+      {
+        "t": 1798333268741,
+        "level": "ok",
+        "appId": "wallos",
+        "message": "Wallos updated to 6.2.1 (state: ready)"
+      },
+      {
+        "t": 1798333249680,
+        "level": "info",
+        "appId": "wallos",
+        "message": "Updating Wallos (nightly window)…"
+      },
       {
         "t": 1798323625521,
         "level": "info",
@@ -1284,18 +1305,6 @@
         "level": "info",
         "appId": "adguard-home",
         "message": "Updating AdGuard Home (nightly window)…"
-      },
-      {
-        "t": 1797938617135,
-        "level": "info",
-        "appId": "adguard-home",
-        "message": "Update available: AdGuard Home 1.0.2 → 1.0.3"
-      },
-      {
-        "t": 1797935288763,
-        "level": "error",
-        "appId": "joolay-bds-whatsapp-gateway",
-        "message": "BDS WhatsApp Gateway update failed: (HTTP code 404) unexpected - manifest unknown "
       }
     ],
     "diagnose": [
