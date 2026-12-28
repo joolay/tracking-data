@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-12-28T01:37:42.369Z",
-  "changedAt": "2026-12-28T01:37:42.369Z",
-  "rev": 48934,
-  "sig": "3931f4f16954f41a29359e97db6e3d3923f87d23857393a69c9b2c6c734806e2",
+  "at": "2026-12-28T01:38:42.372Z",
+  "changedAt": "2026-12-28T01:38:42.372Z",
+  "rev": 48935,
+  "sig": "33729a09069f662f02345473f06d643c75247318e7941950a49b8cfb322db99c",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1798421850327,
+      "at": 1798421910331,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,6 +37,31 @@
         "created": ""
       },
       "proxies": [
+        {
+          "name": "dicom-server",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "whatsapp-triage",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "murmur",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "pocketbase",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "tailscale",
+          "status": "Running",
+          "paused": false
+        },
         {
           "name": "portaladmin",
           "status": "Running",
@@ -224,31 +249,6 @@
         },
         {
           "name": "shutterworth",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "dicom-server",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "whatsapp-triage",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "murmur",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "pocketbase",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "tailscale",
           "status": "Running",
           "paused": false
         }
@@ -1097,7 +1097,7 @@
             "name": "murmur_hermes_1",
             "image": "ghcr.io/getumbrel/hermes-agent-umbrel:v1.1.1-2@sha256:[hidden]",
             "state": "running",
-            "status": "Up 36 minutes",
+            "status": "Up 37 minutes",
             "policy": "on-failure",
             "self": false
           },
@@ -1106,7 +1106,7 @@
             "name": "murmur_web_1",
             "image": "ghcr.io/getumbrel/murmur:v0.25.1@sha256:[hidden]",
             "state": "running",
-            "status": "Up 36 minutes (healthy)",
+            "status": "Up 37 minutes (healthy)",
             "policy": "on-failure",
             "self": false
           }
@@ -1383,7 +1383,7 @@
         "name": "murmur_hermes_1",
         "image": "ghcr.io/getumbrel/hermes-agent-umbrel:v1.1.1-2@sha256:[hidden]",
         "state": "running",
-        "status": "Up 36 minutes",
+        "status": "Up 37 minutes",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
@@ -1398,7 +1398,7 @@
         "name": "murmur_web_1",
         "image": "ghcr.io/getumbrel/murmur:v0.25.1@sha256:[hidden]",
         "state": "running",
-        "status": "Up 36 minutes (healthy)",
+        "status": "Up 37 minutes (healthy)",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
