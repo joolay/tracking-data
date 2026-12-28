@@ -1,9 +1,9 @@
 {
   "app": "app-updater",
-  "at": "2026-12-28T01:00:24.056Z",
-  "changedAt": "2026-12-28T01:00:24.056Z",
-  "rev": 11274,
-  "sig": "f2d21b1b024291d1a42f538593973de87233c250123fab56d24abfbaef6b3f01",
+  "at": "2026-12-28T01:01:24.057Z",
+  "changedAt": "2026-12-28T01:01:24.057Z",
+  "rev": 11275,
+  "sig": "7486759b174d2fccd22abedd7a423c345cf6819703b8a9fdfbce4e050495da34",
   "seenClaude": 0,
   "data": {
     "version": "1.11.0",
@@ -59,8 +59,12 @@
         },
         "mode": "nightly",
         "hidden": false,
-        "busy": false,
-        "progress": null,
+        "busy": true,
+        "progress": {
+          "phase": "updating",
+          "since": 1798419655600,
+          "pct": 86
+        },
         "detectedAt": 1798354514176,
         "result": {
           "ok": true,
@@ -924,13 +928,13 @@
       "at": 1798419594758
     },
     "check": {
-      "at": 1798419594955,
+      "at": 1798419655598,
       "error": null,
       "registryProc": "appStore.registry",
       "registryCount": 466
     },
     "repo": {
-      "at": 1798419534404,
+      "at": 1798419655598,
       "error": null,
       "pending": []
     },
@@ -942,6 +946,12 @@
       "removed": false
     },
     "log": [
+      {
+        "t": 1798419655600,
+        "level": "info",
+        "appId": "murmur",
+        "message": "Updating Murmur (nightly window)…"
+      },
       {
         "t": 1798354514177,
         "level": "info",
@@ -1295,12 +1305,6 @@
         "level": "info",
         "appId": "yuvomi",
         "message": "Update available: Yuvomi 2.100.0 → 2.101.1"
-      },
-      {
-        "t": 1797987629376,
-        "level": "info",
-        "appId": null,
-        "message": "Status feed sent after updating AdGuard Home (0 s)"
       }
     ],
     "diagnose": [
