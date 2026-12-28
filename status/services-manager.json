@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-12-28T01:00:42.248Z",
-  "changedAt": "2026-12-28T01:00:42.248Z",
-  "rev": 48897,
-  "sig": "33c2663988c9165d02e68fb5829a63bc993b2f424bc8c93293aa2e11d289bc1d",
+  "at": "2026-12-28T01:01:42.297Z",
+  "changedAt": "2026-12-28T01:01:42.297Z",
+  "rev": 48898,
+  "sig": "f9ee8a6a7f8992af9e116543745c428523b26cd5a8051c769aabcd847c00c2e1",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1798419630184,
+      "at": 1798419690187,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,31 +37,6 @@
         "created": ""
       },
       "proxies": [
-        {
-          "name": "joolzjamz",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "yuvomi",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "services-manager",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "kiosk-manager",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "home-assistant",
-          "status": "Running",
-          "paused": false
-        },
         {
           "name": "openclaw",
           "status": "Running",
@@ -249,6 +224,31 @@
         },
         {
           "name": "open-webui",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "joolzjamz",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "yuvomi",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "services-manager",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "kiosk-manager",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "home-assistant",
           "status": "Running",
           "paused": false
         }
@@ -1093,20 +1093,20 @@
         "protected": false,
         "containers": [
           {
-            "id": "f29604923ac1",
+            "id": "6a57f0725b08",
             "name": "murmur_hermes_1",
-            "image": "ghcr.io/getumbrel/hermes-agent-umbrel:v1.1.1-1@sha256:[hidden]",
+            "image": "ghcr.io/getumbrel/hermes-agent-umbrel:v1.1.1-2@sha256:[hidden]",
             "state": "running",
-            "status": "Up 2 days",
+            "status": "Up 12 seconds",
             "policy": "on-failure",
             "self": false
           },
           {
-            "id": "92edb969cebd",
+            "id": "7ded6294c5cc",
             "name": "murmur_web_1",
-            "image": "ghcr.io/getumbrel/murmur:v0.25.0@sha256:[hidden]",
+            "image": "ghcr.io/getumbrel/murmur:v0.25.1@sha256:[hidden]",
             "state": "running",
-            "status": "Up 2 days (healthy)",
+            "status": "Up 11 seconds (healthy)",
             "policy": "on-failure",
             "self": false
           }
@@ -1379,6 +1379,37 @@
     ],
     "containers": [
       {
+        "id": "6a57f0725b08",
+        "name": "murmur_hermes_1",
+        "image": "ghcr.io/getumbrel/hermes-agent-umbrel:v1.1.1-2@sha256:[hidden]",
+        "state": "running",
+        "status": "Up 12 seconds",
+        "restartPolicy": "on-failure",
+        "restarts": 0,
+        "exitCode": 0,
+        "oomKilled": false,
+        "startedAt": "2026-12-28T01:01:30.075769104Z",
+        "finishedAt": "0001-01-01T00:00:00Z",
+        "error": "",
+        "problem": false
+      },
+      {
+        "id": "7ded6294c5cc",
+        "name": "murmur_web_1",
+        "image": "ghcr.io/getumbrel/murmur:v0.25.1@sha256:[hidden]",
+        "state": "running",
+        "status": "Up 11 seconds (healthy)",
+        "restartPolicy": "on-failure",
+        "restarts": 0,
+        "exitCode": 0,
+        "oomKilled": false,
+        "health": "healthy",
+        "startedAt": "2026-12-28T01:01:30.577369997Z",
+        "finishedAt": "0001-01-01T00:00:00Z",
+        "error": "",
+        "problem": false
+      },
+      {
         "id": "eaedd8e89178",
         "name": "wallos_server_1",
         "image": "bellamy/wallos:6.2.1@sha256:[hidden]",
@@ -1421,37 +1452,6 @@
         "exitCode": 0,
         "oomKilled": false,
         "startedAt": "2026-12-26T01:15:14.396315889Z",
-        "finishedAt": "0001-01-01T00:00:00Z",
-        "error": "",
-        "problem": false
-      },
-      {
-        "id": "f29604923ac1",
-        "name": "murmur_hermes_1",
-        "image": "ghcr.io/getumbrel/hermes-agent-umbrel:v1.1.1-1@sha256:[hidden]",
-        "state": "running",
-        "status": "Up 2 days",
-        "restartPolicy": "on-failure",
-        "restarts": 0,
-        "exitCode": 0,
-        "oomKilled": false,
-        "startedAt": "2026-12-26T01:07:28.50663261Z",
-        "finishedAt": "0001-01-01T00:00:00Z",
-        "error": "",
-        "problem": false
-      },
-      {
-        "id": "92edb969cebd",
-        "name": "murmur_web_1",
-        "image": "ghcr.io/getumbrel/murmur:v0.25.0@sha256:[hidden]",
-        "state": "running",
-        "status": "Up 2 days (healthy)",
-        "restartPolicy": "on-failure",
-        "restarts": 0,
-        "exitCode": 0,
-        "oomKilled": false,
-        "health": "healthy",
-        "startedAt": "2026-12-26T01:07:28.049515602Z",
         "finishedAt": "0001-01-01T00:00:00Z",
         "error": "",
         "problem": false
