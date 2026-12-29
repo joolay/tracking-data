@@ -1,9 +1,9 @@
 {
   "app": "app-updater",
-  "at": "2026-12-29T17:02:41.449Z",
-  "changedAt": "2026-12-28T17:02:30.909Z",
-  "rev": 11277,
-  "sig": "a25f2fb755d9da88baeff6fdc6f1b3d249813c4ff11ae6a8da1599eb37a493d4",
+  "at": "2026-12-29T17:15:41.747Z",
+  "changedAt": "2026-12-29T17:15:41.747Z",
+  "rev": 11278,
+  "sig": "2bc111531f94777c48d2959a5910dc5bba8b989d81832db3a1ff4e20264f6ad5",
   "seenClaude": 0,
   "data": {
     "version": "1.11.0",
@@ -46,6 +46,30 @@
       "retryAt": null
     },
     "apps": [
+      {
+        "id": "murmur",
+        "name": "Murmur",
+        "version": "0.25.1",
+        "latest": "0.26.1",
+        "update": true,
+        "state": "ready",
+        "store": {
+          "id": "umbrel",
+          "name": "Umbrel"
+        },
+        "mode": "nightly",
+        "hidden": false,
+        "busy": false,
+        "progress": null,
+        "detectedAt": 1798564495301,
+        "result": {
+          "ok": true,
+          "at": 1798419692936,
+          "from": "0.25.0",
+          "to": "0.25.1"
+        },
+        "waiting": true
+      },
       {
         "id": "adguard-home",
         "name": "AdGuard Home",
@@ -498,30 +522,6 @@
         "waiting": false
       },
       {
-        "id": "murmur",
-        "name": "Murmur",
-        "version": "0.25.1",
-        "latest": "0.25.1",
-        "update": false,
-        "state": "ready",
-        "store": {
-          "id": "umbrel",
-          "name": "Umbrel"
-        },
-        "mode": "nightly",
-        "hidden": false,
-        "busy": false,
-        "progress": null,
-        "detectedAt": null,
-        "result": {
-          "ok": true,
-          "at": 1798419692936,
-          "from": "0.25.0",
-          "to": "0.25.1"
-        },
-        "waiting": false
-      },
-      {
         "id": "joolay-neighbourhood-watch",
         "name": "Neighbourly",
         "version": "1.5.1",
@@ -921,16 +921,16 @@
         }
       ],
       "error": null,
-      "at": 1798563708406
+      "at": 1798564541422
     },
     "check": {
-      "at": 1798563708537,
+      "at": 1798564541563,
       "error": null,
       "registryProc": "appStore.registry",
       "registryCount": 466
     },
     "repo": {
-      "at": 1798563708400,
+      "at": 1798564434926,
       "error": null,
       "pending": []
     },
@@ -942,6 +942,12 @@
       "removed": false
     },
     "log": [
+      {
+        "t": 1798564495302,
+        "level": "info",
+        "appId": "murmur",
+        "message": "Update available: Murmur 0.25.1 → 0.26.1"
+      },
       {
         "t": 1798477336500,
         "level": "info",
@@ -1295,12 +1301,6 @@
         "level": "warn",
         "appId": null,
         "message": "Status feed: Can't reach PocketBase (ECONNREFUSED)"
-      },
-      {
-        "t": 1798037547900,
-        "level": "info",
-        "appId": "joolay-jab-admin",
-        "message": "joolay-jab-admin is queued; waiting for umbrelOS to list it in the app store"
       }
     ],
     "diagnose": [
