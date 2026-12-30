@@ -1,9 +1,9 @@
 {
   "app": "app-updater",
-  "at": "2026-12-30T00:45:45.046Z",
-  "changedAt": "2026-12-29T17:15:41.747Z",
-  "rev": 11278,
-  "sig": "2bc111531f94777c48d2959a5910dc5bba8b989d81832db3a1ff4e20264f6ad5",
+  "at": "2026-12-30T01:00:45.121Z",
+  "changedAt": "2026-12-30T01:00:45.121Z",
+  "rev": 11279,
+  "sig": "bbdd37fe9b65b88e1ff82ed16c3ff472b4f2959ea41931fd5e013ab80c09040c",
   "seenClaude": 0,
   "data": {
     "version": "1.11.0",
@@ -59,8 +59,12 @@
         },
         "mode": "nightly",
         "hidden": false,
-        "busy": false,
-        "progress": null,
+        "busy": true,
+        "progress": {
+          "phase": "updating",
+          "since": 1798592419561,
+          "pct": 87
+        },
         "detectedAt": 1798564495301,
         "result": {
           "ok": true,
@@ -68,7 +72,7 @@
           "from": "0.25.0",
           "to": "0.25.1"
         },
-        "waiting": true
+        "waiting": false
       },
       {
         "id": "adguard-home",
@@ -921,16 +925,16 @@
         }
       ],
       "error": null,
-      "at": 1798591510628
+      "at": 1798592358994
     },
     "check": {
-      "at": 1798591510756,
+      "at": 1798592419560,
       "error": null,
       "registryProc": "appStore.registry",
       "registryCount": 466
     },
     "repo": {
-      "at": 1798591450263,
+      "at": 1798592419560,
       "error": null,
       "pending": []
     },
@@ -942,6 +946,12 @@
       "removed": false
     },
     "log": [
+      {
+        "t": 1798592419561,
+        "level": "info",
+        "appId": "murmur",
+        "message": "Updating Murmur (nightly window)…"
+      },
       {
         "t": 1798564495302,
         "level": "info",
@@ -1295,12 +1305,6 @@
         "level": "info",
         "appId": "joolay-jab-admin",
         "message": "joolay-jab-admin is queued; waiting for umbrelOS to list it in the app store"
-      },
-      {
-        "t": 1798038357009,
-        "level": "warn",
-        "appId": null,
-        "message": "Status feed: Can't reach PocketBase (ECONNREFUSED)"
       }
     ],
     "diagnose": [
