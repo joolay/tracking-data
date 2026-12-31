@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2026-12-31T09:54:52.134Z",
-  "changedAt": "2026-12-31T09:54:52.134Z",
-  "rev": 53576,
-  "sig": "6a1a4d92a711d4fe2a0263b1576a93ca62a4bd4e942c8d06d0fcc4095a2a8f27",
+  "at": "2026-12-31T09:55:52.104Z",
+  "changedAt": "2026-12-31T09:55:52.104Z",
+  "rev": 53577,
+  "sig": "0b276d995eb0203ec1157992c5aeca9aec03f6f67de3d0d02bcdda480b7c226d",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1798710890289,
+      "at": 1798710950291,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,6 +37,36 @@
         "created": ""
       },
       "proxies": [
+        {
+          "name": "dicom-server",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "whatsapp-triage",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "murmur",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "pocketbase",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "tailscale",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "portaladmin",
+          "status": "Running",
+          "paused": false
+        },
         {
           "name": "gatekeeper",
           "status": "Running",
@@ -219,36 +249,6 @@
         },
         {
           "name": "shutterworth",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "dicom-server",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "whatsapp-triage",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "murmur",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "pocketbase",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "tailscale",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "portaladmin",
           "status": "Running",
           "paused": false
         }
@@ -479,7 +479,7 @@
             "name": "joolay-bds-whatsapp-gateway_web_1",
             "image": "ghcr.io/joolay/bds-whatsapp-gateway:1.1.3",
             "state": "running",
-            "status": "Up 4 days (healthy)",
+            "status": "Up 5 days (healthy)",
             "policy": "on-failure",
             "self": false
           }
@@ -1430,7 +1430,7 @@
         "name": "joolay-bds-whatsapp-gateway_web_1",
         "image": "ghcr.io/joolay/bds-whatsapp-gateway:1.1.3",
         "state": "running",
-        "status": "Up 4 days (healthy)",
+        "status": "Up 5 days (healthy)",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
