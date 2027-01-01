@@ -1,9 +1,9 @@
 {
   "app": "app-updater",
-  "at": "2027-01-01T01:00:06.147Z",
-  "changedAt": "2027-01-01T01:00:06.147Z",
-  "rev": 11282,
-  "sig": "0b54902661a59984462debbfe1a2584d989ef576aedce155d0e8828bfca13588",
+  "at": "2027-01-01T01:00:47.803Z",
+  "changedAt": "2027-01-01T01:00:47.803Z",
+  "rev": 11283,
+  "sig": "56d46a16ef54f8ab99eadf0cd82b02f755deddce8975c8c24273301a888248e2",
   "seenClaude": 0,
   "data": {
     "version": "1.11.0",
@@ -46,30 +46,6 @@
       "retryAt": null
     },
     "apps": [
-      {
-        "id": "murmur",
-        "name": "Murmur",
-        "version": "0.26.1",
-        "latest": "0.26.2",
-        "update": true,
-        "state": "ready",
-        "store": {
-          "id": "umbrel",
-          "name": "Umbrel"
-        },
-        "mode": "nightly",
-        "hidden": false,
-        "busy": false,
-        "progress": null,
-        "detectedAt": 1798722900219,
-        "result": {
-          "ok": true,
-          "at": 1798592458493,
-          "from": "0.25.1",
-          "to": "0.26.1"
-        },
-        "waiting": false
-      },
       {
         "id": "adguard-home",
         "name": "AdGuard Home",
@@ -522,6 +498,34 @@
         "waiting": false
       },
       {
+        "id": "murmur",
+        "name": "Murmur",
+        "version": "0.26.2",
+        "latest": "0.26.2",
+        "update": false,
+        "state": "ready",
+        "store": {
+          "id": "umbrel",
+          "name": "Umbrel"
+        },
+        "mode": "nightly",
+        "hidden": false,
+        "busy": true,
+        "progress": {
+          "phase": "finishing",
+          "since": 1798765209630,
+          "pct": 99
+        },
+        "detectedAt": null,
+        "result": {
+          "ok": true,
+          "at": 1798765247619,
+          "from": "0.26.1",
+          "to": "0.26.2"
+        },
+        "waiting": false
+      },
+      {
         "id": "joolay-neighbourhood-watch",
         "name": "Neighbourly",
         "version": "1.5.1",
@@ -924,7 +928,7 @@
       "at": 1798765149300
     },
     "check": {
-      "at": 1798765149429,
+      "at": 1798765247798,
       "error": null,
       "registryProc": "appStore.registry",
       "registryCount": 466
@@ -942,6 +946,18 @@
       "removed": false
     },
     "log": [
+      {
+        "t": 1798765247619,
+        "level": "ok",
+        "appId": "murmur",
+        "message": "Murmur updated to 0.26.2 (state: ready)"
+      },
+      {
+        "t": 1798765209630,
+        "level": "info",
+        "appId": "murmur",
+        "message": "Updating Murmur (nightly window)…"
+      },
       {
         "t": 1798722900219,
         "level": "info",
@@ -1289,18 +1305,6 @@
         "level": "info",
         "appId": "murmur",
         "message": "Updating Murmur (nightly window)…"
-      },
-      {
-        "t": 1798039835065,
-        "level": "info",
-        "appId": null,
-        "message": "Status feed sent after updating BDS Database (3 s)"
-      },
-      {
-        "t": 1798039831741,
-        "level": "ok",
-        "appId": "joolay-bds-database",
-        "message": "BDS Database updated to 0.27.3 (state: ready)"
       }
     ],
     "diagnose": [
