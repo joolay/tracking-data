@@ -1,9 +1,9 @@
 {
   "app": "app-updater",
-  "at": "2027-01-01T11:33:10.420Z",
-  "changedAt": "2027-01-01T11:33:10.420Z",
-  "rev": 11285,
-  "sig": "85dd247ebedf2cf96cac5d7fca08b7f51d902af8b128bcf45ce1982dd9b2d232",
+  "at": "2027-01-01T11:35:27.746Z",
+  "changedAt": "2027-01-01T11:35:27.746Z",
+  "rev": 11286,
+  "sig": "01ff6cf2a5939565fcd1b52c51f42bdd009f5f29286e84e8bbf921307746579a",
   "seenClaude": 0,
   "data": {
     "version": "1.11.0",
@@ -152,8 +152,8 @@
       {
         "id": "joolay-bds-whatsapp-gateway",
         "name": "BDS WhatsApp Gateway",
-        "version": "1.1.3",
-        "latest": "1.1.3",
+        "version": "1.1.4",
+        "latest": "1.1.4",
         "update": false,
         "state": "ready",
         "store": {
@@ -163,14 +163,18 @@
         },
         "mode": "immediate",
         "hidden": false,
-        "busy": false,
-        "progress": null,
+        "busy": true,
+        "progress": {
+          "phase": "finishing",
+          "since": 1798803316396,
+          "pct": 99
+        },
         "detectedAt": null,
         "result": {
           "ok": true,
-          "at": 1798280710801,
-          "from": "1.1.2",
-          "to": "1.1.3"
+          "at": 1798803327494,
+          "from": "1.1.3",
+          "to": "1.1.4"
         },
         "waiting": false
       },
@@ -921,35 +925,51 @@
         }
       ],
       "error": null,
-      "at": 1798803134723
+      "at": 1798803256030
     },
     "check": {
-      "at": 1798803134857,
+      "at": 1798803327738,
       "error": null,
       "registryProc": "appStore.registry",
       "registryCount": 466
     },
     "repo": {
-      "at": 1798803134712,
+      "at": 1798803256018,
       "error": null,
-      "pending": [
-        {
-          "id": "joolay-bds-whatsapp-gateway",
-          "name": "BDS WhatsApp Gateway",
-          "repo": "1.1.4",
-          "umbrel": "1.1.3",
-          "kind": "update"
-        }
-      ]
+      "pending": []
     },
     "storeRefresh": {
-      "ask": true,
+      "ask": false,
       "phase": "idle",
       "running": false,
       "result": null,
       "removed": false
     },
     "log": [
+      {
+        "t": 1798803327494,
+        "level": "ok",
+        "appId": "joolay-bds-whatsapp-gateway",
+        "message": "BDS WhatsApp Gateway updated to 1.1.4 (state: ready)"
+      },
+      {
+        "t": 1798803316396,
+        "level": "info",
+        "appId": "joolay-bds-whatsapp-gateway",
+        "message": "Updating BDS WhatsApp Gateway (detected, updating straight away)…"
+      },
+      {
+        "t": 1798803316395,
+        "level": "info",
+        "appId": "joolay-bds-whatsapp-gateway",
+        "message": "Update available: BDS WhatsApp Gateway 1.1.3 → 1.1.4"
+      },
+      {
+        "t": 1798803316394,
+        "level": "ok",
+        "appId": "joolay-bds-whatsapp-gateway",
+        "message": "umbrelOS now sees BDS WhatsApp Gateway 1.1.4"
+      },
       {
         "t": 1798803134712,
         "level": "warn",
@@ -1285,30 +1305,6 @@
         "level": "error",
         "appId": "joolay-jab-admin",
         "message": "joolay-jab-admin: Not listed in the app store after 24 hours"
-      },
-      {
-        "t": 1798101169102,
-        "level": "warn",
-        "appId": null,
-        "message": "Status feed: fetch failed"
-      },
-      {
-        "t": 1798074081824,
-        "level": "ok",
-        "appId": "yuvomi",
-        "message": "Yuvomi updated to 2.101.1 (state: ready)"
-      },
-      {
-        "t": 1798074046132,
-        "level": "info",
-        "appId": null,
-        "message": "Status feed sent after updating Murmur (0 s)"
-      },
-      {
-        "t": 1798074046126,
-        "level": "info",
-        "appId": "yuvomi",
-        "message": "Updating Yuvomi (nightly window)…"
       }
     ],
     "diagnose": [
