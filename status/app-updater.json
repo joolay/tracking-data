@@ -1,9 +1,9 @@
 {
   "app": "app-updater",
-  "at": "2027-01-01T22:40:15.063Z",
-  "changedAt": "2027-01-01T22:40:15.063Z",
-  "rev": 11290,
-  "sig": "f987f2530a0f9755b77d81f00737c8f777caff7848e691ee1a21d87be19465d3",
+  "at": "2027-01-01T22:41:05.893Z",
+  "changedAt": "2027-01-01T22:41:05.893Z",
+  "rev": 11291,
+  "sig": "de4e6931bf64604a05ebf85fa163f65f4f0d4992e61c8bdacf137caacdcb1bfe",
   "seenClaude": 0,
   "data": {
     "version": "1.11.0",
@@ -46,30 +46,6 @@
       "retryAt": null
     },
     "apps": [
-      {
-        "id": "joolay-joolzjamz",
-        "name": "JoolzJamz",
-        "version": "1.2.0",
-        "latest": "1.3.0",
-        "update": true,
-        "state": "ready",
-        "store": {
-          "id": "joolzapp",
-          "name": "JoolzApp",
-          "raw": "joolay"
-        },
-        "mode": "immediate",
-        "hidden": false,
-        "busy": true,
-        "progress": {
-          "phase": "updating",
-          "since": 1798843175389,
-          "pct": 99
-        },
-        "detectedAt": 1798843175386,
-        "result": null,
-        "waiting": false
-      },
       {
         "id": "adguard-home",
         "name": "AdGuard Home",
@@ -415,6 +391,35 @@
         "progress": null,
         "detectedAt": null,
         "result": null,
+        "waiting": false
+      },
+      {
+        "id": "joolay-joolzjamz",
+        "name": "JoolzJamz",
+        "version": "1.3.0",
+        "latest": "1.3.0",
+        "update": false,
+        "state": "ready",
+        "store": {
+          "id": "joolzapp",
+          "name": "JoolzApp",
+          "raw": "joolay"
+        },
+        "mode": "immediate",
+        "hidden": false,
+        "busy": true,
+        "progress": {
+          "phase": "finishing",
+          "since": 1798843175389,
+          "pct": 99
+        },
+        "detectedAt": null,
+        "result": {
+          "ok": true,
+          "at": 1798843265700,
+          "from": "1.2.0",
+          "to": "1.3.0"
+        },
         "waiting": false
       },
       {
@@ -933,7 +938,7 @@
       "at": 1798843114572
     },
     "check": {
-      "at": 1798843175388,
+      "at": 1798843265890,
       "error": null,
       "registryProc": "appStore.registry",
       "registryCount": 466
@@ -951,6 +956,12 @@
       "removed": false
     },
     "log": [
+      {
+        "t": 1798843265700,
+        "level": "ok",
+        "appId": "joolay-joolzjamz",
+        "message": "JoolzJamz updated to 1.3.0 (state: ready)"
+      },
       {
         "t": 1798843175389,
         "level": "info",
@@ -1304,12 +1315,6 @@
         "level": "info",
         "appId": "joolay-bds-database",
         "message": "Update available: BDS Database 0.27.4 → 0.28.0"
-      },
-      {
-        "t": 1798132218586,
-        "level": "info",
-        "appId": "joolay-bds-benefit-guide",
-        "message": "Update available: BDS Benefit Guide 1.0.0 → 2.0.0"
       }
     ],
     "diagnose": [
