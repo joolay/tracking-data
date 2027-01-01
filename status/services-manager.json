@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2027-01-01T00:59:53.558Z",
-  "changedAt": "2027-01-01T00:59:53.558Z",
-  "rev": 54450,
-  "sig": "0e8cd86b6d11fafc2c894db6519e0c7be9a21b415a344775c0e2d5db95ecd105",
+  "at": "2027-01-01T01:00:53.576Z",
+  "changedAt": "2027-01-01T01:00:53.576Z",
+  "rev": 54451,
+  "sig": "af253c0e3d431d9832b776bc80b2c632e2ef7b23f0c819f10c05576284733d2a",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1798765179407,
+      "at": 1798765239411,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,51 +37,6 @@
         "created": ""
       },
       "proxies": [
-        {
-          "name": "whatsapp-triage",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "murmur",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "pocketbase",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "tailscale",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "portaladmin",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "gatekeeper",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "jolly-grocer",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "tv-remote",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "open-webui",
-          "status": "Running",
-          "paused": false
-        },
         {
           "name": "joolzjamz",
           "status": "Running",
@@ -249,6 +204,51 @@
         },
         {
           "name": "dicom-server",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "whatsapp-triage",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "murmur",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "pocketbase",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "tailscale",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "portaladmin",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "gatekeeper",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "jolly-grocer",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "tv-remote",
+          "status": "Running",
+          "paused": false
+        },
+        {
+          "name": "open-webui",
           "status": "Running",
           "paused": false
         }
@@ -1093,20 +1093,20 @@
         "protected": false,
         "containers": [
           {
-            "id": "68772e7336b6",
+            "id": "7f06f2b4cc71",
             "name": "murmur_hermes_1",
-            "image": "ghcr.io/getumbrel/hermes-agent-umbrel:v1.1.1-6@sha256:[hidden]",
+            "image": "ghcr.io/getumbrel/hermes-agent-umbrel:v1.1.1-7@sha256:[hidden]",
             "state": "running",
-            "status": "Up 2 days",
+            "status": "Up 7 seconds",
             "policy": "on-failure",
             "self": false
           },
           {
-            "id": "73c63f76e8a6",
+            "id": "29f4100d9aef",
             "name": "murmur_web_1",
-            "image": "ghcr.io/getumbrel/murmur:v0.26.1@sha256:[hidden]",
+            "image": "ghcr.io/getumbrel/murmur:v0.26.2@sha256:[hidden]",
             "state": "running",
-            "status": "Up 2 days (healthy)",
+            "status": "Up 6 seconds (healthy)",
             "policy": "on-failure",
             "self": false
           }
@@ -1379,32 +1379,32 @@
     ],
     "containers": [
       {
-        "id": "68772e7336b6",
+        "id": "7f06f2b4cc71",
         "name": "murmur_hermes_1",
-        "image": "ghcr.io/getumbrel/hermes-agent-umbrel:v1.1.1-6@sha256:[hidden]",
+        "image": "ghcr.io/getumbrel/hermes-agent-umbrel:v1.1.1-7@sha256:[hidden]",
         "state": "running",
-        "status": "Up 2 days",
+        "status": "Up 7 seconds",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
         "oomKilled": false,
-        "startedAt": "2026-12-30T01:00:57.650756071Z",
+        "startedAt": "2027-01-01T01:00:46.227769976Z",
         "finishedAt": "0001-01-01T00:00:00Z",
         "error": "",
         "problem": false
       },
       {
-        "id": "73c63f76e8a6",
+        "id": "29f4100d9aef",
         "name": "murmur_web_1",
-        "image": "ghcr.io/getumbrel/murmur:v0.26.1@sha256:[hidden]",
+        "image": "ghcr.io/getumbrel/murmur:v0.26.2@sha256:[hidden]",
         "state": "running",
-        "status": "Up 2 days (healthy)",
+        "status": "Up 6 seconds (healthy)",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
         "oomKilled": false,
         "health": "healthy",
-        "startedAt": "2026-12-30T01:00:57.249016967Z",
+        "startedAt": "2027-01-01T01:00:46.745802416Z",
         "finishedAt": "0001-01-01T00:00:00Z",
         "error": "",
         "problem": false
