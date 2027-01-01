@@ -1,9 +1,9 @@
 {
   "app": "app-updater",
-  "at": "2027-01-01T11:32:10.415Z",
-  "changedAt": "2027-01-01T01:01:24.948Z",
-  "rev": 11284,
-  "sig": "161a68f172262b402e0d56a6968a195ede0a2e36aac69dc7b209c1bfa06838ec",
+  "at": "2027-01-01T11:33:10.420Z",
+  "changedAt": "2027-01-01T11:33:10.420Z",
+  "rev": 11285,
+  "sig": "85dd247ebedf2cf96cac5d7fca08b7f51d902af8b128bcf45ce1982dd9b2d232",
   "seenClaude": 0,
   "data": {
     "version": "1.11.0",
@@ -921,27 +921,41 @@
         }
       ],
       "error": null,
-      "at": 1798803073810
+      "at": 1798803134723
     },
     "check": {
-      "at": 1798803073959,
+      "at": 1798803134857,
       "error": null,
       "registryProc": "appStore.registry",
       "registryCount": 466
     },
     "repo": {
-      "at": 1798803013442,
+      "at": 1798803134712,
       "error": null,
-      "pending": []
+      "pending": [
+        {
+          "id": "joolay-bds-whatsapp-gateway",
+          "name": "BDS WhatsApp Gateway",
+          "repo": "1.1.4",
+          "umbrel": "1.1.3",
+          "kind": "update"
+        }
+      ]
     },
     "storeRefresh": {
-      "ask": false,
+      "ask": true,
       "phase": "idle",
       "running": false,
       "result": null,
       "removed": false
     },
     "log": [
+      {
+        "t": 1798803134712,
+        "level": "warn",
+        "appId": "joolay-bds-whatsapp-gateway",
+        "message": "New version on the repo, umbrelOS has not seen it yet: BDS WhatsApp Gateway 1.1.4 (umbrelOS lists 1.1.3)"
+      },
       {
         "t": 1798765249931,
         "level": "info",
@@ -1295,12 +1309,6 @@
         "level": "info",
         "appId": "yuvomi",
         "message": "Updating Yuvomi (nightly window)…"
-      },
-      {
-        "t": 1798074045863,
-        "level": "ok",
-        "appId": "murmur",
-        "message": "Murmur updated to 0.24.0 (state: ready)"
       }
     ],
     "diagnose": [
