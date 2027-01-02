@@ -1,9 +1,9 @@
 {
   "app": "services-manager",
-  "at": "2027-01-02T08:49:57.617Z",
-  "changedAt": "2027-01-02T08:49:57.617Z",
-  "rev": 56308,
-  "sig": "ee55c6b4d784115c268ca16c4ee1b45226f4f73cc467ad19ef9866d0489e1ea4",
+  "at": "2027-01-02T08:50:57.620Z",
+  "changedAt": "2027-01-02T08:50:57.620Z",
+  "rev": 56309,
+  "sig": "ca2ce6c54ec5c3e2efd531dfa5bf3df13bdb7b3c3e92343f06e02fb34d4a559f",
   "seenClaude": 0,
   "data": {
     "umbrel": {
@@ -13,7 +13,7 @@
     },
     "tsdproxy": {
       "v": 1,
-      "at": 1798879790104,
+      "at": 1798879850117,
       "settings": {
         "autoUpdate": true,
         "time": "03:30"
@@ -37,6 +37,11 @@
         "created": ""
       },
       "proxies": [
+        {
+          "name": "bds-database",
+          "status": "Running",
+          "paused": false
+        },
         {
           "name": "webcheck",
           "status": "Running",
@@ -244,11 +249,6 @@
         },
         {
           "name": "anything-llm",
-          "status": "Running",
-          "paused": false
-        },
-        {
-          "name": "bds-database",
           "status": "Running",
           "paused": false
         }
@@ -929,7 +929,7 @@
             "name": "joolay-routing-reporter_web_1",
             "image": "ghcr.io/joolay/routing-reporter:1.10.5",
             "state": "running",
-            "status": "Up 10 hours (healthy)",
+            "status": "Up 11 hours (healthy)",
             "policy": "on-failure",
             "self": false
           }
@@ -1398,7 +1398,7 @@
         "name": "joolay-routing-reporter_web_1",
         "image": "ghcr.io/joolay/routing-reporter:1.10.5",
         "state": "running",
-        "status": "Up 10 hours (healthy)",
+        "status": "Up 11 hours (healthy)",
         "restartPolicy": "on-failure",
         "restarts": 0,
         "exitCode": 0,
