@@ -1,9 +1,9 @@
 {
   "app": "app-updater",
-  "at": "2027-01-02T11:12:20.871Z",
-  "changedAt": "2027-01-01T22:41:43.114Z",
-  "rev": 11292,
-  "sig": "533bd85b7cf87200c048a091939942468a2770e6555f3a054c8a4b22fd1c990a",
+  "at": "2027-01-02T11:35:20.976Z",
+  "changedAt": "2027-01-02T11:35:20.976Z",
+  "rev": 11293,
+  "sig": "a6e1e0994157f0999554566a79a60146e0d2d2e4b1ee5b3036565a6dbdb5ff27",
   "seenClaude": 0,
   "data": {
     "version": "1.11.0",
@@ -46,6 +46,73 @@
       "retryAt": null
     },
     "apps": [
+      {
+        "id": "home-assistant",
+        "name": "Home Assistant",
+        "version": "2026.12.3",
+        "latest": "2026.12.4",
+        "update": true,
+        "state": "ready",
+        "store": {
+          "id": "umbrel",
+          "name": "Umbrel"
+        },
+        "mode": "nightly",
+        "hidden": false,
+        "busy": false,
+        "progress": null,
+        "detectedAt": 1798889695272,
+        "result": null,
+        "waiting": true
+      },
+      {
+        "id": "kokoro",
+        "name": "Kokoro",
+        "version": "0.11.0",
+        "latest": "0.12.0",
+        "update": true,
+        "state": "ready",
+        "store": {
+          "id": "umbrel",
+          "name": "Umbrel"
+        },
+        "mode": "nightly",
+        "hidden": false,
+        "busy": false,
+        "progress": null,
+        "detectedAt": 1798889695273,
+        "result": {
+          "ok": true,
+          "at": 1798247018157,
+          "from": "0.10.0",
+          "to": "0.11.0"
+        },
+        "waiting": true
+      },
+      {
+        "id": "wallos",
+        "name": "Wallos",
+        "version": "6.2.1",
+        "latest": "6.4.0",
+        "update": true,
+        "state": "ready",
+        "store": {
+          "id": "umbrel",
+          "name": "Umbrel"
+        },
+        "mode": "nightly",
+        "hidden": false,
+        "busy": false,
+        "progress": null,
+        "detectedAt": 1798889695274,
+        "result": {
+          "ok": true,
+          "at": 1798333268741,
+          "from": "6.2.0",
+          "to": "6.2.1"
+        },
+        "waiting": true
+      },
       {
         "id": "adguard-home",
         "name": "AdGuard Home",
@@ -295,25 +362,6 @@
         "waiting": false
       },
       {
-        "id": "home-assistant",
-        "name": "Home Assistant",
-        "version": "2026.12.3",
-        "latest": "2026.12.3",
-        "update": false,
-        "state": "ready",
-        "store": {
-          "id": "umbrel",
-          "name": "Umbrel"
-        },
-        "mode": "nightly",
-        "hidden": false,
-        "busy": false,
-        "progress": null,
-        "detectedAt": null,
-        "result": null,
-        "waiting": false
-      },
-      {
         "id": "joolay-jolly-grocer",
         "name": "Jolly Grocer",
         "version": "1.6.0",
@@ -456,30 +504,6 @@
         "progress": null,
         "detectedAt": null,
         "result": null,
-        "waiting": false
-      },
-      {
-        "id": "kokoro",
-        "name": "Kokoro",
-        "version": "0.11.0",
-        "latest": "0.11.0",
-        "update": false,
-        "state": "ready",
-        "store": {
-          "id": "umbrel",
-          "name": "Umbrel"
-        },
-        "mode": "nightly",
-        "hidden": false,
-        "busy": false,
-        "progress": null,
-        "detectedAt": null,
-        "result": {
-          "ok": true,
-          "at": 1798247018157,
-          "from": "0.10.0",
-          "to": "0.11.0"
-        },
         "waiting": false
       },
       {
@@ -851,30 +875,6 @@
         "waiting": false
       },
       {
-        "id": "wallos",
-        "name": "Wallos",
-        "version": "6.2.1",
-        "latest": "6.2.1",
-        "update": false,
-        "state": "ready",
-        "store": {
-          "id": "umbrel",
-          "name": "Umbrel"
-        },
-        "mode": "nightly",
-        "hidden": false,
-        "busy": false,
-        "progress": null,
-        "detectedAt": null,
-        "result": {
-          "ok": true,
-          "at": 1798333268741,
-          "from": "6.2.0",
-          "to": "6.2.1"
-        },
-        "waiting": false
-      },
-      {
         "id": "webcheck",
         "name": "WebCheck",
         "version": "2.4.0",
@@ -931,16 +931,16 @@
         }
       ],
       "error": null,
-      "at": 1798888301765
+      "at": 1798889710678
     },
     "check": {
-      "at": 1798888301920,
+      "at": 1798889710814,
       "error": null,
       "registryProc": "appStore.registry",
       "registryCount": 466
     },
     "repo": {
-      "at": 1798888301754,
+      "at": 1798889634870,
       "error": null,
       "pending": []
     },
@@ -952,6 +952,24 @@
       "removed": false
     },
     "log": [
+      {
+        "t": 1798889695274,
+        "level": "info",
+        "appId": "wallos",
+        "message": "Update available: Wallos 6.2.1 → 6.4.0"
+      },
+      {
+        "t": 1798889695273,
+        "level": "info",
+        "appId": "kokoro",
+        "message": "Update available: Kokoro 0.11.0 → 0.12.0"
+      },
+      {
+        "t": 1798889695273,
+        "level": "info",
+        "appId": "home-assistant",
+        "message": "Update available: Home Assistant 2026.12.3 → 2026.12.4"
+      },
       {
         "t": 1798843268105,
         "level": "info",
@@ -1293,24 +1311,6 @@
         "level": "info",
         "appId": "joolay-bds-database",
         "message": "Update available: BDS Database 0.28.0 → 0.28.1"
-      },
-      {
-        "t": 1798132253944,
-        "level": "info",
-        "appId": null,
-        "message": "Status feed sent after updating BDS Database (0 s)"
-      },
-      {
-        "t": 1798132253727,
-        "level": "ok",
-        "appId": "joolay-bds-database",
-        "message": "BDS Database updated to 0.28.0 (state: ready)"
-      },
-      {
-        "t": 1798132218587,
-        "level": "info",
-        "appId": "joolay-bds-database",
-        "message": "Updating BDS Database (detected, updating straight away)…"
       }
     ],
     "diagnose": [
